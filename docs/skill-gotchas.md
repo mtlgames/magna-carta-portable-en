@@ -1,0 +1,1 @@
+- platform-psp.md: `pyeboot.decrypt` takes (in path, out path) strings, not bytes.

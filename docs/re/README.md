@@ -12,7 +12,13 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| this file | first look at the disc (phase 0) | partly guessed |
+| this file | first look at the disc (phase 0), prior work | partly guessed |
+| archives.md | SMPF, CELF, EBOOT, free space | verified |
+| text.md | encoding, string tables, other text, font | verified; font open |
+| textures.md | Unreal texture layout | verified |
+| graphics.md | graphics and movie text survey | survey done |
+
+Prior work: two web searches (2026-12-28) found no fan patch and no English PSP release.
 
 ## First look (phase 0)
 
