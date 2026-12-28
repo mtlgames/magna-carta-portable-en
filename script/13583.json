@@ -3,56 +3,56 @@
   "id": "13583:0",
   "offset": 92,
   "jp": "くそっ…あと、どれくらい戦えば、終わるんだ？",
-  "en": "",
+  "en": "Dammit... How much longer do we gotta fight before this is over?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13583:1",
   "offset": 136,
   "jp": "リース、大丈…あれっ？",
-  "en": "",
+  "en": "Reith, are you all ri... Huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13583:2",
   "offset": 158,
   "jp": "大変！　リースがいないっ！！",
-  "en": "",
+  "en": "Oh, no! Reith is gone!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13583:3",
   "offset": 186,
   "jp": "まさか！$nさっきまで私の後ろに…",
-  "en": "",
+  "en": "It can't be! She was right behind me until a moment ago...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13583:4",
   "offset": 218,
   "jp": "困ったな。$n敵陣の、ど真ん中ではぐれるとは。",
-  "en": "",
+  "en": "This is bad. Of all the places to get separated, it had to be right in the middle of enemy territory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13583:5",
   "offset": 262,
   "jp": "リース！$n返事をしてぇ！！",
-  "en": "",
+  "en": "Reith! Answer us!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13583:6",
   "offset": 288,
   "jp": "どうすればいいの…？",
-  "en": "",
+  "en": "What should we do...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,18 +3,18 @@
   "id": "5250@20",
   "offset": 20,
   "jp": "こちらは問題ないわ。$nリースっていう子を治療してるんですってね？",
-  "en": "",
+  "en": "No problems over here. I hear you're treating a girl named Reith?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5250@9756",
   "offset": 9756,
   "jp": "こちらは問題ないわ。$nリースっていう子を治療してるんですってね？",
-  "en": "",
+  "en": "No problems over here. I hear you're treating a girl named Reith?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

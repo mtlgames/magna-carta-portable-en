@@ -3,88 +3,88 @@
   "id": "1953:0",
   "offset": 140,
   "jp": "今度の任務は、魔法師達の護衛だ。$n大魔法が発動するまでは無防備な状態になるため、$n俺達が彼らを守らなくてはならない。",
-  "en": "",
+  "en": "Our next mission is to guard the Mages. They'll be defenseless until the great magic is invoked, so it's up to us to protect them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:1",
   "offset": 256,
   "jp": "魔法師様の盾とは、傭兵ごときにはありがたい$nお役目だぜ。",
-  "en": "",
+  "en": "Playin' shield for the high and mighty Mage-sama, huh? What an honor for a buncha lowly mercenaries.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:2",
   "offset": 312,
   "jp": "ふふっ、そう言うと思った。",
-  "en": "",
+  "en": "Heehee, I just knew you'd say that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:3",
   "offset": 338,
   "jp": "秘密任務だから、$nいい稼ぎになるんじゃないですか。",
-  "en": "",
+  "en": "It's a secret mission, so won't it pay well?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:4",
   "offset": 388,
   "jp": "そうだな。$n連合軍が傭兵をどう扱おうと、$n俺達は、契約どおりに任務を遂行するだけだ。",
-  "en": "",
+  "en": "That's right. However the Alliance treats its mercenaries, we just do the job we signed on for.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:5",
   "offset": 472,
   "jp": "ヤバイ仕事は、我ら紅の旋風にお任せあれってか？",
-  "en": "",
+  "en": "Got a dangerous job? Leave it to us, the Tears of Blood! Is that how it goes?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:6",
   "offset": 518,
   "jp": "大魔法で敵の首都エペンタードに打撃を与えれば、$nいまのヤソンには、なすすべもないはずだ。$n$nだが、失敗すれば、こちらの位置をつかまれ$nブラストワームに包囲される危険が高い。$n$n万一の時は、直ちにガルートの国境のレスターに$n後退しろ。以上だ。",
-  "en": "",
+  "en": "If the great magic hits Epentar, the enemy capital, the Yason won't be able to do a thing, not in the state they're in now.$n$nBut if it fails, there's a high risk they'll find our position and the Blast Worms will surround us.$n$nIf the worst happens, fall back at once to Lester, on the Garute border. That's all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:7",
   "offset": 758,
   "jp": "はい、隊長。",
-  "en": "",
+  "en": "Yes, Captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:8",
   "offset": 770,
   "jp": "では、出発だ！",
-  "en": "",
+  "en": "All right, move out!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:9",
   "offset": 784,
   "jp": "今度こそ、見つかるといいな。",
-  "en": "",
+  "en": "Hope you find the one you're after this time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1953:10",
   "offset": 812,
   "jp": "ああ…お互いにな。",
-  "en": "",
+  "en": "Yeah... You too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

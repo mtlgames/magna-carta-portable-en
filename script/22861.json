@@ -3,40 +3,40 @@
   "id": "22861:0",
   "offset": 68,
   "jp": "じゃあ、早くエモンに行こうか。",
-  "en": "",
+  "en": "All right, let's hurry to Emon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "22861:1",
   "offset": 98,
   "jp": "ここに来てくれてありがとう。",
-  "en": "",
+  "en": "Thank you for coming here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "22861:2",
   "offset": 126,
   "jp": "何それ～ 私達、仲間でしょ？ 仲間って、このくらいは基本だよね。",
-  "en": "",
+  "en": "What's that all about? We're friends, aren't we? That's the least friends do for each other.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "22861:3",
   "offset": 188,
   "jp": "ふふ… ありがとう、リース。",
-  "en": "",
+  "en": "Hee hee... Thank you, Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "22861:4",
   "offset": 215,
   "jp": "おいおい、なんでまた俺には感謝しないんだよ！",
-  "en": "",
+  "en": "Hey, hey, how come nobody's thanking me again!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

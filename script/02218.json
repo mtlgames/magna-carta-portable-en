@@ -3,80 +3,80 @@
   "id": "2218:0",
   "offset": 128,
   "jp": "将軍がそんな事を言ってたの？$n救援の光…ね。",
-  "en": "",
+  "en": "The general said that? The Light of Salvation... I wonder.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218:1",
   "offset": 172,
   "jp": "強力な神器を集めれば、マグナカルタが起こせる。$n…って、あれは、ただの伝説なんだろう？$n$nアミラがマグナカルタを起こしたって話も、$n俺は、デマだと思うがな。",
-  "en": "",
+  "en": "Gather powerful Sacred Relics, and ya can awaken the Magna Carta. ...But that's just some legend, ain't it?$n$nAnd that story about Amila awakenin' the Magna Carta? Load of bull, if ya ask me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218:2",
   "offset": 328,
   "jp": "伝説っていっても、証拠が残ってるものもあるし。$n俺には、まったく根拠のない話だとも思えないね。$nむしろ、その仕組みに興味シンシン～。",
-  "en": "",
+  "en": "Some legends have evidence to back them up, you know. I wouldn't dismiss this one out of hand. What I'm dyyying to know is how it works.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218:3",
   "offset": 460,
   "jp": "まず、八英雄について調べてみよう。$n何か、手がかりがつかめるかもしれない。$n$n救援の光がどんなものか…$n将軍が何を考えているのかもな。",
-  "en": "",
+  "en": "Let's start by looking into the Eight Heroes. We might find a lead.$n$nMaybe we'll learn what the Light of Salvation is... and what the general has in mind.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218:11",
   "offset": 594,
   "jp": "八英雄の情報を得るためには、$nどこに行けばいいだろうか？",
-  "en": "",
+  "en": "Where do we go to get information on the Eight Heroes?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218:12",
   "offset": 650,
   "jp": "俺がいいところを知っているよ～$nこの天才クリス様が知らない事なんて$n無いっつーの。",
-  "en": "",
+  "en": "Oh, I know just the plaaace. As if there were anything that I, the genius Chris-sama, don't know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218:13",
   "offset": 732,
   "jp": "またくだらない事を言うに決まってる…$n無視した方がいいと思うぜ。",
-  "en": "",
+  "en": "He's just gonna spout some more crap... I say we ignore him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218:14",
   "offset": 796,
   "jp": "おいおい、今回は本当の情報だってば！$n少しは信用しろっての！$n$nいいか、エントレス砂漠にはプノセン図書館という$nところがあってな、そこには世界中の色々な情報が$n全て集まってると聞いた事があるんだ。",
-  "en": "",
+  "en": "Hey, hey! I've got a real lead this time! Have a little faith in me, will you!?$n$nListen. There's a place called Pnosen Library in the Entress Desert. I've heard they've gathered knowledge from every corner of the world there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218:15",
   "offset": 992,
   "jp": "じゃあ、今回の僕達の目的地は、$nプノセン図書館ですね。",
-  "en": "",
+  "en": "Then our destination this time is Pnosen Library, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2218:16",
   "offset": 1046,
   "jp": "ではリースをノティアに連れて行った後、$nプノセン図書館に向かおう。$n今日はみんな休んでくれ。",
-  "en": "",
+  "en": "All right. After we take Reith to Notia, we'll head for Pnosen Library. Get some rest for today, everyone.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,72 +3,72 @@
   "id": "2118:0",
   "offset": 116,
   "jp": "これから、どこへ行くの？",
-  "en": "",
+  "en": "Where are we going now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2118:1",
   "offset": 140,
   "jp": "ガルートへ向かう。$nこんなところでグズグズしていたら、$nまたヤソンの奴らに狙われるからな。",
-  "en": "",
+  "en": "We're heading for Garute. If we hang around here, the Yason will come after us again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2118:2",
   "offset": 230,
   "jp": "わたし…$n一緒に行っても…いいの？",
-  "en": "",
+  "en": "Is it... okay... if I come with you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2118:3",
   "offset": 264,
   "jp": "いまさら何を言ってるんだ？$nここで、サヨナラっていう訳にもいかないだろう。",
-  "en": "",
+  "en": "What are you saying, after all this? I can't exactly say goodbye and leave you here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2118:4",
   "offset": 338,
   "jp": "でも…$nさっきカリンツ怒ってたでしょう？",
-  "en": "",
+  "en": "But... you were angry earlier, weren't you, Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2118:5",
   "offset": 378,
   "jp": "怒った訳じゃない。$nそれにアマバトまで連れて行くと、$n約束しただろう。",
-  "en": "",
+  "en": "I wasn't angry. Besides, I promised to take you to Amabat, didn't I?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2118:6",
   "offset": 448,
   "jp": "でも…さっきのカリンツ…怖かった…$nヤソンと戦う時は、別人みたいで…$n$nねえ、ヤソンって…そんなに悪い人達なの？",
-  "en": "",
+  "en": "But... you were scary back there, Calintz... When you fight the Yason, you're like a different person...$n$nHey... are the Yason... really such bad people?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2118:7",
   "offset": 560,
   "jp": "早く記憶を取り戻すんだな。$n自分が何者なのかわかれば、君も思い出すだろう。$n奴らが、どれだけ非道かってことを。",
-  "en": "",
+  "en": "You'd better recover your memory soon. Once you know who you are, you'll remember just how brutal they are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2118:8",
   "offset": 670,
   "jp": "…う、うん。",
-  "en": "",
+  "en": "...O-okay.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

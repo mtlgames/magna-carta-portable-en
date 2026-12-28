@@ -3,64 +3,64 @@
   "id": "13520:0",
   "offset": 104,
   "jp": "この店は他の店とは少し違う雰囲気ですね。",
-  "en": "",
+  "en": "This shop feels a little different from the others.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13520:1",
   "offset": 144,
   "jp": "ここは『工房』さ。",
-  "en": "",
+  "en": "This is a 'workshop'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13520:2",
   "offset": 162,
   "jp": "工房？",
-  "en": "",
+  "en": "A workshop?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13520:3",
   "offset": 168,
   "jp": "職人が自分で作った武器を売ったり、$n他の武器をもっといいものに$n仕上げてくれる店の事だ。",
-  "en": "",
+  "en": "It's a shop where craftsmen sell weapons they've made themselves, or work on your other weapons to make them better.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13520:4",
   "offset": 256,
   "jp": "世の中の工房にはみな、$nそれぞれのところでしか作れない$n特別な装備があるが…$nそれらの装備を手に入れるのは$nかなり難しいんだ。",
-  "en": "",
+  "en": "Every workshop in the world has special equipment that can't be made anywhere else... But getting your hands on it is pretty hard.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13520:5",
   "offset": 382,
   "jp": "そんなに高いんですか？",
-  "en": "",
+  "en": "Is it that expensive?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13520:6",
   "offset": 404,
   "jp": "たしかに、高いって事もある。$nしかしお金があっても買えない場合が多い。$n$n工房の職人が出すクエストをクリアしないと、$nまともに話も聞いてくれなかったりするからな。",
-  "en": "",
+  "en": "Sometimes it is, sure. But a lot of the time you can't buy it even if you have the money.$n$nUnless you complete the quests a workshop's craftsman gives you, he may not even give you the time of day.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13520:7",
   "offset": 566,
   "jp": "へえ…",
-  "en": "",
+  "en": "Oh, I see...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

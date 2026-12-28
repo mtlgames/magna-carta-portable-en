@@ -3,18 +3,18 @@
   "id": "5224@20",
   "offset": 20,
   "jp": "ヤソンがひそかにガルートに入り込んだ事が$n明らかになりました。$n$nなお、アマバト街道で連合軍が$nブラストワームに襲撃され、$n現在、その対応に追われています。",
-  "en": "",
+  "en": "It has come to light that Yason have secretly slipped into Garute.$n$nIn addition, Alliance troops were attacked by the Blast Worms on the Road to Amabat. We have our hands full dealing with that at the moment.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5224@9756",
   "offset": 9756,
   "jp": "ヤソンがひそかにガルートに入り込んだ事が$n明らかになりました。$n$nなお、アマバト街道で連合軍が$nブラストワームに襲撃され、$n現在、その対応に追われています。",
-  "en": "",
+  "en": "It has come to light that Yason have secretly slipped into Garute.$n$nIn addition, Alliance troops were attacked by the Blast Worms on the Road to Amabat. We have our hands full dealing with that at the moment.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

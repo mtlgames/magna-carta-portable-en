@@ -3,56 +3,56 @@
   "id": "14130:0",
   "offset": 92,
   "jp": "ここから出て行くと、レミエの方に行けるのか。",
-  "en": "",
+  "en": "So if we go out this way, we can get to Remie?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14130:1",
   "offset": 136,
   "jp": "はい。まずはセルトン山脈に出ます。$nそこからずっと南の方に行きますと、$nレミエに着きますよ、隊長。",
-  "en": "",
+  "en": "Yes. First we'll come out at Mt. Selton. If we go south from there, a long way south, we'll arrive in Remie, Captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14130:2",
   "offset": 234,
   "jp": "早く行って来て本部に戻らないと$nまたレハスの小言が始まるんだろう。$n俺はそんなの聞きたくないからな。",
-  "en": "",
+  "en": "We'd better get there and back to Headquarters quick, or Lehas'll start in with her naggin' again. And I ain't in the mood to hear it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14130:3",
   "offset": 334,
   "jp": "へへ…レハスは表向きは冷たくて冷静に見えるけど$nきっと心の中はやさしいんだよ。$nこのクリス様にはお見通しだぜ。",
-  "en": "",
+  "en": "Heh heh... Lehas may look cold and cool-headed on the outside, but I'm sure she's a sweetheart deep down. Nothing gets past the great Chris-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14130:4",
   "offset": 444,
   "jp": "おしゃべりはそこまでにして、$n早くレミエに出発したらいかがでしょう？",
-  "en": "",
+  "en": "Might I suggest that you leave the chatter at that and set out for Remie at once?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14130:5",
   "offset": 512,
   "jp": "レミエでリースの記憶を取り戻せるといいわね。",
-  "en": "",
+  "en": "I do hope Reith can get her memory back in Remie.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14130:6",
   "offset": 556,
   "jp": "みんなありがとう…心配してくれて。",
-  "en": "",
+  "en": "Thank you, everyone... for worrying about me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

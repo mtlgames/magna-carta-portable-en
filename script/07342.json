@@ -3,18 +3,18 @@
   "id": "7342@20",
   "offset": 20,
   "jp": "大丈夫か？",
-  "en": "",
+  "en": "Are you all right?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7342@9756",
   "offset": 9756,
   "jp": "大丈夫か？",
-  "en": "",
+  "en": "Are you all right?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

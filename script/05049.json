@@ -3,88 +3,88 @@
   "id": "5049:0",
   "offset": 140,
   "jp": "【八英雄について】$n光の樹を封印した八人の英雄。$n我々は彼らの名前も知らず、$nそれぞれのカンで呼んでいた。$nこの本では、$n明らかとなっている事実だけを記す。",
-  "en": "",
+  "en": "About the Eight Heroes$n$nThe eight heroes who sealed the Tree of Light. We do not even know their names, and used to call them each by their Chi. This book records only the facts that have come to light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:4",
   "offset": 296,
   "jp": "『天の英雄ランソニー・アベル』$n彼はマラカットの盟主から「輝ける守護者」$nという称号を得た八英雄のリーダーで、$n豪快で腕のたつ剣士だった。$nヤソンとの戦争を終わらせるために力を注ぎ、$n光の樹の封印に成功した後は、武者修行の旅に出た。",
-  "en": "",
+  "en": "'The Hero of the Sky, Lansony Abel'$nA bold and accomplished swordsman, Lansony led the Eight Heroes. The ruler of Maracatte bestowed upon him the title \"Shining Guardian.\"$nHe devoted himself to ending the war with the Yason. After successfully sealing the Tree of Light, he set out on a journey to hone his skills as a warrior.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:3",
   "offset": 528,
   "jp": "ランソニーは、八英雄の中で$nもっとも謎に包まれている。$n行く先々で名前を変え、大陸を遊覧したという$n噂があるが、事実は明らかになっていない。",
-  "en": "",
+  "en": "Of the Eight Heroes, Lansony is the one most shrouded in mystery. Rumor has it that he toured the continent, changing his name wherever he went, but the truth has not come to light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:2",
   "offset": 668,
   "jp": "『風の英雄ジェカルト・ソミュン』$nランソニーと双璧を成す剣の達人であり、$nガルート剣術大会で４連覇を成し遂げている。$n人材養成のために風月林を作るが、$nその後、ひとりで武者修行に出てしまった。$n$n$nランソニーとは親友だったが、$n剣術に関してはお互い譲り合うことのない、$n良きライバルだったと伝えられる。",
-  "en": "",
+  "en": "'The Wind Hero, Zekart Somun'$nA master swordsman who stands alongside Lansony as one of the two greatest, he won the Garute swordsmanship tournament four times in a row. He founded Fuget Woods to train people of talent, but later set out alone on a journey to train as a warrior.$n$nIt is said that he and Lansony were the closest of friends, but also good rivals who would never yield to one another when it came to swordsmanship.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:1",
   "offset": 970,
   "jp": "『水の英雄イレイン・クレイン』$n八英雄で最年少だった彼女は、$n当時１０代の活発な少女だった。$n魔法師として優れた才能を持っており、$n新しい魔法を創造するほどの実力があった。$n$n$n現在は魔法学校で研究と教育にうちこんでおり、$n魔法の体系を新たに作り上げたとして、$n評価を受けた。",
-  "en": "",
+  "en": "'The Water Hero, Elaine Crane'$nThe youngest of the Eight Heroes, she was a lively girl in her teens at the time. She had an outstanding talent as a mage, with ability enough to create new magic.$n$nShe now devotes herself to research and teaching at a school of magic, and has been praised for building a new system of magic.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:6",
   "offset": 1246,
   "jp": "『江の英雄ジョシュア・ミン』$n八英雄の中では、天の英雄と同じくらい有名である。$nなぜなら、現在のアマバトの大巫者だからだ。$n彼の神力は歴代の大巫者の中でも$n最強だといわれている。",
-  "en": "",
+  "en": "'The Ice Hero, Joshua Min'$nAmong the Eight Heroes, he is as famous as the Hero of the Sky. That is because he is the present Grand Priest of Amabat. His divine power is said to be the strongest of all the Grand Priests in history.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:5",
   "offset": 1424,
   "jp": "『火の英雄イージャ』$n彼はガルートの傭兵出身。端麗な容姿とは裏腹に$n巨人のような体力を誇り、槍術に秀でていた。$nノティアに暮らしていたが、冒険を求めて$n旅に出たといわれている。$nヤソンロベンに乗り込んだという情報もある。",
-  "en": "",
+  "en": "'The Fire Hero, Ija'$nHe was once a mercenary of Garute. Contrary to his handsome looks, he boasted the strength of a giant, and he excelled with the spear.$nHe was living in Notia, but is said to have set out on a journey in search of adventure. There is also information that he made his way into Yason-Roven.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:7",
   "offset": 1644,
   "jp": "『山の英雄リジェット・エポン』$n女性ながら、優れた剣士であった。$nマラカット出身で、ごく普通の家庭に$n生まれ育った女性である。$n残念な事に、光の樹を封印するための$n冒険から戻る途中で、ヤソンの手にかかって$n命を落としたという。",
-  "en": "",
+  "en": "'The Mountain Hero, Lizette Epon'$nThough a woman, she was an outstanding swordfighter. She was from Maracatte, born and raised in a perfectly ordinary family.$nSadly, she is said to have lost her life at the hands of the Yason on the way back from the adventure to seal the Tree of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:8",
   "offset": 1870,
   "jp": "『雷の英雄アリアン・ルシエ』$nガルートの傭兵隊出身で、$n美しく野性的なアマゾネスであったらしい。$nいつも男性のような格好をしていたため、$nよく男に間違えられたそうだ。$n八英雄に反感をもった傭兵達によって暗殺されたが、$nその理由は未だ明らかになっていない。",
-  "en": "",
+  "en": "'The Lightning Hero, Arian Lucie'$nShe came from a mercenary unit of Garute, and was by all accounts a beautiful and wild Amazon. She always dressed like a man, so she was often mistaken for one.$nShe was assassinated by mercenaries who bore ill will toward the Eight Heroes, but the reason has yet to come to light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:9",
   "offset": 2124,
   "jp": "『大地の英雄ビリュウ・エスクラノ』$n人間とヤソンの間に生まれたハーフヤソンである。$nヤソンロベンで生まれ育ったが、$nヤソンに追い出される形でイフェリアにやってきた。$n光の樹を封印し、生まれた国を裏切る結果と$nなったが、人間にとってはかけがえのない$n八英雄のひとりになったのだ。",
-  "en": "",
+  "en": "'The Earth Hero, Biryu Esclano'$nHe was a half-Yason, born between a human and a Yason. He was born and raised in Yason-Roven, but came to Efferia when the Yason drove him out.$nBy sealing the Tree of Light he ended up betraying the land of his birth, but to humans, he became one of the irreplaceable Eight Heroes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5049:10",
   "offset": 2400,
   "jp": "すべてが終わった後、$nどこかに隠居して、消息が途絶えた。$n裏切り者として、$nヤソンに殺害されたという噂がある。 ",
-  "en": "",
+  "en": "After everything was over, he went into seclusion somewhere, and nothing more was heard of him. There is a rumor that he was killed by the Yason as a traitor. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

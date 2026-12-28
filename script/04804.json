@@ -3,16 +3,16 @@
   "id": "4804:0",
   "offset": 32,
   "jp": "大巫女様による治療を行っています。$n治療が終わったあとで、来てください。",
-  "en": "",
+  "en": "The Grand Priestess is tending to a patient. Please return once she has finished.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4804:1",
   "offset": 104,
   "jp": "ここには、大巫女様に巫者長様と巫女長様が、$n住んでいらっしゃいます。$n一般の方は入ることはできません。",
-  "en": "",
+  "en": "The Grand Priestess, the High Priest, and the High Priestess live here. Members of the public may not enter.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

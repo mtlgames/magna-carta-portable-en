@@ -3,18 +3,18 @@
   "id": "13347@12",
   "offset": 12,
   "jp": "破邪道場・皆伝",
-  "en": "",
+  "en": "Haja Dojo: Expert",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13347@316",
   "offset": 316,
   "jp": "破邪道場の皆伝をクリア$nするためには、道場の上級師範に$n勝たなければなりません。$n乱火翔烈流は拳術ですので、$n拳術の使える$nキャラクターのみ選べます。",
-  "en": "",
+  "en": "To clear the Expert rank of the Haja Dojo, you must defeat the dojo's senior instructor. Ranka Shoretsu is a fist style, so only characters who can use fist arts can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

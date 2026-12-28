@@ -3,192 +3,192 @@
   "id": "11253:0",
   "offset": 296,
   "jp": "よく来てくれた。$nでも、いま君は指名手配中なのに$nなぜこんな危険を冒したんだ？",
-  "en": "",
+  "en": "I am glad you came. But you are a wanted man right now. Why would you take such a risk?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:1",
   "offset": 374,
   "jp": "巫者を攻撃したのは軽率な行動だよ。",
-  "en": "",
+  "en": "Attacking the priests was a rash thing to do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:2",
   "offset": 408,
   "jp": "仕方なかった。すまない。",
-  "en": "",
+  "en": "I had no choice. Sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:3",
   "offset": 432,
   "jp": "リースのためだったのか？",
-  "en": "",
+  "en": "Was it for Reith's sake?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:4",
   "offset": 456,
   "jp": "…風月林の仇がわかったんだ。",
-  "en": "",
+  "en": "...I've found out who destroyed Fuget Woods.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:5",
   "offset": 484,
   "jp": "アスタルはすでに死んだはずだが？",
-  "en": "",
+  "en": "But surely Astal is already dead?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:6",
   "offset": 516,
   "jp": "アスタルはただの手下に過ぎなかった。$n俺達の本当の敵は、ネイカンという奴だ。",
-  "en": "",
+  "en": "Astal was nothing but an underling. Our real enemy is a man called Neikan.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:7",
   "offset": 592,
   "jp": "それは確かな情報なのか？$n軍の内部にそんな人物がいないか$nいますぐ調べよう。",
-  "en": "",
+  "en": "Is that information reliable? I'll find out at once whether anyone by that name serves in the army.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:8",
   "offset": 668,
   "jp": "探しても無駄だろう。本名のはずはない。",
-  "en": "",
+  "en": "Searching won't do any good. It can't be his real name.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:9",
   "offset": 706,
   "jp": "調べて損はあるまい。もし本名ならば$nそいつの命はないも同然だ。",
-  "en": "",
+  "en": "There's no harm in checking. And if it is his real name, he is as good as dead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:10",
   "offset": 768,
   "jp": "奴が風と水の欠片を持っている。$n一刻も早く探しださなくては。$n$n運よく、連中のアジトと思われる場所が$nわかったんだが…",
-  "en": "",
+  "en": "He has the Wind and Water Fragments. We have to find him as soon as possible.$n$nBy a stroke of luck, we've learned of a place that looks like their hideout, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:11",
   "offset": 886,
   "jp": "本当なのか！？　どこだ？　軍を送り込んで$n攻撃した方がいいんじゃないのか？",
-  "en": "",
+  "en": "Is that true!? Where is it? Wouldn't it be better to send in the army and attack?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:12",
   "offset": 960,
   "jp": "軍の内部に裏切り者がいるかも知れないから$n大事にしない方がいいだろう。",
-  "en": "",
+  "en": "There may be a traitor inside the army. It's best not to make a big thing of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:13",
   "offset": 1030,
   "jp": "ああ、そうだったな。$n軍隊が動けば、ネイカンという裏切り者の耳にも$nその情報が届く事になる。",
-  "en": "",
+  "en": "Ah, yes, you're right. If the army moves, word of it will reach the ears of this traitor, Neikan, as well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:14",
   "offset": 1122,
   "jp": "奴が事前に察知して身を隠せば$n二度と見つけ出せないだろう。$n俺が仲間と奇襲をかける。",
-  "en": "",
+  "en": "If he catches on beforehand and goes into hiding, we'll never find him again. I'll make a surprise attack with my unit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:15",
   "offset": 1206,
   "jp": "危険すぎる！　敵の戦力もわかっていないんだろう。$n敵の本拠地までわかっていながら$n何もできないとは…！",
-  "en": "",
+  "en": "That's too dangerous! You don't even know how strong the enemy is. To know where their base is and still be unable to do anything...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:16",
   "offset": 1308,
   "jp": "状況が変わったらまた報告する。$n俺達は、連中のアジトを襲撃するよ。",
-  "en": "",
+  "en": "I'll report again if the situation changes. We're going to raid their hideout.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:17",
   "offset": 1374,
   "jp": "君が自ら真犯人を捕らえれば$n指名手配もすぐに撤回されるだろう。",
-  "en": "",
+  "en": "If you capture the real culprit yourself, the warrant for you should be withdrawn right away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:18",
   "offset": 1436,
   "jp": "ああ。この機会を逃したくないんだ。$nリース達が、アマバトに向かっているはずだ。$n力になってやってくれ。",
-  "en": "",
+  "en": "Yeah. I don't want to miss this chance. Reith and the others should be on their way to Amabat. Help them out, will you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:19",
   "offset": 1538,
   "jp": "なんて無茶な事を。$n巫者達が血まなこになって探しているんだぞ。",
-  "en": "",
+  "en": "What a reckless thing to do. The priests are searching for them like madmen.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:20",
   "offset": 1600,
   "jp": "エモンにそんな人がいたとは、驚いたよ。$nそれに関しては、俺がなんとかして力になろう。",
-  "en": "",
+  "en": "I was surprised to hear there was someone like that in Emon. As for that matter, I'll find some way to be of help.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:21",
   "offset": 1684,
   "jp": "それに、リース達の事も、頼む。",
-  "en": "",
+  "en": "And take care of Reith and the others for me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:22",
   "offset": 1714,
   "jp": "任せてくれ。$n俺はむしろ、君の方が心配でならないよ。$nくれぐれも無理しないでくれ。$n唯一無二の親友を失いたくはないからな。",
-  "en": "",
+  "en": "Leave it to me. If anything, I'm far more worried about you. Please, don't push yourself too hard. I couldn't bear to lose the closest friend I've ever had.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11253:23",
   "offset": 1836,
   "jp": "ありがとう。$nまた連絡を取り合おう。$nそろそろ行くよ。",
-  "en": "",
+  "en": "Thank you. Let's keep in touch. I'd better get going.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

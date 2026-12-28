@@ -3,96 +3,96 @@
   "id": "2225:0",
   "offset": 152,
   "jp": "私は人間の精神治療を専門にやっておりますが$nこれは、非常に珍しい症例ですな。",
-  "en": "",
+  "en": "I specialize in treating the human mind, but this is an exceedingly rare case.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:1",
   "offset": 228,
   "jp": "どういう事ですか？",
-  "en": "",
+  "en": "What do you mean by that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:2",
   "offset": 246,
   "jp": "さっきの治療は、潜在意識を引き出すものでした。$n彼女を構成するカンの構造を調べるためです。$nしかし、驚くべき事に…$nリースさんには、$nごく一部のカンしか残っていないのです。$nその構成も、断片的な記憶だけで…",
-  "en": "",
+  "en": "The treatment just now was meant to draw out her subconscious, so that I could examine the structure of the Chi she is made up of. But to my astonishment... only a tiny part of Reith-san's Chi remains. And even that is made up of nothing but fragments of memory...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:3",
   "offset": 452,
   "jp": "よく、わからないのですが。",
-  "en": "",
+  "en": "I am afraid I do not quite follow.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:4",
   "offset": 478,
   "jp": "この世のすべてのものは、カンで構成されています。$n人間の体もまた、同じこと。$n$nただ、人によって、カンのつながり方が$n異なるんですな。",
-  "en": "",
+  "en": "Everything in this world is made up of Chi. The human body is no different.$n$nHowever, the way that Chi is connected differs from person to person, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:5",
   "offset": 612,
   "jp": "私はカンのつながり方で、その人の状態をみます。$n例えば、心が病んでいる場合には、$n重要なカンの一部が欠落しており…$n記憶を失っている場合などは、$nカンがほつれた糸のように絡まっているのです。",
-  "en": "",
+  "en": "I judge a person's condition by the way their Chi is connected. When someone is mentally ill, for example, some of their vital Chi is missing... And when someone has lost their memory, their Chi is tangled like frayed thread.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:6",
   "offset": 802,
   "jp": "しかし、リースさんの場合は、彼女という存在を$n構成するカンを全部で１００とすれば、$nそのうちの１０しか残っていない状態なのです。 ",
-  "en": "",
+  "en": "But in Reith-san's case, if we take all the Chi that makes up her being as 100 units, only 10 remain. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:7",
   "offset": 931,
   "jp": "そんな事が、ありえるのですか？",
-  "en": "",
+  "en": "Can such a thing be possible?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:8",
   "offset": 961,
   "jp": "生まれたばかりの赤ん坊や、死んですぐの人間くらいでしょうか。彼女に年齢退行症状があるのも$nカンが不足しているせいかもしれない。",
-  "en": "",
+  "en": "Only in a newborn baby, perhaps, or a person who has just died. It may be that her signs of age regression also come from this lack of Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:9",
   "offset": 1087,
   "jp": "それは、治るんでしょうか？",
-  "en": "",
+  "en": "Can it be cured?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:10",
   "offset": 1113,
   "jp": "残念ながら、私の力では治せません。",
-  "en": "",
+  "en": "I regret to say that it is beyond my power to cure.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2225:11",
   "offset": 1147,
   "jp": "しかし、ノティアにいる私の兄アレックスなら$n何か治療法を知っているかもしれません。$n私より優れた神力の持ち主ですからな。$nすぐに連絡してみますから、すこしお待ちください。",
-  "en": "",
+  "en": "But my older brother Alex, who lives in Notia, may know of some treatment. His divine power is greater than mine, you see. I will get in touch with him right away, so please wait a little while.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

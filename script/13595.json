@@ -3,64 +3,64 @@
   "id": "13595:0",
   "offset": 104,
   "jp": "隊長…？　隊長！$nご無事だったんですね！",
-  "en": "",
+  "en": "Captain...? Captain! You're safe!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13595:1",
   "offset": 144,
   "jp": "アゼル、お前も無事だったようだな。",
-  "en": "",
+  "en": "Azel. Looks like you made it, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13595:2",
   "offset": 178,
   "jp": "隊長、もう…大丈夫ですか？",
-  "en": "",
+  "en": "Captain, are you... all right now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13595:3",
   "offset": 204,
   "jp": "ああ…無様な姿を見せて$nすまなかった。",
-  "en": "",
+  "en": "Yeah... Sorry you had to see me like that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13595:4",
   "offset": 242,
   "jp": "カリンツ！　よかった。$n心配してたのよ。",
-  "en": "",
+  "en": "Calintz! Thank goodness. We were worried about you, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13595:5",
   "offset": 282,
   "jp": "はぁ…やっと帰って来たのか。$nで、側にいるのは誰なんだ？",
-  "en": "",
+  "en": "Phew... So you're finally back. And who's that next to you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13595:6",
   "offset": 338,
   "jp": "なんか…外から帰ってくる時は$nいつも女を連れて来るんだよな、お前は。",
-  "en": "",
+  "en": "Somehow... whenever you come home from somewhere, you've always got a woman with you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13595:7",
   "offset": 406,
   "jp": "…みんなに話がある。",
-  "en": "",
+  "en": "...There's something I need to tell you all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

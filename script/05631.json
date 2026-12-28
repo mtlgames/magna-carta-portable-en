@@ -3,216 +3,216 @@
   "id": "5631:0",
   "offset": 332,
   "jp": "ふ～ん、ただのザコじゃないようね。",
-  "en": "",
+  "en": "Hmmm, so you're not just small fry, it seems.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:1",
   "offset": 366,
   "jp": "うわ～～$nこりゃエライ事に巻き込まれたようだなぁ。",
-  "en": "",
+  "en": "Whoaaa... Looks like I've gotten myself mixed up in something big here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:2",
   "offset": 416,
   "jp": "ごめんなさい、$nわたしが仲間にさそったせいで…",
-  "en": "",
+  "en": "I'm sorry. It's because I asked you to join us...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:3",
   "offset": 462,
   "jp": "いまさら後悔しても遅いよ。",
-  "en": "",
+  "en": "It's too late for regrets now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:4",
   "offset": 488,
   "jp": "ま、護衛として雇われたからには$nきちんと仕事させてもらうよ。$n$nどれ、いっちょ暴れてみるか？",
-  "en": "",
+  "en": "Well, you hired me as a bodyguard, so I'd better earn my keep.$n$nNow, how about I cut loose a little?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:5",
   "offset": 580,
   "jp": "お止めなさい。もういいでしょう。",
-  "en": "",
+  "en": "Stop this, please. That is enough.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:6",
   "offset": 612,
   "jp": "ラドリンヌ様？",
-  "en": "",
+  "en": "Ladrinne-sama?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:7",
   "offset": 626,
   "jp": "あぁ～ら、もうあきらめるの？$n一抹の良心が残っているなら、さすがにニセ物を$n演じ続ける訳にはいかないでしょう。",
-  "en": "",
+  "en": "Oh myyy, giving up already? If you have even a shred of conscience left, I suppose you can't very well go on playing the fake.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:8",
   "offset": 736,
   "jp": "そんな、はずが…",
-  "en": "",
+  "en": "That cannot be...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:9",
   "offset": 752,
   "jp": "すまなかったわね、ジャスティーナ。",
-  "en": "",
+  "en": "I am sorry, Justina.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:10",
   "offset": 786,
   "jp": "本当の…ラドリンヌ様なんですか？$nリースさん！　あなたは知っていたんでしょう？$n幻術が通じないんだものね。",
-  "en": "",
+  "en": "Are you truly... Ladrinne-sama? Reith-san! You knew, did you not? Illusions do not work on you, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:11",
   "offset": 892,
   "jp": "リースさん、あなたは知っていたんでしょう？$n幻術が通じないんだものね。",
-  "en": "",
+  "en": "Reith-san, you knew, did you not? Illusions do not work on you, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:12",
   "offset": 962,
   "jp": "ごめんなさい。",
-  "en": "",
+  "en": "I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:13",
   "offset": 976,
   "jp": "リースさんには、$n私が黙っていてくれるよう頼んだのです。$nでも、これ以上無益な戦いは必要ありません。$n私さえ彼女に従えば、済む事なのです。",
-  "en": "",
+  "en": "I was the one who asked Reith-san to keep it secret. But there is no need for any more of this pointless fighting. All I need to do is go with her, and this will be over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:14",
   "offset": 1114,
   "jp": "最初からそうすればいいのよ。",
-  "en": "",
+  "en": "You should have done that from the start.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:15",
   "offset": 1142,
   "jp": "あなたが行けば、状況はさらに不利になります。",
-  "en": "",
+  "en": "If you go, our situation will become even worse.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:16",
   "offset": 1186,
   "jp": "ですが、あなた方を犠牲にするような事は$n私にはできません。",
-  "en": "",
+  "en": "Even so, I cannot allow all of you to be sacrificed for my sake.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:17",
   "offset": 1244,
   "jp": "ラドリンヌ様、$nこの場は、私に任せて頂けますか？",
-  "en": "",
+  "en": "Ladrinne-sama, would you leave this to me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:18",
   "offset": 1292,
   "jp": "いやあねぇ、$nつまらない見栄なんかはっちゃって。",
-  "en": "",
+  "en": "Oh, how tiresome, putting on such a silly show of bravado.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:19",
   "offset": 1340,
   "jp": "何をしているの？$n攻撃しなさい！",
-  "en": "",
+  "en": "What are you doing? Attack!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:20",
   "offset": 1372,
   "jp": "どうした？　なぜ動かないんだっ！",
-  "en": "",
+  "en": "What's wrong? Why won't you move!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:21",
   "offset": 1404,
   "jp": "ははっ、飼い主の言う事を聞かない$nファミリアがいるのかぁ。初めて見たなぁ。",
-  "en": "",
+  "en": "Ha ha, so there are Familiars that won't listen to their own masters, huh? That's a first for me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:22",
   "offset": 1478,
   "jp": "こっちにも、ブラストワームがいるぞ！",
-  "en": "",
+  "en": "There are Blast Worms over here, too!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:23",
   "offset": 1514,
   "jp": "残らず倒せぇ～！",
-  "en": "",
+  "en": "Take 'em dooown! Every last one of 'em!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:24",
   "offset": 1530,
   "jp": "さぁ、どうなさいますかな？",
-  "en": "",
+  "en": "Well now, what will you do, my lady?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:25",
   "offset": 1556,
   "jp": "くっ…！　いつまでも幸運が続くと思わない事ね。",
-  "en": "",
+  "en": "Ngh...! Don't think your luck will last forever.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5631:26",
   "offset": 1602,
   "jp": "やれやれ。$nおかげでバレずに済んだか。",
-  "en": "",
+  "en": "Whew... Looks like that saved me from giving myself away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

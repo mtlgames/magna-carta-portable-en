@@ -3,24 +3,24 @@
   "id": "2173:0",
   "offset": 44,
   "jp": "なんだ、お前らは！？",
-  "en": "",
+  "en": "Who the hell are you!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2173:1",
   "offset": 64,
   "jp": "見るからにザコだな。",
-  "en": "",
+  "en": "Small fry, by the look of ya.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2173:2",
   "offset": 84,
   "jp": "な、なにぃっ？",
-  "en": "",
+  "en": "Wh-what did you say!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

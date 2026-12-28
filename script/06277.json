@@ -3,48 +3,48 @@
   "id": "6277:0",
   "offset": 80,
   "jp": "隊長、本部に行って何をするんですか？",
-  "en": "",
+  "en": "Captain, what are we going to HQ for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6277:1",
   "offset": 116,
   "jp": "ああ、一応レハスに報告を行おうと思ってな。",
-  "en": "",
+  "en": "Ah. I thought I should make a report to Lehas.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6277:2",
   "offset": 158,
   "jp": "あとレハスに会っても救援の光の事は口に$nしないように。将軍からの秘密任務だからな。",
-  "en": "",
+  "en": "And when we see Lehas, don't say anything about the Light of Salvation. It's a secret mission from the general.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6277:3",
   "offset": 240,
   "jp": "へぇ！　あの氷の魔女の事だ。$nただじゃすませないだろうなぁ。レハスに$nまた冷たい目で見られるのはうんざりだし。",
-  "en": "",
+  "en": "Oh, great! Knowing that ice witch, we'll never hear the end of it. I've had enough of getting the cold shoulder from Lehas!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6277:4",
   "offset": 350,
   "jp": "仕方ありません。$n大事な秘密任務ですから。",
-  "en": "",
+  "en": "It can't be helped. It is an important secret mission, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6277:5",
   "offset": 392,
   "jp": "レハスの奴は会議室にいるだろう。$nまあ～とにかく、行ってみるか。",
-  "en": "",
+  "en": "Lehas is probably in the meeting room. Weeell, let's just go see her, anyway.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

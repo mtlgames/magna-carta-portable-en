@@ -3,32 +3,32 @@
   "id": "4676:0",
   "offset": 56,
   "jp": "お代は工面できましたか？",
-  "en": "",
+  "en": "Were you able to raise the fare?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4676:2",
   "offset": 80,
   "jp": "「空中エラ」というものがあるのだが、$nこれでなんとかしてもらえないか。",
-  "en": "",
+  "en": "I have something called an \"Air Gill.\" Would you take this instead?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4676:3",
   "offset": 150,
   "jp": "おおっ、これは珍しい！$nいいですよ、これで手を打ちましょう。",
-  "en": "",
+  "en": "Ooh, now this is a rarity! Very well, we have a deal.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4676:4",
   "offset": 210,
   "jp": "それでは、準備に時間がかかりますので$n出発は明日ということで。",
-  "en": "",
+  "en": "Now then, the preparations will take some time, so you will be departing tomorrow.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

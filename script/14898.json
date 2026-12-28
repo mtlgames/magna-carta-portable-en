@@ -3,320 +3,320 @@
   "id": "14898:0",
   "offset": 488,
   "jp": "仕事であちこち行っていると、$n面白い人と知り合うこともあるんだよ。$nこの間も…",
-  "en": "",
+  "en": "When you travel all over for work, you sometimes get to know some interesting people. Just the other day...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:1",
   "offset": 566,
   "jp": "武器を売っている行商人なんだけど、$n商売になるのならどんな場所にでも行くそうだ。",
-  "en": "",
+  "en": "I met this peddler who sells weapons. He says he'll go anywhere, as long as there's business to be done.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:2",
   "offset": 646,
   "jp": "普通の商人なら、戦場は避けるだろう？$nでもその行商人は、そういう所でこそ武器が$n売れるっていうんだ。怖いもの知らずだよな。",
-  "en": "",
+  "en": "An ordinary merchant would stay away from battlefields, right? But this peddler says those are just the places where weapons sell. The guy doesn't know what fear is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:3",
   "offset": 768,
   "jp": "昔、一度だけ$n本物のハーフヤソンを見た事があるんだ。",
-  "en": "",
+  "en": "Just once, a long time ago, I saw a real half-Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:4",
   "offset": 820,
   "jp": "外見は人間そっくりだったなぁ。$n違いもわからないほど…",
-  "en": "",
+  "en": "He looked just like a human. You couldn't even tell the difference...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:5",
   "offset": 874,
   "jp": "でも、体にビンディがあるのが$n見つかって殺されちまった。",
-  "en": "",
+  "en": "But they found the Vindhi on his body, and he was killed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:6",
   "offset": 930,
   "jp": "巫者だ巫女だといっても、みながみな、$nエリュネド聖会に賛成しているわけでは$nないんだよ。",
-  "en": "",
+  "en": "They may be Priests and Priestesses, but not every last one of them supports the Elyuned Order, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:7",
   "offset": 1018,
   "jp": "あの人達は、なんというか、$n私的組織みたいに振舞うんだ。$nいわば親衛隊みたいな連中だな。",
-  "en": "",
+  "en": "Those people act like, how should I put it, a private organization. They're like somebody's personal guard, you might say.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:8",
   "offset": 1106,
   "jp": "しかし、権力をにぎっているために、$nみな口をつぐんでるが、不満を持ってる者も多い。$n権力に比べると、支持基盤は弱いってことさ。",
-  "en": "",
+  "en": "They hold the power, so everyone keeps their mouths shut, but plenty of people are unhappy. For all that power, their base of support is weak.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:9",
   "offset": 1232,
   "jp": "アグレイアン将軍は、$nここアマバトで成長したのではありません。",
-  "en": "",
+  "en": "General Agreian did not grow up here in Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:10",
   "offset": 1294,
   "jp": "事情があって他のところで幼少時代をすごされ、$nあとで大巫女のご子息である事が$n明らかになってから、アマバトに戻ったんです。",
-  "en": "",
+  "en": "Circumstances led him to spend his childhood elsewhere. Later it came to light that he is the Grand Priestess's son, and he returned to Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:11",
   "offset": 1416,
   "jp": "少し冷たく現実的な面があるので、誤解される事も$nありますが、本当に心温かい方なんです。$n情に厚く、親切で紳士的な方なんです。",
-  "en": "",
+  "en": "He has a slightly cold, practical side, so he is sometimes misunderstood, but he truly is a warm-hearted man. He is compassionate, kind, and a real gentleman.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:12",
   "offset": 1540,
   "jp": "カンの流れが正常でない場合、$n魔法師や私達、巫女は混乱します。",
-  "en": "",
+  "en": "When the flow of Chi is not normal, it throws Mages, and us Priestesses too, into confusion.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:13",
   "offset": 1602,
   "jp": "なんと言えばいいのかしら？$n体の中で知らないうちに傷が悪化していく、$nそんな感じかしら。",
-  "en": "",
+  "en": "How should I put it, I wonder? It's as if a wound inside your body were getting worse without your knowing it. Something like that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:14",
   "offset": 1690,
   "jp": "それなのに、いまだに$nカンの流れに異常が生じる原因は$nわかっていないの。",
-  "en": "",
+  "en": "And even so, we still don't know what is causing the disturbance in the flow of Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:15",
   "offset": 1762,
   "jp": "「探査巫女」の仕事はとても大事です。$nアマバトの将来をひそかに決定しています。",
-  "en": "",
+  "en": "The work of a 'Seeker Priestess' is very important. They quietly decide the future of Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:16",
   "offset": 1840,
   "jp": "すぐれた神力を持った大巫女に$nなれそうな候補を探してきて、$nその能力を育てる事が仕事ですから。",
-  "en": "",
+  "en": "Their job is to find candidates with outstanding divine power who might become the Grand Priestess, and then to nurture that ability.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:17",
   "offset": 1934,
   "jp": "ですから、冷静沈着な気質の巫女達が$nその任務を担当します。$n$n私達のような一般の巫女とは比べられないほど、$n強い神力を持った者達です。",
-  "en": "",
+  "en": "That is why Priestesses of a calm and composed nature are given the duty.$n$nTheir divine power is so strong that ordinary Priestesses like us cannot even compare.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:18",
   "offset": 2068,
   "jp": "アマバト大寺院の道具屋",
-  "en": "",
+  "en": "Great Temple of Amabat Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:19",
   "offset": 2090,
   "jp": "アマバト大寺院の装備屋",
-  "en": "",
+  "en": "Great Temple of Amabat Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:20",
   "offset": 2112,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:21",
   "offset": 2130,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:22",
   "offset": 2154,
   "jp": "全品目２５％引きのサービス中です。",
-  "en": "",
+  "en": "Everything is now on sale at 25 percent off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:23",
   "offset": 2188,
   "jp": "全品目１０％引きのサービス中です。",
-  "en": "",
+  "en": "Everything is now on sale at 10 percent off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:24",
   "offset": 2222,
   "jp": "アマバト大寺院の占い屋",
-  "en": "",
+  "en": "Great Temple of Amabat Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:25",
   "offset": 2244,
   "jp": "アマバト大寺院の工房",
-  "en": "",
+  "en": "Great Temple of Amabat Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:26",
   "offset": 2264,
   "jp": "この門は一度も、$n開けられた事がないそうです。",
-  "en": "",
+  "en": "They say this gate has never once been opened.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:27",
   "offset": 2310,
   "jp": "中に何があるのか、私も気にはなりますが…",
-  "en": "",
+  "en": "I'm curious about what's inside myself, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:28",
   "offset": 2350,
   "jp": "ラドリンヌ様のご命令で、$n許可なしには誰も入れません。",
-  "en": "",
+  "en": "By order of Ladrinne-sama, no one may enter without permission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:29",
   "offset": 2404,
   "jp": "聖なるアマバト大寺院はあなた方を歓迎します。$n何がご入用ですか？",
-  "en": "",
+  "en": "The holy Great Temple of Amabat welcomes you. What do you require?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:30",
   "offset": 2468,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:31",
   "offset": 2494,
   "jp": "聖なるアマバト大寺院の道具屋",
-  "en": "",
+  "en": "Holy Great Temple of Amabat Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:32",
   "offset": 2522,
   "jp": "聖なるアマバト大寺院は身を守るための$n護身具も販売しております。",
-  "en": "",
+  "en": "The holy Great Temple of Amabat also sells protective gear, so that you may defend yourselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:33",
   "offset": 2586,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:34",
   "offset": 2646,
   "jp": "聖なるアマバト大寺院の装備屋",
-  "en": "",
+  "en": "Holy Great Temple of Amabat Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:35",
   "offset": 2674,
   "jp": "危険な任務を行う巫女様達のために$n装備を作らせて頂いております。",
-  "en": "",
+  "en": "We have the honor of making equipment for the Priestesses who undertake dangerous missions.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:36",
   "offset": 2738,
   "jp": "より強力な装備がご入用でしたら、いつでもお越し下さい。",
-  "en": "",
+  "en": "Should you need stronger equipment, please come at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:37",
   "offset": 2792,
   "jp": "聖なるアマバト大寺院の$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of the Holy Great Temple of Amabat",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:38",
   "offset": 2826,
   "jp": "あなた方の未来について占って$n差し上げましょうか。",
-  "en": "",
+  "en": "Shall I tell you what your future holds?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14898:39",
   "offset": 2876,
   "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
-  "en": "",
+  "en": "I pray that good fortune will be with you on the journey ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

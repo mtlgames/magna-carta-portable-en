@@ -3,105 +3,105 @@
   "id": "2149:0",
   "offset": 188,
   "jp": "アゼルのケガの事、$nどうして教えてくれなかったの？$nびっくりして飛んできちゃった。",
-  "en": "",
+  "en": "Why didn't you tell me Azel was hurt? I was so surprised, I came running.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:1",
   "offset": 270,
   "jp": "…さっきの事は謝る。本当はお前に…",
-  "en": "",
+  "en": "...I'm sorry about earlier. What I really wanted was for you to...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:2",
   "offset": 304,
   "jp": "エオニスが全部話してくれたわ。$nカリンツは変な人ね。わざわざ自分の事を$n悪い人だと思わせたいみたい。",
-  "en": "",
+  "en": "Eonis told me everything. You're a strange one, Calintz. It's like you go out of your way to make people think you're a bad person.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:3",
   "offset": 404,
   "jp": "カリンツ…わたしね、$nわたしにできる事をやってみようと思うの。$n$n今のわたしにできる事は$nただこうしてケガした人を助けるぐらい。$nでも、わたしは戦争を終わらせる方法を探したいの。",
-  "en": "",
+  "en": "Calintz... you know, I think I want to try doing what I can.$n$nRight now, all I can do is help people who are hurt, like this. But I want to look for a way to end the war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:4",
   "offset": 582,
   "jp": "今のわたしにできることは$nただこうして怪我した人を助けるぐらい。$nでも、わたしは戦争を終わらせる方法を探したいの。",
-  "en": "",
+  "en": "Right now, all I can do is help people who are hurt, like this. But I want to look for a way to end the war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:5",
   "offset": 696,
   "jp": "綺麗事だと思う？$nやっぱり、無理かな…？",
-  "en": "",
+  "en": "Do you think those are just pretty words? Um... maybe it really is impossible...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:6",
   "offset": 736,
   "jp": "さぁね。",
-  "en": "",
+  "en": "Who knows.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:7",
   "offset": 744,
   "jp": "えー？　何よ、その返事？",
-  "en": "",
+  "en": "Huh? What kind of answer is that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:8",
   "offset": 768,
   "jp": "あ…でも、お前らしいよ。$nそれはお前にしかできない事だろうな。",
-  "en": "",
+  "en": "Ah... But it's just like you. I'd say that's something only you could do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:9",
   "offset": 830,
   "jp": "じゃあわたし、$nがんばるね…",
-  "en": "",
+  "en": "Then I'll... I'll do my best, okay...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:10",
   "offset": 858,
   "jp": "う…くうぅっ…ダメだ。",
-  "en": "",
+  "en": "Ngh... nnngh... It's no use.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:11",
   "offset": 880,
   "jp": "あ、アゼル…！",
-  "en": "",
+  "en": "Ah, Azel...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:12",
   "offset": 894,
   "jp": "いいムードだったのにすみません。$n寝てばかりで背中にきちゃって。$nあはは…",
-  "en": "",
+  "en": "Sorry to interrupt such a nice moment. It's just that I've been lying here so long my back's starting to hurt. Ah ha ha...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2149:13",

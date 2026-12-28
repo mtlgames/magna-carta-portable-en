@@ -3,216 +3,216 @@
   "id": "2526:0",
   "offset": 332,
   "jp": "アグレイアン将軍なら、すこし前に見かけたが。",
-  "en": "",
+  "en": "General Agreian? I saw him just a little while ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:1",
   "offset": 376,
   "jp": "そんなお偉いさんが何をしてたかなんて、$n私の知ったことか！",
-  "en": "",
+  "en": "How should I know what a bigwig like that was doing!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:2",
   "offset": 434,
   "jp": "私のような一般兵士では、アグレイアン将軍様を$n見かける事だってまれだよ。",
-  "en": "",
+  "en": "An ordinary soldier like me hardly ever even gets to see General Agreian-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:3",
   "offset": 506,
   "jp": "われらの八英雄が、ヤソンどもの光の樹を$n封印してから、ヤソンの力は弱まりはじめた。",
-  "en": "",
+  "en": "Those damn Yason started losing their strength after our Eight Heroes sealed their Tree of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:4",
   "offset": 588,
   "jp": "光の樹を封印した時に、あと少し攻めてたら、$n我らがヤソンに勝っていたはずなのに！",
-  "en": "",
+  "en": "If we'd pushed just a little harder when the Tree of Light was sealed, we would've beaten the Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:5",
   "offset": 668,
   "jp": "でも、いまではもうだめかもしれない。$nヤソン最強のブラストワームが現れたから。",
-  "en": "",
+  "en": "But now it may be too late. The Blast Worms have appeared, the strongest of all the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:6",
   "offset": 746,
   "jp": "……ヤソンには、守りたい大切な何かが$nあるんじゃないでしょうか？",
-  "en": "",
+  "en": "...Don't you think the Yason might have something precious they want to protect, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:7",
   "offset": 810,
   "jp": "はぁ。$nぼ、僕は奴らと戦うのが正直怖いんです。",
-  "en": "",
+  "en": "Hah... I-I'm honestly scared to fight them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:8",
   "offset": 856,
   "jp": "戦いを前にして…僕、ちょっと、$nおかしくなっちゃったのかもしれません。",
-  "en": "",
+  "en": "With the battle right in front of us... maybe I've gone a little funny in the head.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:9",
   "offset": 926,
   "jp": "ブラストワームに苦しめられている$n状況なのに、内部にスパイまでいるとは…$n深刻な状況だ。",
-  "en": "",
+  "en": "The Blast Worms are giving us enough trouble already, and now there's even a spy among us... This is serious.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:10",
   "offset": 1014,
   "jp": "あぁ！　もう、うんざりだな！$nこの作戦の指揮官がタヅマ将軍だなんて！",
-  "en": "",
+  "en": "Aaah! I'm fed up with this! General Tazma, of all people, in command of this operation!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:11",
   "offset": 1082,
   "jp": "本当に最悪だな。",
-  "en": "",
+  "en": "It really doesn't get any worse than this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:13",
   "offset": 1098,
   "jp": "道具屋",
-  "en": "",
+  "en": "Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:14",
   "offset": 1104,
   "jp": "装備屋",
-  "en": "",
+  "en": "Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:15",
   "offset": 1110,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:16",
   "offset": 1128,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:17",
   "offset": 1152,
   "jp": "全品目２５％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 25 percent off everything!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:18",
   "offset": 1180,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:19",
   "offset": 1208,
   "jp": "占い屋",
-  "en": "",
+  "en": "Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:20",
   "offset": 1214,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:21",
   "offset": 1218,
   "jp": "俺達紅の旋風は、アグレイアン将軍直属の$n特殊部隊だが、危険な任務を完了するたびに$n多額の報酬をもらえるのはありがたいな。",
-  "en": "",
+  "en": "We in the Tears of Blood are a special unit under General Agreian's direct command, but I gotta say, gettin' paid a pile every time we finish a dangerous job ain't bad.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:22",
   "offset": 1338,
   "jp": "しかし、俺がガマンできんのは…$n俺達が公式には存在しないからって、$n見下してやがる輩がいる事だ！$n危険な任務を任せりゃ、$nしっぽを巻いて逃げだす連中がよ！",
-  "en": "",
+  "en": "But here's what I can't stand... Just 'cause we don't officially exist, there's scum out there lookin' down on us! The kind that'd tuck their tails and run if ya ever gave 'em a dangerous job!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:23",
   "offset": 1492,
   "jp": "それによ、俺達は仇を討つために$n集まったんじゃねえのかよ。$n$nそれなのに、いつまで連合軍の尻ぬぐいを$nしろっていうんだ！？$n将軍も結局、俺達を利用してるんじゃねえのか？",
-  "en": "",
+  "en": "And another thing. Didn't we get together to take our revenge?$n$nSo how long are we supposed to keep cleanin' up the Alliance's damn messes!? Ain't the general just usin' us too, when it comes down to it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:24",
   "offset": 1660,
   "jp": "隊長。何か、お聞きになりたい事でも$nあるんですか？",
-  "en": "",
+  "en": "Captain. Is there something you would like to ask?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:25",
   "offset": 1710,
   "jp": "はやく、大魔法陣へ急ぎましょう！",
-  "en": "",
+  "en": "Let's hurry to the Magic Circle!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:26",
   "offset": 1742,
   "jp": "カリンツ、何か知りたい事があるの？",
-  "en": "",
+  "en": "Calintz, is there something you want to know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2526:27",
   "offset": 1776,
   "jp": "がんばりましょう、カリンツ。",
-  "en": "",
+  "en": "Let's do our best, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

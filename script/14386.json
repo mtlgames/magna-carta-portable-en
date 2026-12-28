@@ -3,48 +3,48 @@
   "id": "14386:0",
   "offset": 80,
   "jp": "１日に３度も顔を合わせるとはな。$nさすがに飽き飽きするよ。",
-  "en": "",
+  "en": "Running into each other three times in one day. I'm really getting sick of this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14386:1",
   "offset": 138,
   "jp": "俺もあまり嬉しくはない。",
-  "en": "",
+  "en": "I'm not too happy about it either.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14386:2",
   "offset": 162,
   "jp": "リースはどこだ？",
-  "en": "",
+  "en": "Where's Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14386:3",
   "offset": 178,
   "jp": "…さあな。$nどうしても、知りたいか？",
-  "en": "",
+  "en": "...Who knows. Do you really want to find out?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14386:4",
   "offset": 214,
   "jp": "リースに指１本でも触れてみろ、$n今日がお前の最期になると思え。",
-  "en": "",
+  "en": "Lay even one finger on Reith, and today is the last day of your life.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14386:5",
   "offset": 276,
   "jp": "そう熱くなっては、真実を見過ごすぞ。",
-  "en": "",
+  "en": "Get that worked up and you'll overlook the truth.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

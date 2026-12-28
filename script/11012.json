@@ -3,27 +3,27 @@
   "id": "11012@12",
   "offset": 12,
   "jp": "に行くためには",
-  "en": "",
+  "en": ": the fare is ",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "11012@272",
   "offset": 272,
   "jp": "Sidかかります。本当に行きますか？",
-  "en": "",
+  "en": " Sid. Go there?",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "11012@532",
   "offset": 532,
   "jp": "に行きますか？",
-  "en": "",
+  "en": ": go there?",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  }
 ]

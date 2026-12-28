@@ -3,184 +3,184 @@
   "id": "1986:0",
   "offset": 284,
   "jp": "どうしたんだ？",
-  "en": "",
+  "en": "What happened?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:1",
   "offset": 298,
   "jp": "おい、大丈夫か？",
-  "en": "",
+  "en": "Hey, are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:2",
   "offset": 314,
   "jp": "た、助けてください…$nリ、リース様が…",
-  "en": "",
+  "en": "P-please, help... R-Reith-sama is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:3",
   "offset": 352,
   "jp": "リース！？　リースがどうした？",
-  "en": "",
+  "en": "Reith!? What happened to Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:4",
   "offset": 382,
   "jp": "ヤソン達に…襲われました…$nラエデ山に…リース様が…っ！",
-  "en": "",
+  "en": "The Yason... attacked us... On Mt. Rhyde... Reith-sama is...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:5",
   "offset": 438,
   "jp": "おい！　しっかりしろ、おい！",
-  "en": "",
+  "en": "Hey! Stay with me! Hey!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:6",
   "offset": 466,
   "jp": "カリンツ？　どうしたの？",
-  "en": "",
+  "en": "Calintz? What's wrong?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:7",
   "offset": 490,
   "jp": "リースが…ヤソンにさらわれたらしい。",
-  "en": "",
+  "en": "It's Reith... Looks like the Yason took her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:8",
   "offset": 526,
   "jp": "ラエデ山と言ったな。今から行けば…",
-  "en": "",
+  "en": "He said Mt. Rhyde. If I leave now...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:9",
   "offset": 560,
   "jp": "リースを助けに行くの？",
-  "en": "",
+  "en": "Are you going to rescue Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:10",
   "offset": 582,
   "jp": "彼は命をかけて、知らせに来たんだ。$n俺はラエデ山に行く。$nミルナで何かあったら頼む。",
-  "en": "",
+  "en": "He risked his life to bring us word. I'm going to Mt. Rhyde. If anything happens in Mirna, handle it for me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:11",
   "offset": 666,
   "jp": "カリンツ！",
-  "en": "",
+  "en": "Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:12",
   "offset": 676,
   "jp": "どうした？",
-  "en": "",
+  "en": "What's goin' on?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:13",
   "offset": 686,
   "jp": "カリンツがあんなに取り乱すなんて…",
-  "en": "",
+  "en": "To think that Calintz would lose his head like that...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:14",
   "offset": 720,
   "jp": "ミルナに向かったわけじゃ、なさそうだな。",
-  "en": "",
+  "en": "Somethin' tells me he ain't headed for Mirna.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:15",
   "offset": 760,
   "jp": "うん…",
-  "en": "",
+  "en": "No...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:16",
   "offset": 766,
   "jp": "バカな奴だ。$nまた厄介な事になりそうだぜ。$nみんな行くぞ！　隊長を追うんだ！",
-  "en": "",
+  "en": "That damn fool. Looks like we've got another mess comin'. Let's go, all of ya! After the captain!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:17",
   "offset": 842,
   "jp": "また、こうなるのね。",
-  "en": "",
+  "en": "So it comes to this again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:18",
   "offset": 862,
   "jp": "ごめんね。",
-  "en": "",
+  "en": "I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:19",
   "offset": 872,
   "jp": "早く行けば？　あなたも。",
-  "en": "",
+  "en": "Hadn't you better hurry along? You too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:20",
   "offset": 896,
   "jp": "でも…ミルナで何かあったら…",
-  "en": "",
+  "en": "But... if something happens in Mirna...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:21",
   "offset": 924,
   "jp": "おそらく、たいしたモンスターではないでしょう。$n他の隊員に声をかければ、なんとかなるわ。",
-  "en": "",
+  "en": "The monsters probably won't be much trouble. I'll get some of the other members to help. We'll manage.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1986:22",
   "offset": 1012,
   "jp": "ありがとう。お願いね。",
-  "en": "",
+  "en": "Thank you. I leave it in your hands.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

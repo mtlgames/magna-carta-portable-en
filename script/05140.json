@@ -3,48 +3,48 @@
   "id": "5140:0",
   "offset": 80,
   "jp": "商人",
-  "en": "",
+  "en": "Merchant",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5140:1",
   "offset": 84,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5140:2",
   "offset": 102,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5140:3",
   "offset": 126,
   "jp": "エントレス砂漠に不用意に入り込んだりしたら、$n抜け出す事はできません。$n限りなく砂漠が続いているそうです。$nですが、ある「モノ」を持っていると通れる$nと聞いたけど…なんだっけ？$nちなみにウチでは取り扱ってませんよ。",
-  "en": "",
+  "en": "If you wander into the Entress Desert unprepared, you'll never get out. They say the desert goes on without end.$nBut I hear you can get through if you're carrying a certain \"something\"... Now, what was it? By the way, we don't stock it here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5140:4",
   "offset": 340,
   "jp": "まぁ、それはそれとして、$n私の売っているものも見てくださいよ。",
-  "en": "",
+  "en": "Well, setting that aside, do have a look at the goods I'm selling, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5140:5",
   "offset": 402,
   "jp": "おっ！　まさしくこれですよ。$nよく手に入れられましたね。$nこれで砂漠から出られますよ。",
-  "en": "",
+  "en": "Oh! This is the very thing. I'm impressed you got hold of one. Now you can get out of the desert.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

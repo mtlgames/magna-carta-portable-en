@@ -3,40 +3,40 @@
   "id": "14376:0",
   "offset": 68,
   "jp": "愚かな… なぜ、自分をまっすぐに $n見つめようとしないのか。",
-  "en": "",
+  "en": "How foolish... Why will you not try to look straight at yourself?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14376:1",
   "offset": 126,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14376:2",
   "offset": 130,
   "jp": "お前はしょせん、そんな醜い人間だ。$nなぜ、まるで気づいてなかった$nふりをするのだ？$nただお前が…$nそのけがれを認めれば、終わること。",
-  "en": "",
+  "en": "In the end, you are just such an ugly human being. Why do you pretend that you never noticed? If you would only... admit to that filth, this would be over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14376:3",
   "offset": 262,
   "jp": "そうさ。俺はそんな奴なんだ。$n…これでいいか？$nもうつべこべ言うのはやめてくれ。",
-  "en": "",
+  "en": "That's right. That's the kind of man I am. ...Is that good enough? Now quit your nagging.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14376:4",
   "offset": 342,
   "jp": "ならば、そのつけを払ってもらわねばな。$nお前が犯した罪の。",
-  "en": "",
+  "en": "Then you must pay the price. The price of the crimes you have committed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,18 +3,18 @@
   "id": "7232@20",
   "offset": 20,
   "jp": "火の欠片か…可能性はありそうだ。$nよろしく頼む。",
-  "en": "",
+  "en": "The Fire Fragment... It does seem possible. I'm counting on you.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7232@9756",
   "offset": 9756,
   "jp": "火の欠片か…可能性はありそうだ。$nよろしく頼む。",
-  "en": "",
+  "en": "The Fire Fragment... It does seem possible. I'm counting on you.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

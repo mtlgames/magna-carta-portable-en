@@ -3,8 +3,8 @@
   "id": "5500:0",
   "offset": 20,
   "jp": "とにかく宿に行って、リースに$n連合軍の仕事が先だって事を知らせよう。",
-  "en": "",
+  "en": "Anyway, let's go to the inn and tell Reith our job for the Alliance comes first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

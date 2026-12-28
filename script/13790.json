@@ -3,72 +3,72 @@
   "id": "13790:0",
   "offset": 116,
   "jp": "あれ、あんたもう起きてていいの？",
-  "en": "",
+  "en": "Huh? Hon, should you be up already?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13790:1",
   "offset": 148,
   "jp": "死んだとでも思ってたのか？",
-  "en": "",
+  "en": "What, did you think I was dead?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13790:2",
   "offset": 174,
   "jp": "あんた…あの時あたし達を気絶させて、$nひとりでトンズラしたわよね！？",
-  "en": "",
+  "en": "You... That time, you knocked us out and took off all by yourself, didn't you!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13790:3",
   "offset": 242,
   "jp": "すまん。$n事情があったんだ。",
-  "en": "",
+  "en": "Sorry about that. I had my reasons.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13790:4",
   "offset": 270,
   "jp": "救援の光…ですね？",
-  "en": "",
+  "en": "The Light of Salvation... right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13790:6",
   "offset": 288,
   "jp": "俺の予想通りになっちまったみたいだな。$nさあ、どうだ？　救援の光を集めても、$n何１つ良い事なんかありゃしないだろ。",
-  "en": "",
+  "en": "Looks like it all turned out the way I figured. Well, how about it? You can gather up the Light of Salvation, but not one good thing ever comes of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13790:7",
   "offset": 402,
   "jp": "５０年前は…俺もお前達と同じ考えだった。$nヤソンが滅びようとも、力ずくで戦争を$n終わらせるのが正しい事だってな。$nだから迷う事なく、救援の光を$n手に入れる事ができた。",
-  "en": "",
+  "en": "Fifty years ago... I thought the same way you all do. That it was right to end the war by force, even if it wiped out the Yason. That's why I could get my hands on the Light of Salvation without a second thought.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13790:8",
   "offset": 568,
   "jp": "力に魅入られた者達が、$n同じ過ちを繰り返す事になるとはな…$n$nさあて、俺がおねんねしている間に何があったのか、聞かせてもらおうか？",
-  "en": "",
+  "en": "And now we've got people bewitched by its power, making the very same mistake all over again...$n$nWell now, how about you tell me what went on while I was off in dreamland?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13790:9",
   "offset": 698,
   "jp": "カリンツには…耐え難い出来事だな。$nだが、ここであきらめる事はできん。 $nみんなもわかってるだろ？",
-  "en": "",
+  "en": "For Calintz... that must be hard to bear. But we can't give up here. You all know that too, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

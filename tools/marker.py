@@ -7,6 +7,7 @@ import sys
 
 import build
 import extract
+import fit
 import font
 import textbank
 
@@ -14,8 +15,6 @@ ROOT = extract.SCRIPT.parent
 OUT = ROOT / "work/qa/marker"
 STRESS = OUT / "stress.iso"
 FORMAT = re.compile(r"%\d*[ds]")
-# Both the monster pane and the status biography cut long entries on the third line.
-DISPLAY_BYTES = {"monster.index_detail": 58, "profile.ui": 58}
 
 # Menu layouts vary within a single UI table. Keep unclassified fields visible to boxes.py.
 UI = {682: "fortune", 1238: "smith", 1239: "shop", 1240: "camp", 1249: "gym", 1255: "field",
@@ -25,6 +24,7 @@ BOOK = {6460: "charm", 6461: "monster", 29090: "gallery"}
 
 # Main column of each .tui, indexed from zero (offset = 12 + 260 * ordinal).
 # Keep even the sample strings with no known caller within the real widget's budget.
+PARTY = {"カリンツ", "リース", "アゼル", "ハレン", "エオニス", "クリス", "マヤ", "ジャスティーナ", "リアンナ", "ラウル", "セリナ", "オルハ", "アミラ"}
 WIDGETS = {
     682: {
         "fortune.action": [1, 2, 3, 4, 5, 6, 22], "fortune.who": [8, 10],
@@ -54,7 +54,7 @@ WIDGETS = {
         "camp.back": [36], "camp.ok": [37], "camp.sort": [40], "camp.save": [238],
         "camp.equipslot": [159, 160, 161], "camp.money": [206], "camp.lead": [209],
         "field.dialogue": [48, 162], "field.rest": [200], "map.link": range(172, 179),
-        "camp.stat": [*range(57, 63), *range(73, 81), *range(153, 157), 208],
+        "camp.stat": [*range(153, 157), 208], "camp.friendship": range(57, 63), "camp.element": range(73, 81),
         "inn.title": [164], "inn.action": [64, 65, 147, 165, 166, 167, 168, 170, 199, 216],
         "save.system": [*range(91, 108), 112, *range(114, 141), 239, 240],
         "save.title": [108], "save.summary": [111], "save.party": [113], "field.answer": [109, 110],
@@ -96,6 +96,8 @@ def group(key, row):
         if key == 11463 and row["id"].split(":")[1] in {"1", "2", "5", "6"}:
             return "quiz.choice"
         return "field.dialogue"
+    if role == "character" and row["jp"] not in PARTY:
+        return "character.npc"
     if key == 1240 and role == "ui_detail":
         return "camp.prompt"
     if role in ("ui", "ui_detail"):
@@ -161,14 +163,13 @@ def stress(i, key, row, widths, budgets):
         return "+" if row["offset"] == 15872 else "-"
     if name == "map.answer":
         return probe(i, row)
-    if name in DISPLAY_BYTES:
-        cells = (DISPLAY_BYTES[name] - 2 * (lines - 1)) // lines
-        return "$n".join(tag(i) + "M" * (cells - 6) + str(n + 1) for n in range(lines))
     line = font.fill(tag(i), limit, widths)
     if (chars and len(line) > chars) or len("$n".join([line] * lines)) > row.get("max", 65535):
         line = font.fill(tag(i) + "M" * ((limit - font.pixels(tag(i), widths) - 10) // 10), limit, widths)
     if chars and len(line) > chars:
         line = (tag(i) + "W" * chars)[:chars]
+    while lines > 1 and len("$n".join([line] * lines)) > row.get("max", 65535):
+        lines -= 1  # A 69-byte gift reply cannot fill three rows.
     return "$n".join([line] * lines) + "".join(re.findall(r"\$D\d\d", row["jp"]))
 
 
@@ -232,10 +233,10 @@ def check(widths):
             counts[name] = counts.get(name, 0) + 1
             if name in budgets:
                 sample = stress(i, key, row, widths, budgets)
-                if (len(sample) > min(row.get("max", 65535), DISPLAY_BYTES.get(name, 65535))
+                if (len(sample) > row.get("max", 65535)
                         or not fits(drawn(sample), budgets[name], widths)):
                     problems.append(row["id"] + " invalid stress probe for " + name)
-            en = drawn(row["en"])
+            en = drawn(fit.layout(name, row["en"], budgets[name], widths) if name in budgets else row["en"])
             if en and "%" in row["jp"]:
                 if FORMAT.findall(en) != FORMAT.findall(row["jp"]) or "%" in FORMAT.sub("", en):
                     problems.append(row["id"] + " changed format arguments")
@@ -247,9 +248,10 @@ def check(widths):
                 continue
             if not en or name not in budgets:
                 continue
-            if len(row["en"]) > min(row.get("max", 65535), DISPLAY_BYTES.get(name, 65535)):
+            if len(en.replace(r"\n", "$n")) > row.get("max", 65535):
                 problems.append(row["id"] + " exceeds storage limit")
-            if not fits(en, budgets[name], widths):
+            px, lines, chars = budgets[name]
+            if not fits(en, (px, 999 if name in fit.PAGED else lines, chars), widths):
                 problems.append(row["id"] + " over budget in " + name)
     with (OUT / "widths.tsv").open("w", encoding="utf-8") as f:
         for ch, width in widths.items():

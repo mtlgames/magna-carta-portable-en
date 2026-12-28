@@ -3,32 +3,32 @@
   "id": "7364:0",
   "offset": 56,
   "jp": "しかしロスティ２８号も大忙しだな。$nそうだ、この間は紅の旋風の奴らが使ったぞ。$n$nあの時はちょっとダメージがひどかったんで、$nしっかり直しておいた。それじゃ、出発するか。",
-  "en": "",
+  "en": "The Rosti 28's sure been busy lately. That reminds me, the Tears of Blood folks used her just the other day.$n$nShe came back banged up pretty bad that time, but I've fixed her up good and proper. Well then, shall we get going?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7364:1",
   "offset": 226,
   "jp": "おう、来たのか。お嬢さん達、$nロスティ２８号でどっかに行きたがってる$nようだな。そうなんだろう？",
-  "en": "",
+  "en": "Oh, you've come, have you? Looks like you young ladies want to go someplace in the Rosti 28. Am I right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7364:2",
   "offset": 322,
   "jp": "は－い。ロスティ２８号で、$n浮遊城までお願いしたいんです。",
-  "en": "",
+  "en": "Yeees. We'd like you to take us to the Floating Castle in the Rosti 28, please.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7364:3",
   "offset": 380,
   "jp": "浮遊城には結界が張られていて、$nロスティ２８号で直接飛んでいくのは難しいんだ。$nとりあえず、バイルックスまでは乗せてやるよ。",
-  "en": "",
+  "en": "There's a Barrier around the Floating Castle, so flying straight there in the Rosti 28 would be tricky. I can take you as far as Bairux, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,32 +3,32 @@
   "id": "3470:0",
   "offset": 56,
   "jp": "はやくガルートに行こう。",
-  "en": "",
+  "en": "Let's hurry to Garute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3470:1",
   "offset": 80,
   "jp": "こっちは、ガルートへ向かう道じゃない。",
-  "en": "",
+  "en": "This isn't the way to Garute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3470:2",
   "offset": 118,
   "jp": "待て！　あのブラストワームは他の奴とは$n違うようだ。いま戦うのは危険だな。$n…仕方ない、引き返して他の道を探そう。",
-  "en": "",
+  "en": "Wait! That Blast Worm looks different from the others. It'd be dangerous to fight it now. ...Nothing for it. We'll turn back and look for another way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3470:3",
   "offset": 232,
   "jp": "そうね、カリンツ。",
-  "en": "",
+  "en": "You're right, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

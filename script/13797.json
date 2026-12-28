@@ -3,88 +3,88 @@
   "id": "13797:0",
   "offset": 140,
   "jp": "いまのお前の心は、$nさまざまな感情でよどんでいる。$n無形剣は、一切の乱れの無い精神。$n静かなる心のみで得られるものだ。",
-  "en": "",
+  "en": "Your heart is clouded by countless emotions. To attain the Formless Sword, your mind must be free of all turmoil. Your heart must be still.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:1",
   "offset": 258,
   "jp": "お前の心を空っぽにしろ。$nいままで積みかさねてきた、$nお前を構成するすべての過去を振り払え。$nいまのお前からは、絶えず波紋が広がっている。$nそれはお前と関係する、$n数え切れない縁（えにし）が編み出したもの。$nしかし、そのすべてを克服し、$nお前自身を浄化させるのだ。",
-  "en": "",
+  "en": "Empty your heart. Cast aside everything in your past that has made you who you are. Even now, ripples spread from you without cease. They spring from the countless bonds that tie you to others. You must overcome them all and purify yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:2",
   "offset": 522,
   "jp": "用意はできたか？",
-  "en": "",
+  "en": "Are you ready?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:3",
   "offset": 538,
   "jp": "過去から逃れる準備はできたか？",
-  "en": "",
+  "en": "Are you ready to break free of the past?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:4",
   "offset": 568,
   "jp": "はい。",
-  "en": "",
+  "en": "Yes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:5",
   "offset": 574,
   "jp": "いいえ。",
-  "en": "",
+  "en": "No.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:6",
   "offset": 582,
   "jp": "準備ができたら、また来なさい。",
-  "en": "",
+  "en": "Come back when you are ready.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:7",
   "offset": 612,
   "jp": "では過去を全部切り捨てて来なさい。",
-  "en": "",
+  "en": "Then go, and cut away all of your past.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:8",
   "offset": 646,
   "jp": "ただし、私が以前お前に教えた$n風月流で戦うのだ。$n$nお前は今あまりにも自分の強さだけを求めていて、$n相手の真の姿が見えていない。",
-  "en": "",
+  "en": "But you must fight using Fuget, the style I once taught you.$n$nYou are so intent on growing stronger that you cannot see your opponent's true form.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:9",
   "offset": 774,
   "jp": "戦いでは、確かに自分の強さを追求する事も$n重要ではあるが、それよりももっと重要なのは$n相手をよく観察し動きを見切ることだ。$nいいか、カンには陰（×ボタン）と$n陽（○ボタン）がある。$nカンの流れを感じるのだ。",
-  "en": "",
+  "en": "In battle, it is indeed important to pursue your own strength. But what matters far more is to watch your opponent well and read his every move. Listen. In Chi, there is yin (× button) and there is yang (○ button). Feel the flow of Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13797:10",
   "offset": 980,
   "jp": "さあ、私が伝授した真の風月流で、$n過去を清算して来い。",
-  "en": "",
+  "en": "Now go, and settle accounts with your past, using the True Fuget that I have passed on to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

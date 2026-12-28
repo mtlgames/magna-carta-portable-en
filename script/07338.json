@@ -3,18 +3,18 @@
   "id": "7338@20",
   "offset": 20,
   "jp": "カリンツを信じたいのなら、迷わず信じればいい。$nそのために傷ついたとしても、乗り越えられる$nのなら信じた方がいいと思わないかね？",
-  "en": "",
+  "en": "If you want to trust Calintz, then trust him without hesitation. You might get hurt, but if you can get through that, isn't it better to trust him?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7338@9756",
   "offset": 9756,
   "jp": "カリンツを信じたいのなら、迷わず信じればいい。$nそのために傷ついたとしても、乗り越えられる$nのなら信じた方がいいと思わないかね？",
-  "en": "",
+  "en": "If you want to trust Calintz, then trust him, and don't waver. Even if you get hurt for it, as long as it's something you can get over, don't you think it's better to trust him, eh?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

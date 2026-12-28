@@ -3,144 +3,144 @@
   "id": "11419:0",
   "offset": 224,
   "jp": "チッチッ…そんな事があったとは。",
-  "en": "",
+  "en": "Tsk, tsk... To think such a thing had happened.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:1",
   "offset": 256,
   "jp": "エリュネドは、いつの間にやら、$n過激な存在になり果ててしまったようだな。$n$nいずれにしても、アスタルという男の事は$n残念だった。",
-  "en": "",
+  "en": "It seems the Elyuned Order has turned into a band of extremists before anyone noticed.$n$nIn any case, I am sorry about this man Astal.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:2",
   "offset": 384,
   "jp": "今はただ、悔しいだけです。$n研究熱心であちこち飛び回る事しか$n知らない人だと……$n信じていたあたしが馬鹿でした。",
-  "en": "",
+  "en": "Right now, I'm just bitter. I thought he was always rushing off somewhere because he was so wrapped up in his research... What a fool I was to believe that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:3",
   "offset": 496,
   "jp": "研究と言ったか？　…それは妙だな。$n秘密結社の人間が、学者でもないのに$n何の研究をしていたと言うのかね？",
-  "en": "",
+  "en": "Research, you say? ...Now, that is odd. What would a member of a secret society be researching, when he isn't even a scholar?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:4",
   "offset": 600,
   "jp": "えーと確か、あたしが聞いた話だと…",
-  "en": "",
+  "en": "Um, let's see, from what I heard...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:5",
   "offset": 634,
   "jp": "よく…わかりません。研究の事なんか、$nあたしにわかる訳ないでしょう？",
-  "en": "",
+  "en": "I... don't really know. Research and all that... How would someone like me understand it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:6",
   "offset": 702,
   "jp": "なるほど…よくわからないのか。",
-  "en": "",
+  "en": "I see... You don't really know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:7",
   "offset": 732,
   "jp": "それはそれでいいだろう。$nしかし、彼は、闇のヤソンという秘密結社の、$n頭ではないだろう。",
-  "en": "",
+  "en": "Well, that is all right. However, I doubt he was the head of that secret society, the Dark Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:8",
   "offset": 820,
   "jp": "どうしてそう思うんですか？",
-  "en": "",
+  "en": "What makes you think so?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:9",
   "offset": 846,
   "jp": "私は、ずっと前から闇のヤソン達を追跡していた。$n調査によれば、相当高い地位にいる者から$n情報が提供されているようだ。",
-  "en": "",
+  "en": "I have been on the trail of the Dark Yason for a long time. According to my inquiries, someone in a very high position seems to be feeding them information.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:10",
   "offset": 962,
   "jp": "その事には、私達も気づいていました。$nかなり用心深い人物のようですわね。",
-  "en": "",
+  "en": "We had noticed that as well. Whoever it is seems to be exceedingly cautious.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:11",
   "offset": 1034,
   "jp": "今まで尻尾をつかまれていない$nところをみればな。$n$nその第三の男という者が本当の頭で$n何かの目的で闇のヤソンを$n動かしているんだろう。",
-  "en": "",
+  "en": "Indeed. He's covered his tracks well enough that no one's caught him yet.$n$nI suspect this third man is the real leader, directing the Dark Yason to serve some purpose of his own.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:12",
   "offset": 1168,
   "jp": "君のご主人のアスタルという者も、$n何か理由があって協力したのではないだろうか？",
-  "en": "",
+  "en": "Perhaps your husband, this Astal, also had some reason for cooperating with them?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:18",
   "offset": 1246,
   "jp": "どんな理由で？",
-  "en": "",
+  "en": "What kind of reason?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:13",
   "offset": 1260,
   "jp": "はっはっは。$nそれは、この老いぼれにはわからんよ。$n$nだが、君達の話からすると紅の旋風は$n闇のヤソンが何かを企む場所に現れるようだな。$n$n彼らに指令を下すアグレイアン将軍は$nとても有能な人のようだな。",
-  "en": "",
+  "en": "Ha ha ha. That, an old codger like me couldn't tell you.$n$nBut from what you all say, the Tears of Blood seems to turn up wherever the Dark Yason are plotting something.$n$nThis General Agreian who gives them their orders must be a very capable man.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:14",
   "offset": 1460,
   "jp": "まぁ、そこそこデキる二人組なのは$n確かだけど。アグレイアンもカリンツも$n冷静すぎるのが問題だよな。",
-  "en": "",
+  "en": "Well, those two do make a pretty capable pair, that's for sure. The trouble is, Agreian and Calintz are both too coolheaded.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:15",
   "offset": 1558,
   "jp": "いかんいかん。$nみんな疲れているだろうに、$n長々と話し込んでしまったな。$nいろんな事があったろうから、$nしばらく休むといい。遠慮はいらんよ。",
-  "en": "",
+  "en": "Oh dear, oh dear. You must all be tired, and here I am, rambling on and on. You have been through a great deal, so rest here for a while. There's no need to be shy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11419:16",
   "offset": 1698,
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,36 +3,36 @@
   "id": "5252@20",
   "offset": 20,
   "jp": "母上が、大祈願祭の開催を検討しているようだ。$n戦時だし、やめるべきだと思うのだが…$nああ見えて、とても意思の強い方だからな。",
-  "en": "",
+  "en": "It seems my mother is considering holding the Great Prayer Festival. With the war on, I think she should call it off, but... She's a much more determined woman than she appears.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5252@532",
   "offset": 532,
   "jp": "確かにいまは危険すぎる。$nだが、長い間行われていないから、$n望んでいる人達も多いだろう。",
-  "en": "",
+  "en": "It's too dangerous right now, no question. But it hasn't been held in a long time. There must be a lot of people hoping for it.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5252@1044",
   "offset": 1044,
   "jp": "士気を高めるためには必要なのはわかるが…$nしばらく様子をみてみよう。",
-  "en": "",
+  "en": "I understand that we need it to raise morale, but... Let's wait and see for a while.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5252@9756",
   "offset": 9756,
   "jp": "とりあえず様子をみよう。",
-  "en": "",
+  "en": "For now, let's wait and see.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

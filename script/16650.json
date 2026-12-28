@@ -3,18 +3,18 @@
   "id": "16650@20",
   "offset": 20,
   "jp": "クリスが捕まったらしく、$nロスティに乗ってレスターに行ったが、$nあまりにも警戒が厳しくて着陸できなかった。$n頼む、早くクリスを救い出してくれ…",
-  "en": "",
+  "en": "It seems Chris has been captured. I flew the Rosti to Lester, but the guard there was so heavy that I couldn't land. I beg of you, hurry and rescue Chris...",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16650@9756",
   "offset": 9756,
   "jp": "クリスが捕まったらしく、$nロスティに乗ってレスターに行ったが、$nあまりにも警戒が厳しくて着陸できなかった。$n頼む、早くクリスを救い出してくれ…",
-  "en": "",
+  "en": "It seems Chris has been captured. I flew the Rosti to Lester, but the guard there was so heavy that I couldn't land. I beg of you, hurry and rescue Chris...",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

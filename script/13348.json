@@ -3,18 +3,18 @@
   "id": "13348@12",
   "offset": 12,
   "jp": "破邪道場・流派継承",
-  "en": "",
+  "en": "Haja Dojo: Master",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13348@316",
   "offset": 316,
   "jp": "流派継承の試練を$nクリアするためには、$n道場の最高師範に$n勝たなければなりません。$n乱火翔烈流は拳術ですので、$n拳術の使える$nキャラクターのみ選べます。",
-  "en": "",
+  "en": "To pass the Master trial and inherit the style, you must defeat the dojo's head instructor. Ranka Shoretsu is a fist style, so only characters who can use fist arts can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

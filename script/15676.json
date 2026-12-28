@@ -3,16 +3,16 @@
   "id": "15676:0",
   "offset": 32,
   "jp": "ちょ…ちょっと…待って。$nわたし、わたしは…",
-  "en": "",
+  "en": "W-wait... Just a moment... I... I'm...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15676:1",
   "offset": 76,
   "jp": "死ぬ間際になって怖くなったのか？$nどれだけ多くの人間が、この戦争で死んだ事か…$nお前には、命乞いをする資格などない！！",
-  "en": "",
+  "en": "Now that you're about to die, you're scared? Do you know how many people have died in this war...? You have no right to beg for your life!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

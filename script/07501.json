@@ -3,45 +3,45 @@
   "id": "7501@40",
   "offset": 40,
   "jp": "リースさんの記憶を取り戻しに行くのですね？$nレミエはアマバトの南西の方角にあります。",
-  "en": "",
+  "en": "We are going to recover Reith-san's memory, then? Remie lies to the southwest of Amabat.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7501@588",
   "offset": 588,
   "jp": "リースの姿が見えないな。　$nまさかまたふらふらと出かけたのか？$n…心配だな。捜してみよう。",
-  "en": "",
+  "en": "I don't see Reith. Don't tell me she's wandered off again... I'm worried. Let's look for her.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7501@1136",
   "offset": 1136,
   "jp": "早くブロンクスさんとリースがいる部屋に$n戻りましょう。",
-  "en": "",
+  "en": "Let's hurry back to the room where Bronx-san and Reith are.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7501@1684",
   "offset": 1684,
   "jp": "あのヤソンの奴ら…$nまだそんなに遠くまでは行っていないはずだ。$n$n多分セルトン山脈やオルボンの森に$nいるんじゃないのか？",
-  "en": "",
+  "en": "Those damn Yason... They can't have gotten that far yet.$n$nThey're probably around Mt. Selton or Orbonne Woods, don't ya think?",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7501@2232",
   "offset": 2232,
   "jp": "ノティアはレミエの西の方にあると聞きました。$n少々遠いですから、ちゃんと準備して行きましょう。",
-  "en": "",
+  "en": "I hear Notia is west of Remie. It's a bit of a journey, so let's make sure we're prepared before we leave.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

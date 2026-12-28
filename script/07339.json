@@ -3,18 +3,18 @@
   "id": "7339@20",
   "offset": 20,
   "jp": "つらい時ほど休み休みってね。",
-  "en": "",
+  "en": "The harder things get, the more breaks you should take, as they say.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7339@9756",
   "offset": 9756,
   "jp": "つらい時ほど休み休みってね。",
-  "en": "",
+  "en": "The harder things get, the more breaks you should take, as they say.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

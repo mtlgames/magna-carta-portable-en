@@ -3,113 +3,113 @@
   "id": "2126:0",
   "offset": 296,
   "jp": "やっと着きましたね。早く行きましょう！$nみんなお待ちかねですよ。",
-  "en": "",
+  "en": "We're finally here. Let's hurry! Everyone's waiting for you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:1",
   "offset": 360,
   "jp": "大丈夫ですか？",
-  "en": "",
+  "en": "Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:2",
   "offset": 374,
   "jp": "なっ、何をする！",
-  "en": "",
+  "en": "Wh-what are you doing!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:3",
   "offset": 390,
   "jp": "ごっ、ごめんなさい！　ごめんなさい！",
-  "en": "",
+  "en": "I-I'm sorry! I'm so sorry!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:4",
   "offset": 426,
   "jp": "回復術…？　$n巫女様でいらっしゃいますか？",
-  "en": "",
+  "en": "Healing magic...? Might you be a Priestess?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:5",
   "offset": 468,
   "jp": "わたし…？　リース。",
-  "en": "",
+  "en": "Me...? I'm Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:6",
   "offset": 488,
   "jp": "はい？",
-  "en": "",
+  "en": "Pardon?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:7",
   "offset": 494,
   "jp": "あのバカ…",
-  "en": "",
+  "en": "That idiot...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:8",
   "offset": 504,
   "jp": "この方は、アマバトの巫女様だ。$nブラストワームの攻撃を受けた際に、$n記憶を失われたようなのだ。",
-  "en": "",
+  "en": "This lady is a Priestess of Amabat. It seems she lost her memories when the Blast Worms attacked.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:9",
   "offset": 598,
   "jp": "あぁ、なるほど。",
-  "en": "",
+  "en": "Ah, I see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:10",
   "offset": 614,
   "jp": "はっ、これはこれは…紅の旋風じゃないか。$n大魔法作戦も失敗したくせに、$nどの面下げてお帰りかな？",
-  "en": "",
+  "en": "Well, well, look who it is... the Tears of Blood. You botched the great magic operation, and you've still got the nerve to show your faces here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:11",
   "offset": 710,
   "jp": "おい！　やめろよ、失礼だろ。",
-  "en": "",
+  "en": "Hey! Knock it off, that's rude.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:12",
   "offset": 738,
   "jp": "見たところ、一兵卒のようだが…$nそれが我々に対する態度か？",
-  "en": "",
+  "en": "You look like a common soldier to me... Is that any way to address us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:13",
   "offset": 796,
   "jp": "早く宿屋に行って、$nエオニスさんとハレンさんに会いましょう、隊長。",
-  "en": "",
+  "en": "Let's hurry to the inn and see Eonis-san and Haren-san, Captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:14",
@@ -124,9 +124,9 @@
   "id": "2126:15",
   "offset": 863,
   "jp": "ここで一戦交えようってのか？$n俺はな、おとがめなんて怖くねぇんだよ。$n$n貴様ら、イネイド村で何をしたか$n忘れちゃいないだろうな！？　俺の故郷を、$nよくも…めちゃくちゃにしやがって！",
-  "en": "",
+  "en": "You wanna have it out right here? I ain't scared of any punishment, got that?$n$nDon't tell me you bastards have forgotten what you did in Ineid village!? That was my home, and you... you tore it to pieces!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:16",
@@ -141,17 +141,17 @@
   "id": "2126:17",
   "offset": 1044,
   "jp": "村を救えなかった事は、すまないと思う。$nだが、村人には避難しろと警告した。",
-  "en": "",
+  "en": "I'm sorry we couldn't save the village. But we did warn the villagers to evacuate.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:18",
   "offset": 1118,
   "jp": "そうですよ！　村に火を放ったのだって、$nヤソンの奴らだったのに…！",
-  "en": "",
+  "en": "That's right! And it was the Yason who set fire to the village...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:19",
@@ -166,25 +166,25 @@
   "id": "2126:20",
   "offset": 1185,
   "jp": "ごめんなさい…ごめんなさい…",
-  "en": "",
+  "en": "I'm sorry... I'm so sorry...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:21",
   "offset": 1213,
   "jp": "あの…巫女様…",
-  "en": "",
+  "en": "Um... Priestess...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:22",
   "offset": 1227,
   "jp": "リースさんのせいじゃありませんよ。$nさぁ、行きましょう。",
-  "en": "",
+  "en": "It isn't your fault, Reith-san. Come on, let's go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2126:23",

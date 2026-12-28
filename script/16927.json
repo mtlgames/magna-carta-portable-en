@@ -3,18 +3,18 @@
   "id": "16927@20",
   "offset": 20,
   "jp": "「火・我らの願うままに」と「地・地の響き」を$n合成すると「火・満たされた世界」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Fire: As We Wish\" with \"Earth: Rumbling\" makes \"Fire: Full World\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16927@9756",
   "offset": 9756,
   "jp": "「火・我らの願うままに」と「地・地の響き」を$n合成すると「火・満たされた世界」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Fire: As We Wish\" with \"Earth: Rumbling\" makes \"Fire: Full World\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

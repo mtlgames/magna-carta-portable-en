@@ -3,36 +3,36 @@
   "id": "5262@20",
   "offset": 20,
   "jp": "失敗したのか。砂嵐がそんなにひどいとはな…",
-  "en": "",
+  "en": "So you failed. I didn't realize the sandstorm was that fierce...",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5262@532",
   "offset": 532,
   "jp": "他の方法を探してみるよ。",
-  "en": "",
+  "en": "I'll look for another way.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5262@1044",
   "offset": 1044,
   "jp": "わかった。気をつけてくれ。",
-  "en": "",
+  "en": "Understood. Please be careful.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5262@9756",
   "offset": 9756,
   "jp": "気をつけてくれ。",
-  "en": "",
+  "en": "Please be careful.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

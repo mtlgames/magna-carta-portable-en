@@ -3,18 +3,18 @@
   "id": "7244@20",
   "offset": 20,
   "jp": "早く記憶を取り戻せるといいですね。",
-  "en": "",
+  "en": "I hope you get your memory back soon.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7244@9756",
   "offset": 9756,
   "jp": "早く記憶を取り戻せるといいですね。",
-  "en": "",
+  "en": "I hope you get your memory back soon.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

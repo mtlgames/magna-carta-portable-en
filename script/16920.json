@@ -3,18 +3,18 @@
   "id": "16920@20",
   "offset": 20,
   "jp": "「天・自分の殻」と「江・消えゆく火」を$n合成すると「江・当然の見返り」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Celestial: My Shell\" with \"Ice: Dying Fire\" makes \"Ice: Just Reward\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16920@9756",
   "offset": 9756,
   "jp": "「天・自分の殻」と「江・消えゆく火」を$n合成すると「江・当然の見返り」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Celestial: My Shell\" with \"Ice: Dying Fire\" makes \"Ice: Just Reward\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

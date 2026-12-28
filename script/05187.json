@@ -3,32 +3,32 @@
   "id": "5187:0",
   "offset": 56,
   "jp": "リース！$n俺があいつを防いでいるうちに、逃げるんだ。",
-  "en": "",
+  "en": "Reith! Get away from here while I hold that one off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5187:1",
   "offset": 108,
   "jp": "うん、カリンツ！　$n…えっと、敵のいない方に走っていくんだよね…",
-  "en": "",
+  "en": "Okay, Calintz! ...Um, I'm supposed to run away from the enemies, right...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5187:2",
   "offset": 172,
   "jp": "こっちは安全よ、カリンツ！$nはやくこっちへ！",
-  "en": "",
+  "en": "It's safe over here, Calintz! Hurry, this way!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5187:3",
   "offset": 216,
   "jp": "わかった！　ここから離脱するぞ！",
-  "en": "",
+  "en": "Got it! We're getting out of here!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

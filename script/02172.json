@@ -3,72 +3,72 @@
   "id": "2172:0",
   "offset": 116,
   "jp": "もう一度だけ聞く…女はどこだ？",
-  "en": "",
+  "en": "I'll ask you one more time... Where is the woman?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2172:1",
   "offset": 146,
   "jp": "ど、洞窟の中に…$nだが、もう捕まってるだろう。",
-  "en": "",
+  "en": "I-in the cave... But she must have been caught by now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2172:2",
   "offset": 192,
   "jp": "貴様らは彼女を捕らえるために、$nここまで来たのか？$n誰の命令だ？ ",
-  "en": "",
+  "en": "You came all this way to capture her? On whose orders? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2172:3",
   "offset": 257,
   "jp": "し、知らん…",
-  "en": "",
+  "en": "I-I don't know...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2172:4",
   "offset": 269,
   "jp": "答えろ！",
-  "en": "",
+  "en": "Answer me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2172:5",
   "offset": 277,
   "jp": "ほ、本当に…知らないんだ…",
-  "en": "",
+  "en": "I-I really... don't know...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2172:6",
   "offset": 303,
   "jp": "しゃべりたくないなら、$nてめえのアゴを砕いてやろうか？",
-  "en": "",
+  "en": "If ya don't wanna talk, how about I smash that jaw of yours?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2172:7",
   "offset": 357,
   "jp": "うっ…$nロ…ロッシィ様だ…",
-  "en": "",
+  "en": "Ugh... R... Roxy-sama...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2172:8",
   "offset": 383,
   "jp": "ロッシィ？$nあいつが来てるのか？$n…ちょうどいい。",
-  "en": "",
+  "en": "Roxy? She's here? ...Couldn't be better.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

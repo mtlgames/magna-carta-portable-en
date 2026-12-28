@@ -3,24 +3,24 @@
   "id": "3622:0",
   "offset": 44,
   "jp": "いまはそっちへ行く必要はない。",
-  "en": "",
+  "en": "There's no need to go that way now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3622:1",
   "offset": 74,
   "jp": "紅の旋風の本部に戻るには、まだ早い。",
-  "en": "",
+  "en": "It's too early to go back to Tears of Blood HQ.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3622:2",
   "offset": 110,
   "jp": "巫者達も救出したし、早くレスターに戻ろう。",
-  "en": "",
+  "en": "We've rescued the Priests, so let's hurry back to Lester.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,24 +3,24 @@
   "id": "11081:0",
   "offset": 44,
   "jp": "わたし達も急いで出発しましょう！！",
-  "en": "",
+  "en": "Let's hurry and set out, too!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11081:1",
   "offset": 78,
   "jp": "エモンに行かなきゃ！",
-  "en": "",
+  "en": "We have to get to Emon!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11081:2",
   "offset": 98,
   "jp": "いまは…エモンに行くんだよね。",
-  "en": "",
+  "en": "Right now... we're going to Emon, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

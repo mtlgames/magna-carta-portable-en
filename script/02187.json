@@ -3,88 +3,88 @@
   "id": "2187:0",
   "offset": 140,
   "jp": "！！$nやっと連絡がとれたわね。",
-  "en": "",
+  "en": "!! At last, I've gotten through to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:1",
   "offset": 170,
   "jp": "何かあったのか？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:2",
   "offset": 186,
   "jp": "こっちが聞きたいわ。$nなぜアマバトにいるの？",
-  "en": "",
+  "en": "I should be asking you that. Why are you in Amabat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:3",
   "offset": 230,
   "jp": "仲間がケガをしたんだ。",
-  "en": "",
+  "en": "One of our own got hurt.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:4",
   "offset": 252,
   "jp": "そう…悪い知らせよ。$nミルナがモンスターに襲われたの。$n本部のメンバーだけでは力不足だった。$nアグレイアン将軍は、かなりご立腹だったわ。",
-  "en": "",
+  "en": "I see... I've got bad news. Monsters attacked Mirna. Those of us at Headquarters couldn't handle it alone. General Agreian was furious.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:5",
   "offset": 388,
   "jp": "…将軍が…",
-  "en": "",
+  "en": "...The general was...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:6",
   "offset": 398,
   "jp": "アグレイアン将軍はアマバト大寺院の$n２階の執務室にいると思うから、$nお会いして、事情を説明してちょうだい。 ",
-  "en": "",
+  "en": "General Agreian should be in his office on the second floor of the Great Temple in Amabat. Go and see him, and explain the situation. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:7",
   "offset": 505,
   "jp": "…すまなかった。",
-  "en": "",
+  "en": "...I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:8",
   "offset": 521,
   "jp": "あやまるぐらいなら、もっと冷静になる事ね。$nあなた達を引き止めなかった私にも責任はあるけど$nあなたも隊長として、自覚が足りなかったわ。",
-  "en": "",
+  "en": "Next time, keep a cool head instead of apologizing afterward. I share the blame for letting you go, but you should've taken your responsibilities as captain more seriously.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:9",
   "offset": 655,
   "jp": "そうだな…面目ない。",
-  "en": "",
+  "en": "You're right... I have no excuse.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2187:10",
   "offset": 675,
   "jp": "いつも安全な場所にいる人間の小言なんて、$n聞きたくないでしょうけど。$nよく考えてほしいわ。",
-  "en": "",
+  "en": "I'm sure you don't care to be lectured by someone who is always somewhere safe. But I want you to think it over carefully.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

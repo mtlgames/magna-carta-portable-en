@@ -3,40 +3,40 @@
   "id": "5659:0",
   "offset": 68,
   "jp": "こちらリース。$nどうしたんですか？",
-  "en": "",
+  "en": "This is Reith. What's the matter?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5659:1",
   "offset": 102,
   "jp": "…ほんぶ…が…",
-  "en": "",
+  "en": "...H...Q... is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5659:2",
   "offset": 116,
   "jp": "はい？ よく聞こえないんですけど。",
-  "en": "",
+  "en": "Yes? I can't hear you very well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5659:3",
   "offset": 149,
   "jp": "はや…く…きて…さい…",
-  "en": "",
+  "en": "Hur...ry... Ple...ase... come...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5659:4",
   "offset": 171,
   "jp": "何かあったんですか！？$n今すぐそちらに向かいます。",
-  "en": "",
+  "en": "Did something happen!? We're on our way there right now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

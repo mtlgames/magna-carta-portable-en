@@ -3,54 +3,54 @@
   "id": "11186@40",
   "offset": 40,
   "jp": "とりあえずセルトン山脈のテュルボのアジトを$n一度調査しに行ってみようか。",
-  "en": "",
+  "en": "For now, maybe we should go and search Turvo's hideout on Mt. Selton.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11186@588",
   "offset": 588,
   "jp": "お師匠様は食料でも探して来いと$nおっしゃっておられたな…$n$nクロー・ビーストの肉でも獲って$nお師匠様のところに行こう。",
-  "en": "",
+  "en": "Master did tell me to go and find some food...$n$nI'll get some Claw Beast meat and head back to him.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11186@1136",
   "offset": 1136,
   "jp": "お師匠様に俺が悟ったものをお見せするか。",
-  "en": "",
+  "en": "Time to show Master what I've come to understand.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11186@1684",
   "offset": 1684,
   "jp": "みんなを助けなければ。$nレスターに急ごう。",
-  "en": "",
+  "en": "I have to save everyone. I'd better hurry to Lester.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11186@2232",
   "offset": 2232,
   "jp": "これからアスティネ湖に戻る。$nジャスティーナを連れて…$nヒューゴとの決着をつけてやる。",
-  "en": "",
+  "en": "I'm going back to Lake Astine now. I'll take Justina with me... and settle things with Hugo.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11186@2780",
   "offset": 2780,
   "jp": "ヒューゴ、俺がお前を止めてやるから…$n待ってろ。エペンタードのあの場所で。",
-  "en": "",
+  "en": "Hugo, I'm going to stop you... so wait for me. In that place, in Epentar.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

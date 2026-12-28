@@ -3,89 +3,89 @@
   "id": "8215:0",
   "offset": 164,
   "jp": "俺という人間について、$n誰よりも…自分がよく知っている。$n$nみんなに言われた通りだ。$n俺は愚かな存在だ。$nこんな俺が消えることを願うのなら…",
-  "en": "",
+  "en": "I know better than anyone... what kind of man I am.$n$nIt's just like they all said. I'm a fool. If what they want is for someone like me to disappear...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:1",
   "offset": 304,
   "jp": "カリンツ。",
-  "en": "",
+  "en": "Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:2",
   "offset": 314,
   "jp": "リース？",
-  "en": "",
+  "en": "Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:3",
   "offset": 322,
   "jp": "こんなことだろうと思った。$nカリンツは本当に目が離せないんだから。",
-  "en": "",
+  "en": "I thought as much. I really can't leave you alone for a minute, can I, Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:4",
   "offset": 388,
   "jp": "心を空っぽにするときは…気をつけないとね。$n自分の存在まで空っぽにしないように。",
-  "en": "",
+  "en": "When you empty your heart... you have to be careful, okay? Make sure you don't lose yourself, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:5",
   "offset": 468,
   "jp": "俺は…この程度だったのか？$n恨みがなければ、$n自分の存在も維持できないほどの…",
-  "en": "",
+  "en": "Is this... all I ever was? Have I lived for hatred so long that I can't even exist without it...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:6",
   "offset": 546,
   "jp": "あなたは今まで、他の人のために生きてきたのよ。$nだから、本当のことを認めるのが怖いのよ。$n自分のために、自分がいるんだってこと。",
-  "en": "",
+  "en": "You've always lived for other people. That's why you're afraid to admit what's true. That you're here for your own sake.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:7",
   "offset": 674,
   "jp": "それは悪いことじゃないのよ。$nあなた自身を大切にしないと、$n誰も大切にできないわ。$nすべての傷は、もういやされてるのよ。$n過去はこれ以上、あなたを傷つけたりしないわ。",
-  "en": "",
+  "en": "There's nothing wrong with that, you know. If you don't value yourself, how can you value anyone else? Your wounds have all healed. The past can't hurt you anymore.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:8",
   "offset": 840,
   "jp": "きっとやり直せるよ。$n何もなかったように、真っ白なところから。",
-  "en": "",
+  "en": "I'm sure you can start over. From a clean white page, as if nothing had ever happened.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:9",
   "offset": 902,
   "jp": "でも…俺は…",
-  "en": "",
+  "en": "But... I...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:10",
   "offset": 914,
   "jp": "どうしても理由が必要なの？　しょうがないなぁ。",
-  "en": "",
+  "en": "Do you really need a reason? Oh, what am I going to do with you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8215:12",
@@ -100,8 +100,8 @@
   "id": "8215:13",
   "offset": 984,
   "jp": "あなたを心配してくれる人達がいるでしょう？$nだから……生きて。",
-  "en": "",
+  "en": "There are people who worry about you, aren't there? So... please live.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

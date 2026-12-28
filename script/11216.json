@@ -3,64 +3,64 @@
   "id": "11216:0",
   "offset": 104,
   "jp": "やだ…カリンツに会いに行くんだから…$n邪魔しないで…",
-  "en": "",
+  "en": "No... I'm going to see Calintz... Don't get in my way...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11216:1",
   "offset": 156,
   "jp": "そう……$nこれが私の…記憶…",
-  "en": "",
+  "en": "I see... So these are... my memories...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11216:2",
   "offset": 184,
   "jp": "何だっ？$nあそこから光が吹き出ているぞ！",
-  "en": "",
+  "en": "What? There's light bursting out over there!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11216:3",
   "offset": 224,
   "jp": "人間だ。殺せ！",
-  "en": "",
+  "en": "It's a human. Kill her!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11216:4",
   "offset": 238,
   "jp": "お前達…誰に剣を向けているの？$n私が誰かわからぬか？",
-  "en": "",
+  "en": "You there... Do you realize who you have drawn your swords against? Do you not know who I am?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11216:5",
   "offset": 290,
   "jp": "お待ちしておりました、陛下。$n旅はお楽しみ頂けましたか？",
-  "en": "",
+  "en": "We have been awaiting you, Your Majesty. Did you enjoy your journey?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11216:6",
   "offset": 346,
   "jp": "旅……$nそう、実に悲しい旅だった。",
-  "en": "",
+  "en": "My journey... Yes, it was a truly sad journey.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11216:7",
   "offset": 380,
   "jp": "忘れるのが怖いほど…$n悲しい旅だった。",
-  "en": "",
+  "en": "A journey so sad... that I am afraid to forget it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

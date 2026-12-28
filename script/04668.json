@@ -3,208 +3,208 @@
   "id": "4668:13",
   "offset": 320,
   "jp": "ジョシュアの回顧録１$n$nこの記録を残す事が果たして$n正しいのかどうか、わからない。$n我々は救援の光のおそるべき真実を知り、$nこれを封印する事にした。",
-  "en": "",
+  "en": "Joshua's Memoir, Part 1$n$nI do not know if it is truly right for me to leave this record behind. We learned the terrible truth of the Light of Salvation, and decided to seal it away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:22",
   "offset": 468,
   "jp": "いつか救援の光が$nこの世に再び現れる時、$n誰かが真実を知り、$n対処してくれる事を願って、$nこの記録を残す。",
-  "en": "",
+  "en": "When the Light of Salvation one day appears in this world again, may someone learn the truth and deal with it. In that hope, I leave this record.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:21",
   "offset": 574,
   "jp": "ヤソンロベンに向かった時、$n我々は光の樹を消せば、$nヤソンから一方的に攻め込まれる$nこの戦争が終わると信じていた。$nそして、困難を乗り越え光の樹から$n救援の光を見つけ出したのだ。",
-  "en": "",
+  "en": "When we set out for Yason-Roven, we believed that destroying the Tree of Light would end this one-sided war, in which we were constantly at the mercy of the invading Yason.$nAfter overcoming many hardships, we found the Light of Salvation within the Tree of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:20",
   "offset": 752,
   "jp": "救援の光は、八つの欠片を合わせて作られた、$n強力な神器だった。$n光の樹が放射する無限のカンの源だったのだ。$n我々八人は、その欠片をひとつずつわけ合った。$nイフェリアに戻る途中で、我々は、$nこの神器が持つ恐るべき力を知る事となった。",
-  "en": "",
+  "en": "The Light of Salvation was a powerful Sacred Relic, made by joining eight Fragments together. It was the source of the limitless Chi that the Tree of Light gives off.$nThe eight of us each took one of the Fragments. And on our way back to Efferia, we came to learn of the terrible power this Sacred Relic holds.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:19",
   "offset": 982,
   "jp": "ヤソンに追われたビリュウが偶然、$n大地の欠片を使った。$nその力は一帯にすさまじい地震を起こし、$nヤソンを残らず飲み込んでしまった。$n欠片ひとつでさえ、これほどすさまじい力を$n持っているのだ。",
-  "en": "",
+  "en": "While fleeing the Yason, Biryu accidentally activated the Earth Fragment. A tremendous earthquake shook the entire region and swallowed up every last one of his pursuers.$nSuch is the dreadful power of even a single Fragment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:18",
   "offset": 1172,
   "jp": "悪用される事を恐れた我々は、$nこの事を隠し通す事にした。$n$nイフェリアに戻った我々は、八英雄と呼ばれた。$nヤソンの攻撃がおさまり、一時の平和が訪れた。$nだが、８年後に、悲しい事件が起こった。",
-  "en": "",
+  "en": "Fearing that it would be misused, we decided to keep this hidden to the end.$n$nWhen we returned to Efferia, we were called the Eight Heroes. The attacks of the Yason subsided, and a time of peace came. But eight years later, a tragedy took place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:17",
   "offset": 1362,
   "jp": "ハーフヤソンだったビリュウが、$n祖国を裏切ったとして暗殺され、$n大地の欠片が奪われてしまったのだ。$nその少し前に、彼は悪夢を見たと言っていた。$n「大地の欠片が、光の樹のもとへ帰りたがっている」$nと。それは、恐ろしい予言であった。",
-  "en": "",
+  "en": "Biryu, who was half-Yason, was assassinated as a traitor to his homeland, and the Earth Fragment was stolen.$nA little before that, he had said that he was having nightmares. \"The Earth Fragment wants to go home to the Tree of Light,\" he said. It was a frightful prophecy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:16",
   "offset": 1590,
   "jp": "もしも、救援の光がヤソンの手に戻ったら、$n人間は再び、ヤソンに敗北する事になるだろう。$n戦争を終えるためにも、ヤソンが人間に対抗する力を$n手に入れる事は阻止しなくてはならない。$n救援の光は…残りの七つの欠片は、$nどんな事をしても、死守しなければならなかった…",
-  "en": "",
+  "en": "If the Light of Salvation fell back into Yason hands, humanity would once again suffer defeat. To end the war, we had to prevent the Yason from regaining the power to fight us.$nThe Light of Salvation... We had to defend the seven remaining Fragments to the death, whatever the cost...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:0",
   "offset": 1848,
   "jp": "あの欠片は、想像していた以上に$n強力な武器だったようだ。$nこれを集めろという将軍の気持ちもわかるな。",
-  "en": "",
+  "en": "It seems those Fragments were far more powerful weapons than we imagined. I can see why the general told us to gather them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:1",
   "offset": 1948,
   "jp": "すべての欠片を集めれば$nマグナカルタを起こす事ができる、か…$n…伝説どおりにいくのかしら。",
-  "en": "",
+  "en": "Gather all the Fragments, and you can awaken the Magna Carta, hm...? ...I wonder if it will really go as the legend says.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:2",
   "offset": 2038,
   "jp": "うさんくせぇな。そんなすげぇ伝説があるのに$n誰も知らなかったのか？$n$nヤソンの奴らが探してたってウワサも$n聞いた事がないぜ。",
-  "en": "",
+  "en": "Smells fishy to me. There's a hell of a legend like that, and nobody knew about it?$n$nI ain't even heard a rumor that those Yason bastards were lookin' for it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:3",
   "offset": 2162,
   "jp": "上層部だけの秘密かもしれないな。$n女王アミラや四天王あたりの。",
-  "en": "",
+  "en": "Maybe it's a secret only those at the top know. Queen Amila, the Four Warriors, people like that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:4",
   "offset": 2224,
   "jp": "それだけヤバイって事だよなぁ。$nラエデ山でも変なのが出てきたし…$n$nこれからもあんな奴らと$n戦わなきゃいけないってことだろ？$nとほほー…",
-  "en": "",
+  "en": "Which goes to show how dangerous it is. There was that weird thing that turned up at Mt. Rhyde, too...$n$nSo we'll have to go on fighting creatures like that, won't we? Woe is me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:5",
   "offset": 2360,
   "jp": "でも、マグナカルタだぜ？　ヤソンロベンだろうが$n一発で木っ端微塵にできる力だろ？$n俺ぁ気に入った、必ず手に入れてやるぜ！",
-  "en": "",
+  "en": "But this is the Magna Carta, right? It's got the power to blow anything to bits in one shot, even Yason-Roven! I like it. I'm gonna get my hands on it, no matter what!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:6",
   "offset": 2480,
   "jp": "いやあ、俺も手に入れる事には$n賛成なんだけどね。$n$n戦争を終わらせるには$nこれが一番手っ取り早いよな。",
-  "en": "",
+  "en": "Oh, I'm all in favor of getting hold of it myself, mind you.$n$nIt is the quickest way to put an end to the war, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:7",
   "offset": 2582,
   "jp": "僕もです。故郷が滅ぼされた時の事は$nいまも忘れません。$nあんな事は二度とごめんです。",
-  "en": "",
+  "en": "So am I. Even now, I can't forget the time my home was destroyed. I never want anything like that to happen again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:8",
   "offset": 2666,
   "jp": "みんな、気持ちは同じね。$n私も、早く終わらせたいわ、戦争なんて…",
-  "en": "",
+  "en": "We all feel the same way, don't we? I wish this war would end soon, too...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:9",
   "offset": 2730,
   "jp": "マヤ、お前はどうだ？$n俺達と一緒に行くか？",
-  "en": "",
+  "en": "Maya, what about you? Will you come with us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:10",
   "offset": 2772,
   "jp": "お前には大変な仕事だろうから、$n正直父さんとしては$nあんまりお勧めできないんだけどなぁ。",
-  "en": "",
+  "en": "This will be hard work for you, so to be honest, as your father, I can't say I recommend it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:11",
   "offset": 2860,
   "jp": "ハイハイ。",
-  "en": "",
+  "en": "Yes, yes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:12",
   "offset": 2870,
   "jp": "よし、わかった。$nそれでは、本部に戻ろう。",
-  "en": "",
+  "en": "All right, then. Let's head back to HQ.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:14",
   "offset": 2912,
   "jp": "しかしイフェリアに戻る途中この神機が持つ恐るべき$n力を知った我々は恐怖を感じ、各国の盟主には$n徹底的に秘密にしてこれを隠すことにした。$n $n 帰り道ヤソンに追われたとき、偶然ビリュが$n大地の欠片を使ったのだが、その力は一帯に$nすさまじい地震を起こし、ヤソンを残さず飲み込んで",
-  "en": "",
+  "en": "On our way back to Efferia, however, we discovered the terrible power of this Sacred Relic. Frightened by what we had learned, we resolved to hide it and keep its existence a closely guarded secret from the rulers of every nation.$n$nWhile the Yason were pursuing us on our journey home, Biryu accidentally activated the Earth Fragment. Its power is said to have caused a tremendous earthquake throughout the region, swallowing up the Yason,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:15",
   "offset": 3184,
   "jp": "しまったという。そんなものがひとつになったら、$n必ず伝説のマグナカルタを起こすことは目に$n見えていたし、現状のままでは悪用されるだけだと$n思った。秘密を隠したまま、我々はイフェリアに$n着くと英雄扱いされるようになった。$n $n しかし英雄と呼ばれながら幸せだった時間は",
-  "en": "",
+  "en": "leaving not one of them behind. If such things were to become one, it was plain to see that they would surely awaken the Magna Carta of legend, and we thought that, as matters stood, they would only be misused. We kept the secret hidden, and when we arrived in Efferia, we came to be treated as heroes.$n$nBut the happy time in which we were called heroes lasted",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:25",
   "offset": 3448,
   "jp": "８年だけだった。ハーフヤソンだったビリュが、$n祖国を裏切ったとして闇のヤソンに暗殺され、$n大地の欠片を奪われてしまったのだ。$n$nしかしおかしなことはその前からあったのに、$nビリュはいつからか大地の欠片が自分に光の樹を$n見せるから帰ろうと言っているようで辛いと",
-  "en": "",
+  "en": "only eight years. Biryu, who was half-Yason, was assassinated by the Dark Yason as a traitor to his homeland, and the Earth Fragment was stolen.$n$nYet strange things had been happening since before that. Biryu had been telling us that it was painful for him, that at some point the Earth Fragment had begun showing him the Tree of Light, as if to say",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:24",
   "offset": 3706,
   "jp": "話していた。$n$n大地の欠片は８つの救援の光のうちもっとも$n強力な神機だったのでビリュが真っ先に影響を$n受けたのである。救援の光はひとつになるため、$n光の樹に戻ろうとする強い意志をもつ怪物だった。$n",
-  "en": "",
+  "en": "\"let us go home.\"$n$nThe Earth Fragment was the most powerful Sacred Relic among the eight that make up the Light of Salvation, so Biryu was the first to be affected by it. The Light of Salvation was a monster, with a strong will to return to the Tree of Light and become one again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4668:23",
   "offset": 3902,
   "jp": "しかしそれがヤソンの手に戻ってしまったら、$nまた人間はヤソンに屈辱的な敗北感を味わい、その力$nの前に膝をつくことになるのは目に見えていた。$n戦争を終えるためにも、ヤソンがこれ以上人間に$n対抗できないようにするためにも、救援の光は$n必ず死守しなければならなかった…。$n(日記はここで終わっている)",
-  "en": "",
+  "en": "But if it were to return to the hands of the Yason, it was plain to see that humans would once again taste humiliating defeat by the Yason, and fall to their knees before that power.$nTo end the war, and to keep the Yason from opposing humans any further, the Light of Salvation had to be defended to the death... (The diary ends here)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

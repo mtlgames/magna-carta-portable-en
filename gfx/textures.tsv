@@ -1,0 +1,134 @@
+file	kind	jp	en	box	style	colour
+01002_1481_256x128	hud	編成	Party	2,79,30,94		
+01002_1481_256x128	hud	道具	Items	31,79,60,94		
+01002_1481_256x128	hud	装備	Equip	61,79,90,94		
+01002_1481_256x128	hud	流派	Styles	91,79,120,94		
+01002_1481_256x128	hud	情報	Info	121,79,150,94		
+01002_1481_256x128	hud	設定	Config	136,63,166,79		
+01002_1481_256x128	hud	整列	Sort	196,114,224,128		
+01002_1481_256x128	hud	完	MAX	152,0,173,19		
+01008_1503	element	天	CEL			
+01008_1503	element	江	ICE			
+01008_1503	element	火	FIR			
+01008_1503	element	雷	LTN			
+01008_1503	element	風	WND			
+01008_1503	element	水	WTR			
+01008_1503	element	山	MTN			
+01008_1503	element	地	ERT			
+00752_3781	banner	ジャスティーナ	Justina	0,60,112,81		
+04019	badge	屬	ELEM			
+04020	badge	攻	ATK			
+04021	badge	体	BODY			
+04022	badge	態	STATE			
+04023	badge	屬	ELEM			
+04024	badge	体	BODY			
+04025	badge	態	STATE			
+04026	badge	屬	ELEM			
+04027	badge	体	BODY			
+04028	badge	術	ART			
+04029	badge	屬	ELEM			
+04030	badge	防	DEF			
+04031	badge	態	STATE			
+04032	badge	屬	ELEM			
+04033	badge	防	DEF			
+04034	badge	態	STATE			
+04035	badge	屬	ELEM			
+04036	badge	防	DEF			
+04041	badge	術	ART			
+04043	badge	速	SPD			
+04045	badge	屬	ELEM			
+04046	badge	態	STATE			
+04047	badge	屬	ELEM			
+04048	badge	体	BODY			
+04049	badge	態	STATE			
+04050	badge	速	SPD			
+04051	badge	屬	ELEM			
+04052	badge	術	ART			
+04053	badge	屬	ELEM			
+04054	badge	防	DEF			
+04410	badge	態	STATE			
+04420	badge	屬	ELEM			
+04421	badge	攻	ATK			
+04422	badge	態	STATE			
+04423	badge	屬	ELEM			
+04424	badge	防	DEF			
+04427	badge	術	ART			
+04428	badge	率	RATE			
+04429	badge	攻	ATK			
+04430	badge	態	STATE			
+04431	badge	率	RATE			
+04432	badge	屬	ELEM			
+04433	badge	態	STATE			
+04434	badge	屬	ELEM			
+04435	badge	攻	ATK			
+04436	badge	態	STATE			
+04440	badge	屬	ELEM			
+04441	badge	防	DEF			
+04442	badge	態	STATE			
+04443	badge	屬	ELEM			
+04444	badge	防	DEF			
+04445	badge	態	STATE			
+04446	badge	速	SPD			
+04447	badge	屬	ELEM			
+04448	badge	屬	ELEM			
+04449	badge	攻	ATK			
+04450	badge	体	BODY			
+04451	badge	態	STATE			
+04452	badge	屬	ELEM			
+04453	badge	攻	ATK			
+04454	badge	態	STATE			
+04455	badge	屬	ELEM			
+04456	badge	攻	ATK			
+04457	badge	態	STATE			
+04484	badge	屬	ELEM			
+04485	badge	体	BODY			
+04486	badge	態	STATE			
+04487	badge	術	ART			
+04488	badge	屬	ELEM			
+04489	badge	態	STATE			
+04490	badge	速	SPD			
+04491	badge	屬	ELEM			
+16840	badge	術	ART			
+16841	badge	態	STATE			
+16842	badge	態	STATE			
+16843	badge	態	STATE			
+16844	badge	防	DEF			
+16845	badge	術	ART			
+16846	badge	術	ART			
+16847	badge	態	STATE			
+16848	badge	攻	ATK			
+16849	badge	態	STATE			
+16850	badge	術	ART			
+16851	badge	態	STATE			
+16852	badge	術	ART			
+16853	badge	攻	ATK			
+16854	badge	態	STATE			
+16855	badge	攻	ATK			
+16856	badge	術	ART			
+16857	badge	攻	ATK			
+16858	badge	術	ART			
+16859	badge	術	ART			
+16860	badge	態	STATE			
+16934	badge	防	DEF			
+04525	sheet	態屬体態術体攻態体	STATE ELEM BODY STATE ART BODY ATK STATE BODY		blue	
+04526	sheet	防屬態防術態防術術	DEF ELEM STATE DEF ART STATE DEF ART ART		green	
+04527	sheet	屬態攻術態体術術防	ELEM STATE ATK ART STATE BODY ART ART DEF		stone	
+04528	sheet	態防屬攻態術術防屬	STATE DEF ELEM ATK STATE ART ART DEF ELEM		red	
+04530	sheet	屬攻態術率態攻率術	ELEM ATK STATE ART RATE STATE ATK RATE ART		darkgreen	
+04531	sheet	攻屬態防術態防屬態	ATK ELEM STATE DEF ART STATE DEF ELEM STATE		coral	
+04532	sheet	屬態防術態体態術術	ELEM STATE DEF ART STATE BODY STATE ART ART		purple	
+04533	sheet	攻屬態攻術態攻態体	ATK ELEM STATE ATK ART STATE ATK STATE BODY		light	
+03006_1481	tile	屬攻態術率屬攻態術率	ELEM ATK STATE ART RATE ELEM ATK STATE ART RATE			
+04677	dojo	天道道場	Tendo Dojo	190,40,228,213	24,232	22,12,6
+05050	dojo	天道道場	Tendo Dojo	43,39,82,212	24,232	22,12,6
+05060	dojo	拍周道場	Hakushu Dojo	43,34,83,218	22,232	22,12,6
+08137	dojo	晴陰道場	Seiin Dojo	0,0,128,256	glow	
+13194	dojo	阿羅道場	Ara Dojo	43,39,84,214	29,223	196,180,136
+13195	dojo	流星道場	Ryusei Dojo	43,33,84,214	21,229	30,30,30
+13198	dojo	太坤道場	Takon Dojo	43,34,84,220	24,231	232,100,110
+13208	dojo	破邪道場	Haja Dojo	43,38,84,222	23,233	22,12,6
+13214	dojo	黒雲道場	Kokuun Dojo	43,37,82,218	ink	20,20,20
+29142_4927	logo	マグナカルタ ポータブル		40,86,177,99	14,1	
+PIC1.PNG	logo	マグナカルタ ポータブル		367,205,451,215	8,1	
+USRDIR/ICON0.PNG	logo	マグナカルタ ポータブル		89,50,131,55	14,0	
+ICON0.PNG	logo	マグナカルタ	PORTABLE	91,46,134,55	25,1	128,116,100

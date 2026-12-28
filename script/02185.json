@@ -3,16 +3,16 @@
   "id": "2185:0",
   "offset": 32,
   "jp": "ひとり残らず始末する。",
-  "en": "",
+  "en": "I will dispose of every last one of you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2185:1",
   "offset": 54,
   "jp": "なにっ！？",
-  "en": "",
+  "en": "What!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

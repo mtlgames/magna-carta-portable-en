@@ -3,64 +3,64 @@
   "id": "2190:0",
   "offset": 104,
   "jp": "やっと来たか。$nお前が到着したという報告を受けてから、$nずいぶんになるぞ。",
-  "en": "",
+  "en": "So you are here at last. It has been quite some time since I received word of your arrival.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2190:1",
   "offset": 178,
   "jp": "なぜ私の命令に背いた？$n兵を連れて、ミルナまで出向いたんだぞ？",
-  "en": "",
+  "en": "Why did you disobey my orders? Do you realize that I had to take troops and go to Mirna myself?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2190:2",
   "offset": 240,
   "jp": "申し訳ありません。",
-  "en": "",
+  "en": "I'm sorry, sir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2190:3",
   "offset": 258,
   "jp": "連合軍の目をそらすための$nつまらない任務とでも思ったのか？$n$n君達がうつつを抜かしている間、$nミルナはモンスターの攻撃にさらされていたんだぞ！",
-  "en": "",
+  "en": "Did you think it was some trivial assignment meant only to divert the Alliance's attention?$n$nWhile you were off amusing yourselves, Mirna was under attack by monsters!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2190:4",
   "offset": 400,
   "jp": "どんな罰も甘んじて受けます。$nただ、仲間たちは関係ありません。$n今度の事は私の独断によるものでした。$nどうか、罰は私だけに。 ",
-  "en": "",
+  "en": "I'll accept any punishment. But my companions had nothing to do with it. This was my decision alone. Please, let the punishment fall only on me. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2190:5",
   "offset": 525,
   "jp": "望みどおりにしてやろう。",
-  "en": "",
+  "en": "Then you shall have your wish.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2190:6",
   "offset": 549,
   "jp": "連れてゆけ。",
-  "en": "",
+  "en": "Take him away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2190:7",
   "offset": 561,
   "jp": "はっ。",
-  "en": "",
+  "en": "Yes, sir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,18 +3,18 @@
   "id": "7241@20",
   "offset": 20,
   "jp": "そんな勝手な事ばかりを続けるのなら、$n私は必要ないわね。",
-  "en": "",
+  "en": "If you're going to keep doing whatever you please, I guess you don't need me.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7241@9756",
   "offset": 9756,
   "jp": "そんな勝手な事ばかりを続けるのなら、$n私は必要ないわね。",
-  "en": "",
+  "en": "If you're going to keep doing whatever you please like that, then you have no need of me.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

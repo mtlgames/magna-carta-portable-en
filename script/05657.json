@@ -3,32 +3,32 @@
   "id": "5657:0",
   "offset": 56,
   "jp": "インビュルク城へは…簡単には行けないわ。$nさっき見たとおり、空中に浮かんでいる城なの。$nアジャ・ウィングを使うか…",
-  "en": "",
+  "en": "Inburg Castle... will not be easy to reach. As we just saw, it floats in midair. We could fly with Aja Wing, or...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5657:1",
   "offset": 170,
   "jp": "ロスティ号は？",
-  "en": "",
+  "en": "What about the Rosti?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5657:2",
   "offset": 184,
   "jp": "たぶん行けるんじゃないかしら。$nそろそろロステインさんが帰ってるといいんだけど。",
-  "en": "",
+  "en": "Perhaps it could take us there. I do hope Rostein-san is back by now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5657:3",
   "offset": 264,
   "jp": "とりあえず行ってみるか。",
-  "en": "",
+  "en": "Let's just go and see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

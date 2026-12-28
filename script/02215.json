@@ -3,16 +3,16 @@
   "id": "2215:0",
   "offset": 32,
   "jp": "お久しぶりです、ブロンクス様。",
-  "en": "",
+  "en": "It has been a long time, Bronx-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2215:1",
   "offset": 62,
   "jp": "よく来たね。$n手紙は読んだよ。",
-  "en": "",
+  "en": "I'm glad you've come. I read your letter.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

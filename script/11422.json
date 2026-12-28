@@ -3,168 +3,168 @@
   "id": "11422:0",
   "offset": 260,
   "jp": "そうだったのか。$n苦労をかけて、すまない。",
-  "en": "",
+  "en": "So that's what happened. I'm sorry for all you've been through.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:1",
   "offset": 302,
   "jp": "ううん、わたしはカリンツのこと信じてたもん。",
-  "en": "",
+  "en": "It's all right. I believed in you, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:2",
   "offset": 346,
   "jp": "あらぁ？　カリンツは信頼できないって$n言ったのは誰でしたっけ？",
-  "en": "",
+  "en": "Oh my? And who was it who said she couldn't trust Calintz, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:3",
   "offset": 408,
   "jp": "ち、ちがうの！$nわたしが言ってるのはそうじゃなくて…$n…もう知らない！",
-  "en": "",
+  "en": "N-no, that's not it! That isn't what I meant, I just... ...Oh, never mind!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:4",
   "offset": 478,
   "jp": "あ、ありがとう。",
-  "en": "",
+  "en": "Th-thank you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:5",
   "offset": 494,
   "jp": "最初からお前をエリュネドに渡す気$nなんかなかった。ヒューゴから聞いて、$n急いで戻ったんだが手遅れだったんだ。$n今度こそ間に合ってよかった。$nヒューゴがお前達がエモンの方にいると$n教えてくれたおかげなんだ。",
-  "en": "",
+  "en": "I was never going to hand you over to the Elyuned Order. I hurried back as soon as Hugo told me, but I was too late. I'm glad I made it this time. I owe Hugo for that. He told me you were somewhere near Emon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:6",
   "offset": 698,
   "jp": "アグレイアンが？$nあたしを嫌っていると思ってたのに、意外ね。",
-  "en": "",
+  "en": "Agreian did? That's a surprise. I thought he hated me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:7",
   "offset": 758,
   "jp": "あまり感情を見せないけど、$n根は優しい奴なんだ。",
-  "en": "",
+  "en": "He doesn't show his feelings much, but he's kind at heart.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:8",
   "offset": 806,
   "jp": "あとでお礼を言わないとね。",
-  "en": "",
+  "en": "We'll have to thank him later.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:9",
   "offset": 832,
   "jp": "これ読んでみなよ。$nアスタルの奴があたしに残した小包なんだけど$nチンプンカンプンでお手上げなんだ。",
-  "en": "",
+  "en": "Here, take a look at this. It's a package that Astal left me, but it's all gibberish to me. I give up.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:10",
   "offset": 930,
   "jp": "ネイカン？　こいつか…風月林の仇は…",
-  "en": "",
+  "en": "Neikan? So he's the one... The enemy who destroyed Fuget Woods...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:11",
   "offset": 966,
   "jp": "結論からいうと、ネイカンという人物が$n闇のヤソンの黒幕のようですね。第三の男という$n奇妙なあだ名でも呼ばれているようです。",
-  "en": "",
+  "en": "In short, it appears that someone named Neikan is pulling the strings behind the Dark Yason. Neikan also seems to go by the rather curious nickname \"the third man.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:12",
   "offset": 1088,
   "jp": "その男の人を探せばいいのね？",
-  "en": "",
+  "en": "So we just have to find that man, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:13",
   "offset": 1116,
   "jp": "だが、あだ名だけでは、男だと断定できない。$n男だと思わせるための偽装工作という$n可能性もあるからな。",
-  "en": "",
+  "en": "But a nickname alone doesn't prove it's a man. It could be a trick to make people think so.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:14",
   "offset": 1216,
   "jp": "カリンツ……あんたのふるさとは$nそのネイカンって奴の計画で、$nアスタルに滅ぼされたみたいなの。$n目的は、ここには書かれていなかったけど…",
-  "en": "",
+  "en": "Calintz... It looks like your home was destroyed by Astal, and it was that Neikan's plan. It doesn't say here what they were after, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:15",
   "offset": 1352,
   "jp": "目的なんかどうでもいい。$nこいつを見つけ出せたら$n…それだけで充分だ。$n世の果てまで追いかけて$n…必ず見つけ出してやる。",
-  "en": "",
+  "en": "I don't care what they were after. If I can find him... that's enough. I'll chase him to the ends of the earth... and I will find him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:17",
   "offset": 1472,
   "jp": "XX月 XX日$n首長のデリュンは結局死亡した。$n持病があったので、そんなに長くはないと$n思っていたが…$nその後を継いだのは、$nすでに後継者に内定していたネイカンだ。$nあの陰険な奴は何を考えてるのか、$n人間について何かを調べているようだ。$nどうも人間のフリをしながら何かを知ったようだ…",
-  "en": "",
+  "en": "Month XX, Day XX$nOur leader, Deryun, died in the end. He had a chronic illness, so I did not think he would last long, but... His successor is Neikan, who had already been chosen as his heir. What is that sly bastard thinking? He seems to be investigating something about the humans. It looks as if he learned something while passing himself off as one of them...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:18",
   "offset": 1751,
   "jp": "XX月 XX日$n…風月林への侵入は順調だった。$nネイカンによって、すでに多くの情報が$n入手された状態であり、$n結界を破壊する方法も簡単に分かった。$n我らはブラストワームに偽装して$n風月林を攻撃した。$n闇のヤソンが群れをなして動いていることが$nヤソンの耳に入るのを憂慮したためだった。$nまた我らが狙っているのを気づかれてもまずい。$nネイカンの予想通り、風月林は成すすべも無く、$n簡単に崩壊してしまった。$nそして満足な戦利品も手に入れた…",
-  "en": "",
+  "en": "Month XX, Day XX$n...Our infiltration of Fuget Woods went smoothly. Neikan had already gathered a great deal of information, so we soon learned how to destroy the Barrier. We disguised ourselves as Blast Worms and attacked Fuget Woods. We feared the Yason might learn that the Dark Yason were moving in force. Nor could we let anyone discover what we were after. Just as Neikan predicted, Fuget Woods was defenseless and fell easily. And the spoils were well worth the effort...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:19",
   "offset": 2180,
   "jp": "XX月 XX日$nネイカンの独走が思ったより深刻だ。$nあいつのカリスマは十分に闇のヤソン達を$n制御するだろうと予想はしてたが、程度がひどい。$nそれに本部にもあまりいないため、$nどんどんベールに包まれた人物になり、$n現在では「第３の男」というあだ名で$n呼ばれているぐらいだ。$n…奴の人間まねにはもう吐き気がする。$nその事実を知っているのも俺を含めて$n何人かにすぎない…",
-  "en": "",
+  "en": "Month XX, Day XX$nNeikan has taken far more power into his own hands than I realized. I expected his charisma would be enough to keep the Dark Yason under control, but I never imagined it would go this far. What's more, he rarely visits headquarters these days, so an air of mystery has grown around him. They've even taken to calling him \"the third man.\" ...I'm sick of watching him play human. Only a handful of us, myself included, even know he does it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:20",
   "offset": 2539,
   "jp": "XX月 XX日$nネイカンとの簡単な連絡のために使用していた$nセルトン山脈の臨時本部が、正式な本部になった。$n人間の地により深く入り込むようになったが、$n俺達の外見は人間とあまりにも似ているので$n正体がバレたりする恐れはそれほどなかった。$nまた本部の移転と共に新しい組織が結成され、$n「テュルボ」と命名された…",
-  "en": "",
+  "en": "Month XX, Day XX$nThe temporary headquarters at Mt. Selton, which we had used for simple contact with Neikan, has become our official headquarters. We have moved deeper into human land, but we look so much like humans that there was little fear of being found out. Along with the move, a new organization was formed. It was named \"Turvo\"...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11422:21",
   "offset": 2842,
   "jp": "XX月 XX日$nネイカンが昔から$n野心を持っている奴だとは知っていた。$n奴は生れ付きのカリスマで$nテュルボの盲目的な忠誠心を獲得した。$nもう誰もむやみに$nネイカンに逆らう事は考えないだろう。$nでもこれで良かったのか、後悔が残る。$nヤソンに差別を受けた過去のため、$n闇のヤソンは皆平等な存在であると、$n前の首長デリュンはそう言った。$nでもネイカンの代に代わって、$nこのような状況になるとは思わなかった。$n奴には何かウラがある。$nこのままヤソンに復讐を果たす事だけで$n終わりにする様な奴ではない…",
-  "en": "",
+  "en": "Month XX, Day XX$nI've always known Neikan was ambitious. His natural charisma has won him Turvo's blind loyalty. No one would dare defy him lightly now. But was this really for the best? I can't help regretting it. Our former leader, Deryun, used to say that after all the discrimination we'd suffered at the hands of the Yason, every last one of us Dark Yason stood as equals. I never imagined things would come to this under Neikan. He's got something else in mind. He won't be content with revenge on the Yason alone...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

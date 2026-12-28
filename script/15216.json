@@ -3,65 +3,65 @@
   "id": "15216:0",
   "offset": 560,
   "jp": "不思議な現象が起きる場所には、$n必ず正体不明の存在が現れる。",
-  "en": "",
+  "en": "Whenever something strange happens, some mysterious being always shows up.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:1",
   "offset": 620,
   "jp": "ひょっとして…$nあんた達もかかわってるんじゃないか？",
-  "en": "",
+  "en": "Don't tell me... You people aren't mixed up in it too, are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:2",
   "offset": 672,
   "jp": "何か知ってるんなら、教えてくれよ。",
-  "en": "",
+  "en": "If you know anything, let me in on it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:3",
   "offset": 706,
   "jp": "紅の旋風が裏切ったってのは本当か？",
-  "en": "",
+  "en": "Is it true that the Tears of Blood turned traitor?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:4",
   "offset": 740,
   "jp": "本当の事を教えてくれよ！",
-  "en": "",
+  "en": "Come on, tell me the truth!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:5",
   "offset": 764,
   "jp": "とても信じられないんだよ！",
-  "en": "",
+  "en": "I just can't believe it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:6",
   "offset": 790,
   "jp": "連合軍の動きがあわただしくなったようだ。",
-  "en": "",
+  "en": "The Alliance has gotten awfully busy all of a sudden.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:7",
   "offset": 830,
   "jp": "何か企んでるのかな？",
-  "en": "",
+  "en": "I wonder if they're plotting something.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:8",
@@ -76,17 +76,17 @@
   "id": "15216:9",
   "offset": 851,
   "jp": "いまは何も話したくないのよ。",
-  "en": "",
+  "en": "I don't want to talk about anything right now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:10",
   "offset": 879,
   "jp": "私にかまわないで。",
-  "en": "",
+  "en": "Leave me alone.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:11",
@@ -101,137 +101,137 @@
   "id": "15216:12",
   "offset": 898,
   "jp": "ある巫女様から聞いた秘密情報を教えてあげる。",
-  "en": "",
+  "en": "I'll let you in on a secret I heard from a certain Priestess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:13",
   "offset": 942,
   "jp": "連合軍がマグナカルタを用意してるんだって。",
-  "en": "",
+  "en": "The Alliance is preparing the Magna Carta, she says.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:14",
   "offset": 984,
   "jp": "最近のカンの異常現象は、$nマグナカルタを用意してる証拠なんですって。$nすごい情報でしょう？",
-  "en": "",
+  "en": "And all these strange things happening with Chi lately are proof that they're preparing the Magna Carta. Isn't that an amazing piece of news?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:15",
   "offset": 1074,
   "jp": "何か用？　アンタ達と話したくなんかないわ。",
-  "en": "",
+  "en": "What do you want? I've got nothing to say to you people.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:16",
   "offset": 1116,
   "jp": "死んだ彼を返してよ！",
-  "en": "",
+  "en": "Give him back to me! Bring the man I loved back to life!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:17",
   "offset": 1136,
   "jp": "アンタ達には、$nヤソンを非難する資格なんかないわよ！",
-  "en": "",
+  "en": "You people have no right to condemn the Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:18",
   "offset": 1188,
   "jp": "マグナカルタは、本当にすごい威力を持つ$n最終兵器なのかのう？　なぜかそれを$n心配する者は、誰もいないようじゃが。",
-  "en": "",
+  "en": "Is the Magna Carta really as powerful as they say an ultimate weapon should be, eh? Funny how nobody seems worried about that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:19",
   "offset": 1300,
   "jp": "万が一、マグナカルタが世の中を$n滅亡させるくらいの威力を持っていなかったら、$nどうするつもりなのじゃ？",
-  "en": "",
+  "en": "What do they mean to do if, by some chance, the Magna Carta doesn't have enough power to destroy the world, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:20",
   "offset": 1402,
   "jp": "別に、わしが心配する事でもなさそうじゃが。",
-  "en": "",
+  "en": "Not that it's any business of mine to worry about, I suppose.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:21",
   "offset": 1444,
   "jp": "北氷原に隠れ住んでいる者？",
-  "en": "",
+  "en": "Someone living in hiding in the North Icefield?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:22",
   "offset": 1470,
   "jp": "そのような者がいれば、珍しさ故に$nあっという間にウワサが広がったはず。",
-  "en": "",
+  "en": "If there were such a person, they'd be so unusual that rumors would've spread in no time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:23",
   "offset": 1540,
   "jp": "結局、ただの作り話なのかも知れん。",
-  "en": "",
+  "en": "In the end, it may be nothing but a made-up story.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:24",
   "offset": 1574,
   "jp": "ラドリンヌ様直々に$n何かを準備してらっしゃるようですが…",
-  "en": "",
+  "en": "It seems Ladrinne-sama is preparing something in person...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:25",
   "offset": 1630,
   "jp": "大魔法作戦をまた試すってわけでも$nなさそうですし…一体なんでしょう？",
-  "en": "",
+  "en": "It doesn't look as if they're going to try that great magic operation again, either... What in the world could it be?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:26",
   "offset": 1698,
   "jp": "それにしても、あなた達はもしかして…",
-  "en": "",
+  "en": "By the way, you people wouldn't happen to be...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:27",
   "offset": 1734,
   "jp": "アグレイアン将軍の事を思って目をつむってやる。",
-  "en": "",
+  "en": "For General Agreian's sake, I'll look the other way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:28",
   "offset": 1780,
   "jp": "だから、早くこの村から消えろ！",
-  "en": "",
+  "en": "So hurry up and get out of this village!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:29",
@@ -246,17 +246,17 @@
   "id": "15216:30",
   "offset": 1811,
   "jp": "べーだ。",
-  "en": "",
+  "en": "Nyaaah!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:31",
   "offset": 1819,
   "jp": "ひぃー！",
-  "en": "",
+  "en": "Eeeek!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:32",
@@ -271,17 +271,17 @@
   "id": "15216:33",
   "offset": 1828,
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:34",
   "offset": 1830,
   "jp": "こわいよ…",
-  "en": "",
+  "en": "I'm scared...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:35",
@@ -296,80 +296,80 @@
   "id": "15216:36",
   "offset": 1841,
   "jp": "いらっしゃいませ。何をお探しでしょうか。",
-  "en": "",
+  "en": "Welcome. What can I help you find today?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:37",
   "offset": 1881,
   "jp": "ありがとうございました。$nぜひまたお越し下さい。",
-  "en": "",
+  "en": "Thank you very much. Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:38",
   "offset": 1929,
   "jp": "レスターの道具屋",
-  "en": "",
+  "en": "Lester Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:39",
   "offset": 1945,
   "jp": "ガルート南部の最大の都市$nレスターの道具屋",
-  "en": "",
+  "en": "Item Shop of Lester, the largest city in southern Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:40",
   "offset": 1987,
   "jp": "ガルート南部でこれより良質の装備は$nお目にかかれないと思います。",
-  "en": "",
+  "en": "I do not believe you will find better equipment than ours in southern Garute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:41",
   "offset": 2051,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:42",
   "offset": 2077,
   "jp": "レスターの装備屋",
-  "en": "",
+  "en": "Lester Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:43",
   "offset": 2093,
   "jp": "ガルート南部の最大の都市$nレスターの装備屋",
-  "en": "",
+  "en": "Equipment Shop of Lester, the largest city in southern Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:44",
   "offset": 2135,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15216:45",
   "offset": 2153,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

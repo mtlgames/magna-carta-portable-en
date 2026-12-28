@@ -3,24 +3,24 @@
   "id": "16143:0",
   "offset": 44,
   "jp": "どんどん明らかになっていくアスタルの陰謀、$nそして疑問の第３の人物。$nそれとは別にカリンツとリースの間に芽生える愛。",
-  "en": "",
+  "en": "Bit by bit, Astal's plot comes to light, and with it a mysterious third person. Meanwhile, love begins to bloom between Calintz and Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16143:1",
   "offset": 160,
   "jp": "果たして第３の人物とは誰なのでしょう。$nカリンツとリースの前には$nどんな運命が待っているのでしょうか。",
-  "en": "",
+  "en": "Just who is this third person? And what fate lies in store for Calintz and Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16143:2",
   "offset": 262,
   "jp": "興味深くなっていくマグナカルタ。$n本編を楽しみにして下さいね！",
-  "en": "",
+  "en": "Magna Carta is getting more exciting by the minute. We hope you'll enjoy the full game!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,45 +3,45 @@
   "id": "11167@40",
   "offset": 40,
   "jp": "ミルナ街道に行ってみよう。$nレスターの北の方にあるはずだ。",
-  "en": "",
+  "en": "Let's go to Mirna Road. It should be to the north of Lester.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11167@588",
   "offset": 588,
   "jp": "ヤソンロベンにできた火山…$n何か光の神器と関係があるようね。",
-  "en": "",
+  "en": "The volcano that appeared in Yason-Roven... It seems to have something to do with the Sacred Relics of Light.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11167@1136",
   "offset": 1136,
   "jp": "突然できたヤソンロベンの火山…$nスミスさんに、詳細を聞きに行きましょう。",
-  "en": "",
+  "en": "The volcano that suddenly appeared in Yason-Roven... Let's go ask Smith-san for the details.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11167@1684",
   "offset": 1684,
   "jp": "ヤソンロベンの方にもう一度行ってみよう。$nその火山…調べてみる必要があるぞ。",
-  "en": "",
+  "en": "Let's go to Yason-Roven once more. That volcano... We need to look into it.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11167@2232",
   "offset": 2232,
   "jp": "とりあえずヤソンロベンから出るぞ。",
-  "en": "",
+  "en": "First, we get out of Yason-Roven.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

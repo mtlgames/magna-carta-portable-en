@@ -3,24 +3,24 @@
   "id": "14382:0",
   "offset": 44,
   "jp": "ラドリンヌ様の事は、ワシにまかせておけ。",
-  "en": "",
+  "en": "You just leave Ladrinne-sama to me, m'boy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14382:1",
   "offset": 84,
   "jp": "よろしくお願いします。",
-  "en": "",
+  "en": "Thank you. Please take care of her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14382:2",
   "offset": 106,
   "jp": "ちょっと出かけてきます。$nすぐに戻ってきますから、$nそれまで休んでいてください…母上。",
-  "en": "",
+  "en": "I'm going out for a little while. I'll be back soon, so please rest until then... Mother.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

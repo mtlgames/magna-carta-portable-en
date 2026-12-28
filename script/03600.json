@@ -3,90 +3,90 @@
   "id": "3600@28",
   "offset": 28,
   "jp": "何がなんだかわからない。$nとても不安なの…$nはやく記憶を取り戻した方がいいよね？",
-  "en": "",
+  "en": "I don't understand what's going on. I'm so anxious... I should get my memories back soon, shouldn't I?",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3600@560",
   "offset": 560,
   "jp": "いつまでも守っている訳にもいかないからな。",
-  "en": "",
+  "en": "Well, I can't go on protecting you forever.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3600@1092",
   "offset": 1092,
   "jp": "そ、そうね…ごめん。",
-  "en": "",
+  "en": "R-right... Sorry.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3600@1624",
   "offset": 1624,
   "jp": "あせっても、いいことはないさ。気にするな。",
-  "en": "",
+  "en": "Rushing it won't do you any good. Don't worry about it.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3600@2156",
   "offset": 2156,
   "jp": "うん…ありがと…",
-  "en": "",
+  "en": "Okay... Thank you...",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3600@2688",
   "offset": 2688,
   "jp": "カリンツ…$nこれからどうするの？",
-  "en": "",
+  "en": "Calintz... What will we do now?",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3600@3220",
   "offset": 3220,
   "jp": "俺についてくれば大丈夫だ。",
-  "en": "",
+  "en": "Stick with me and you'll be fine.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3600@3752",
   "offset": 3752,
   "jp": "うん…はやく行こう。",
-  "en": "",
+  "en": "Okay... Let's hurry.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3600@4284",
   "offset": 4284,
   "jp": "君はどう思う？",
-  "en": "",
+  "en": "What do you think?",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3600@4816",
   "offset": 4816,
   "jp": "うーん、$nわたしはわからないから、カリンツについていくね。",
-  "en": "",
+  "en": "Hmm, I don't really know, so I'll just follow you, Calintz.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

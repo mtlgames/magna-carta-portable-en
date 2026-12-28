@@ -3,48 +3,48 @@
   "id": "2194:0",
   "offset": 80,
   "jp": "狙いは…それだったのか…",
-  "en": "",
+  "en": "So that's... what you were after...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2194:1",
   "offset": 104,
   "jp": "生か死か…好きな方を選ばせてやろう。$nこのまま永遠の眠りについた方が、$nおまえのためだと思うがな。$n真実を知ったら、さらなる苦痛に$nさいなまれる事になるだろう。",
-  "en": "",
+  "en": "Life or death... I shall let you choose whichever you like. Though I believe it would be for your own good to fall into eternal sleep here and now. Once you learn the truth, you will be tormented by even greater pain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2194:2",
   "offset": 264,
   "jp": "なんだと？　真実とは…　",
-  "en": "",
+  "en": "What? What truth...? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2194:3",
   "offset": 288,
   "jp": "カリンツ！",
-  "en": "",
+  "en": "Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2194:4",
   "offset": 298,
   "jp": "隊長！　大丈夫ですか！？",
-  "en": "",
+  "en": "Captain! Are you all right!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2194:5",
   "offset": 322,
   "jp": "どこのザコが、もぐりこみやがったんだ？",
-  "en": "",
+  "en": "What kind of two-bit punk snuck in here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

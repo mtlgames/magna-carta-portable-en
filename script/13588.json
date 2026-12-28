@@ -3,32 +3,32 @@
   "id": "13588:0",
   "offset": 56,
   "jp": "空っぽじゃねぇか。どうなってるんだ？",
-  "en": "",
+  "en": "The place is empty, dammit. What the hell's goin' on?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13588:1",
   "offset": 92,
   "jp": "ひょっとして…俺達が来る事を知ってたとか？",
-  "en": "",
+  "en": "You don't suppose... they knew we were coming?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13588:2",
   "offset": 134,
   "jp": "そんなはずありませんよ。$n僕達はずっと隠れていたから、$n探し出すのは無理だったはずです。",
-  "en": "",
+  "en": "That can't be. We stayed hidden the whole time, so they shouldn't have been able to find us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13588:3",
   "offset": 222,
   "jp": "…だが、予想はしていたんだろう。$n重要なものは、すべて処分したようだ。$n戻ろう、長居は無用だ。",
-  "en": "",
+  "en": "...But they must have expected it. It looks like they got rid of everything important. Let's go back. No use staying here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

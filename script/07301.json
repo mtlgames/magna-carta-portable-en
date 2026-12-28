@@ -3,18 +3,18 @@
   "id": "7301@20",
   "offset": 20,
   "jp": "誰もあんたのせいだとは思ってない…$n元気を出してくれ。",
-  "en": "",
+  "en": "Nobody blames you... Please, don't be so hard on yourself.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7301@9756",
   "offset": 9756,
   "jp": "誰もあんたのせいだとは思ってない…$n元気を出してくれ。",
-  "en": "",
+  "en": "Nobody thinks it was your fault... Come on, cheer up.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

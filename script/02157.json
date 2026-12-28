@@ -3,72 +3,72 @@
   "id": "2157:0",
   "offset": 116,
   "jp": "挨拶もなしに行くなんて、あんまりじゃない？$nあの子、昨日もずっと泣いてたのよ。$n一人ぼっちで、あなたしか頼れる人がいないのに。",
-  "en": "",
+  "en": "Leaving without even a goodbye? Isn't that too cruel? She was crying all day yesterday too, you know. She's all alone, and you're the only one she can lean on.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2157:1",
   "offset": 242,
   "jp": "彼女はアマバトの巫女なんだ。$n俺達なんかと一緒にいない方が、$nお互いのためなんだ。",
-  "en": "",
+  "en": "She's a priestess of Amabat. It's better for both sides if she isn't around people like us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2157:2",
   "offset": 324,
   "jp": "ふ～ん、冷たいなぁ。$n可愛いお嬢さんなのに。 ",
-  "en": "",
+  "en": "Hmmm, that's cold of you. And she's such a lovely young lady, too. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2157:3",
   "offset": 369,
   "jp": "隊長がそうおっしゃるなら仕方ないけど…$nリースさん、がっかりするでしょうね。",
-  "en": "",
+  "en": "If you say so, Captain, then it can't be helped... But Reith-san will be so disappointed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2157:4",
   "offset": 445,
   "jp": "俺はせいせいするぜ。$nヤソンの肩を持つ人間なんかと$n一緒にいたって、疲れるだけだ。",
-  "en": "",
+  "en": "Good riddance, I say. Hangin' around with some human who takes the Yason's side just wears me out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2157:5",
   "offset": 527,
   "jp": "でも、フェリシアに似てない？$nそういうところが。",
-  "en": "",
+  "en": "But doesn't she remind you of Felicia? In just that sort of way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2157:6",
   "offset": 575,
   "jp": "くだらない事を言うな！",
-  "en": "",
+  "en": "Don't talk crap!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2157:7",
   "offset": 597,
   "jp": "まぁ、怖い。",
-  "en": "",
+  "en": "My, how scary.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2157:8",
   "offset": 609,
   "jp": "まずは、本部へ戻ろう。$nレハスにも状況を報告しなくちゃならないからな。 ",
-  "en": "",
+  "en": "First, let's get back to Headquarters. I have to report all this to Lehas, too. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

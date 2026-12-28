@@ -3,18 +3,18 @@
   "id": "13206@12",
   "offset": 12,
   "jp": "黒雲道場・皆伝",
-  "en": "",
+  "en": "Kokuun Dojo: Expert",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13206@316",
   "offset": 316,
   "jp": "黒雲道場の皆伝をクリアする$nためには、道場の上級師範に$n勝たなければなりません。$n大地強破流は赤術ですので、$n赤術の使える$nキャラクターのみ選べます。",
-  "en": "",
+  "en": "To clear the Expert rank of the Kokuun Dojo, you must defeat the dojo's senior instructor. Daichi Gouha is a Red Magic style, so only characters who can use Red Magic can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

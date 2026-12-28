@@ -3,248 +3,248 @@
   "id": "1939:0",
   "offset": 380,
   "jp": "ブロンクスさんは、わがレミエの誇りだよ。",
-  "en": "",
+  "en": "Bronx-san is the pride of Remie!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:1",
   "offset": 420,
   "jp": "アマバトでも認められた優れた医者だ。",
-  "en": "",
+  "en": "He's a fine doctor, recognized even in Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:2",
   "offset": 456,
   "jp": "そういやたしか双子だったはず。$nあれれ、双子じゃなかったっけ？",
-  "en": "",
+  "en": "Come to think of it, I'm pretty sure he has a twin. Huh? He does, doesn't he?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:3",
   "offset": 518,
   "jp": "マラカット解放戦線は、$n光の園エモンを攻撃するチャンスをねらってるよ。",
-  "en": "",
+  "en": "The Maracatte Liberation Front is waiting for a chance to attack Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:4",
   "offset": 588,
   "jp": "国をうばわれた気持ち、くやしいだろうな。",
-  "en": "",
+  "en": "To have your country taken from you... I can only imagine how bitter they must feel.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:5",
   "offset": 628,
   "jp": "でも、憎んだところで問題は解決しないのに…",
-  "en": "",
+  "en": "But hating them won't solve anything...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:6",
   "offset": 670,
   "jp": "ブロンクスさんは、$n本当に慈愛に満ちあふれた方です！",
-  "en": "",
+  "en": "Bronx-san is truly a man overflowing with compassion!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:7",
   "offset": 722,
   "jp": "心から人々を慰め、$n誠意を持って治療してくださる方です。",
-  "en": "",
+  "en": "He takes the time to comfort his patients and puts his whole heart into caring for them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:8",
   "offset": 778,
   "jp": "あの方のご兄弟も医者らしいのですが、$n同じく腕が立つと評判らしいですよ。",
-  "en": "",
+  "en": "I hear his brother is a doctor too, and that he's said to be just as skilled.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:9",
   "offset": 850,
   "jp": "グランジュ商会について知ってますか？$n宝飾店なんですが…レミエの女の子達には$n楽園のような店ですね。",
-  "en": "",
+  "en": "Do you know about the Grange Company? It's a jewelry shop... For the girls of Remie, it's like paradise.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:10",
   "offset": 950,
   "jp": "だけど値段をみると一転して地獄になります。",
-  "en": "",
+  "en": "But one look at the prices, and it turns straight into hell.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:11",
   "offset": 992,
   "jp": "美しい宝石細工品は、とほうもない値段で$n取引されてるんです。",
-  "en": "",
+  "en": "Beautiful jeweled pieces change hands there for outrageous prices.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:12",
   "offset": 1052,
   "jp": "大巫女のラドリンヌ様は、$nここレミエ出身の方と結婚して$nご子息をさずかったんだって。",
-  "en": "",
+  "en": "They say the Grand Priestess, Ladrinne-sama, married a man from right here in Remie and was blessed with a son.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:13",
   "offset": 1136,
   "jp": "そのご子息こそ、アグレイアン将軍だよ。",
-  "en": "",
+  "en": "And that son is none other than General Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:14",
   "offset": 1174,
   "jp": "つまり、アグレイアン将軍は$nシード・エスタロット将軍の$n直系の跡継ぎってわけさ。",
-  "en": "",
+  "en": "In other words, General Agreian is the direct heir of General Cid Estarot.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:15",
   "offset": 1254,
   "jp": "この戦争で勝利すれば、$n私達が夢見た世界が訪れるでしょうか？",
-  "en": "",
+  "en": "If we win this war, will the world we've dreamed of finally come?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:16",
   "offset": 1314,
   "jp": "平和で、それぞれ自分の場所があって…$nそういう世の中になって欲しいわ。",
-  "en": "",
+  "en": "A peaceful world, where everyone has a place of their own... I do hope it turns out that way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:18",
   "offset": 1384,
   "jp": "工房の主人",
-  "en": "",
+  "en": "Workshop Owner",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:19",
   "offset": 1394,
   "jp": "占い屋",
-  "en": "",
+  "en": "Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:20",
   "offset": 1400,
   "jp": "雑貨屋",
-  "en": "",
+  "en": "General Store",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:21",
   "offset": 1406,
   "jp": "道具屋",
-  "en": "",
+  "en": "Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:22",
   "offset": 1412,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:23",
   "offset": 1430,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:24",
   "offset": 1454,
   "jp": "全品目２５％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 25 percent off everything!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:25",
   "offset": 1482,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:26",
   "offset": 1510,
   "jp": "グランジュ宝石商でございます。",
-  "en": "",
+  "en": "This is Grange Jewelers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:27",
   "offset": 1540,
   "jp": "当店ではおもに宝石を加工しております。",
-  "en": "",
+  "en": "We specialize in cutting and polishing gemstones.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:28",
   "offset": 1578,
   "jp": "どうぞ、ご覧になってください。",
-  "en": "",
+  "en": "Please, have a look around.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:29",
   "offset": 1608,
   "jp": "レミエの拳術道場にようこそ！$n自信があれば、挑戦してみな！",
-  "en": "",
+  "en": "Welcome to Remie's Dojo for Unarmed Combat! Think you've got what it takes? Come and challenge us!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:30",
   "offset": 1666,
   "jp": "修業は満足したのか？$nでは、我が道場に挑戦してみろ！",
-  "en": "",
+  "en": "Satisfied with your training? Then come and challenge my Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1939:31",
   "offset": 1718,
   "jp": "お前はもう我が道場を破ったのではないか。$nまた、新たな道場で実力をみがきたまえ！",
-  "en": "",
+  "en": "Haven't you already beaten my Dojo? Go and hone your skills at a new Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

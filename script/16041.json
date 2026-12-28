@@ -3,40 +3,40 @@
   "id": "16041:0",
   "offset": 68,
   "jp": "うわあ…これはすごい迷路ですね。",
-  "en": "",
+  "en": "Whoa... This is quite a maze.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16041:1",
   "offset": 100,
   "jp": "簡単には行かせてくれないっつうのかよ。",
-  "en": "",
+  "en": "So they ain't gonna let us through that easy, huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16041:2",
   "offset": 138,
   "jp": "迷路探検か。面白そうだな。",
-  "en": "",
+  "en": "Exploring a maze, eh? Sounds like fun.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16041:3",
   "offset": 164,
   "jp": "こんなくそ暑いのに、$n迷路で迷い続けるなんてゴメンだぜ。",
-  "en": "",
+  "en": "It's hot as hell in here. Last thing I wanna do is keep wanderin' around lost in some maze.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16041:4",
   "offset": 220,
   "jp": "可能な限り早く脱出するとしよう。",
-  "en": "",
+  "en": "Let's get out of here as fast as we can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

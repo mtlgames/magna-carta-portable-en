@@ -3,88 +3,88 @@
   "id": "16642:0",
   "offset": 140,
   "jp": "久しぶりだな、カリンツ。$nクリスの奴も元気にしてるのか？",
-  "en": "",
+  "en": "It's been a while, Calintz! Is that Chris keeping well, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:1",
   "offset": 196,
   "jp": "はい、もちろんです、ロステインさん。$nそれで…どのようなご用件でしょうか？",
-  "en": "",
+  "en": "Yes, of course, Rostein-san. So... what can I do for you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:2",
   "offset": 270,
   "jp": "よくぞ聞いてくれた！　実は俺のロスティが$nとうとう２９号まで完成したんだ！$n$n出力とコストの面が、今までのロスティとは比べ物に$nならない程、大幅に向上してるぞ！",
-  "en": "",
+  "en": "I'm glad you asked! Truth is, I've finally gotten my Rosti all the way up to No. 29!$n$nIn both power and cost, it's such a huge improvement that none of the Rostis before it can compare!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:3",
   "offset": 430,
   "jp": "さすがですね。$nロスティ２９号の完成、おめでとうございます。",
-  "en": "",
+  "en": "Very impressive. Congratulations on completing the Rosti 29.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:4",
   "offset": 490,
   "jp": "うむ、ありがとう。$nそれでな、紅の旋風の隊員は特別に$nタダで乗せてやってもいいと思ってるんだ。$nうちのバカ息子の世話をしてくれるのも$nありがたいし…俺がまたロスティの発明に力を$n注ぐようになったのも、君達のおかげだしな。$nこれでも感謝してるんだよ。君達には。",
-  "en": "",
+  "en": "Mm, thank you. Now, I've been thinking I'd let the members of the Tears of Blood ride for free as a special favor. You've been looking after that idiot son of mine... and it's thanks to you that I've thrown myself into working on the Rosti again. I may not show it, but I'm grateful to you all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:5",
   "offset": 748,
   "jp": "まあ、ロスティ航空会社を作るために、$n飛行艇の実質的なテストが少し不足している$nという理由もあるんだがな。",
-  "en": "",
+  "en": "Well, there's also the fact that I'm a little short on real test flights before I can set up the Rosti Airline Company.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:6",
   "offset": 854,
   "jp": "ありがとうございます！$nいままでの数回の飛行でロスティ号の$n性能は信用しておりますので。$n乗せて頂けると、とても助かります。",
-  "en": "",
+  "en": "Thank you very much! Our previous flights have given me every confidence in the Rosti. We'd be very grateful for the transportation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:7",
   "offset": 978,
   "jp": "そうそう、俺が通信機に接続している時に、$n話しかけてくれればロスティで$n行けるところを教えてやれるぞ。",
-  "en": "",
+  "en": "Oh, that's right. Talk to me when I'm on the communicator, and I'll tell you where you can go on the Rosti.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:8",
   "offset": 1080,
   "jp": "昔のように険しい地域に行くのは$nちょっとあれだが…村から村までは連れて行って$nやる事はできるぞ。$nやっぱり…今度のこのロスティが、$nミスで墜落する事になったりすると、$n航空会社の夢が水泡に帰すかもしれないからな。",
-  "en": "",
+  "en": "Flying into rough country like in the old days is a bit... well, you know. But I can take you from village to village. After all... if I slipped up and this Rosti crashed, my dream of an airline might go up in smoke.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:9",
   "offset": 1292,
   "jp": "できるだけ通信機に接続するようにするが…$nたまにはいない時もあると思う。$n$n俺にもプライベートっていうのがあるからな、$nははは。",
-  "en": "",
+  "en": "I'll try to be on the communicator as much as I can... but there'll be times when I'm not.$n$nI've got a private life, too, you know. Ha ha ha!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16642:10",
   "offset": 1420,
   "jp": "はい、わかりました。$n必要な時にはご連絡致しますので、$nその時はよろしくお願いします。",
-  "en": "",
+  "en": "Understood. We'll contact you whenever we need a ride. Thank you again, Rostein-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

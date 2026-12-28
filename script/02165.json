@@ -3,49 +3,49 @@
   "id": "2165:0",
   "offset": 104,
   "jp": "全員無事、帰還ね。",
-  "en": "",
+  "en": "Everyone back in one piece, I see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2165:1",
   "offset": 122,
   "jp": "ええ。$n…やっと片付いたわ。",
-  "en": "",
+  "en": "Yes. ...It's finally taken care of.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2165:2",
   "offset": 150,
   "jp": "そう？",
-  "en": "",
+  "en": "Is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2165:3",
   "offset": 156,
   "jp": "そうともさ。$n任務を終えて金もたっぷり頂いたし。$nレハスの喜ぶ顔が見たくて急いで帰ってきたんだぜ。",
-  "en": "",
+  "en": "It sure is. Mission complete, and we were paid handsomely, too. I wanted to see your happy face, Lehas, so I hurried all the way back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2165:4",
   "offset": 254,
   "jp": "いつも迅速を心がけてもらいたいわね。$n維持費が足りなくなるところだったわ。",
-  "en": "",
+  "en": "I'd appreciate it if you were always this quick. We nearly ran out of money for upkeep.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2165:5",
   "offset": 328,
   "jp": "相変わらずね、レハスは。",
-  "en": "",
+  "en": "You never change, do you, Lehas?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2165:27",
@@ -60,8 +60,8 @@
   "id": "2165:6",
   "offset": 353,
   "jp": "みんなご苦労だった。$n今日はゆっくり休んでくれ。",
-  "en": "",
+  "en": "Good work, everyone. Take it easy for today.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

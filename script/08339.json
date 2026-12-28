@@ -3,18 +3,18 @@
   "id": "8339@40",
   "offset": 40,
   "jp": "早く大魔法陣へ急ぎましょう！",
-  "en": "",
+  "en": "Let's hurry to the Magic Circle!",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "8339@588",
   "offset": 588,
   "jp": "早くヤソンロベンから出ましょう。",
-  "en": "",
+  "en": "Let's hurry and get out of Yason-Roven.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

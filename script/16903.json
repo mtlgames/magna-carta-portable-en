@@ -3,18 +3,18 @@
   "id": "16903@20",
   "offset": 20,
   "jp": "道具屋で売っている呪符は組み合わせで$n一番基本的なものです。$n$n組み合わせて出来た呪符が、$n商人が売ってないものなら、$n珍しい呪符です。$nこのような呪符を他の呪符と組み合わせると、$nまた違う呪符を作り出せる場合があります。",
-  "en": "",
+  "en": "The Talismans sold at the item shop are the most basic ones for combining.$n$nIf you make a Talisman that merchants do not sell, it is a rare one. Combining a Talisman like that with others can sometimes create yet another kind.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16903@9756",
   "offset": 9756,
   "jp": "道具屋で売っている呪符は組み合わせで$n一番基本的なものです。$n$n組み合わせて出来た呪符が、$n商人が売ってないものなら、$n珍しい呪符です。$nこのような呪符を他の呪符と組み合わせると、$nまた違う呪符を作り出せる場合があります。",
-  "en": "",
+  "en": "The Talismans sold at the item shop are the most basic ones for combining.$n$nIf you make a Talisman that merchants do not sell, it is a rare one. Combining a Talisman like that with others can sometimes create yet another kind.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

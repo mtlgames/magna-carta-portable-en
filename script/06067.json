@@ -3,80 +3,80 @@
   "id": "6067:0",
   "offset": 128,
   "jp": "止まれ！！",
-  "en": "",
+  "en": "Halt!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6067:1",
   "offset": 138,
   "jp": "水の英雄で足りず、今度はアグレイアン将軍を$n暗殺するつもりか。",
-  "en": "",
+  "en": "So the Water Hero wasn't enough for you? Now you mean to assassinate General Agreian?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6067:2",
   "offset": 200,
   "jp": "俺達は、やってないって言ってんだろ！",
-  "en": "",
+  "en": "We keep tellin' ya, we didn't do it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6067:3",
   "offset": 236,
   "jp": "他人の腹の中なんて、わからないもんだからなぁ。",
-  "en": "",
+  "en": "Well, you never can tell what's in another man's heart, now can you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6067:4",
   "offset": 282,
   "jp": "誰かいないのか？　侵入者だ！",
-  "en": "",
+  "en": "Is anyone there? We have an intruder!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6067:5",
   "offset": 310,
   "jp": "アグレイアン…？",
-  "en": "",
+  "en": "Agreian...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6067:6",
   "offset": 326,
   "jp": "みんな、準備しろ！$n行くぞ！",
-  "en": "",
+  "en": "Everyone, get ready! We're going in!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6067:7",
   "offset": 354,
   "jp": "何の音だ？",
-  "en": "",
+  "en": "What was that noise?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6067:8",
   "offset": 364,
   "jp": "うわっ！？",
-  "en": "",
+  "en": "Whoa!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6067:9",
   "offset": 374,
   "jp": "戦いってもんを知らないアホタレが！$nとりあえず、動くんだよ！",
-  "en": "",
+  "en": "Damn fools don't know the first thing about fightin'! Just move, dammit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

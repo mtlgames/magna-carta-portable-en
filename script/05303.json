@@ -3,16 +3,16 @@
   "id": "5303:0",
   "offset": 32,
   "jp": "ミルナ街道ね…いま行っても仕方ないでしょう？$nあとにするわよ。",
-  "en": "",
+  "en": "Mirna Road... There's no use going there now, is there? We'll save it for later.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5303:1",
   "offset": 94,
   "jp": "最近ミルナに魔物がいっぱい出没しているようで…$nいまは一般人の出入りが禁止になっているらしいわ。",
-  "en": "",
+  "en": "It seems a lot of monsters have been showing up in Mirna lately... I hear it's off-limits to the public for now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

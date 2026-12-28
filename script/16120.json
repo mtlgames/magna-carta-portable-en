@@ -3,16 +3,16 @@
   "id": "16120:0",
   "offset": 32,
   "jp": "俺達にはここから先にいるモンスターを$n相手に出来る力はまだない。$n残念だがここはもう少し強くなってからにしよう。",
-  "en": "",
+  "en": "We're not strong enough yet to take on the monsters beyond this point. It's a shame, but let's leave this place until we're a little stronger.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16120:1",
   "offset": 144,
   "jp": "カリンツが、ここのモンスターは強いから$n行かない方がいいって言ってたの。$nもう少し強くなってから来ましょう。",
-  "en": "",
+  "en": "Calintz said the monsters here are strong, so we'd better not go. Let's come back when we're a little stronger.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

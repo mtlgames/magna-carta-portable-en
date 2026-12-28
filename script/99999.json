@@ -3,18 +3,18 @@
   "id": "99999@0",
   "offset": 0,
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "map.answer",
-  "status": "todo",
+  "status": "done",
   "max": 4
  },
  {
   "id": "99999@5",
   "offset": 5,
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "map.answer",
-  "status": "todo",
+  "status": "done",
   "max": 6
  }
 ]

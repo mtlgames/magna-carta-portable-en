@@ -3,16 +3,16 @@
   "id": "15896:0",
   "offset": 32,
   "jp": "【大脱出、放浪と苦難の歴史】$n何時から始まったことなのか、$n誰も覚えてない戦乱の中、土地は荒廃し、$n分別なく乱用した兵器のせいで地震と火山の噴火、$n嵐などの気象異常が発生し、$n生存自体が危うくなると、人間は海へ向かった。$n修羅場と化した地獄のような航海の末、",
-  "en": "",
+  "en": "'The Great Exodus: A History of Wandering and Hardship'$nWar had raged for so long that no one remembered when it began. The land lay in ruins, and the reckless use of weapons brought earthquakes, volcanic eruptions, storms and other unnatural disturbances. When their very survival was threatened, humans took to the sea. After a hellish voyage marked by terrible loss of life,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15896:1",
   "offset": 290,
   "jp": "人間はイフェリア大陸で定住した。$n未確認の情報ではあるが、移住時代の前、$n人間が住んでいた大陸では、人間もビンディと$n似たような器官を持っていたらしい。$nつまり人間も体のどこかからカンを$n吸収する存在だったということだ。",
-  "en": "",
+  "en": "humans settled on the continent of Efferia. Although this information is unconfirmed, it is said that on the continent where humans lived before the Age of Migration, humans, too, had an organ similar to the Vindhi. In other words, humans were also beings that absorbed Chi through some part of their bodies.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,96 +3,96 @@
   "id": "1963:0",
   "offset": 152,
   "jp": "みんなが遊んでくれないんです。$n僕が弱いからかなぁ。",
-  "en": "",
+  "en": "Nobody will play with me. I wonder if it's because I'm weak.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:1",
   "offset": 204,
   "jp": "マノ、お前は自分の$n可能性に気づいていないだけよ。$nいくらでも強くなれるわ。",
-  "en": "",
+  "en": "Mano, you just haven't noticed your own potential. You can become as strong as you like.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:2",
   "offset": 280,
   "jp": "マノ、一丁やるか？",
-  "en": "",
+  "en": "Mano, wanna have a go?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:3",
   "offset": 298,
   "jp": "今度は負けないからな、ヒューゴ！",
-  "en": "",
+  "en": "I won't lose this time, Hugo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:4",
   "offset": 330,
   "jp": "これくらいのモンスターも倒せないのか？",
-  "en": "",
+  "en": "You cannot even beat a monster like this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:5",
   "offset": 368,
   "jp": "う、うるさい！$nモンスターと戦うのは初めてだったんだ！",
-  "en": "",
+  "en": "Sh-shut up! It was my first time fighting a monster!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:6",
   "offset": 422,
   "jp": "お前が前に教えてくれた技、すごかった。$nヒューゴもびっくりしてたよ。",
-  "en": "",
+  "en": "That move you taught me before was amazing. Even Hugo was surprised.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:7",
   "offset": 490,
   "jp": "ヒューゴって…誰？",
-  "en": "",
+  "en": "Hugo...? Who's that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:8",
   "offset": 508,
   "jp": "誰って？　僕の友達でライバルだよ。$nこないだ話したのに、忘れちゃったの？",
-  "en": "",
+  "en": "What do you mean, who? He's my friend and my rival. I told you about him the other day. Did you forget?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:9",
   "offset": 580,
   "jp": "そんなの知らない！$nあんたなんかと話したくない！$n早く帰って！",
-  "en": "",
+  "en": "I don't know anything about that! I don't want to talk to you! Go home, right now!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:10",
   "offset": 642,
   "jp": "どうしたの？$nなんで怒ってるの？",
-  "en": "",
+  "en": "What's wrong? Why are you mad?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1963:11",
   "offset": 674,
   "jp": "左腕に…黒い蝶のような$nビンディがあるヤソンを探している。$n心当たりはないか？",
-  "en": "",
+  "en": "I'm looking for a Yason with a Vindhi on his left arm... one shaped like a black butterfly. Does that mean anything to you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

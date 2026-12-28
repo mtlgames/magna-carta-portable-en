@@ -3,80 +3,80 @@
   "id": "1959:0",
   "offset": 128,
   "jp": "いっ…一体、どうなったんですか？",
-  "en": "",
+  "en": "Wh-what... What on earth happened?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1959:1",
   "offset": 160,
   "jp": "おぉ…大魔法…$n…大魔法が…",
-  "en": "",
+  "en": "Ohh... The great magic... The great magic is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1959:2",
   "offset": 188,
   "jp": "大丈夫ですか？",
-  "en": "",
+  "en": "Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1959:3",
   "offset": 202,
   "jp": "大魔法は失敗した…間違いない。$n我々が発動した力の一部が、はね返ってきた。$nヤソンの女王が…邪魔したのだ。",
-  "en": "",
+  "en": "The great magic has failed... There can be no doubt. Some of the power we unleashed was reflected back at us. The Queen of the Yason... intervened.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1959:4",
   "offset": 308,
   "jp": "アミラが！？　バカな！　$n奴らにそんな力、あるはずねえっ！",
-  "en": "",
+  "en": "Amila did!? Bullshit! There ain't no way they've got that kinda power!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1959:5",
   "offset": 366,
   "jp": "大魔法は、禁忌として封印されていた…$nそれをはね返す力があるとすれば、ただひとつ…$nマグナカルタしかない…",
-  "en": "",
+  "en": "The great magic was forbidden, sealed away long ago... Only one power could have turned it back... The Magna Carta...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1959:6",
   "offset": 472,
   "jp": "マグナ…カルタ？",
-  "en": "",
+  "en": "The Magna... Carta?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1959:7",
   "offset": 488,
   "jp": "敵襲！　$nブラストワームが攻めてくるぞ！",
-  "en": "",
+  "en": "Enemy attack! The Blast Worms are coming!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1959:8",
   "offset": 528,
   "jp": "カリンツ！　$nここでは分が悪いわ。",
-  "en": "",
+  "en": "Calintz! We're at a disadvantage here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1959:9",
   "offset": 562,
   "jp": "ひとまずレスターに退却するぞ。$n態勢を立て直すんだ。",
-  "en": "",
+  "en": "We're falling back to Lester for now. We'll regroup there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

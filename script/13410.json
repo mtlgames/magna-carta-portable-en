@@ -3,104 +3,104 @@
   "id": "13410:0",
   "offset": 164,
   "jp": "ばかなっ…なぜお前の攻撃が見えないんだ？$nこれほどの能力を身につけるなど、ありえん！",
-  "en": "",
+  "en": "Impossible... Why can't I see your attacks? You can't have gained this much power. You can't have!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:1",
   "offset": 248,
   "jp": "破壊の闇で、マグナカルタを$n起こせると思っていたんだろう？",
-  "en": "",
+  "en": "You thought you could awaken the Magna Carta with the Darkness of Destruction, didn't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:2",
   "offset": 306,
   "jp": "何が言いたいんだっ？",
-  "en": "",
+  "en": "What are you trying to say!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:3",
   "offset": 326,
   "jp": "お前には、足りないものがあるんだ。",
-  "en": "",
+  "en": "There's something you lack.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:4",
   "offset": 360,
   "jp": "この野郎っ…俺は負けない。$n俺には力があるんだ！$n誰よりも強力で巨大な力がっ…！$n俺は、破壊の闇で、新たな光の樹を作る。$n今度は…人間も、ヤソンも支配するんだぁ！",
-  "en": "",
+  "en": "You bastard... I won't lose. I have power! Vast power, mightier than anyone's...! With the Darkness of Destruction, I'll create a new Tree of Light. And this time... I'll rule them all, humans and Yason alike!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:5",
   "offset": 522,
   "jp": "ぐおおおおおおぉっ！！",
-  "en": "",
+  "en": "Graaaaaaaaagh!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:6",
   "offset": 544,
   "jp": "俺は…世界を支配する…王だ。$nお前らごとき人間に負けるとでも思うのか？$n$nお前は危険な奴だ…$n俺からヤソンを奪って、俺を消そうとする…",
-  "en": "",
+  "en": "I am... the king... who rules the world. Do you think I could lose to mere humans like you?$n$nYou're dangerous... You mean to steal the Yason from me and get rid of me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:7",
   "offset": 678,
   "jp": "もう救援の光に $n支配されてしまったんだな。",
-  "en": "",
+  "en": "So the Light of Salvation already controls you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:8",
   "offset": 721,
   "jp": "ぐうっ…あ…カリンツ…カリンツ…！",
-  "en": "",
+  "en": "Ngh... Ah... Calintz... Calintz...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:9",
   "offset": 755,
   "jp": "こうなってまで救援の光を手放さないとは…$nヒューゴ、これ以上はダメだ。",
-  "en": "",
+  "en": "Even like this, you won't let go of the Light of Salvation... Hugo, you can't go on with this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:10",
   "offset": 825,
   "jp": "うるさいっ！$n汚い人間どもめ…殺してやるぅ！！",
-  "en": "",
+  "en": "Shut up! You filthy humans... I'll kill you all!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:11",
   "offset": 871,
   "jp": "カリンツ！",
-  "en": "",
+  "en": "Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13410:12",
   "offset": 881,
   "jp": "一緒に…戦おう。",
-  "en": "",
+  "en": "Let's fight... together.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

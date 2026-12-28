@@ -3,18 +3,18 @@
   "id": "7305@20",
   "offset": 20,
   "jp": "レハスはいなくなっちまったけど…$nあまり気を落とすな。",
-  "en": "",
+  "en": "Lehas is gone now, but... try not to take it too hard.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7305@9756",
   "offset": 9756,
   "jp": "レハスはいなくなっちまったけど…$nあまり気を落とすな。",
-  "en": "",
+  "en": "Lehas is gone now, but... try not to take it too hard.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

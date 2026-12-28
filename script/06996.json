@@ -3,56 +3,56 @@
   "id": "6996:0",
   "offset": 92,
   "jp": "あ！　カリンツ隊長、俺この前、$n掃除中に何かの鍵を発見したので、$n差し上げますよ。",
-  "en": "",
+  "en": "Ah! Captain Calintz, I found some key or other while I was cleaning the other day. Here, you can have it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6996:1",
   "offset": 174,
   "jp": "一体どこの鍵なんでしょうねえ？",
-  "en": "",
+  "en": "What in the world could that key open?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6996:2",
   "offset": 204,
   "jp": "鍵は使ってみたんですか、隊長？",
-  "en": "",
+  "en": "Have you tried using the key, Captain?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6996:3",
   "offset": 234,
   "jp": "エオニス、泥パックやってみる？$nこれ、私の故郷から持って来たんだけど、$nお肌にすっごくいいの。",
-  "en": "",
+  "en": "Eonis, want to try a mud pack? I brought this from my hometown, and it does wonders for your skin!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6996:4",
   "offset": 328,
   "jp": "泥パック、使ってみた？　効果はどう？$nあら、もう効いてるみたいね。$nつるつるだわ。",
-  "en": "",
+  "en": "Did you try the mud pack? How did it work? Oh my, it seems to be working already. You're so nice and smooth!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6996:5",
   "offset": 410,
   "jp": "あ、リースさん…リースさんのおかげで$nカリンツ隊長が少し明るくなった気がします。$n昔はもっと怖かったんですよ。",
-  "en": "",
+  "en": "Oh, Reith-san... I feel like Captain Calintz has gotten a little more cheerful, thanks to you. He used to be a lot scarier, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6996:6",
   "offset": 520,
   "jp": "リースさんは、どんどん綺麗になっていきますね。$nふふ。",
-  "en": "",
+  "en": "You just keep getting prettier and prettier, Reith-san. Hee hee.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

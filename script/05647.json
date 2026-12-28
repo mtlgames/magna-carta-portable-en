@@ -3,128 +3,128 @@
   "id": "5647:0",
   "offset": 200,
   "jp": "どうやって…迷路を抜けてきたんだ？",
-  "en": "",
+  "en": "How did you... get through the maze?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:1",
   "offset": 234,
   "jp": "まあ、幻術さえ見破る事ができれば$nどうって事はないんですよ。",
-  "en": "",
+  "en": "Oh, once you can see through the illusion, there's really nothing to it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:2",
   "offset": 294,
   "jp": "何が目的だ？",
-  "en": "",
+  "en": "What are you after?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:3",
   "offset": 306,
   "jp": "ここにリースってお嬢さんがいるでしょう？$n是非ともお会いしたいんですよねぇ。",
-  "en": "",
+  "en": "You have a young lady called Reith here, don't you? I would so love to meet her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:4",
   "offset": 382,
   "jp": "そんな人はいない。",
-  "en": "",
+  "en": "There's no such person here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:5",
   "offset": 400,
   "jp": "ここにいるってのはわかってるんだ。$nシラを切ると、後悔する事になるぞ。",
-  "en": "",
+  "en": "I know perfectly well she's here. Play dumb and you'll live to regret it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:6",
   "offset": 470,
   "jp": "なぜ彼女を探している？",
-  "en": "",
+  "en": "Why are you looking for her?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:7",
   "offset": 492,
   "jp": "おや、どっかでみた事があると思ったら、$nあなたでしたか…$n戦えない体のあなたが、なぜ紅の旋風に？",
-  "en": "",
+  "en": "Well, well, I thought you looked familiar. So it was you... What's a woman who can no longer fight doing in the Tears of Blood?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:8",
   "offset": 588,
   "jp": "何？",
-  "en": "",
+  "en": "What?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:9",
   "offset": 592,
   "jp": "クレイバスター…！",
-  "en": "",
+  "en": "Claybuster...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:10",
   "offset": 610,
   "jp": "ほう、それがこの剣の名前なんですか？$nあなたもしかして…$nハーゴンの戦闘を知ってらっしゃる？",
-  "en": "",
+  "en": "Oh, is that what this sword is called? Don't tell me... You've heard of the Battle of Hargon?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:11",
   "offset": 702,
   "jp": "まさか…虐殺者スデイ…！",
-  "en": "",
+  "en": "It can't be... Sdei the Slaughterer...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:12",
   "offset": 726,
   "jp": "虐殺者とは人聞きの悪い。$nそもそも私達の領土に先に攻めてきたのは$nあなた方人間じゃないですか。",
-  "en": "",
+  "en": "\"Slaughterer\"? What a nasty thing to call someone. Wasn't it you humans who attacked our territory first?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:13",
   "offset": 820,
   "jp": "あの時、シベン隊長は…お前の手にかかって…！$nいつかその血の代償はそっくり返すと、誓ったわ…",
-  "en": "",
+  "en": "Captain Shiben... died at your hands that day...! I swore I'd make you pay in full for spilling his blood...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:14",
   "offset": 912,
   "jp": "確かにあの時、二度と剣が使えないようにしたと$n思ったんですけどね。$n意外に丈夫な腕なんですね。$n今度はどうしてあげましょうか？$n脚でも切り取りましょうか？",
-  "en": "",
+  "en": "I was so sure you'd never wield a sword again after that. What a remarkably sturdy arm you have. Now, what shall I do for you this time? Shall I cut off your legs?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5647:15",
   "offset": 1066,
   "jp": "その前に、$n息の根をとめてやる…！",
-  "en": "",
+  "en": "I'll kill you... before you get the chance...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

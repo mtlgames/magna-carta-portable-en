@@ -3,9 +3,9 @@
   "id": "6555:0",
   "offset": 404,
   "jp": "アスタルの死でカタがついたはずだ！$nみんな、何を考えてる？",
-  "en": "",
+  "en": "Astal's death should have settled this! What is everyone thinking?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:1",
@@ -20,41 +20,41 @@
   "id": "6555:2",
   "offset": 463,
   "jp": "声が大きいぞ。",
-  "en": "",
+  "en": "Keep your voice down.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:3",
   "offset": 477,
   "jp": "なんだと？",
-  "en": "",
+  "en": "What did you say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:4",
   "offset": 487,
   "jp": "テュルボという秘密結社の頭である$nアスタルが死んだのは本当だ。$nしかし、残された問題がある。",
-  "en": "",
+  "en": "It's true that Astal, the head of the secret society Turvo, is dead. But one problem remains.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:5",
   "offset": 579,
   "jp": "そうか…第三の男…",
-  "en": "",
+  "en": "Right... The third man...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:6",
   "offset": 597,
   "jp": "そのとおりだ。$n連合軍の内部でアスタルに情報を$n漏らしていたスパイは、まだ判明していない。$n依然として私達の近くで、$n活動を続けているんだ。",
-  "en": "",
+  "en": "Exactly. The spy who was leaking information to Astal from inside the Alliance has yet to be identified. He is still at work, somewhere close to us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:7",
@@ -78,65 +78,65 @@
   "id": "6555:9",
   "offset": 739,
   "jp": "スパイ洗い出しの成果はなかったか…",
-  "en": "",
+  "en": "So the hunt for the spy turned up nothing...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:10",
   "offset": 773,
   "jp": "そこが問題でね。連合軍での私の地位は、$n絶対的なものではないのだ。$nいや、むしろ牽制されている立場だよ。",
-  "en": "",
+  "en": "That is just the problem. My position in the Alliance is by no means absolute. If anything, I am the one being held in check.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:11",
   "offset": 877,
   "jp": "大巫女ラドリンヌ様の七光りって事か…$n連合軍内部での君への評価は。",
-  "en": "",
+  "en": "So they think you're just riding on the coattails of Ladrinne-sama, the Grand Priestess... That's how the Alliance sees you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:12",
   "offset": 943,
   "jp": "それが現実だよ。",
-  "en": "",
+  "en": "I'm afraid that's how things stand.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:13",
   "offset": 959,
   "jp": "お偉方は、誰が戦争をやっていると$n思っているんだ？　安全な場所で理想論ばかり$n言ったところで何も得られない！",
-  "en": "",
+  "en": "Who do those bigwigs think is fighting this war? Spouting ideals from somewhere safe won't get us anything!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:14",
   "offset": 1067,
   "jp": "問題はそれだけじゃないんだ。",
-  "en": "",
+  "en": "That is not the only problem.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:15",
   "offset": 1095,
   "jp": "まだ何かあるのか？",
-  "en": "",
+  "en": "There's more?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:16",
   "offset": 1113,
   "jp": "リアンナに対してエリュネドから$n逮捕命令が下された。$nアスタルの妻だという理由でな。$nまさか、そこまで追求するとは予想外だった。$nわかっていたら事前に手を打ったものを…",
-  "en": "",
+  "en": "The Elyuned Order has issued an arrest order for Rianna, on the grounds that she was Astal's wife. I never expected them to pursue it that far. Had I known, I would have taken steps beforehand...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:17",
@@ -160,25 +160,25 @@
   "id": "6555:19",
   "offset": 1283,
   "jp": "本当に、すまない。",
-  "en": "",
+  "en": "I am truly sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:20",
   "offset": 1301,
   "jp": "このまま、リアンナにスパイ容疑を被せるつもりか？",
-  "en": "",
+  "en": "Do they mean to pin the spying on Rianna, just like that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:21",
   "offset": 1349,
   "jp": "スケープゴートが必要なんだ。$nそれが政治ってものだ。$n表面的には、今度の事件の全貌を$n徹底的に究明するというのが、$nエリュネドの公式的立場だよ。$nリアンナに対する逮捕命令はその意思の表れだ。",
-  "en": "",
+  "en": "They need a scapegoat. That's politics. Officially, the Elyuned Order intends to get to the bottom of this entire affair. Ordering Rianna's arrest is their way of showing how serious they are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:22",
@@ -202,17 +202,17 @@
   "id": "6555:24",
   "offset": 1541,
   "jp": "いつ決まったんだ？",
-  "en": "",
+  "en": "When was it decided?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:25",
   "offset": 1559,
   "jp": "もう巫者達が、$n紅の旋風本部へと出発しただろう。$n$n事前に教えたかったが、$n内部のスパイが捕まっていない状況では、$nお前が来るのを待つ事しかできなかった。",
-  "en": "",
+  "en": "The priests will already have set out for Tears of Blood HQ.$n$nI wanted to tell you in advance, but as long as the spy among us hasn't been caught, all I could do was wait for you to come.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:26",
@@ -227,48 +227,48 @@
   "id": "6555:27",
   "offset": 1714,
   "jp": "急いで本部に戻らないと…！",
-  "en": "",
+  "en": "I have to get back to HQ, fast...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:28",
   "offset": 1740,
   "jp": "私としては手の打ちようがなかったんだ。$n私にもリアンナの逮捕命令が下された。$n$nお前に彼女の逮捕を指示しなければ$nならない立場だ。",
-  "en": "",
+  "en": "There was nothing I could do. I received the order for Rianna's arrest as well.$n$nAs your superior, I'm obliged to order you to arrest her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:29",
   "offset": 1870,
   "jp": "とにかく俺は、本部に戻る！",
-  "en": "",
+  "en": "Anyway, I'm going back to HQ!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:30",
   "offset": 1896,
   "jp": "最近私は忙しすぎて、$n君にリアンナ逮捕の命令を指示できなかった。$nだから、君は命令を受けていないんだ。",
-  "en": "",
+  "en": "I have been so terribly busy of late that I was unable to give you the order to arrest Rianna. Therefore, you have received no such order.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:31",
   "offset": 1998,
   "jp": "ありがとう。気遣ってくれて。",
-  "en": "",
+  "en": "Thank you. For looking out for us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6555:32",
   "offset": 2026,
   "jp": "…親友じゃないか。当然の事さ。",
-  "en": "",
+  "en": "...We're best friends, aren't we? It's only natural.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

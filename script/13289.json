@@ -3,18 +3,18 @@
   "id": "13289@12",
   "offset": 12,
   "jp": "阿羅道場・流派継承",
-  "en": "",
+  "en": "Ara Dojo: Master",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13289@316",
   "offset": 316,
   "jp": "流派継承の試練をパスする$n条件は、道場の最高師範に$n勝つ事です。$n方旋周還流は剣術ですので、$n剣術を使うキャラクターだけ$n選択可能になります。$n方旋周還流の師範は$n優れた防御力を持っています。$nご注意下さい。",
-  "en": "",
+  "en": "To pass the Master trial and inherit the style, you must defeat the dojo's head instructor. Housen Shukan is a sword style, so only characters who use swords can be selected. Please note that its instructors have excellent defense.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

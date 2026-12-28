@@ -3,17 +3,17 @@
   "id": "15240:0",
   "offset": 572,
   "jp": "人間？！　こんなとこに？",
-  "en": "",
+  "en": "Humans?! Here, of all places?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:1",
   "offset": 596,
   "jp": "なぜだ？！",
-  "en": "",
+  "en": "But why?!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:2",
@@ -28,177 +28,177 @@
   "id": "15240:3",
   "offset": 607,
   "jp": "てめえらを生かしておく事を感謝しな！",
-  "en": "",
+  "en": "Be grateful we're letting you bastards live!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:4",
   "offset": 643,
   "jp": "本当は八つ裂きにしてやりたいところだが…",
-  "en": "",
+  "en": "I'd really like to tear you limb from limb, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:5",
   "offset": 683,
   "jp": "さっさと失せろ！",
-  "en": "",
+  "en": "Get the hell out of my sight!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:6",
   "offset": 699,
   "jp": "てめえらを生かしておく事を感謝しな！",
-  "en": "",
+  "en": "Be grateful we're letting you bastards live!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:7",
   "offset": 735,
   "jp": "本当は八つ裂きにしてやりたいところだが…",
-  "en": "",
+  "en": "I'd really like to tear you limb from limb, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:8",
   "offset": 775,
   "jp": "さっさと失せろ！",
-  "en": "",
+  "en": "Get the hell out of my sight!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:9",
   "offset": 791,
   "jp": "汚らわしい者達め！！",
-  "en": "",
+  "en": "You filthy creatures!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:10",
   "offset": 811,
   "jp": "オマエ達は私達を滅ぼす気よね？！",
-  "en": "",
+  "en": "You mean to wipe us out, don't you?!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:11",
   "offset": 843,
   "jp": "早くしなさいよ！$nそうしたいんでしょ？！",
-  "en": "",
+  "en": "Then hurry up and do it! That's what you want, isn't it?!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:12",
   "offset": 883,
   "jp": "助けて！　こっちに来ないで！",
-  "en": "",
+  "en": "Help! Don't come near me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:13",
   "offset": 911,
   "jp": "私はまだ死にたくないのよ！",
-  "en": "",
+  "en": "I don't want to die yet!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:26",
   "offset": 937,
   "jp": "お願いだから来ないで！",
-  "en": "",
+  "en": "Please, I beg you, don't come any closer!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:27",
   "offset": 959,
   "jp": "夫を返してよ！",
-  "en": "",
+  "en": "Give me back my husband!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:28",
   "offset": 973,
   "jp": "あんたらが私から夫を奪ったのよ！",
-  "en": "",
+  "en": "You're the ones who took my husband from me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:29",
   "offset": 1005,
   "jp": "なんで？　あの人が何したって言うの？$n私から夫を奪って楽しい？　$nねえ、どうなの？",
-  "en": "",
+  "en": "Why? What did he ever do to you? Did you enjoy taking my husband from me? Well, did you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:14",
   "offset": 1087,
   "jp": "わしゃ、すべてを失ったさ。",
-  "en": "",
+  "en": "I've lost everything, I have.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:15",
   "offset": 1113,
   "jp": "もうこれ以上、何も残ってない。",
-  "en": "",
+  "en": "I've got nothing left now. Nothing at all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:16",
   "offset": 1143,
   "jp": "お主ら人間は、これ以上わしからは$n何も奪えん。",
-  "en": "",
+  "en": "There's nothing more you humans can take from me, no.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:17",
   "offset": 1189,
   "jp": "人間もヤソンも、この崩壊への歯車を$n止められはしない。",
-  "en": "",
+  "en": "Neither humans nor Yason can stop the wheels of destruction from turning.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:18",
   "offset": 1243,
   "jp": "お互い、自分が流した血の量だけは$n覚えているだろう。",
-  "en": "",
+  "en": "Each side remembers only how much of its own blood has been spilled.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:19",
   "offset": 1295,
   "jp": "相手が流した血を気にする連中が$nいるかのう？",
-  "en": "",
+  "en": "Is there a soul alive who cares about the blood the other side has shed, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:20",
   "offset": 1339,
   "jp": "人間よ！　うあああああん！！",
-  "en": "",
+  "en": "It's a human! Waaaaaah!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:21",
@@ -222,89 +222,89 @@
   "id": "15240:23",
   "offset": 1369,
   "jp": "わ、わたしを食べるつもりなの？",
-  "en": "",
+  "en": "A-are you gonna eat me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:24",
   "offset": 1399,
   "jp": "人間がヤソンを食べるってことぐらい、$n知ってるんだから！",
-  "en": "",
+  "en": "I know all about it! I know humans eat Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:25",
   "offset": 1455,
   "jp": "お母さんがそう言ってたもん！$n人間はヤソンを食べ尽くす気だって！",
-  "en": "",
+  "en": "My mom said so! She said humans are gonna eat up all the Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:30",
   "offset": 1519,
   "jp": "エペンタードの装備屋",
-  "en": "",
+  "en": "Epentar Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:31",
   "offset": 1539,
   "jp": "あなた達…すごいですね、ここまで来るなんて。$nいい品物がありますので、見てみませんか。",
-  "en": "",
+  "en": "You people... It's amazing that you made it all the way here. We have some fine goods, so why not take a look?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:32",
   "offset": 1625,
   "jp": "できるだけ早くここから出た方がいいですよ。",
-  "en": "",
+  "en": "You had better get out of here as soon as you can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:33",
   "offset": 1667,
   "jp": "ヤソンロベンの首都、$nエペンタードの装備屋",
-  "en": "",
+  "en": "Equipment Shop of Epentar, Capital of Yason-Roven",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:34",
   "offset": 1709,
   "jp": "エペンタードの道具屋",
-  "en": "",
+  "en": "Epentar Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:35",
   "offset": 1729,
   "jp": "お…人間族なのに無事に入れましたね。$nま、自分は商人なので気にしませんが。$nさあ、いいものがありますから見て下さいね。",
-  "en": "",
+  "en": "Oh... You're humans, and yet you got in safely. Well, I'm a merchant, so it's all the same to me. Come now, I have some good things here, so please take a look.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:36",
   "offset": 1847,
   "jp": "気をつけて下さいね。$n人間がここにいるとわかったら、$n大変な事になるかもしれません。",
-  "en": "",
+  "en": "Please be careful. If they find out there are humans here, there could be serious trouble.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:37",
   "offset": 1931,
   "jp": "ヤソンロベンの首都、$nエペンタードの道具屋",
-  "en": "",
+  "en": "Item Shop of Epentar, Capital of Yason-Roven",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:38",
@@ -319,17 +319,17 @@
   "id": "15240:39",
   "offset": 1974,
   "jp": "…いらっしゃいませ。",
-  "en": "",
+  "en": "...Welcome.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:40",
   "offset": 1994,
   "jp": "…ありがとうございました。",
-  "en": "",
+  "en": "...Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:41",
@@ -344,17 +344,17 @@
   "id": "15240:42",
   "offset": 2021,
   "jp": "…いらっしゃいませ。",
-  "en": "",
+  "en": "...Welcome.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:43",
   "offset": 2041,
   "jp": "…ありがとうございました。",
-  "en": "",
+  "en": "...Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:44",
@@ -369,16 +369,16 @@
   "id": "15240:45",
   "offset": 2068,
   "jp": "…いらっしゃいませ。",
-  "en": "",
+  "en": "...Welcome.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15240:46",
   "offset": 2088,
   "jp": "…ありがとうございました。",
-  "en": "",
+  "en": "...Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

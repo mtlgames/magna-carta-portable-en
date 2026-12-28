@@ -3,120 +3,120 @@
   "id": "7296:0",
   "offset": 188,
   "jp": "これをあんたに渡すように頼まれたんだ。$n何だかわからないが、とにかく受け取ってくれ。",
-  "en": "",
+  "en": "I was asked to give this to you. I've got no idea what it is, but just take it, would you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:1",
   "offset": 272,
   "jp": "え？　何これ？",
-  "en": "",
+  "en": "Huh? What's this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:2",
   "offset": 286,
   "jp": "手紙よね？",
-  "en": "",
+  "en": "It's a letter, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:3",
   "offset": 296,
   "jp": "これ、あいつから…？$nアスタルからの手紙だわ。",
-  "en": "",
+  "en": "Is this from him...? It's a letter from Astal.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:4",
   "offset": 342,
   "jp": "長い間、連絡もせずに、すまなかった。$n時間がないので、用件だけ伝える。$n$nこの手紙を受け取ると思われる日から$n1週間、日没から夜中まで、$nアスティネ湖畔で待っている。",
-  "en": "",
+  "en": "I am sorry for not contacting you for so long. I have no time, so I will be brief.$n$nFor one week from the day this letter should reach you, I will be waiting on the shore of Lake Astine from sunset until midnight.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:5",
   "offset": 507,
   "jp": "よかったじゃない。",
-  "en": "",
+  "en": "Isn't that wonderful?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:6",
   "offset": 525,
   "jp": "まったく…進歩のない奴だな。$nいきなりアスティネ湖に来いだなんて、$n何考えてるんだろ。",
-  "en": "",
+  "en": "Honestly... That guy never changes. Telling me to come to Lake Astine out of the blue... What's he thinking?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:7",
   "offset": 611,
   "jp": "日付からすると、急いだ方がいいようね。",
-  "en": "",
+  "en": "Judging from the date, you had better hurry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:8",
   "offset": 649,
   "jp": "こんなむちゃくちゃな呼び出し方するなんて、$nいい話とは思えないわ。",
-  "en": "",
+  "en": "Such an outrageous way to summon someone. I cannot imagine it is good news.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:9",
   "offset": 715,
   "jp": "だからってひとりで行くなんて言わないよね？$nこんな時こそ、仲間と一緒に行かなくちゃ。",
-  "en": "",
+  "en": "But you're not thinking of going alone, are you? This is exactly when you need your friends with you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:10",
   "offset": 799,
   "jp": "同感。",
-  "en": "",
+  "en": "Same here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:11",
   "offset": 805,
   "jp": "そこまで言うなら…しょうがないか。$n一緒に行こう。",
-  "en": "",
+  "en": "If you're going to put it like that... I guess there's no helping it. Let's go together.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:12",
   "offset": 855,
   "jp": "正直にお言いなさいな。$nうれしくて涙がでちゃうって。",
-  "en": "",
+  "en": "Why not be honest? Say that you are so happy you could cry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:13",
   "offset": 907,
   "jp": "まっさかぁ。",
-  "en": "",
+  "en": "Oh, come on! No waaay!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7296:14",
   "offset": 919,
   "jp": "（しかし、リアンナがここにいる事を、$n　どうやって知ったんだ…？）",
-  "en": "",
+  "en": "(But how did he find out that Rianna is here...?)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

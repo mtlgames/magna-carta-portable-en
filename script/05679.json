@@ -3,32 +3,32 @@
   "id": "5679:0",
   "offset": 56,
   "jp": "水の欠片探しは予定通り進める。$nこんな事になったからといって…$nいや、こういう時こそ、なおさらだ。",
-  "en": "",
+  "en": "We'll go ahead with the search for the Water Fragment as planned. Just because this happened doesn't mean... No. Now more than ever, we have to keep going.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5679:1",
   "offset": 154,
   "jp": "そうとも。ヤソンの奴らが滅びる姿を$n絶対この目でおがんでやる。",
-  "en": "",
+  "en": "Damn right. I'm gonna see those Yason bastards wiped out with my own two eyes, no matter what.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5679:2",
   "offset": 216,
   "jp": "すぐに出発しよう。いまはまだ、$nここにいると辛くなっちまうだけだ。",
-  "en": "",
+  "en": "Let's head out right away. For now, staying here is only going to hurt.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5679:3",
   "offset": 282,
   "jp": "ふう…",
-  "en": "",
+  "en": "Hah...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

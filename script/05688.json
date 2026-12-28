@@ -3,96 +3,96 @@
   "id": "5688:0",
   "offset": 152,
   "jp": "風月林って…知ってる？",
-  "en": "",
+  "en": "Do you... know a place called Fuget Woods?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:1",
   "offset": 174,
   "jp": "…ああ。$nそれが、どうかしたのか？",
-  "en": "",
+  "en": "...Yeah. What about it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:2",
   "offset": 208,
   "jp": "実はね、記憶の中に見えたの。",
-  "en": "",
+  "en": "Well, I saw it in my memories.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:3",
   "offset": 236,
   "jp": "昔は人が住んでたよね？$nカリンツの故郷だって聞いたわ。",
-  "en": "",
+  "en": "People used to live there, didn't they? I heard it's where you're from, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:4",
   "offset": 290,
   "jp": "ああ。大きな道場があった。$n身寄りのない子供を引き取って、$n武術を教えてくれた。俺はそこで育ったんだ。",
-  "en": "",
+  "en": "Yeah. There was a big dojo. They took in children with no family and taught them to fight. That's where I grew up.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:5",
   "offset": 392,
   "jp": "そうだったんだ…$nもしかして、そこで会った事あるのかな？",
-  "en": "",
+  "en": "Oh, I see... Then, do you think we might have met there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:6",
   "offset": 448,
   "jp": "…かもしれないな。$nでも、同い年ぐらいの奴らはたくさんいたし、$nよく覚えていないんだ。かなり昔の事だからな。",
-  "en": "",
+  "en": "...Maybe. But there were a lot of kids around our age, and I don't remember it well. It was a long time ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:7",
   "offset": 556,
   "jp": "もう一度、行ってみようかな。$n今度は、もっとはっきり思い出せるかも。",
-  "en": "",
+  "en": "Maybe I'll go there one more time. I might remember more clearly this time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:8",
   "offset": 624,
   "jp": "いまは、安全な場所じゃないんだぞ。$n俺も一緒に行こう。",
-  "en": "",
+  "en": "It's not a safe place these days, you know. I'll go with you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:9",
   "offset": 678,
   "jp": "大丈夫。リアンナ達がいるもん。",
-  "en": "",
+  "en": "It's okay. I'll have Rianna and the others with me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:10",
   "offset": 708,
   "jp": "いいから、ついてこい。",
-  "en": "",
+  "en": "Just come with me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5688:11",
   "offset": 730,
   "jp": "え？　$nなにも、いますぐ行かなくっても…",
-  "en": "",
+  "en": "Huh? But we don't have to go right this minute...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

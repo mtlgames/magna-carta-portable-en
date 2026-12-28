@@ -3,144 +3,144 @@
   "id": "11417:0",
   "offset": 224,
   "jp": "で？　将軍様は何だって？",
-  "en": "",
+  "en": "So? What'd His Highness the general have to say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:1",
   "offset": 248,
   "jp": "エリュネド聖会が介入したと言っていた。$n保守的な連合軍の将軍達以上に、$n反ヤソン感情の強い連中だからな。",
-  "en": "",
+  "en": "He said the Elyuned Order has stepped in. They hate the Yason even more than the conservative generals in the Alliance do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:2",
   "offset": 352,
   "jp": "アグレイアン将軍は、$nこんな時に何をしていらっしゃるんですか？",
-  "en": "",
+  "en": "What is General Agreian doing at a time like this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:3",
   "offset": 414,
   "jp": "そうアグレイアンを責め立てるなよ。 ",
-  "en": "",
+  "en": "Don't be so hard on Agreian. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:4",
   "offset": 449,
   "jp": "ケガをおして、手を尽くしてくれている。$nだが、エリュネドの過激な連中は、$nおさえ切れないようだ。",
-  "en": "",
+  "en": "He's doing everything he can, injured as he is. But it seems he can't hold back the Elyuned radicals.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:5",
   "offset": 545,
   "jp": "わかってんのか！？$n指名手配犯は、逃走を防ぐために、$n見つかり次第バッサリやられちまうんだぜ。",
-  "en": "",
+  "en": "Do ya even get it!? They cut wanted criminals down on sight, so they can't run!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:6",
   "offset": 639,
   "jp": "わかってる！",
-  "en": "",
+  "en": "I know that!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:7",
   "offset": 651,
   "jp": "だから、アグレイアンが$n時間稼ぎをしているうちに、$n紅の旋風がリアンナ達を捕らえるんだ。",
-  "en": "",
+  "en": "That's why the Tears of Blood will capture Rianna and the others while Agreian is buying us time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:8",
   "offset": 739,
   "jp": "なにい！？$n仲間を裏切るつもりか？",
-  "en": "",
+  "en": "What!? You're gonna sell out our own!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:9",
   "offset": 773,
   "jp": "保護するんだ。$nエリュネドや連合軍に処刑される前に、$n俺達が見つけなくてはならない。",
-  "en": "",
+  "en": "We'll be protecting them. We have to find them before the Elyuned Order or the Alliance executes them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:10",
   "offset": 857,
   "jp": "簡単に言ってくれるぜ！$nその後はどうするつもりなんだ？$nずっと隠しとおせるとでも思ってるのか！？",
-  "en": "",
+  "en": "Easy for you to say, dammit! And what're ya gonna do after that? Ya think we can keep 'em hidden forever!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:11",
   "offset": 953,
   "jp": "俺達がアマバトへ連行する。$nそして、俺達の立会いのもとで、$n尋問を受けさせるんだ。",
-  "en": "",
+  "en": "We take them to Amabat ourselves. Then they face questioning, with us there as witnesses.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:12",
   "offset": 1035,
   "jp": "アグレイアンが弁護する事になったから、$n無実で釈放されるだろう。そのためにも、$n俺達が先に見つけ出さなければならないんだ。",
-  "en": "",
+  "en": "Agreian is going to speak in their defense, so they should be cleared and released. For that to happen, we have to find them first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:13",
   "offset": 1157,
   "jp": "リアンナを探しに行く。",
-  "en": "",
+  "en": "We're going to look for Rianna.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:14",
   "offset": 1179,
   "jp": "でも、どこへ？",
-  "en": "",
+  "en": "But where?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:15",
   "offset": 1193,
   "jp": "北の地から追い出され、ヤソンロベンにも行けない$n人間達はどこに集まる？　連合軍やアマバトの$n手の届かない、唯一の地域といえば？",
-  "en": "",
+  "en": "Where do people gather when they've been driven out of the north and can't go to Yason-Roven either? What's the one region that the Alliance and Amabat can't reach?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:16",
   "offset": 1319,
   "jp": "そうか！　$n光の園…エモンだ。",
-  "en": "",
+  "en": "Of course! The Garden of Light... Emon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11417:17",
   "offset": 1349,
   "jp": "最短時間で走破するぞ。",
-  "en": "",
+  "en": "Let's move. We'll get there as fast as we can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

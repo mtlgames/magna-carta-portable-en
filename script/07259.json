@@ -3,18 +3,18 @@
   "id": "7259@20",
   "offset": 20,
   "jp": "おお！　バカ息子は元気か？",
-  "en": "",
+  "en": "Oho! Is that idiot son of mine doing well?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7259@9756",
   "offset": 9756,
   "jp": "おお！　バカ息子は元気か？",
-  "en": "",
+  "en": "Oho! Is that idiot son of mine doing well?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

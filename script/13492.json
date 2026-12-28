@@ -3,208 +3,208 @@
   "id": "13492:0",
   "offset": 320,
   "jp": "ヤソンロベンは、ここイフェリア大陸の$n何割くらいを占めるんでしょう？　大陸の南側の$nほとんどがヤソンロベンなんじゃないですか？",
-  "en": "",
+  "en": "How much of the continent of Efferia does Yason-Roven take up, I wonder? Isn't nearly the whole southern part of the continent Yason-Roven?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:1",
   "offset": 446,
   "jp": "ヤソンとの戦場で初めて奴らを見た時の事は、$n絶対忘れません。$n$n耳の形が少し違うだけで、$nほとんど人間と同じだったもんですから。$n$n人間が移住してくる前から、$n人間に似た存在がここにいたなんて$nいまでも信じがたい事です。",
-  "en": "",
+  "en": "I'll never forget the first time I saw the Yason on the battlefield.$n$nThe shape of their ears was a little different, but otherwise they were almost the same as humans.$n$nEven now, it's hard to believe that beings so much like us were here before humans ever settled this land.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:2",
   "offset": 666,
   "jp": "ヤソンって原始的な生活様式を守る種族だと$n聞きました。しかし、そのような野蛮な連中と$n人間が共存するのはまず無理です。$nそう思いませんか？",
-  "en": "",
+  "en": "I hear the Yason are a race that sticks to a primitive way of life. But there's no way humans can live side by side with savages like that. Don't you agree?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:3",
   "offset": 804,
   "jp": "５０年前、我らが八英雄がヤソンロベンにある$n光の樹を封印した時、その時から戦況は一気に$n我ら人間の方へと傾いていったのですが…$nやはりその時に$nヤソン達の息の根を止めるべきでした。",
-  "en": "",
+  "en": "Fifty years ago, when our Eight Heroes sealed the Tree of Light in Yason-Roven, the war swung all at once in favor of us humans... We really should have finished the Yason off right then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:4",
   "offset": 984,
   "jp": "光の樹が封印され、$nヤソン達はアミュート病にかかり$n弱体化していきました。$nその時の人間達はたぶん、$n戦争がすぐ終わると信じていたのでしょう。",
-  "en": "",
+  "en": "Once the Tree of Light was sealed, the Yason came down with Amyut Disease and grew weaker and weaker. The people of that time probably believed the war would soon be over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:5",
   "offset": 1126,
   "jp": "しかしブラストワームという、$nアミュート病にかからない存在が現れたのです。$n$n彼らは光の樹が封印されたにもかかわらず、$nヤソンよりも強力な能力を持っていました。$n恐ろしい事です。",
-  "en": "",
+  "en": "But then the Blast Worms appeared, beings immune to Amyut Disease.$n$nEven with the Tree of Light sealed, they possessed greater powers than the Yason. It's frightening to think about.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:6",
   "offset": 1304,
   "jp": "アミュート病？　$n光の樹が封印され、カンの力を得られなくなった$nヤソンの病気の事だろう？　$n安心しろ、人間には何の危害もないよ。",
-  "en": "",
+  "en": "Amyut Disease? You mean the sickness the Yason got when the Tree of Light was sealed and they couldn't draw the power of Chi anymore? Relax, it does no harm to humans.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:7",
   "offset": 1432,
   "jp": "その病気にかかると$n体が少しずつ固くなっていくらしい。$n最後には体全体が木になってしまうとか。$nそれでヤソンは$n元々、光の樹から生まれた種族だと$n言われているんだな。",
-  "en": "",
+  "en": "They say that when you catch it, your body hardens little by little, until your whole body turns into a tree. That's why people say the Yason were originally a race born from the Tree of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:8",
   "offset": 1598,
   "jp": "ヤソンはこの病で滅びかけているが、$nブラストワームと奴らを率いる女王アミラは$nその強大な力で、我が連合軍を苦しめている。$n手強い存在だよ、まったく。",
-  "en": "",
+  "en": "The Yason are dying out from this disease, but the Blast Worms and Queen Amila, who leads them, are giving our Alliance a hard time with that immense power of theirs. They're tough opponents, I tell you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:9",
   "offset": 1746,
   "jp": "アミラがヤソンロベンの女王になってから$nヤソンは大きく変わったわ。$n$n一般のブラストワームをはるかに超える彼女の力は$nヤソンの間でも恐怖感を感じるくらいなんですって。",
-  "en": "",
+  "en": "The Yason have changed a great deal since Amila became queen of Yason-Roven, you know.$n$nHer power is far beyond that of an ordinary Blast Worm. They say even the Yason themselves are afraid of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:10",
   "offset": 1912,
   "jp": "何たって、最強のファミリアと呼ばれる$nフェニックスをも召喚しちゃうんですって…$n$nアミュート病で滅びかけのヤソンにとっては$n最後の希望かも知れないけど、$n私達人間にとっては最後の絶望って感じ。",
-  "en": "",
+  "en": "Why, they say she can even summon the Phoenix, the strongest Familiar of all...$n$nWith Amyut Disease wiping them out, she may be the Yason's last hope. But for us humans, she could mean the end of all hope.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:11",
   "offset": 2104,
   "jp": "ヤソンを分割して統治してた七人の部族長ですら$nアミラの命令を受ける立場なんですって。$n$nしかも残酷無比で有名なブラストワームの四天王が$n彼女の親衛隊。$n$nこうなったらもう私達にはアミラを倒さぬかぎり、$nあとがないって事ですね。",
-  "en": "",
+  "en": "I hear even the seven chiefs, who once ruled the Yason tribe by tribe, now take their orders from Amila.$n$nAnd the Four Warriors of the Blast Worms, notorious for their cruelty, serve as her personal guard.$n$nAt this point, we have no future unless we bring Amila down.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:12",
   "offset": 2330,
   "jp": "ファミリアとは、ブラストワームの中でも$n強い力を発揮する者が召喚する存在の事ですね。$n$n通常のモンスターとは比べものにならない力を$n持っています。",
-  "en": "",
+  "en": "Familiars are beings summoned by those who wield especially great power among the Blast Worms.$n$nTheir strength is beyond comparison with that of ordinary monsters.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:13",
   "offset": 2476,
   "jp": "光の樹を封印した後、$n常に勝ち進めてきた連合軍が敗退し、$n逆に人間の領土まで危うくなったのは、$nすべてファミリアと四天王、$nそしてあの者達の女王、アミラのせいです。",
-  "en": "",
+  "en": "After the Tree of Light was sealed, the Alliance won battle after battle. If we've since been beaten back, and even human territory is in danger, it's all because of the Familiars, the Four Warriors, and their queen, Amila.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:14",
   "offset": 2640,
   "jp": "その中でも最強のファミリア、フェニックスが$nアミラに従うため、七人の部族長が女王に対して$n忠誠を誓ったのかも知れません。",
-  "en": "",
+  "en": "The strongest Familiar of them all, the Phoenix, obeys Amila. That may be why the seven tribal chiefs swore loyalty to their queen.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:15",
   "offset": 2760,
   "jp": "ヤソンの体を見た事ある？　$n彼らの体にはビンディがあるのよ。$nビンディのないヤソンなんていないんだって。",
-  "en": "",
+  "en": "Have you ever seen a Yason's body? They have a Vindhi on them, you know. They say there's no such thing as a Yason without a Vindhi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:16",
   "offset": 2864,
   "jp": "ビンディは光の樹から力を受け入れるための$n通路として存在してるとか。$nヤソンの持つ力の源、ともいえるわ。",
-  "en": "",
+  "en": "I hear the Vindhi is a kind of channel for taking in power from the Tree of Light. You could call it the source of the Yason's strength.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:17",
   "offset": 2968,
   "jp": "八英雄が光の樹を封印しなかったら、$nヤソンはビンディから得られる力を利用して$n前線で戦ってたはずよ。$nビンディの存在が$n何の役にも立たなくなった今は、$n逆にアミュート病によって死にかけてるけどね。",
-  "en": "",
+  "en": "If the Eight Heroes hadn't sealed the Tree of Light, the Yason would be fighting on the front lines with the power they draw through their Vindhi. Now their Vindhi are useless, and they're dying of Amyut Disease instead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:18",
   "offset": 3164,
   "jp": "ここはセーブポイントです。$nここで○ボタンを押すと、$nキャンプモードに変わります。$nキャンプモードではゲームデータのセーブ、$nプレゼント、仲間との会話、泊まる事が可能です。",
-  "en": "",
+  "en": "This is a Save Point. Press the ○ button here to switch to Camp Mode. In Camp Mode, you can save your game, give gifts, talk with your companions, and rest for the night.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:19",
   "offset": 3336,
   "jp": "『プレゼントする』と『会話する』を利用すれば、$nパーティーのリーダーへの仲間の感情が変化します。$n$nリーダーに対する仲間の感情は$n戦闘に影響を及ぼしますので、$nなるべく親密になった方が便利です。",
-  "en": "",
+  "en": "Using 'Give Gift' and 'Talk' changes how your companions feel about the party leader.$n$nTheir feelings toward the leader affect battles, so it helps to be as close to them as possible.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:20",
   "offset": 3530,
   "jp": "そしてセーブポイントか旅館に入ると、$n仲間がこれからのことを話してくれたりします。$n仲間の助言には耳を傾けて下さい。",
-  "en": "",
+  "en": "Also, when you visit a Save Point or an inn, your companions may talk about what to do next. Please listen to their advice.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:21",
   "offset": 3646,
   "jp": "青術と赤術を使う魔法師達や、弓を使用しての$n攻撃時には、その攻撃範囲内に入っている$n敵の体が赤く点滅します。",
-  "en": "",
+  "en": "When you attack with a bow, or with a Mage who uses Blue Magic or Red Magic, the bodies of enemies within attack range flash red.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:22",
   "offset": 3754,
   "jp": "でも弓や魔法はあまり近くにいる敵は$n攻撃できないから$n気をつけてくださいね。",
-  "en": "",
+  "en": "But bows and magic can't hit enemies that are too close, so please be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:23",
   "offset": 3830,
   "jp": "簡単に説明しますと、一定の距離内にいる敵には$n攻撃できるけど、敵との距離が近すぎると$n攻撃できないということです。",
-  "en": "",
+  "en": "To put it simply, you can attack enemies within a certain distance, but you can't attack them if they are too close to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:24",
   "offset": 3944,
   "jp": "戦闘に関してわからない事がありましたら$nなんでも聞いてみて下さい。",
-  "en": "",
+  "en": "If there is anything you don't understand about combat, please feel free to ask.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13492:25",
   "offset": 4010,
   "jp": "また、わからない事がありましたら、$nいつでも聞きに来てください。",
-  "en": "",
+  "en": "And if there is anything else you don't understand, please come and ask at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

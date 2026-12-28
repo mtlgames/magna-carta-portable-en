@@ -3,32 +3,32 @@
   "id": "16520:0",
   "offset": 56,
   "jp": "俺が出て戦うまでもないな。$nサキュバス、来い！　君のエサだ！",
-  "en": "",
+  "en": "I needn't bother fighting you myself. Succubus, come! Here's your meal!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16520:1",
   "offset": 116,
   "jp": "ほお…そんなに簡単にはいかないか。$n来い！　俺が直接相手になってやろう。",
-  "en": "",
+  "en": "Oh...? So it won't be that easy. Come on! I'll take you on myself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16520:2",
   "offset": 188,
   "jp": "これが最後だ！",
-  "en": "",
+  "en": "This is the end!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16520:3",
   "offset": 202,
   "jp": "なかなかやるわね…",
-  "en": "",
+  "en": "You're not bad...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

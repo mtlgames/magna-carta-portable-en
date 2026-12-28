@@ -3,64 +3,64 @@
   "id": "4672:0",
   "offset": 104,
   "jp": "なぜ、それほどまでに$nあの女を探し出そうとするの？$n納得がいく説明をしてもらえる？",
-  "en": "",
+  "en": "Why are you so set on finding that woman? Will you give me an explanation I can accept?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4672:1",
   "offset": 186,
   "jp": "ここに連れて来るまでは、何も話す事はない。$nこれは、族長達からの極秘任務だ。",
-  "en": "",
+  "en": "Until she has been brought here, I have nothing to say. This is a top secret mission from the tribe chiefs.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4672:2",
   "offset": 262,
   "jp": "陛下は？$n陛下は、この事をご存知なの？",
-  "en": "",
+  "en": "And Her Majesty? Does Her Majesty know about this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4672:3",
   "offset": 300,
   "jp": "陛下には絶対に知らせてはならない。$nもし陛下のお耳に入るような事になったら、$n…俺はお前を斬るしかない。",
-  "en": "",
+  "en": "Her Majesty must never be told. If this were ever to reach Her Majesty's ears... I would have no choice but to cut you down.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4672:4",
   "offset": 404,
   "jp": "本気なの？",
-  "en": "",
+  "en": "Are you serious?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4672:5",
   "offset": 414,
   "jp": "すべてはヤソンロベンのためだ。$nキャリアンやアサドにはとうてい任せられない。$n$nお前だけにしか頼めない重大な事なんだ。",
-  "en": "",
+  "en": "It is all for the sake of Yason-Roven. I could never leave this to Carian or Azhadi.$n$nThis is a grave matter, and you are the only one I can ask.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4672:6",
   "offset": 532,
   "jp": "…それでも、不服か？",
-  "en": "",
+  "en": "...Do you still object?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4672:7",
   "offset": 552,
   "jp": "あなたが…$nそこまで言うのなら…",
-  "en": "",
+  "en": "If you... feel that strongly about it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

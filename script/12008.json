@@ -3,112 +3,112 @@
   "id": "12008:0",
   "offset": 176,
   "jp": "もう５０年になるのか…懐かしいな。$n俺達は、救援の光が何なのかも知らず、$nイフェリアを救いたい一心で、がむしゃらに働いた。$n…だが、それが間違いだったんだ。",
-  "en": "",
+  "en": "Fifty years already, huh... Takes me back. We didn't even know what the Light of Salvation was. We just wanted to save Efferia, and we worked like mad to do it. ...But that was a mistake.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:1",
   "offset": 332,
   "jp": "アグレイアン将軍からの連絡が来た！$nジャスティーナとリアンナはラウルと$n一緒に行ってくれ。$n他のみんなは俺と一緒に紅の旋風本部へと$n向かうぞ。",
-  "en": "",
+  "en": "We've got word from General Agreian! Justina, Rianna, go with Raul. Everyone else, come with me. We're heading for the Tears of Blood HQ.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:2",
   "offset": 474,
   "jp": "セルトン山脈から天の遺跡へ行ける道がある。$nあそこへ行こう。",
-  "en": "",
+  "en": "There's a path that leads from Mt. Selton to the Celestial Ruins. Let's go there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:3",
   "offset": 534,
   "jp": "鍵がかかっている。",
-  "en": "",
+  "en": "It's locked.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:4",
   "offset": 552,
   "jp": "外から巫者達の声が聞こえる。$nもう少し待とう。",
-  "en": "",
+  "en": "I can hear priests' voices outside. Let's wait a little longer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:5",
   "offset": 598,
   "jp": "どんな事があっても、$nラドリンヌ様をお守りしなければ。",
-  "en": "",
+  "en": "No matter what happens, we must protect Ladrinne-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:6",
   "offset": 652,
   "jp": "江の欠片の部屋へ先に行こう。",
-  "en": "",
+  "en": "Let's go to the room with the Ice Fragment first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:7",
   "offset": 680,
   "jp": "この辺に天の欠片があるはずだが…",
-  "en": "",
+  "en": "The Celestial Fragment should be somewhere around here...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:8",
   "offset": 712,
   "jp": "本部に戻って、アグレイアンに連絡しよう。",
-  "en": "",
+  "en": "Let's go back to HQ and contact Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:9",
   "offset": 752,
   "jp": "カリンツだ！　捕まえろ！",
-  "en": "",
+  "en": "It's Calintz! Seize him!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:10",
   "offset": 776,
   "jp": "巫者の数が多いな！$nひとまずラドリンヌ様の部屋に身を隠すぞ！",
-  "en": "",
+  "en": "There are too many priests! We'll hide in Ladrinne-sama's room for now!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:11",
   "offset": 836,
   "jp": "いまはこっちに行ってる場合じゃない。",
-  "en": "",
+  "en": "This is no time to be going this way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:12",
   "offset": 872,
   "jp": "こっちは危ないわ。",
-  "en": "",
+  "en": "It's dangerous this way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "12008:13",
   "offset": 890,
   "jp": "こっちに行く必要はないな。",
-  "en": "",
+  "en": "There's no need to go this way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

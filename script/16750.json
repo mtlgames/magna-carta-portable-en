@@ -3,16 +3,16 @@
   "id": "16750:0",
   "offset": 32,
   "jp": "よくぞここまで逃げてきた。$nだが、この扉は絶対に通すわけにはいかん！$n反逆者達を捕らえるぞ！",
-  "en": "",
+  "en": "You did well to make it this far. But we will never let you through this door! Seize the traitors!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16750:1",
   "offset": 124,
   "jp": "恐れ多くも俺に対抗するつもりか？$n命が惜しかったら、そこをどけぇ！！",
-  "en": "",
+  "en": "You have the gall to stand against me? If you value your lives, get out of the way!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

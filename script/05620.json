@@ -3,24 +3,24 @@
   "id": "5620:0",
   "offset": 44,
   "jp": "うむ…山の遺跡は北氷原にあるのか。$n一体どうやって行くんだ？",
-  "en": "",
+  "en": "Hmm... So the Mountain Ruins are in the North Icefield. How are we supposed to get there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5620:1",
   "offset": 104,
   "jp": "何をそんなに悩んでるんだよ～。$nそんなのロスティがあるから$n心配いらないってば！",
-  "en": "",
+  "en": "Oh, what are you so worried about? We've got the Rosti, remember? There's nothing to worry about!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5620:2",
   "offset": 184,
   "jp": "では、とりあえずエフォートに向かおう。",
-  "en": "",
+  "en": "Then let's head for Efor first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

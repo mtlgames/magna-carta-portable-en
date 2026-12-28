@@ -3,18 +3,18 @@
   "id": "5223@20",
   "offset": 20,
   "jp": "早く将軍に会いに行ってみて。",
-  "en": "",
+  "en": "Hurry and go see the general.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5223@9756",
   "offset": 9756,
   "jp": "早く将軍に会いに行ってみて。",
-  "en": "",
+  "en": "Hurry and go see the general.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

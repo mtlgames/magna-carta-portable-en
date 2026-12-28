@@ -3,16 +3,16 @@
   "id": "11844:0",
   "offset": 32,
   "jp": "あれだな。あの転移の扉でいいのか？",
-  "en": "",
+  "en": "That must be it. Is that the right transfer gate?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11844:1",
   "offset": 66,
   "jp": "ええ、早く行きましょう。",
-  "en": "",
+  "en": "Yes. Let us go, quickly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

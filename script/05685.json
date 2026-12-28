@@ -3,16 +3,16 @@
   "id": "5685:0",
   "offset": 32,
   "jp": "きゃつらは…闇のヤソンだ…$nビリュウも…アリアンも…そして私にまで$n復讐しに来たのだ…",
-  "en": "",
+  "en": "Those wretches... are Dark Yason... They came for revenge... first against Biryu... and Arian... and now... even me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5685:1",
   "offset": 118,
   "jp": "闇のヤソン…",
-  "en": "",
+  "en": "The Dark Yason...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

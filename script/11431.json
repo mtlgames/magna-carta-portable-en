@@ -3,48 +3,48 @@
   "id": "11431:0",
   "offset": 80,
   "jp": "いくらなんでも早すぎないか！？$nエモンを離れてすぐだよ。",
-  "en": "",
+  "en": "Isn't this way too soon!? We only just left Emon!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11431:1",
   "offset": 136,
   "jp": "くくく、情報どおりだったな。",
-  "en": "",
+  "en": "Heh heh heh... Just as we were informed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11431:2",
   "offset": 164,
   "jp": "情報？　私達の動きを$nこんなに正確に把握できるなんて……$nいったい…どうやって……？",
-  "en": "",
+  "en": "Informed? To know our movements this precisely... How... how on earth...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11431:3",
   "offset": 248,
   "jp": "ちょっとヤバくない？$nかなりの数で包囲されちまったよ。",
-  "en": "",
+  "en": "Isn't this kind of bad? They've got us surrounded, and there are quite a few of them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11431:4",
   "offset": 302,
   "jp": "人気者はつらいな。",
-  "en": "",
+  "en": "It's tough being popular.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11431:5",
   "offset": 320,
   "jp": "ったく、さぞかし嬉しいでしょ。",
-  "en": "",
+  "en": "Oh, sure. You must be just thrilled.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

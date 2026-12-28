@@ -3,16 +3,16 @@
   "id": "15888:0",
   "offset": 32,
   "jp": "【ヤソンという種族に関する観察】$n先に整理したように、$n人間とヤソンには大きな文明の差がある。$n人間の文明を石に例えるなら、$nヤソンの文明は木に例えられる。$n人間は自然を開拓し、加工して生きてきたが、$nヤソンは自然その物に同化する方法を心得た。",
-  "en": "",
+  "en": "'Observations on the Race Called the Yason'$nAs noted earlier, human and Yason civilizations differ greatly. If human civilization may be likened to stone, Yason civilization may be likened to wood.$n$nHumans have survived by clearing the land and shaping the natural world to suit their needs, while the Yason have learned to become one with nature itself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15888:1",
   "offset": 276,
   "jp": "ヤソンが建物を建てるようになったのは、$nある人間の技術者が$nヤソンに建築の技術を伝授させた結果だという。$nしかしここ最近のヤソンの建築の技術は、$n場合によっては人間よりも優れている場合が多い。",
-  "en": "",
+  "en": "It is said that the Yason came to put up buildings after a certain human engineer passed the art of construction on to them.$n$nThese days, however, there are many cases where Yason construction is superior to that of humans.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

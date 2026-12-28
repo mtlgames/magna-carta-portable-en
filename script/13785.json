@@ -3,104 +3,104 @@
   "id": "13785:0",
   "offset": 164,
   "jp": "リース達は最初の計画通り、アマバトに行け。$n指名手配中だから難しいだろうけど$nなんとかラドリンヌ様にお会いして$n平和会談を開くよう説得するんだ。",
-  "en": "",
+  "en": "Reith, you and the others go to Amabat, as we planned at the start. It won't be easy, since you're wanted, but find some way to see Ladrinne-sama and persuade her to hold peace talks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:1",
   "offset": 308,
   "jp": "そちらは私に任せてくださいな。",
-  "en": "",
+  "en": "Please leave that part to me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:2",
   "offset": 338,
   "jp": "アマバト付近には巫者達が$n待ち構えているから、厳しいだろう。$nだが、急いでくれ。",
-  "en": "",
+  "en": "The priests are lying in wait around Amabat, so it will be tough. But hurry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:3",
   "offset": 418,
   "jp": "なんだか不思議ね～。",
-  "en": "",
+  "en": "Hmm, isn't that strange...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:4",
   "offset": 438,
   "jp": "何が不思議だって？",
-  "en": "",
+  "en": "What's strange?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:5",
   "offset": 456,
   "jp": "平和会議なんて、$nカリンツは反対すると思ってたんだもん。",
-  "en": "",
+  "en": "Well, peace talks and all. I figured you'd be against it, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:6",
   "offset": 512,
   "jp": "反対に決まってるだろ。$nヤソンなんかと平和だって？$n信じられるものか。",
-  "en": "",
+  "en": "Of course I'm against it. Peace with the Yason? How could I believe in that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:7",
   "offset": 582,
   "jp": "なのにどうして、手伝おうとしてるの？",
-  "en": "",
+  "en": "Then why are you trying to help?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:8",
   "offset": 618,
   "jp": "戦争に狂っている輩は俺を含めて$n腐るほどいる。でも平和を願う人がいても、$n悪くないと思ってるだけさ。",
-  "en": "",
+  "en": "There are more than enough people crazy about war, me included. I just think it's not so bad if some people wish for peace, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:9",
   "offset": 718,
   "jp": "もう…これは冷たいって言うべきなの？",
-  "en": "",
+  "en": "Oh, Calintz... I wonder if I can really call you cold after that...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:10",
   "offset": 754,
   "jp": "俺達は最初の作戦どおり、事を進める。",
-  "en": "",
+  "en": "We'll go ahead with the original mission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:11",
   "offset": 790,
   "jp": "また例の秘密任務ですか？$nアグレイアン将軍と、コソコソ企んで…",
-  "en": "",
+  "en": "That secret assignment of yours again? Always scheming on the sly with General Agreian...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13785:12",
   "offset": 852,
   "jp": "今は仲間なんだから、皮肉はなしにしようぜ。",
-  "en": "",
+  "en": "We're all on the same side now, so let's skip the sarcasm.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

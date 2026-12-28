@@ -3,9 +3,9 @@
   "id": "432:0",
   "offset": 296,
   "jp": "$D04ダメ。いつまでこうしてちゃ・・・$D30 $n$D04なにかやらないと・・・なにか・・・",
-  "en": "",
+  "en": "$D04No. I can't just stay like this forever...$D30 $n$D04I have to do something... Something...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:1",
@@ -47,152 +47,152 @@
   "id": "432:5",
   "offset": 389,
   "jp": "失礼、ヤソンかと思ってつい。",
-  "en": "",
+  "en": "Sorry. I took you for a Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:6",
   "offset": 417,
   "jp": "俺の傷を治してくれたようだな。",
-  "en": "",
+  "en": "Looks like you healed my wounds.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:7",
   "offset": 447,
   "jp": "驚かしたなら謝る。無意識中に剣を$n抜く癖があってつい。",
-  "en": "",
+  "en": "If I startled you, I apologize. I have a habit of drawing my sword without thinking.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:8",
   "offset": 501,
   "jp": "そんなに怖かったのか？大魔法作戦に派遣される$nくらいなら、これくらいはなんともないだろう。",
-  "en": "",
+  "en": "Were you that scared? If they sent you on the great magic operation, something like this shouldn't bother you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:9",
   "offset": 591,
   "jp": "あら？",
-  "en": "",
+  "en": "Oh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:10",
   "offset": 597,
   "jp": "巫女じゃないのか？",
-  "en": "",
+  "en": "Aren't you a Priestess?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:11",
   "offset": 615,
   "jp": "・・・ごめん。私、何も思い出せないの。",
-  "en": "",
+  "en": "...I'm sorry. I can't remember anything.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:12",
   "offset": 653,
   "jp": "おい・・・",
-  "en": "",
+  "en": "Hey...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:13",
   "offset": 663,
   "jp": "目を覚ましたらここだった。ずっと彷徨ってから$n貴方を見つけたけど、最初はいくら起こしても$n目を覚まさなくて・・・怖かった。",
-  "en": "",
+  "en": "When I woke up, I was here. I wandered for a long time, and then I found you. But at first you wouldn't wake up, no matter how much I tried... I was scared.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:14",
   "offset": 785,
   "jp": "お前はアマバドの巫女だろう。$n回復術は巫女だけの特技だから。",
-  "en": "",
+  "en": "You must be a Priestess of Amabat. Only a Priestess can use healing magic.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:15",
   "offset": 845,
   "jp": "アマバドって何？",
-  "en": "",
+  "en": "What's Amabat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:16",
   "offset": 861,
   "jp": "本当に何も思い出せないようだな。",
-  "en": "",
+  "en": "You really can't remember anything, can you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:17",
   "offset": 893,
   "jp": "名前は覚えているか？",
-  "en": "",
+  "en": "Do you remember your name?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:18",
   "offset": 913,
   "jp": "り・・・ス？",
-  "en": "",
+  "en": "Rei...th?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:19",
   "offset": 925,
   "jp": "そうか、これからはリスと呼ぼう。",
-  "en": "",
+  "en": "I see. From now on, I'll call you Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:20",
   "offset": 957,
   "jp": "行こう。俺を助けてくれたから、そのお礼と$nいうわけでもないが、アマバドまで一緒に行ってやる。",
-  "en": "",
+  "en": "Let's go. It's not much of a thank-you for saving my life, but I'll go with you as far as Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:21",
   "offset": 1049,
   "jp": "うん・・・あの・・・",
-  "en": "",
+  "en": "Okay... Um...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:22",
   "offset": 1069,
   "jp": "カリンツ。",
-  "en": "",
+  "en": "Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "432:23",
   "offset": 1079,
   "jp": "うん、カリンツ。",
-  "en": "",
+  "en": "Okay, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

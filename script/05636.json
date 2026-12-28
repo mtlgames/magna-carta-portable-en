@@ -3,96 +3,96 @@
   "id": "5636:0",
   "offset": 152,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:1",
   "offset": 156,
   "jp": "ファミリアを制圧できるほどの神力を、$n大巫女は持っているの？",
-  "en": "",
+  "en": "Does the Grand Priestess have divine power strong enough to subdue a Familiar?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:2",
   "offset": 216,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:3",
   "offset": 220,
   "jp": "じゃあ、一体誰が…？$n今までも似たような事が何度もあったわ。$n…まさか あの小娘が…？",
-  "en": "",
+  "en": "Then who on earth...? This has happened several times before. ...Surely it couldn't be that little brat...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:4",
   "offset": 305,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:5",
   "offset": 309,
   "jp": "始末してもいいわよね、$n人間のひとりくらい。",
-  "en": "",
+  "en": "You won't mind if I dispose of her, will you? It's only one human.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:6",
   "offset": 353,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:7",
   "offset": 357,
   "jp": "あたしを甘く見ないで。$nイフェリアの各地にいるスパイは、$nほとんどがあたしの部下なのよ。",
-  "en": "",
+  "en": "Don't underestimate me. Nearly all the spies placed around Efferia work for me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:8",
   "offset": 445,
   "jp": "できる限り、急いで事を進めろ。",
-  "en": "",
+  "en": "Move things along as quickly as you can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:9",
   "offset": 475,
   "jp": "しかし、紅の旋風本部は$n幻術のような結界で守られています。これまでに、$n何度も侵入を試みましたが、失敗に終わりました。",
-  "en": "",
+  "en": "But the Tears of Blood HQ is protected by a Barrier that works like an illusion. We have tried to infiltrate it many times, but every attempt has failed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:10",
   "offset": 593,
   "jp": "あらそう？　幻術なら、あたしの専門だわ。$nお前は、あたしが望むものを手に入れれば$nいいのよ。",
-  "en": "",
+  "en": "Oh, really? Illusions happen to be my specialty. All you need to do is get your hands on what I want.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5636:11",
   "offset": 685,
   "jp": "仰せのままに。",
-  "en": "",
+  "en": "As you command.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

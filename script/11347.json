@@ -3,64 +3,64 @@
   "id": "11347:0",
   "offset": 104,
   "jp": "言っておくが、お前達となれあうつもりは$nないからな。",
-  "en": "",
+  "en": "Let me make one thing clear. I have no intention of getting friendly with you people.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11347:1",
   "offset": 156,
   "jp": "そうよね…",
-  "en": "",
+  "en": "No, of course not...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11347:2",
   "offset": 166,
   "jp": "お前達は、覚えてもいないだろうな。$n紅の旋風の本部を襲撃したのは誰だ？$nレハスや仲間達を殺したのは誰だ？",
-  "en": "",
+  "en": "I doubt you people even remember. Who was it that raided the Tears of Blood HQ? Who was it that killed Lehas and the others?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11347:3",
   "offset": 270,
   "jp": "あ！　そ、それは…",
-  "en": "",
+  "en": "Oh! Th-that was...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11347:4",
   "offset": 288,
   "jp": "お前と親しくなるのは無理だ。",
-  "en": "",
+  "en": "You and I can never be close.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11347:5",
   "offset": 316,
   "jp": "ごめん…",
-  "en": "",
+  "en": "I'm sorry...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11347:6",
   "offset": 324,
   "jp": "私になにかあったら…カリンツの事を…お願いね。",
-  "en": "",
+  "en": "If anything happens to me... look after Calintz for me... please.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11347:7",
   "offset": 370,
   "jp": "（セリナを見ていると…リースを思い出してしまう）",
-  "en": "",
+  "en": "(When I look at Serina... I can't help remembering Reith.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

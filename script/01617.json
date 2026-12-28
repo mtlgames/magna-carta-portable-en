@@ -3,88 +3,88 @@
   "id": "1617:0",
   "offset": 140,
   "jp": "すまん。$n親父と話してるといつもこうなんだ。",
-  "en": "",
+  "en": "Sorry. It's always like this when I talk with my old man.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:1",
   "offset": 184,
   "jp": "お父さんも飛行艇を作る方だったなんて。$nクリスの才能は、血筋だったのね。",
-  "en": "",
+  "en": "I never knew your father built airships, too. So your talent runs in the family, Chris.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:2",
   "offset": 256,
   "jp": "才能なんてないさ…$nみんなも知ってるだろ？　俺はいつも失敗ばかり。$n…俺とちがって、兄貴はすごかった。天才だった。$nいくら頑張ったって、追いつけやしなかった…$nいつのまにか、親父と兄貴だけで話をするように$nなっていて、俺はひとりで弓にうちこんでいった。",
-  "en": "",
+  "en": "Talent? I don't have any... You all know that, right? Everything I try goes wrong. ...My big brother, though... He was amazing. A genius.$nNo matter how hard I tried, I could never catch up to him... Before I knew it, my old man and my brother were only talking to each other. So I went off on my own and threw myself into archery.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:3",
   "offset": 508,
   "jp": "でも、いまはクリスさんも飛行艇を$n作れるんですし、お兄さんだけでも$n力を貸してくれたら…",
-  "en": "",
+  "en": "But you can build airships now too, Chris-san. If at least your brother would lend us a hand...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:4",
   "offset": 596,
   "jp": "死んだよ。",
-  "en": "",
+  "en": "He's dead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:5",
   "offset": 606,
   "jp": "あ…すみません。",
-  "en": "",
+  "en": "Ah... I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:6",
   "offset": 622,
   "jp": "いいよ…$nもうずっと昔のことだし。$n$n兄貴は、砂嵐にも負けない飛行艇を作るって、$n親父とふたりで設計図を描いてたんだ。",
-  "en": "",
+  "en": "It's all right... It was a long time ago.$n$nMy brother wanted to build an airship that could withstand a sandstorm. He and my old man were drawing up the plans together.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:7",
   "offset": 740,
   "jp": "俺は、手伝おうともしなかった。$n親父と並んで作業している兄貴に$nやきもちを焼いてたんだな。$n兄貴は、何十回失敗しても、あきらめなかった。$nついに、ふたりは、飛行艇を完成させたんだ。$nそして…",
-  "en": "",
+  "en": "I didn't even try to help. I guess I was jealous of my brother for getting to work side by side with my old man.$nHe failed dozens of times, but he never gave up. Finally, the two of them finished the airship. And then...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:8",
   "offset": 930,
   "jp": "記念すべき初飛行の日、兄貴は死んだ…$nスピードを出すために、機体を軽くしすぎて、$n機体自体がもろくなってしまったんだ。",
-  "en": "",
+  "en": "The day of the maiden flight was supposed to be a day to celebrate. Instead, my brother died... They'd made the airship so light to get more speed out of it that it was too fragile.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:9",
   "offset": 1048,
   "jp": "完成した時、「ロスティ２７号」って$n名前をつけてね…$nふたりとも子供のようにはしゃいでいた。$nうらやましかったなぁ。$nでも…ねたましくて…心ん中で思っちまったんだ。$n$n失敗したらいいのにって…",
-  "en": "",
+  "en": "When they finished it, they named it \"Rosti 27\"... They were both as excited as little kids. I wanted so badly to be part of that.$nBut... I was so jealous of them... I actually caught myself thinking...$n$nI hope it fails...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1617:10",
   "offset": 1240,
   "jp": "そしたら、本当に…$nでもまさか、墜ちるなんて…！",
-  "en": "",
+  "en": "And then, it really did... But I never imagined it would crash...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

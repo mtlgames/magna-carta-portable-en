@@ -3,64 +3,64 @@
   "id": "6174:0",
   "offset": 104,
   "jp": "本部に戻ろう。",
-  "en": "",
+  "en": "Let's go back to HQ.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6174:1",
   "offset": 118,
   "jp": "エフォートから歩いて行こうってんじゃ$nないだろうな？　そりゃ遅すぎるぜ。",
-  "en": "",
+  "en": "You ain't sayin' we're gonna walk there from Efor, are ya? That'd take forever.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6174:2",
   "offset": 190,
   "jp": "心配無用だよ。$n我々にはロスティ２８号があるじゃないか。$n親父に頼めばいいさ。",
-  "en": "",
+  "en": "Not to worry. We've got the Rosti 28, don't we? We'll just ask my old man.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6174:3",
   "offset": 268,
   "jp": "では、まずロステインに会いに、$nクリスの実家に行こうか。",
-  "en": "",
+  "en": "Then let's go to Chris's family home first and see Rostein.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6174:4",
   "offset": 324,
   "jp": "タダで乗せるのは今度だけだぜ。$n次からは絶対に金を払えよ！",
-  "en": "",
+  "en": "This is the only time you ride for free. From now on you're paying up, you hear!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6174:5",
   "offset": 382,
   "jp": "親父、あんまりケチ臭いこと言うなよ。$n親父だって、ただ単に飛行する事が$n好きなくせに？",
-  "en": "",
+  "en": "Come on, don't be such a cheapskate, old man. You just love flying for its own sake, don't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6174:6",
   "offset": 468,
   "jp": "う…と、とにかく出発だ！",
-  "en": "",
+  "en": "Urk... A-anyway, we're off!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6174:7",
   "offset": 492,
   "jp": "行くぞ！！　ロスティ２８号！",
-  "en": "",
+  "en": "Here we go!! Rosti 28!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

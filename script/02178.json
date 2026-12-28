@@ -3,40 +3,40 @@
   "id": "2178:0",
   "offset": 68,
   "jp": "お前達は、ヤソンの一味か？",
-  "en": "",
+  "en": "Are you with the Yason?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2178:1",
   "offset": 94,
   "jp": "…フッ… ",
-  "en": "",
+  "en": "...Hmph... ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2178:2",
   "offset": 103,
   "jp": "こいつら何者なんだ？$n仮面なんかつけやがって。",
-  "en": "",
+  "en": "Who the hell are these guys? Wearin' masks and all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2178:3",
   "offset": 149,
   "jp": "私達を見た途端、「始末する」だなんて…$n私達の事を知っていたのかしら。  ",
-  "en": "",
+  "en": "They said they would \"dispose of\" us the moment they saw us... Did they know who we are, I wonder? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2178:4",
   "offset": 221,
   "jp": "…アマバトへ急ごう。$nリースを治療するのが先だ。 ",
-  "en": "",
+  "en": "...Let's hurry to Amabat. Getting Reith treated comes first. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

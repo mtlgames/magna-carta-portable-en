@@ -3,48 +3,48 @@
   "id": "2195:0",
   "offset": 80,
   "jp": "俺達の友情の証に。",
-  "en": "",
+  "en": "As proof of our friendship.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2195:1",
   "offset": 98,
   "jp": "これ俺がここに来たときに持ってたんだって。$nよくおぼえてないけど…",
-  "en": "",
+  "en": "They say I had this with me when I came here. I don't really remember, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2195:14",
   "offset": 164,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2195:2",
   "offset": 168,
   "jp": "大事なものなんだろ？$n他のものでもいいよ。",
-  "en": "",
+  "en": "It's important to you, right? You can give me something else.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2195:3",
   "offset": 210,
   "jp": "ううん…これ、やるよ。$nヒューゴも一番大事なものをくれたんだから。",
-  "en": "",
+  "en": "Nuh-uh... You can have it. You gave me your most important thing too, Hugo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2195:4",
   "offset": 276,
   "jp": "ありがとう。大事にするよ。$nこれからもずっと友達でいような、マノ。",
-  "en": "",
+  "en": "Thanks. I'll take good care of it. Let's stay friends forever and ever, Mano.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

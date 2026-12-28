@@ -3,96 +3,96 @@
   "id": "5613:0",
   "offset": 152,
   "jp": "私は反対です！",
-  "en": "",
+  "en": "I am against it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:1",
   "offset": 166,
   "jp": "あなたがいくら反対しても、$n今度ばかりは譲れません。",
-  "en": "",
+  "en": "However much you object, this time I cannot give way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:2",
   "offset": 218,
   "jp": "母上！",
-  "en": "",
+  "en": "Mother!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:3",
   "offset": 224,
   "jp": "レスターには数多くの負傷者がいます。$n大魔法の失敗によって、大きな被害が出た事は、$nよく知っているでしょう。",
-  "en": "",
+  "en": "There are a great many wounded in Lester. You know very well how terrible the losses were when the great magic failed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:4",
   "offset": 332,
   "jp": "レスターは、連合軍がなんとしても守ります。$n母上が行けば、ヤソンの格好の標的に$nなるだけです。",
-  "en": "",
+  "en": "The Alliance will protect Lester at any cost. If you go there, Mother, you will only make a perfect target for the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:5",
   "offset": 426,
   "jp": "すでに、多くの魔法師と連合軍兵士が$n犠牲になったのですよ。$nもちろん、巫者や巫女達も。$nあの時、私が反対したのを覚えていますね？$n大魔法でヤソンロベンを攻撃するなど、$n愚かな選択でした。",
-  "en": "",
+  "en": "Many mages and Alliance soldiers have already been sacrificed. And priests and priestesses too, of course. You remember that I opposed it at the time, do you not? To attack Yason-Roven with great magic was a foolish choice.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:6",
   "offset": 612,
   "jp": "ヤソン達は運がよかっただけです。$nあの時は、マグナカルタという力を$n持っていたから。$nしかし…$n今後、我が連合軍の優勢は揺るがないでしょう。",
-  "en": "",
+  "en": "The Yason were merely fortunate. For at that time, they had the power of the Magna Carta. But... from now on, nothing will shake our Alliance's superiority.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:7",
   "offset": 752,
   "jp": "アグレイアン、$nあなたが心配する気持ちはよくわかります。$n$nでも、あなたが私を守ろうとしている間も、$n多くの人々が危険にさらされているのですよ。",
-  "en": "",
+  "en": "Agreian, I understand very well how worried you are.$n$nBut even while you are trying to protect me, a great many people are being exposed to danger.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:8",
   "offset": 896,
   "jp": "苦しんでいる人々は皆、$n大巫女の加護を待ち望んでいます。$n私は見て見ぬふりをする事はできません。",
-  "en": "",
+  "en": "Everyone who is suffering longs for the Grand Priestess's blessing. I cannot pretend that I do not see them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:9",
   "offset": 992,
   "jp": "母上…",
-  "en": "",
+  "en": "Mother...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:10",
   "offset": 998,
   "jp": "わかりました。母上のお言葉に従います。$nしかし、すべての準備は私自身が整えます。$nせめて、それだけはさせてください。",
-  "en": "",
+  "en": "Very well. I will do as you say, Mother. But I will see to all of the preparations myself. Please, allow me to do at least that much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5613:11",
   "offset": 1114,
   "jp": "そうね、ありがとう。",
-  "en": "",
+  "en": "Yes, of course. Thank you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

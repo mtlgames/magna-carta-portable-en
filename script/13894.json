@@ -3,80 +3,80 @@
   "id": "13894:0",
   "offset": 128,
   "jp": "リース。あたし、この前ウワサで聞いたんだけど、$nアマバトの近くのラエデ山に洞窟があるんだって。",
-  "en": "",
+  "en": "Reith, hon. I heard a rumor the other day that there's a cave on Mt. Rhyde, near Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13894:1",
   "offset": 222,
   "jp": "そこには雷の神器があるっていう話なのよ。",
-  "en": "",
+  "en": "And the story goes that there's a Sacred Relic of Lightning in there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13894:2",
   "offset": 262,
   "jp": "それでね、そこに行くとあたしのダンナの痕跡が$n見つかるんじゃないかと思って。$nで…一緒に行ってくれない？",
-  "en": "",
+  "en": "So, you know, I was thinking that if I went there, I might find some trace of my husband. And... would you come with me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13894:3",
   "offset": 366,
   "jp": "もちろん一人で行ってもいいんだけど。",
-  "en": "",
+  "en": "Of course, I could always go by myself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13894:4",
   "offset": 402,
   "jp": "リアンナの旦那さんを捜しに行くんですよね。$nもちろん一緒に行くわ。",
-  "en": "",
+  "en": "You're going to look for your husband, right, Rianna? Of course I'll go with you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13894:5",
   "offset": 468,
   "jp": "そう…ありがとう。",
-  "en": "",
+  "en": "I see... Thanks, hon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13894:6",
   "offset": 486,
   "jp": "リアンナ。あんた、一人でもいいとは言ってるけど、$n実はひそかにリースがついて来るだろうと思って$nそんなこと言ったんだよな？",
-  "en": "",
+  "en": "Come on, Rianna. You only said you'd be fine on your own because you knew Reith would come along, didn't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13894:7",
   "offset": 608,
   "jp": "ふん。あなたには関係ないでしょ？",
-  "en": "",
+  "en": "Hmph. That's none of your business, is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13894:8",
   "offset": 640,
   "jp": "こんなところで油を売ってる時間があったら、$n少しでも早くリアンナの旦那さんの痕跡を$n探した方がいいんじゃないでしょうか？",
-  "en": "",
+  "en": "If we have time to stand around chatting here, wouldn't it be better to go and look for traces of Rianna's husband as soon as we can?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13894:9",
   "offset": 760,
   "jp": "そうね、早く行きましょう。",
-  "en": "",
+  "en": "You're right. Let's hurry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

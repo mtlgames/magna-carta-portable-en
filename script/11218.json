@@ -3,80 +3,80 @@
   "id": "11218:0",
   "offset": 128,
   "jp": "将軍に報告をしなければならない。",
-  "en": "",
+  "en": "We have to report to the general.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11218:1",
   "offset": 160,
   "jp": "目的地と離れすぎたようだな。戻ろう。",
-  "en": "",
+  "en": "Looks like we've strayed too far from our destination. Let's go back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11218:2",
   "offset": 196,
   "jp": "ここは危険だ。$nとりあえず紅の旋風本部に戻ろう。",
-  "en": "",
+  "en": "It's dangerous here. Let's go back to the Tears of Blood HQ for now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11218:3",
   "offset": 244,
   "jp": "俺様は滅多に驚かないんだけどな…",
-  "en": "",
+  "en": "It takes a lot to surprise a man like me, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11218:4",
   "offset": 276,
   "jp": "準備が足りなかった。$n敵を侮っていたかも知れないしな。$nひとまず紅の旋風本部へ戻ろう。",
-  "en": "",
+  "en": "We weren't prepared enough. And we may have underestimated the enemy. Let's go back to the Tears of Blood HQ for now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11218:5",
   "offset": 362,
   "jp": "あんなに多くの連中がどこからわいてきたんだ？",
-  "en": "",
+  "en": "Where in the world did that huge crowd come swarming from?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11218:6",
   "offset": 406,
   "jp": "いまはテュルボのアジトを探す事を$n優先させよう。",
-  "en": "",
+  "en": "Right now, finding Turvo's hideout takes priority.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11218:7",
   "offset": 454,
   "jp": "こちらよりは、オルボンの森に行きましょう。",
-  "en": "",
+  "en": "Let's head for Orbonne Woods instead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11218:8",
   "offset": 496,
   "jp": "いまはランスの森を通って、$n光の園エモンに行かなければなりません。",
-  "en": "",
+  "en": "Right now, we have to go through Rance Woods to Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11218:9",
   "offset": 562,
   "jp": "こっちじゃない。$nセルトン山脈にあるテュルボのアジトに行こう。",
-  "en": "",
+  "en": "Not this way. Let's go to Turvo's hideout on Mt. Selton.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

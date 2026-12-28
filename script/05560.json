@@ -3,24 +3,24 @@
   "id": "5560:0",
   "offset": 44,
   "jp": "レスターに来たついでだ。$nアグレイアン将軍に挨拶をしていこう。",
-  "en": "",
+  "en": "We're in Lester anyway. Let's go pay our respects to General Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5560:1",
   "offset": 106,
   "jp": "連合軍本部にいると思いますので…、$n本部は村の西にありますよね？",
-  "en": "",
+  "en": "I think he would be at the Alliance headquarters... That's on the west side of the village, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5560:2",
   "offset": 170,
   "jp": "もう、通りすぎちまったんじゃねえか？",
-  "en": "",
+  "en": "Didn't we already walk right past the damn place?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

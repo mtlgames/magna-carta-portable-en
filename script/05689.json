@@ -3,16 +3,16 @@
   "id": "5689:0",
   "offset": 32,
   "jp": "この森の中に、風月林がある。 ",
-  "en": "",
+  "en": "Fuget Woods is in this forest. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5689:1",
   "offset": 61,
   "jp": "やっぱり…見た事あるわ。$nわたし、ここをよく知ってる……",
-  "en": "",
+  "en": "I knew it... I've seen this before. I know this place really well...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,40 +3,40 @@
   "id": "9971:0",
   "offset": 68,
   "jp": "アグレイアンに何かあったのでしょうか？　$n少し様子を見に行ってはくれませんか？",
-  "en": "",
+  "en": "Could something have happened to Agreian? Would you go and see how he is for me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9971:1",
   "offset": 146,
   "jp": "先ほど、アグレイアン将軍の部屋から$n怒鳴り声が聞こえたけど、何かあったのかな？",
-  "en": "",
+  "en": "I heard shouting from General Agreian's room a moment ago. Did something happen?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9971:2",
   "offset": 224,
   "jp": "お礼を言うのが遅くなりましたね。$nアレックスを無事に連れてきてくれて、$nありがとう、カリンツ。$nあと、申しわけないのだけれど、アグレイアンを$n暗殺しようとした犯人も捕まえて頂けるかしら。",
-  "en": "",
+  "en": "I am late in thanking you. You brought Alex here safely, and I am grateful, Calintz. I am sorry to ask more of you, but could you also catch the one who tried to assassinate Agreian?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9971:3",
   "offset": 410,
   "jp": "アグレイアン将軍が無事で何よりだ。$nラドリンヌ様が凄くご心配なさったそうじゃ。",
-  "en": "",
+  "en": "I'm just glad General Agreian is safe. I hear Ladrinne-sama was worried sick about him, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9971:4",
   "offset": 488,
   "jp": "俺を襲撃した者を捕まえてくれるか。$nだが、あんまり無理はするな。$n君は俺にとってかけがえのない友人だからな。",
-  "en": "",
+  "en": "Will you catch the man who attacked me? But don't push yourself too hard. You're a friend I could never replace.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

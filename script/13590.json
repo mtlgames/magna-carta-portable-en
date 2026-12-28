@@ -3,40 +3,40 @@
   "id": "13590:0",
   "offset": 68,
   "jp": "俺は大寺院に行く。$nお前達は、ラウルと合流しろ。",
-  "en": "",
+  "en": "I'm going to the Great Temple. The rest of you, meet up with Raul.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13590:1",
   "offset": 116,
   "jp": "隊長、一人で行ってどうするつもりですか？",
-  "en": "",
+  "en": "Captain, what do you intend to do there all by yourself?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13590:2",
   "offset": 156,
   "jp": "お前達は、ラウルにこの事を伝えてくれ。$n何かいい考えを出してくれるかもしれないからな。",
-  "en": "",
+  "en": "I want you to tell Raul about this. He might come up with a good idea.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13590:3",
   "offset": 242,
   "jp": "一人でなんか行かせないぞ。$nお前が捕まったら状況はもっと悪くなっちまうんだ。$n俺達が護衛してやるから一緒に行こう。$n今までずっと一緒だったのに、$nいまさら別行動なんて、つれないぜ？",
-  "en": "",
+  "en": "Like hell we're lettin' ya go alone. If ya get caught, things'll only get worse. We'll be your escort, so let's go together. We've stuck together all this time. Splittin' up now'd be pretty cold, don't ya think?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13590:4",
   "offset": 422,
   "jp": "そうよ。$nラドリンヌ様が危険にさらされているのなら、$nなんとしても江の欠片を探しださなくちゃ。$nもちろん、彼らに渡すわけにはいかないけどね。",
-  "en": "",
+  "en": "That's right. If Ladrinne-sama is in danger, we have to find the Ice Fragment no matter what. Not that we can hand it over to them, of course.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

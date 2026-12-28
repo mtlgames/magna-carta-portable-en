@@ -3,136 +3,136 @@
   "id": "5169:0",
   "offset": 212,
   "jp": "救援の光について調べてきた。",
-  "en": "",
+  "en": "I've looked into the Light of Salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:1",
   "offset": 240,
   "jp": "単刀直入に答えてもらおうか。",
-  "en": "",
+  "en": "I want a straight answer from you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:2",
   "offset": 268,
   "jp": "君の言うとおり、$n戦争を早く終わらせた方がいいという結論が出た。",
-  "en": "",
+  "en": "I have come to the conclusion that you are right. It is best to end the war quickly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:3",
   "offset": 332,
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thank you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:4",
   "offset": 344,
   "jp": "しかし、救援の光をひとつに集めて、$n戦争を終わらせる事だけが、君の目的なのか？",
-  "en": "",
+  "en": "But is that your only goal? To reunite the Light of Salvation and end the war?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:5",
   "offset": 422,
   "jp": "…？$nなぜ、そんな事を聞く？",
-  "en": "",
+  "en": "...? Why do you ask such a thing?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:6",
   "offset": 450,
   "jp": "俺が知っていたヒューゴは、表には出さないが、$nとても負けん気の強い奴だった。$n$nそれは、今でも同じはずだ。$nどんな事でも、中途半端に終わらせたりはしない。",
-  "en": "",
+  "en": "The Hugo I knew didn't let it show, but he hated to lose more than anyone.$n$nThat can't have changed. Whatever you do, you don't leave it half finished.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:7",
   "offset": 604,
   "jp": "幼い頃の私も、そうだったかな。$n私は、マグナカルタを起こすつもりだ。$nそして、ヤソンとの戦争を確実に終わらせる。",
-  "en": "",
+  "en": "I suppose I was like that as a boy. I intend to bring about the Magna Carta. And with it, I will end the war with the Yason once and for all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:8",
   "offset": 716,
   "jp": "伝説を、実現させるのか？",
-  "en": "",
+  "en": "You mean to make a legend come true?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:9",
   "offset": 740,
   "jp": "マグナカルタが、たんなる夢物語などではないと$nいう証拠は、いくらでもある。$nそして、必ず成功させなくてはいけない。$nこれ以上、戦いを長引かせるわけには$nいかないんだ。",
-  "en": "",
+  "en": "There is ample proof that the Magna Carta is no mere fairy tale. And we must succeed, whatever it takes. We cannot let the fighting drag on any longer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:10",
   "offset": 906,
   "jp": "ヤソンに、二度と立ち上がれないほどの打撃を$n与えて屈服させる必要がある…$n平和主義の母上にはとても言えないが…",
-  "en": "",
+  "en": "We need to deal the Yason such a blow that they can never rise again, and force them to submit... Not that I could ever tell my mother that, pacifist that she is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:11",
   "offset": 1016,
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:12",
   "offset": 1024,
   "jp": "君達も気をつけてくれ。$n救援の光の件は、レハスにも口外しないように。",
-  "en": "",
+  "en": "All of you, be careful as well. Do not speak of the Light of Salvation to anyone, not even Lehas.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:13",
   "offset": 1092,
   "jp": "わかっている。",
-  "en": "",
+  "en": "I know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:14",
   "offset": 1106,
   "jp": "カリンツ…君は、左腕に黒い蝶の$nビンディがあるヤソンを探しているそうだな？",
-  "en": "",
+  "en": "Calintz... I hear you are searching for a Yason with a black butterfly Vindhi on his left arm?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:15",
   "offset": 1180,
   "jp": "知っていたのか？",
-  "en": "",
+  "en": "You knew about that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5169:16",
   "offset": 1196,
   "jp": "先生の仇は、必ず討てるさ。",
-  "en": "",
+  "en": "You will avenge our teacher. I am sure of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

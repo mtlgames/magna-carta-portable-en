@@ -3,48 +3,48 @@
   "id": "2139:0",
   "offset": 80,
   "jp": "リース、もう大丈夫よ。",
-  "en": "",
+  "en": "You're safe now, Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2139:1",
   "offset": 102,
   "jp": "ごめんなさい、わたしのせいで。",
-  "en": "",
+  "en": "I'm sorry. This is all because of me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2139:2",
   "offset": 132,
   "jp": "謝って済む事かよ！？",
-  "en": "",
+  "en": "Ya think sorry's gonna cut it!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2139:3",
   "offset": 152,
   "jp": "ハレンさん。",
-  "en": "",
+  "en": "Haren-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2139:4",
   "offset": 164,
   "jp": "ふう…",
-  "en": "",
+  "en": "Phew...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2139:5",
   "offset": 170,
   "jp": "みんな、帰るぞ。",
-  "en": "",
+  "en": "Everyone, we're heading back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

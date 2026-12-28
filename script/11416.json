@@ -3,88 +3,88 @@
   "id": "11416:0",
   "offset": 140,
   "jp": "どうしてあたしを？$nあたしが何をしたって言うのさ？",
-  "en": "",
+  "en": "Why me? What did I ever do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:1",
   "offset": 190,
   "jp": "お前のダンナってのが$nヤソンの手先だったからな。$n$n連合軍の作戦を水の泡にしたのは、$nこれまでに、一度や二度じゃないだろう。",
-  "en": "",
+  "en": "Because that husband of yours was a tool of the Yason.$n$nIt wasn't just once or twice that he made the Alliance's operations go up in smoke, was it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:2",
   "offset": 314,
   "jp": "要するに、$n腹いせのための犠牲者がいるわけだ。",
-  "en": "",
+  "en": "In short, they need a victim to take it out on.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:3",
   "offset": 360,
   "jp": "ああそう。$n親切に教えてくれて、ありがたいよ！",
-  "en": "",
+  "en": "Oh, is that so? Well, thanks a lot for being kind enough to tell me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:4",
   "offset": 406,
   "jp": "やめて。仲間同士でケンカしないで。",
-  "en": "",
+  "en": "Stop it. We're all friends here. Don't fight.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:5",
   "offset": 440,
   "jp": "この調子だと、イフェリア全域で$n指名手配されているだろうな。$n$nかといってヤソンロベンへ$n逃げる訳にもいかず…",
-  "en": "",
+  "en": "At this rate, we must be on wanted posters all over Efferia.$n$nBut then, we can't exactly run off to Yason-Roven, either...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:6",
   "offset": 550,
   "jp": "何が言いたい？",
-  "en": "",
+  "en": "What are you getting at?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:7",
   "offset": 564,
   "jp": "行く先はただひとつ…エモンだろう。",
-  "en": "",
+  "en": "There's only one place to go... and that's Emon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:8",
   "offset": 598,
   "jp": "光の園エモン、ですか？",
-  "en": "",
+  "en": "Emon, Garden of Light?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:9",
   "offset": 620,
   "jp": "そう。アマバトの勢力が及ばない$n安全地帯だ。",
-  "en": "",
+  "en": "That's right. It's a safe haven, out of Amabat's reach.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11416:10",
   "offset": 664,
   "jp": "いまの俺達にとっては、$nまさに、たったひとつの光明ってわけだ。",
-  "en": "",
+  "en": "For us right now, it's the one and only ray of light we've got.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

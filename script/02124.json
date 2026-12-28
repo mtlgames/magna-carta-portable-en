@@ -3,152 +3,152 @@
   "id": "2124:0",
   "offset": 236,
   "jp": "ぶわっはっはっは！$n「クリス・ザ・グレート２２世号」の初飛行は$n見事に大成功だぜっ！",
-  "en": "",
+  "en": "Bwah ha ha ha! The maiden flight of the \"Chris the Great XXII\" is a smashing success!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:1",
   "offset": 320,
   "jp": "隊長！　ご無事ですか？",
-  "en": "",
+  "en": "Captain! Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:2",
   "offset": 342,
   "jp": "ああ、心配をかけたなみんな。$nありがとう。",
-  "en": "",
+  "en": "Yeah. Sorry I worried you all. Thanks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:3",
   "offset": 384,
   "jp": "よかったぁ。$nみんな心配してたんですよ。",
-  "en": "",
+  "en": "Oh, thank goodness. Everyone was so worried about you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:4",
   "offset": 424,
   "jp": "すまなかった。$nなんとか無事に脱出できたようだな。$n$nしかしクリス、お前の発明もたまには$n役にたつもんだな。",
-  "en": "",
+  "en": "I'm sorry. Looks like you all made it out safely.$n$nI have to say, Chris, once in a while your inventions do come in handy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:5",
   "offset": 532,
   "jp": "へっ、任せときなって。$n俺は紅の旋風随一の天才発明家だぜ。$n$nそれはそうと…となりのお嬢さんはどなた？$nはは～ん、さては…$n今回の仕事の合間に恋人を作ったなぁ？",
-  "en": "",
+  "en": "Heh, just leave it to me. You're looking at the greatest inventor the Tears of Blood has ever known!$n$nBut enough about me... Who might the young lady beside you be? Ohhh, I see... You found yourself a sweetheart in the middle of the job, didn't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:6",
   "offset": 692,
   "jp": "わたし、リース。",
-  "en": "",
+  "en": "I'm Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:7",
   "offset": 708,
   "jp": "え？　あぁ、そ、そう…",
-  "en": "",
+  "en": "Huh? Oh, r-right...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:8",
   "offset": 730,
   "jp": "勘違いするな、俺の命を救ってくれた人だ。$nアマバトの巫女らしいが、$nどうも、自分が誰か思い出せないみたいなんだ。",
-  "en": "",
+  "en": "Don't get the wrong idea. She saved my life. She seems to be a Priestess of Amabat, but it looks like she can't remember who she is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:9",
   "offset": 842,
   "jp": "…そうなんですか。$n隊長を助けてくれてありがとうございます。$n僕はアゼルと言います。",
-  "en": "",
+  "en": "...Is that so? Thank you very much for saving our captain. My name is Azel.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:10",
   "offset": 926,
   "jp": "わたし、リース。 ",
-  "en": "",
+  "en": "I'm Reith. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:11",
   "offset": 943,
   "jp": "おいおい…$nこのお嬢さん…ホントに大丈夫？",
-  "en": "",
+  "en": "Hey, hey... Is this young lady... really all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:12",
   "offset": 985,
   "jp": "アマバトに連れて行こうと思うんだ。$n何か素性がわかるかもしれないし、治療を受ければ$nよくなるだろう。",
-  "en": "",
+  "en": "I'm thinking of taking her to Amabat. They may be able to find out who she is, and with treatment she should get better.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:13",
   "offset": 1085,
   "jp": "ふむ、彼女可愛いし$nこのまま紅の旋風に入ってもらっても…$n$nおわぁっ！",
-  "en": "",
+  "en": "Hmm. She's a cute one, so why not have her just join the Tears of Blood...$n$nWhoaaa!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:14",
   "offset": 1155,
   "jp": "きゃっ！　",
-  "en": "",
+  "en": "Eek! ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:15",
   "offset": 1165,
   "jp": "どうしたっ！？",
-  "en": "",
+  "en": "What happened!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:16",
   "offset": 1179,
   "jp": "うーん？　こいつのご機嫌そこねちゃったかなぁ？$n俺がリースの事、可愛いって言ったもんだから。",
-  "en": "",
+  "en": "Hmmm? Have I put my baby here in a bad mood? It must be because I called Reith cute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:17",
   "offset": 1271,
   "jp": "クリスさんっ！$nな、何でそんなに落ち着いて、いられるんですかぁ！$nなんだか怪しげな煙が出てるんですけどっ！$nこれは…ようするに…$nまた失敗したんですよねっ！？",
-  "en": "",
+  "en": "Chris-san! H-how can you be so calm about this!? There's some very suspicious smoke coming out! So this means... In other words... you've failed again, haven't you!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2124:18",
   "offset": 1429,
   "jp": "ふっ、みんなしっかりつかまってろよぉ！$n俺様の素晴らしい腕前で、$n無事着陸してみせようじゃないか。",
-  "en": "",
+  "en": "Heh. Hold on tight, everyone! Just watch a master at work. I'll bring us down safe and sound!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

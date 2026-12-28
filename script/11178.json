@@ -3,9 +3,9 @@
   "id": "11178@40",
   "offset": 40,
   "jp": "リースを捜すぞ。$nそのためには…まず光の園エモンに$n行ってみるしかない。",
-  "en": "",
+  "en": "We're going to find Reith. To do that... our only choice is to go to Emon, Garden of Light, first.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

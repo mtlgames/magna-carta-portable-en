@@ -3,16 +3,16 @@
   "id": "15882:0",
   "offset": 32,
   "jp": "【飛行艇の構造学】$n図表で説明しているが、飛行艇の製作において$nもっとも大事なのは、コアの製作である。$nコアがなかったら、我々は飛行艇を見る事すら$nできなかったはずだ。",
-  "en": "",
+  "en": "'The Structure of Airships'$nAs the diagrams explain, the most important part of building an airship is making its core. Without the core, we would never have laid eyes on an airship at all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15882:1",
   "offset": 200,
   "jp": "飛躍的に進歩してきた魔法学を用いて$nカンの流れを制御する技術や、$n軽くて丈夫な飛行艇の骨格を作る技術等、$n飛行艇の製作作業は最新技術の集大成だとも言える。$n我ら人間より遥かに高度な魔法術を持つヤソンも、$n飛行艇の製作に挑んだと聞いたが、$n未だに成功していない。",
-  "en": "",
+  "en": "Airship construction brings together the latest advances in technology. These include methods of controlling the flow of Chi through the rapidly advancing science of magic, as well as techniques for building a light yet sturdy airframe.$n$nEven the Yason, whose magic far surpasses our own, are said to have attempted to build airships. They have yet to succeed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

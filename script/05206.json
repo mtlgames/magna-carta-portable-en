@@ -3,120 +3,120 @@
   "id": "5206:0",
   "offset": 188,
   "jp": "ボク、星のキャンディが食べたいな。",
-  "en": "",
+  "en": "I wanna eat some Star Candy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:1",
   "offset": 222,
   "jp": "星のキャンディ、持ってない？",
-  "en": "",
+  "en": "Got any Star Candy?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:2",
   "offset": 250,
   "jp": "あぁ、あげるよ。",
-  "en": "",
+  "en": "Yeah, here you go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:3",
   "offset": 266,
   "jp": "だめだ、これは俺の分だ。",
-  "en": "",
+  "en": "No way, this is mine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:4",
   "offset": 290,
   "jp": "星のキャンディ、$n持ってないんでしょ？　うそつき！",
-  "en": "",
+  "en": "You don't really have any Star Candy, do you? Liar!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:5",
   "offset": 340,
   "jp": "ちぇ、おじさんのケチ！",
-  "en": "",
+  "en": "Aw, you're such a cheapskate, mister!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:6",
   "offset": 362,
   "jp": "わーい、ありがとう！$nかわりに、これあげる！",
-  "en": "",
+  "en": "Yaaay, thank you! Here, this is for you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:7",
   "offset": 406,
   "jp": "星のキャンディいかがですか？　$nひとつ３００Sidになります。",
-  "en": "",
+  "en": "Would you like some Star Candy? It's 300 Sid apiece.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:8",
   "offset": 465,
   "jp": "うまそうだね。もらおうか。",
-  "en": "",
+  "en": "Looks good. I'll take one.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:9",
   "offset": 491,
   "jp": "いや、食べたくはない。",
-  "en": "",
+  "en": "No, I don't want any.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:10",
   "offset": 513,
   "jp": "また必要でしたら、いらっしゃってください。",
-  "en": "",
+  "en": "Please come again if you need some.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:11",
   "offset": 555,
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:12",
   "offset": 577,
   "jp": "星のキャンディって、あま～い！",
-  "en": "",
+  "en": "Star Candy is sooo sweet!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:13",
   "offset": 607,
   "jp": "３００Sidでなに買おうかなぁ？",
-  "en": "",
+  "en": "What should I buy with 300 Sid?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5206:14",
   "offset": 636,
   "jp": "お金がないようですね。$nまた、来てください。",
-  "en": "",
+  "en": "You don't seem to have enough money. Please come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

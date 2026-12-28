@@ -3,136 +3,136 @@
   "id": "2161:0",
   "offset": 212,
   "jp": "う、うるさい！$nモンスターと戦うのは初めてだったんだ！",
-  "en": "",
+  "en": "Sh-shut up! It was my first time fighting a monster!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:1",
   "offset": 266,
   "jp": "バカだな、ホント。",
-  "en": "",
+  "en": "Boy, you really are stupid.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:2",
   "offset": 284,
   "jp": "バカバカ言うな！",
-  "en": "",
+  "en": "Stop calling me stupid!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:3",
   "offset": 300,
   "jp": "モンスターと戦ったこともないくせに$n森に来たんだから、バカだろ？　$nお前、なにしに来たんだ？",
-  "en": "",
+  "en": "You came into the woods when you've never even fought a monster. That's stupid, right? What'd you come here for, anyway?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:4",
   "offset": 392,
   "jp": "…うっ…",
-  "en": "",
+  "en": "...Sniff...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:5",
   "offset": 400,
   "jp": "なんだよ、なんで急に泣くんだ？",
-  "en": "",
+  "en": "Hey, what's wrong? Why are you crying all of a sudden?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:6",
   "offset": 430,
   "jp": "バーカ。",
-  "en": "",
+  "en": "Stuuupid.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:7",
   "offset": 438,
   "jp": "なにぃ？",
-  "en": "",
+  "en": "What'd you say!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:8",
   "offset": 446,
   "jp": "ケガするのが怖いんだろう？　$nだから、強くなれないんだよ。$n「傷なくして得るものナシ」ってことさ。",
-  "en": "",
+  "en": "You're scared of getting hurt, aren't you? That's why you can't get strong. You know what they say, \"No pain, no gain.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:9",
   "offset": 544,
   "jp": "教えてやろうか？　$nギャフンといわせたいヤツは誰だ？　$nひと月でそいつを倒せるように特訓してやるよ。",
-  "en": "",
+  "en": "Want me to teach you? Who is it you want to make cry uncle? I'll train you so you can beat him in a month.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:10",
   "offset": 644,
   "jp": "待ってたんだ。",
-  "en": "",
+  "en": "I was waiting for you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:11",
   "offset": 658,
   "jp": "わたしを？　…ホントに？",
-  "en": "",
+  "en": "For me? ...Really?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:12",
   "offset": 682,
   "jp": "うん、お前がこないだ教えてくれた技、 $nすごかった。 $nヒューゴもびっくりしてたよ！",
-  "en": "",
+  "en": "Yeah, that move you taught me the other day was amazing. Even Hugo was surprised!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:13",
   "offset": 764,
   "jp": "かなり上達したな。怖いぐらいだ。",
-  "en": "",
+  "en": "You've gotten a lot better. It's almost scary.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:14",
   "offset": 796,
   "jp": "じゃあ、名前を教えてくれよ。",
-  "en": "",
+  "en": "Then tell me your name.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:15",
   "offset": 824,
   "jp": "いいよ。…お前が勝ったらな。",
-  "en": "",
+  "en": "Okay. ...If you beat me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2161:16",
   "offset": 852,
   "jp": "どうしちゃったのかな…$nいまなら、勝てる自信があるのに…$nいったいどこに行っちゃったんだろう…",
-  "en": "",
+  "en": "I wonder what happened... I'm sure I could win now... Where in the world did you go...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

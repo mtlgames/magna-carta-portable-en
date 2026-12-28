@@ -3,18 +3,18 @@
   "id": "13346@12",
   "offset": 12,
   "jp": "破邪道場・奥伝",
-  "en": "",
+  "en": "Haja Dojo: Advanced",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13346@316",
   "offset": 316,
   "jp": "破邪道場の奥伝をクリア$nするためには、道場の中級師範に$n勝たなければなりません。$n乱火翔烈流は拳術ですので、$n拳術の使える$nキャラクターのみ選べます。",
-  "en": "",
+  "en": "To clear the Advanced rank of the Haja Dojo, you must defeat the dojo's intermediate instructor. Ranka Shoretsu is a fist style, so only characters who can use fist arts can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

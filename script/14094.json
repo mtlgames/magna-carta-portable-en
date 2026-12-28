@@ -3,32 +3,32 @@
   "id": "14094:0",
   "offset": 56,
   "jp": "臭い。",
-  "en": "",
+  "en": "It stinks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14094:1",
   "offset": 62,
   "jp": "下水道ですからね。",
-  "en": "",
+  "en": "Well, it is a sewer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14094:2",
   "offset": 80,
   "jp": "今度は、お前をかばって闘う余裕などない。$nその程度で文句を言うくらいなら、$nさっさと引き返した方がいいぞ。",
-  "en": "",
+  "en": "I can't afford to shield you while I fight this time. If you're going to complain over a little thing like that, you'd better turn back right now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14094:3",
   "offset": 186,
   "jp": "わかったわよ。$n臭いって言っただけなのに。",
-  "en": "",
+  "en": "All right, all right. All I said was that it stinks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,72 +3,72 @@
   "id": "1944:0",
   "offset": 116,
   "jp": "ハッ…ハァ……ハッ…ハッ……ハァ…ハッ…",
-  "en": "",
+  "en": "Hah... hah... Hah... hah... hah... Hah...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1944:1",
   "offset": 156,
   "jp": "う、うわっ…！",
-  "en": "",
+  "en": "Wh-whoa...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1944:2",
   "offset": 170,
   "jp": "この先に村がある。$nお前の面倒をみてくれる者もいるだろう。",
-  "en": "",
+  "en": "There is a village up ahead. Someone there will look after you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1944:3",
   "offset": 228,
   "jp": "うぅっ…でも…僕のせいで…$nみんなが…風月林が…っ！",
-  "en": "",
+  "en": "Ngh... But... it's my fault... Everyone... Fuget Woods is...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1944:4",
   "offset": 280,
   "jp": "お前のせいで、滅んだわけではない。$n今になって…奴らが取り戻しに来ようとはな。",
-  "en": "",
+  "en": "It did not fall because of you. To think... that they would come to take it back now, of all times.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1944:5",
   "offset": 358,
   "jp": "え…？",
-  "en": "",
+  "en": "Huh...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1944:6",
   "offset": 364,
   "jp": "大切な者を守るために、$nその手を血で染める事になるかもしれぬ。$nそれでも…力が欲しいか。",
-  "en": "",
+  "en": "To protect those dear to you, you may have to stain those hands with blood. Even so... do you want power?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1944:7",
   "offset": 452,
   "jp": "ならば、ついて来なさい。",
-  "en": "",
+  "en": "Then come with me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1944:8",
   "offset": 476,
   "jp": "俺は、強くなりたかった。$n何かを守る力ではなく、復讐のための…$n…破壊する力を求めていた。",
-  "en": "",
+  "en": "I wanted to be strong. Not the strength to protect something... I wanted it for revenge. The power to destroy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,200 +3,200 @@
   "id": "1965:0",
   "offset": 308,
   "jp": "だめ…いつまでもこうしてちゃ…$n何とかしなくちゃ…何とか…",
-  "en": "",
+  "en": "No... I can't just stay like this forever... I have to do something... Something...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:1",
   "offset": 366,
   "jp": "何者だ！？",
-  "en": "",
+  "en": "Who's there!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:2",
   "offset": 376,
   "jp": "あの、わたし…",
-  "en": "",
+  "en": "Um, I...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:3",
   "offset": 390,
   "jp": "…ヤソンではないようだな。",
-  "en": "",
+  "en": "...You don't look like a Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:4",
   "offset": 416,
   "jp": "…ごめんなさい。",
-  "en": "",
+  "en": "...I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:5",
   "offset": 432,
   "jp": "失礼。ヤソンかと思って、つい。",
-  "en": "",
+  "en": "Sorry. I took you for a Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:6",
   "offset": 462,
   "jp": "俺の傷を治してくれたのか？",
-  "en": "",
+  "en": "Did you heal my wounds?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:7",
   "offset": 488,
   "jp": "驚かせてすまなかった。$n反射的に剣を抜いてしまうんだ。",
-  "en": "",
+  "en": "Sorry I startled you. I draw my sword on reflex.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:8",
   "offset": 542,
   "jp": "そんなに怖かったのか？$n大魔法作戦に駆り出されるほどの巫女なら、$nこれくらい平気だろう？",
-  "en": "",
+  "en": "Were you that scared? A Priestess good enough to be called up for the great magic operation shouldn't be bothered by this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:9",
   "offset": 630,
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:10",
   "offset": 634,
   "jp": "巫女じゃないのか？",
-  "en": "",
+  "en": "Aren't you a Priestess?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:11",
   "offset": 652,
   "jp": "わたしは…ごめんなさい。$n何も思い出せないの。",
-  "en": "",
+  "en": "I'm... I'm sorry. I can't remember anything.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:12",
   "offset": 698,
   "jp": "冗談じゃないぜ…",
-  "en": "",
+  "en": "You've got to be kidding me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:13",
   "offset": 714,
   "jp": "目を覚ましたらここにいたの。$nそれから、あなたを見つけたんだけど、$nいくら揺すっても反応がなくて…$n何とか助けなくちゃって思って…",
-  "en": "",
+  "en": "When I woke up, I was here. Then I found you, but no matter how much I shook you, you didn't respond... I thought, I have to save him somehow...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:14",
   "offset": 844,
   "jp": "無意識で回復術を使ったってわけか。$n回復術は、アマバトの巫女だけの特技だったな。",
-  "en": "",
+  "en": "So you used healing magic without knowing it. Only the Priestesses of Amabat can do that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:15",
   "offset": 924,
   "jp": "アマバトって何？",
-  "en": "",
+  "en": "What's Amabat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:16",
   "offset": 940,
   "jp": "本当に何も思い出せないようだな。",
-  "en": "",
+  "en": "You really can't remember anything, can you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:17",
   "offset": 972,
   "jp": "名前も覚えていないのか？",
-  "en": "",
+  "en": "You don't even remember your name?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:18",
   "offset": 996,
   "jp": "リース…？",
-  "en": "",
+  "en": "Reith...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:19",
   "offset": 1006,
   "jp": "リースか…これからそう呼ぶよ。",
-  "en": "",
+  "en": "Reith, huh... That's what I'll call you, then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:20",
   "offset": 1036,
   "jp": "行こう。$n俺を助けてくれたお礼と言ってはなんだが$nアマバトまで連れて行ってやる。",
-  "en": "",
+  "en": "Let's go. It's not much of a thank-you for saving me, but I'll take you to Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:21",
   "offset": 1116,
   "jp": "うん。…あのぅ…？",
-  "en": "",
+  "en": "Okay. ...Um...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:22",
   "offset": 1134,
   "jp": "俺は、カリンツだ。",
-  "en": "",
+  "en": "I'm Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:23",
   "offset": 1152,
   "jp": "うん…カリンツ。",
-  "en": "",
+  "en": "Okay... Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1965:24",
   "offset": 1168,
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

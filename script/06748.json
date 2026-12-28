@@ -3,80 +3,80 @@
   "id": "6748:0",
   "offset": 128,
   "jp": "てこずらせる野郎だな。",
-  "en": "",
+  "en": "You sure don't go down easy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6748:1",
   "offset": 150,
   "jp": "ふざけるなっ。まだまだだ！",
-  "en": "",
+  "en": "Don't mock me. I'm not finished yet!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6748:2",
   "offset": 176,
   "jp": "うっ！",
-  "en": "",
+  "en": "Urgh!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6748:3",
   "offset": 182,
   "jp": "もうやめて…もう…$n終わりにしようよ。",
-  "en": "",
+  "en": "Please, stop... Enough... Let's put an end to this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6748:4",
   "offset": 220,
   "jp": "そうだな…$n…こういう結末も、悪くない。",
-  "en": "",
+  "en": "You're right... An ending like this... isn't so bad.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6748:5",
   "offset": 260,
   "jp": "忘れるな。$nテュルボは…これからも健在するだろう…$n彼が、生きている限り…",
-  "en": "",
+  "en": "Don't forget. Turvo... will live on... for as long as he is alive...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6748:6",
   "offset": 334,
   "jp": "何の話だ？",
-  "en": "",
+  "en": "What are you talking about?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6748:7",
   "offset": 344,
   "jp": "秘密結社を仕切っているのは、$n第三の男…ネイカン…奴が願う世界…$n光の樹が…人間も…もう、遅すぎる…",
-  "en": "",
+  "en": "The one who runs the secret society is... the third man... Neikan... The world he wishes for... The Tree of Light... and the humans, too... It's already... too late...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6748:8",
   "offset": 444,
   "jp": "やつが願う世界…光の樹が…$n人間も…もう遅すぎる…。",
-  "en": "",
+  "en": "The world he wishes for... The Tree of Light... and the humans, too... It's already too late...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6748:9",
   "offset": 496,
   "jp": "なんで、こんな事になっちゃったんだよ…$nずっと騙されてたって、あたしは……$n$n…バカヤロウ…",
-  "en": "",
+  "en": "Why did it have to turn out like this...? Even if you were fooling me all along, I still...$n$n...You damn fool...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,128 +3,128 @@
   "id": "5642:0",
   "offset": 200,
   "jp": "インビュルク城ね…$n村から村への道とは違って、個人所有の城から城、$nすなわち、浮遊城へのルートは明確じゃないの。$n魔法師達は、外部からの侵入を防ぐために、$n結界を張る事が多いわ。",
-  "en": "",
+  "en": "Inburg Castle... The roads between villages are easy enough to follow, but the routes between privately owned Floating Castles aren't so clear. Mages often put up Barriers to keep outsiders from getting in.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:1",
   "offset": 378,
   "jp": "とりあえず、情報を集めるのが先だな。",
-  "en": "",
+  "en": "Gathering information comes first, then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:2",
   "offset": 414,
   "jp": "そうだな。こんなところで話してたって$n頭が痛くなるだけだ。当たって砕けようぜ。$n…って砕けちゃ困るけどさ。",
-  "en": "",
+  "en": "True. Standing around here talking will only give us a headache. Let's go for broke. ...Not that I'd like us to end up broken, mind you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:3",
   "offset": 520,
   "jp": "では、すぐに出発しよう。",
-  "en": "",
+  "en": "Then we leave right away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:4",
   "offset": 544,
   "jp": "あ、待ってください。",
-  "en": "",
+  "en": "Oh, please wait.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:5",
   "offset": 564,
   "jp": "どうした？",
-  "en": "",
+  "en": "What is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:6",
   "offset": 574,
   "jp": "それが、実は…$n今日は隊長の誕生日なんです。$nおめでとうございます！",
-  "en": "",
+  "en": "Well, the truth is... today is your birthday, Captain. Happy birthday!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:7",
   "offset": 642,
   "jp": "誕生日なんてくだらねぇ。$n傭兵なんてのはな、いつ死ぬかわからないんだぜ。",
-  "en": "",
+  "en": "Birthdays are a load of crap. A mercenary never knows when he's gonna die.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:8",
   "offset": 714,
   "jp": "ハレンさん…",
-  "en": "",
+  "en": "Haren-san...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:9",
   "offset": 726,
   "jp": "でも、誕生日をお祝いするのは悪くないわ。$nおめでとう、カリンツ。",
-  "en": "",
+  "en": "But there's nothing wrong with celebrating a birthday. Happy birthday, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:10",
   "offset": 790,
   "jp": "おっ、それじゃリースにも教えてあげなくちゃ。",
-  "en": "",
+  "en": "Ooh, then we'll have to tell Reith about it, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:11",
   "offset": 834,
   "jp": "やめろよ。",
-  "en": "",
+  "en": "Don't.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:12",
   "offset": 844,
   "jp": "ん～？　もしかして、照れてるのかぁ？",
-  "en": "",
+  "en": "Hmmm? Don't tell me you're feeling shy?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:13",
   "offset": 880,
   "jp": "いまは、そんな暇ないだろう？",
-  "en": "",
+  "en": "We don't have time for that right now, do we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:14",
   "offset": 908,
   "jp": "やっぱ照れてるんだ～？",
-  "en": "",
+  "en": "So you aaare feeling shy?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5642:15",
   "offset": 930,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

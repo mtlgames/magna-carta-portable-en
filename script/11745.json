@@ -3,56 +3,56 @@
   "id": "11745:0",
   "offset": 92,
   "jp": "カリンツがあれじゃあ…なんにもできないな。",
-  "en": "",
+  "en": "With Calintz like that... there's nothing we can do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11745:1",
   "offset": 134,
   "jp": "ちくしょう…あの野郎、$n自分ひとりだけが辛いつもりか？　$n弱すぎるぜ…まったく。$nもう紅の旋風も終わりだな。$nあんな奴を隊長にしてたなんて…",
-  "en": "",
+  "en": "Dammit... Does that bastard think he's the only one hurtin'? He's too damn weak... Sheesh. Guess the Tears of Blood's finished, too. Can't believe we had a guy like that for a captain...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11745:2",
   "offset": 274,
   "jp": "そんなこと言わないで下さい、ハレンさん。$n隊長は絶対に元の強い姿で戻ってくるはずです。$n$n絶対に…",
-  "en": "",
+  "en": "Please don't say that, Haren-san. The captain will come back as strong as he used to be. I know he will.$n$nI just know it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11745:3",
   "offset": 372,
   "jp": "そうだな。もしかしたら、いまがあいつを$nより強くしてくれる試練なのかも知れない。$nこれを乗り越える事さえできたら…",
-  "en": "",
+  "en": "That's right. This just might be the trial that'll make him even stronger. If he can only get through it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11745:4",
   "offset": 486,
   "jp": "隊長は必ず乗り越えます。$n僕達はただ、笑顔で帰ってくる隊長を$n待っていればいいんです。",
-  "en": "",
+  "en": "The captain will get through it, no matter what. All we have to do is wait for him to come back with a smile on his face.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11745:5",
   "offset": 572,
   "jp": "そうよね、アゼル。$n私達はカリンツが戻ってくるのを待つしかないわ。$nもちろん私達の隊長としてね。$nカリンツ…$nこれからは、自分との戦いになるのでしょうね…",
-  "en": "",
+  "en": "You're right, Azel. All we can do is wait for Calintz to come back. As our captain, of course. Calintz... From here on, I suppose it will be a battle with yourself...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11745:6",
   "offset": 726,
   "jp": "では、俺達はアイツが帰って来るのを$n光の園エモンで待つとするか。",
-  "en": "",
+  "en": "Well then, what do you say we wait for him at Emon, Garden of Light?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

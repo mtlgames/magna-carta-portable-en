@@ -3,18 +3,18 @@
   "id": "13350@12",
   "offset": 12,
   "jp": "拍周道場・初伝",
-  "en": "",
+  "en": "Hakushu Dojo: Beginner",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13350@316",
   "offset": 316,
   "jp": "拍周道場の初伝をクリア$nするためには、１回の攻撃で$n丸太を撃破しなければ$nなりません。$n大地脈動流は拳術ですので、$n拳術の使えるキャラクターのみ$n選べます。",
-  "en": "",
+  "en": "To clear the Beginner rank of the Hakushu Dojo, you must destroy a log with a single attack. Daichi Myakudo is a fist style, so only characters who can use fist arts can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

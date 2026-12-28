@@ -3,16 +3,16 @@
   "id": "13578:0",
   "offset": 32,
   "jp": "人間だっ！！",
-  "en": "",
+  "en": "Humans!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13578:1",
   "offset": 44,
   "jp": "情報は本当だった！$n人間が、新しい侵入ルートを見つけ出したんだ！",
-  "en": "",
+  "en": "The information was true! The humans have found a new way in!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

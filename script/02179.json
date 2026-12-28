@@ -3,8 +3,8 @@
   "id": "2179:0",
   "offset": 20,
   "jp": "患者さんですね。$nさぁ、こちらへどうぞ。",
-  "en": "",
+  "en": "This is the patient, yes? Please, bring her this way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

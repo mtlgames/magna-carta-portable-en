@@ -3,80 +3,80 @@
   "id": "11425:0",
   "offset": 128,
   "jp": "バカどもめが！$nまだ準備が整ってないのに！",
-  "en": "",
+  "en": "Those idiots! We're not even ready yet!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11425:1",
   "offset": 170,
   "jp": "いくつかの有力部族の私兵が$n勝手に動いています。このまま続けば、$n反乱として鎮圧される恐れが…",
-  "en": "",
+  "en": "The private troops of several powerful tribes are acting on their own. If this continues, I fear it will be put down as a revolt...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11425:2",
   "offset": 264,
   "jp": "とっくに立派な反乱になってるわ！$n私兵が勝手に動いてる？$nこれが反乱じゃなくて、何なのよ！？",
-  "en": "",
+  "en": "It's been a full-blown revolt for some time now! Private troops acting on their own? If that isn't a revolt, what is!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11425:3",
   "offset": 356,
   "jp": "混乱に乗じて始末しようとした$n人間の捕虜ですが…姿を見失ってしまいました。",
-  "en": "",
+  "en": "As for the human prisoner we meant to dispose of in the confusion... we have lost sight of him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11425:4",
   "offset": 430,
   "jp": "なによ！　$nまるっきり計画と違うじゃない！",
-  "en": "",
+  "en": "What!? This is nothing at all like the plan!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11425:5",
   "offset": 472,
   "jp": "…いいえ、これでよかったのよ。$nオルハが、あの妙な人間の女を捜すのに、$n気をとられてるうちに…$n女王陛下の信頼をいい事に陛下の判断を惑わせ、$n人間と結託していたという噂を流せばいい。$nだから、捕虜も逃してやったのだと。",
-  "en": "",
+  "en": "...No, it's better this way. While Orha is busy searching for that strange human woman... we can spread a rumor. That he took advantage of Her Majesty's trust, clouded her judgment, and was in league with the humans. And that is why he let the prisoner go, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11425:6",
   "offset": 690,
   "jp": "人間の捕虜とオルハを接触させるのよ！$nどんな手を使ってでも、疑惑を作り上げなさい！$nいいわね！？",
-  "en": "",
+  "en": "Make sure Orha meets the human prisoner! Do whatever it takes to make him look guilty! Is that clear!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11425:7",
   "offset": 786,
   "jp": "は、はっ！　わかりました。",
-  "en": "",
+  "en": "Y-yes, ma'am! Understood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11425:8",
   "offset": 812,
   "jp": "わかったら、さっさとやりなさい！",
-  "en": "",
+  "en": "If you understand, then get to it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11425:9",
   "offset": 844,
   "jp": "もう後戻りはできないわ。$n計画を変更しなければ…",
-  "en": "",
+  "en": "There's no turning back now. I must change the plan...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

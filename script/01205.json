@@ -3,24 +3,24 @@
   "id": "1205:0",
   "offset": 44,
   "jp": "ホーンギガを捕らえに来たと？$nふっ、てめえらの実力でできると思うのか？$nとっとっと消えたらどうだ？",
-  "en": "",
+  "en": "You came to catch the Horn Giga? Hah! Ya think you lot are good enough for that? Why don't ya beat it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1205:1",
   "offset": 142,
   "jp": "お前も捕らえに来たのか？$nそれなら勝負しようぜ。",
-  "en": "",
+  "en": "You here to catch it, too? Then let's make it a contest.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1205:2",
   "offset": 190,
   "jp": "こいつか・・・",
-  "en": "",
+  "en": "So this is the one...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

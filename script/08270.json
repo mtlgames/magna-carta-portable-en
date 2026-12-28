@@ -3,88 +3,88 @@
   "id": "8270:0",
   "offset": 140,
   "jp": "カリンツ、母上からの頼みがある。",
-  "en": "",
+  "en": "Calintz, I have a request from my mother.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:1",
   "offset": 172,
   "jp": "ん？　どんな事だ？",
-  "en": "",
+  "en": "Hm? What is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:2",
   "offset": 190,
   "jp": "ノティアのアレックス殿が母上に謁見するため、$nアマバトへ来たがってるそうだ。",
-  "en": "",
+  "en": "It seems Alex-dono of Notia wishes to come to Amabat for an audience with her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:3",
   "offset": 266,
   "jp": "しかし、高所恐怖症のアレックス殿は、$nアジャ・ウィングに乗れないらしいのだ。",
-  "en": "",
+  "en": "However, Alex-dono is afraid of heights and apparently cannot travel by Aja Wing airship.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:4",
   "offset": 342,
   "jp": "頼みというのはアレックス殿を$nノティアからアマバトまで案内してほしいのだ。",
-  "en": "",
+  "en": "My mother would like you to escort Alex-dono from Notia to Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:5",
   "offset": 416,
   "jp": "ラドリンヌ様の事については$nリース達に任せたはずだが。$nアマバトにリースはいないのか？",
-  "en": "",
+  "en": "I thought we'd left Ladrinne-sama's affairs to Reith and the others. Isn't Reith in Amabat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:6",
   "offset": 502,
   "jp": "ああ、リース達は何者かから手紙を受けて$nどこかへ向かったらしい。$n$nだが心配はするな。$n巫者からの報告だと、$nその者に会いに行くと言っていたようだ。",
-  "en": "",
+  "en": "Ah, it seems Reith's group received a letter from someone and set off somewhere.$n$nBut don't worry. According to the Priest's report, they said they were going to meet that person.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:7",
   "offset": 650,
   "jp": "紅の旋風の本部にアジャ・ウィングを$n送ってやるから、$nそれに乗ってノティアへ向かってくれ。$nその後、アレックス殿を連れて$nアマバトまで来てほしい。",
-  "en": "",
+  "en": "I will send an Aja Wing airship to the Tears of Blood HQ. Take it to Notia, then escort Alex-dono to Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:8",
   "offset": 796,
   "jp": "わかった。ヒューゴ。",
-  "en": "",
+  "en": "Got it, Hugo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:9",
   "offset": 816,
   "jp": "いつもすまんな。",
-  "en": "",
+  "en": "I'm sorry to keep imposing on you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8270:10",
   "offset": 832,
   "jp": "ああ、いいさ。",
-  "en": "",
+  "en": "It's fine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

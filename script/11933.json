@@ -3,88 +3,88 @@
   "id": "11933:0",
   "offset": 140,
   "jp": "無駄だ。$nお前の攻撃など、俺にはすべて丸見えだぞ。",
-  "en": "",
+  "en": "It is useless. I can see right through every one of your attacks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:1",
   "offset": 190,
   "jp": "ヒューゴ…",
-  "en": "",
+  "en": "Hugo...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:2",
   "offset": 200,
   "jp": "カリンツ。お前はいつも無謀だったな。$nお前が勝ち続ける限り、その無謀さは$n勇気として賞賛されてきた。$nだがな、お前より強い相手に出会ったら$n慢心になるだけだ。",
-  "en": "",
+  "en": "Calintz. You always were reckless. As long as you kept winning, that recklessness was praised as courage. But once you meet an opponent stronger than you, it is nothing but conceit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:3",
   "offset": 358,
   "jp": "隊長！",
-  "en": "",
+  "en": "Captain!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:4",
   "offset": 364,
   "jp": "ふ、出来損ないのペットを飼っていたのか？$n今度こそ、あの世に送ってやるぞ。",
-  "en": "",
+  "en": "Heh. So you've been keeping that sorry excuse for a pet? This time, I shall see to it that it stays dead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:5",
   "offset": 438,
   "jp": "あの男…生きていたのか！",
-  "en": "",
+  "en": "That man... He's still alive!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:6",
   "offset": 462,
   "jp": "みんな逃げろ！",
-  "en": "",
+  "en": "Everyone, run!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:7",
   "offset": 476,
   "jp": "これはすべてっ、お前達が招いた結果だ！$n分かったら、早く行け！",
-  "en": "",
+  "en": "You brought all of this... on yourselves! If you've got that, then get going, quick!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:8",
   "offset": 538,
   "jp": "ジェカルトを探せ。",
-  "en": "",
+  "en": "Find Zekart.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:9",
   "offset": 556,
   "jp": "まだ何か勘違いしているようだな。$n５０年前の八英雄など、すでに時代遅れなんだよ。",
-  "en": "",
+  "en": "You still seem to be under some delusion. The Eight Heroes of fifty years ago are already relics of the past.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11933:10",
   "offset": 636,
   "jp": "みんな急げ！",
-  "en": "",
+  "en": "Everyone, hurry!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

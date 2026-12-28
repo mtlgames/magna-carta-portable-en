@@ -3,64 +3,64 @@
   "id": "11432:0",
   "offset": 104,
   "jp": "カリンツ…！？",
-  "en": "",
+  "en": "Calintz...!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11432:1",
   "offset": 118,
   "jp": "よりによって、こんなところで……",
-  "en": "",
+  "en": "Here, of all places...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11432:2",
   "offset": 150,
   "jp": "さあ、始めよう！",
-  "en": "",
+  "en": "Come on, let's get started!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11432:3",
   "offset": 166,
   "jp": "日ごろのうっぷんを晴らさせてもらうぜ！！",
-  "en": "",
+  "en": "I've been waitin' a long time to take my frustrations out on you bastards!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11432:4",
   "offset": 206,
   "jp": "裏切るのか！？",
-  "en": "",
+  "en": "You're betraying us!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11432:5",
   "offset": 220,
   "jp": "とんでもない。俺達の仲間は$n最初からお前らじゃなく、あっちなんだ。",
-  "en": "",
+  "en": "Hardly. We've been on their side from the start. You were never our comrades.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11432:6",
   "offset": 286,
   "jp": "紅の旋風も、これからはエリュネドの敵だ！",
-  "en": "",
+  "en": "From now on, the Tears of Blood is an enemy of the Elyuned Order, too!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11432:7",
   "offset": 326,
   "jp": "そう思ってもらった方が助かるな。",
-  "en": "",
+  "en": "It makes things easier for me if you see it that way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

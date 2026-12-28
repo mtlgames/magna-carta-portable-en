@@ -3,88 +3,88 @@
   "id": "2153:0",
   "offset": 140,
   "jp": "どうした？$nブラストワームの姿は見当たらぬようだが？",
-  "en": "",
+  "en": "What is this? I see no sign of the Blast Worm.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:1",
   "offset": 192,
   "jp": "死にました。$n奪還に来たブラストワームが、$n情報を渡す訳にはいかないと、自爆したのです。",
-  "en": "",
+  "en": "He's dead, sir. A Blast Worm who came to recover him blew them both up, saying they couldn't let us have the information.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:2",
   "offset": 280,
   "jp": "そうか…$n任務遂行、ご苦労だった。$nリースは牢にいる、出してやれ。",
-  "en": "",
+  "en": "I see... You have carried out your mission. Well done. Reith is in the cell. Let her out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:3",
   "offset": 346,
   "jp": "待ちたまえ！$n生け捕りにできなかったなら、任務は失敗だ。$n$nあのリースとやらが、本当に巫女なのかどうか、$nまず、確認するべきなのではないかね？",
-  "en": "",
+  "en": "Now hold on! If you failed to take him alive, then the mission is a failure!$n$nShouldn't we first confirm whether this Reith person is truly a priestess at all?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:4",
   "offset": 488,
   "jp": "どうぞお確かめください。$n彼女は、神力を持っています。$n私の傷を治してくれたのが、その証拠です。",
-  "en": "",
+  "en": "Please, confirm it for yourself. She has divine power. The proof is that she healed my wounds.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:5",
   "offset": 584,
   "jp": "彼の言うとおりでしょう。$n私はカリンツを信じます。",
-  "en": "",
+  "en": "It must be as he says. I trust Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:6",
   "offset": 634,
   "jp": "何を言うのだ、将軍！？$n貴官がそのように甘い顔をするから、$n紅の旋風が勝手な事をするのではないか！",
-  "en": "",
+  "en": "What are you saying, General!? It's because you go so easy on them that the Tears of Blood does whatever it pleases!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:7",
   "offset": 732,
   "jp": "彼らは自分達の命を賭けて、$n危険な任務を遂行しているのです。$n$n連合軍こそ、彼らに感謝するべきでは$nありませんか？",
-  "en": "",
+  "en": "They stake their own lives to carry out dangerous missions.$n$nIsn't it rather the Alliance that ought to be grateful to them?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:8",
   "offset": 846,
   "jp": "功績を認める事には、私もやぶさかではない。$nだが、これ以上やっかい事を引き起こされるのは、$nごめんこうむりたいですな。 ",
-  "en": "",
+  "en": "I am not unwilling to acknowledge their achievements. But I will not stand for them stirring up any more trouble than they already have! ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:9",
   "offset": 965,
   "jp": "…気にするな。$n何はともあれ、ご苦労だった。$nリースを牢から出してやれ。",
-  "en": "",
+  "en": "...Pay it no mind. In any case, well done. Let Reith out of the cell.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2153:10",
   "offset": 1037,
   "jp": "ありがとうございます、将軍。",
-  "en": "",
+  "en": "Thank you, General.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,88 +3,88 @@
   "id": "3939:0",
   "offset": 140,
   "jp": "このあたりには、$nヤソンが召喚したモンスターが$n出現するようだから、注意して。",
-  "en": "",
+  "en": "It looks like monsters summoned by the Yason appear around here, so be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:1",
   "offset": 218,
   "jp": "動き回る時には、$n『カウンターモード』を使うように！$n…気をつけろ。",
-  "en": "",
+  "en": "When you move around, use 'Alert Mode'! ...Watch yourselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:2",
   "offset": 286,
   "jp": "『カウンターモード』ですか…$n初耳です。どういうものなのですか？",
-  "en": "",
+  "en": "'Alert Mode'...? I've never heard of that. What is it, exactly?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:3",
   "offset": 350,
   "jp": "まわりを用心深く見渡しながら、$n移動するモードの事に決まってるだろ？$n$nＲボタンを押すたびに、$nモードが切り替わるから覚えときな！",
-  "en": "",
+  "en": "It's the mode where ya keep a sharp eye out all around while ya move. What else would it be?$n$nEvery time ya press the R button, the mode switches, so remember that!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:4",
   "offset": 480,
   "jp": "安全が確認された時は、$n『ダッシュモード』ですばやく移動する。$n$n切り替えは『カウンターモード』の状態で$n再びＲボタンを押すんだ。",
-  "en": "",
+  "en": "Once ya know the coast is clear, ya move fast in 'Dash Mode'.$n$nTo switch, just press the R button again while you're in 'Alert Mode'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:5",
   "offset": 610,
   "jp": "ただし『ダッシュモード』で移動している時は、こっちから先制攻撃ができないから注意するんだぜ。",
-  "en": "",
+  "en": "But watch out. When you're movin' in 'Dash Mode', ya can't get in the first strike.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:6",
   "offset": 702,
   "jp": "なるほど、わかりました。$nつまり『カウンターモード』で移動している時に、$n敵の後方に回って○ボタンで攻撃すれば、$nこっちから先制攻撃を仕掛ける事が$nできるんですね。",
-  "en": "",
+  "en": "I see. Understood. In other words, if we circle around behind an enemy while moving in 'Alert Mode' and attack with the ○ button, we can be the ones to strike first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:7",
   "offset": 866,
   "jp": "よし、準備はいいな？$n時間がない…『大魔法陣』に急ごう！",
-  "en": "",
+  "en": "All right, is everyone ready? We're out of time... To the 'Magic Circle', quickly!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:8",
   "offset": 922,
   "jp": "後、忘れちゃならないのが休憩だ！　$n戦闘ができるフィールドで□ボタンを押すと、$n座って休む事ができるぞ。$n座ってる間中、どんどんHPが回復されるからな。$nしかし、休憩中に△ボタンを押してメニュー画面を$n表示させていると回復しないから注意しろよ。",
-  "en": "",
+  "en": "One more thing ya can't forget is restin'! Press the □ button in any field where ya can fight and you'll sit down for a breather. Your HP keeps comin' back the whole time you're sittin'.$n$nBut ya don't recover while you've got the menu screen open with the △ button, so watch out for that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:9",
   "offset": 1164,
   "jp": "そうなんですか。でも、休んでる時にモンスターに$n攻撃されるとどうなっちゃうんです？",
-  "en": "",
+  "en": "Is that so? But what happens if a monster attacks us while we are resting?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3939:10",
   "offset": 1246,
   "jp": "そりゃ奇襲を受けるに決まってるだろ？　$nだから休みたい時は周りにモンスターが$nいない事を確認してからやるんだぞ。",
-  "en": "",
+  "en": "Ya get ambushed, what else? So when ya wanna rest, make damn sure there ain't any monsters around first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

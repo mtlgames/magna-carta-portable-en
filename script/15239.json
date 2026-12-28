@@ -3,416 +3,416 @@
   "id": "15239:0",
   "offset": 632,
   "jp": "ここから北へ進むと北氷原があるんだ。",
-  "en": "",
+  "en": "Head north from here and you'll come to the North Icefield.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:1",
   "offset": 668,
   "jp": "興味本位で行くにはお勧めできない場所だな。",
-  "en": "",
+  "en": "I wouldn't recommend going there just to satisfy your curiosity.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:2",
   "offset": 710,
   "jp": "北氷原にはふたつしかない。$n氷と寒さ。それ以外には何も無い。",
-  "en": "",
+  "en": "There are only two things in the North Icefield: ice and cold. Apart from those, there's nothing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:3",
   "offset": 770,
   "jp": "バイエルの魔法師になるのは難しいらしいよ。",
-  "en": "",
+  "en": "They say it's hard to become a Mage of Bayer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:4",
   "offset": 812,
   "jp": "魔法師達がふんぞり返ってみえるのも、$nそのためだよ。",
-  "en": "",
+  "en": "That's the reason the Mages look so high and mighty.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:5",
   "offset": 864,
   "jp": "厳しい修行をこなしてこそ魔法師になれるんだ。",
-  "en": "",
+  "en": "Only those who get through the harsh training can become Mages.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:6",
   "offset": 908,
   "jp": "バイエルは、もともと魔法師が建てた国なんだ。",
-  "en": "",
+  "en": "Bayer was founded by Mages in the first place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:7",
   "offset": 952,
   "jp": "だから伝統的に魔法師だけが君主になれる。",
-  "en": "",
+  "en": "So by tradition, only a Mage can become its ruler.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:8",
   "offset": 992,
   "jp": "バイエルの歴史の中で魔法師以外の者が$n君主になった事はないんだ。",
-  "en": "",
+  "en": "In all of Bayer's history, no one but a Mage has ever ruled here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:9",
   "offset": 1056,
   "jp": "魔法では世の中を変えられないわ。",
-  "en": "",
+  "en": "Magic can't change the world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:10",
   "offset": 1088,
   "jp": "でも世の中を変えるための力にはなる。",
-  "en": "",
+  "en": "But it can lend strength to those who would.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:11",
   "offset": 1124,
   "jp": "魔法は万能ではないけど、$nきっかけにはなるでしょう。新しい時代を$n迎えるための小さな変化でしょうけど。",
-  "en": "",
+  "en": "Magic isn't all-powerful, but it can set things in motion. Only a small change, perhaps, on the way to a new age.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:12",
   "offset": 1226,
   "jp": "マグナカルタですって？",
-  "en": "",
+  "en": "The Magna Carta, you say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:13",
   "offset": 1248,
   "jp": "魔法に長けている我がバイエルですら$n不可能なのよ。",
-  "en": "",
+  "en": "Even we of Bayer, with all our mastery of magic, can't manage that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:14",
   "offset": 1298,
   "jp": "私達以外に、誰がマグナカルタを起こせるの？$n私達が出来なかったら誰にも出来ないわ。",
-  "en": "",
+  "en": "Who besides us could ever invoke the Magna Carta? If we can't do it, then no one can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:15",
   "offset": 1380,
   "jp": "戦争はマラカットの人間とヤソンの間での$n問題でしょう？",
-  "en": "",
+  "en": "The war is a matter between the people of Maracatte and the Yason, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:16",
   "offset": 1434,
   "jp": "私はまだ、どうしてバイエルが$n参戦しなきゃいけないのか、理由がわかんないわ。",
-  "en": "",
+  "en": "I still don't see any reason why Bayer has to join in.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:17",
   "offset": 1510,
   "jp": "戦争好き同士の無駄事に$n巻き込まれたくないわね。",
-  "en": "",
+  "en": "I'd rather not get dragged into a pointless squabble between warmongers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:18",
   "offset": 1558,
   "jp": "ひょっとしたら光の樹にマグナカルタの$n秘密が眠ってるかもしれぬ。",
-  "en": "",
+  "en": "Perhaps the secret of the Magna Carta lies sleeping in the Tree of Light, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:19",
   "offset": 1622,
   "jp": "光の樹がどんな働きをするのかが$n解明されれば、マグナカルタを$n我らの物にする事ができるじゃろうな。",
-  "en": "",
+  "en": "If we could figure out just what the Tree of Light does, we might well make the Magna Carta our own, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:20",
   "offset": 1720,
   "jp": "光の樹じゃ！　$nそれがヤソンに与える影響を調べるんじゃ！",
-  "en": "",
+  "en": "The Tree of Light, I tell you! We must study the effect it has on the Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:21",
   "offset": 1776,
   "jp": "アグレイアンは血迷っている！",
-  "en": "",
+  "en": "Agreian has lost his mind!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:22",
   "offset": 1804,
   "jp": "あんな奴が連合軍の将軍とは！",
-  "en": "",
+  "en": "To think that a man like that is a general of the Alliance!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:23",
   "offset": 1832,
   "jp": "誰かがあやつを止めねば、大変な事になるぞ！",
-  "en": "",
+  "en": "Somebody has to stop him, or there'll be a disaster!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:27",
   "offset": 1874,
   "jp": "僕達は、数十年間マグナカルタを$n研究しております。",
-  "en": "",
+  "en": "We have been researching the Magna Carta for several decades.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:28",
   "offset": 1924,
   "jp": "僕達はそれが特定の者だけが使える力だと$n推測しております。",
-  "en": "",
+  "en": "Our theory is that it is a power only certain people can use.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:29",
   "offset": 1982,
   "jp": "神力のように生まれ持つ力でしょうか？$n確かな事はまだわかりません。",
-  "en": "",
+  "en": "Could it be a power one is born with, like divine power? We don't know anything for certain yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:30",
   "offset": 2048,
   "jp": "魔法や神力は、すべてを破壊できるような$n絶対的な力ではありません。",
-  "en": "",
+  "en": "Neither magic nor divine power is an absolute power that can destroy everything.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:31",
   "offset": 2114,
   "jp": "人は、魔法や神力に頼ろうとする$n傾向があります。",
-  "en": "",
+  "en": "People have a tendency to rely on magic and divine power.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:32",
   "offset": 2162,
   "jp": "万物はカンからは自由になれませんし、$nカンを人の力で制御するのも限界があります。",
-  "en": "",
+  "en": "Nothing in creation is free from the influence of Chi, and there are limits to how much control humans can exert over it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:33",
   "offset": 2242,
   "jp": "おいしいもの食べたいなぁ…",
-  "en": "",
+  "en": "I wanna eat something yummy...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:34",
   "offset": 2268,
   "jp": "あー、あそこのパンが食べたいなぁ。",
-  "en": "",
+  "en": "Ohh, I wanna eat that bread over there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:35",
   "offset": 2302,
   "jp": "…おごってくれないんだ…",
-  "en": "",
+  "en": "...You're not gonna buy me any, huh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:36",
   "offset": 2326,
   "jp": "私、大きくなったらお父さんと結婚する！",
-  "en": "",
+  "en": "When I grow up, I'm gonna marry my daddy!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:37",
   "offset": 2364,
   "jp": "私のお父さんは最高なんだよ！$n世界一なのよ！",
-  "en": "",
+  "en": "My daddy's the greatest! He's the best in the whole world!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:39",
   "offset": 2408,
   "jp": "バイルックスの装備屋",
-  "en": "",
+  "en": "Bairux Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:40",
   "offset": 2428,
   "jp": "いらっしゃいませ。$nバイルックスの装備屋でございます。",
-  "en": "",
+  "en": "Welcome. This is the equipment shop of Bairux.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:41",
   "offset": 2482,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:42",
   "offset": 2542,
   "jp": "バイエルのバイルックスの$n装備屋",
-  "en": "",
+  "en": "Equipment Shop of Bairux in Bayer",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:43",
   "offset": 2574,
   "jp": "バイルックスの道具屋",
-  "en": "",
+  "en": "Bairux Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:44",
   "offset": 2594,
   "jp": "魔法都市、バイルックスの道具屋でございます。",
-  "en": "",
+  "en": "Welcome to the item shop of Bairux, city of magic.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:45",
   "offset": 2638,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:46",
   "offset": 2698,
   "jp": "バイエルのバイルックスの$n道具屋",
-  "en": "",
+  "en": "Item Shop of Bairux in Bayer",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:47",
   "offset": 2730,
   "jp": "バイルックスの占い屋",
-  "en": "",
+  "en": "Bairux Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:48",
   "offset": 2750,
   "jp": "いらっしゃいませ！$n占いはいかがですか？",
-  "en": "",
+  "en": "Welcome! Would you care to have your fortune told?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:49",
   "offset": 2790,
   "jp": "これからの旅先、$n幸運が共にあることを祈っております。",
-  "en": "",
+  "en": "May good fortune go with you wherever your travels take you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:50",
   "offset": 2844,
   "jp": "バイルックスの工房",
-  "en": "",
+  "en": "Bairux Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:51",
   "offset": 2862,
   "jp": "私がバイルックスの工房の主人です。$n最高の装備を作っております。",
-  "en": "",
+  "en": "I am the owner of the Bairux workshop. We make the finest equipment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:52",
   "offset": 2926,
   "jp": "強力な装備がご入用でしたら、$nいつでもお越し下さい。",
-  "en": "",
+  "en": "Should you need powerful equipment, please come at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:53",
   "offset": 2978,
   "jp": "バイエルのバイルックスの$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Bairux in Bayer",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:54",
   "offset": 3014,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15239:55",
   "offset": 3032,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

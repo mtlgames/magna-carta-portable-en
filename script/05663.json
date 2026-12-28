@@ -3,104 +3,104 @@
   "id": "5663:0",
   "offset": 164,
   "jp": "おや、また会いましたね。",
-  "en": "",
+  "en": "My, my, so we meet again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:1",
   "offset": 188,
   "jp": "スデイ！ ひさしぶりね。",
-  "en": "",
+  "en": "Sdei! It's been a while.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:2",
   "offset": 211,
   "jp": "スデイ…？",
-  "en": "",
+  "en": "Sdei...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:3",
   "offset": 221,
   "jp": "リース！",
-  "en": "",
+  "en": "Reith!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:4",
   "offset": 229,
   "jp": "どうして…どうしてなの、スデイ！",
-  "en": "",
+  "en": "Why... Why did you do it, Sdei!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:5",
   "offset": 261,
   "jp": "なんでって、命令だからですよ。$nあの時リースさんが私を助けなければ、$n私は今ごろ処刑されていたでしょう。$nそうしたら、レハスさんも死ななかったのにねぇ。",
-  "en": "",
+  "en": "Why? Because those were my orders, of course. If you hadn't saved me that time, Reith-san, I would have been executed by now. And then Lehas-san wouldn't have had to die, either. What a pity.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:6",
   "offset": 413,
   "jp": "くっそぉ、あんたが本部を襲ったのかっ？",
-  "en": "",
+  "en": "Damn you! So you're the one who attacked HQ?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:7",
   "offset": 451,
   "jp": "やっぱり…$nわたしのせいだったんだ…",
-  "en": "",
+  "en": "I knew it... It was my fault...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:8",
   "offset": 487,
   "jp": "そうです、あなたのせいです。$nあなたの軽々しいおせっかいが生んだ結果です。$nこんな形で恩返しされた気分は、いかがでしょうか？",
-  "en": "",
+  "en": "That's right, it's your fault. This is what came of your thoughtless meddling. So, how does it feel to have your kindness repaid like this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:9",
   "offset": 611,
   "jp": "貴様はヤソンだな。$nいや、ハーフヤソンか？",
-  "en": "",
+  "en": "You're a Yason, aren't you? No... a half-Yason?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:10",
   "offset": 653,
   "jp": "こう見えてもビンディはありません。$n人間そっくりでしょ。",
-  "en": "",
+  "en": "You may not believe it, but I have no Vindhi. I look just like a human, don't I?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:11",
   "offset": 709,
   "jp": "リースを狙う理由はなんだ？",
-  "en": "",
+  "en": "What's your reason for going after Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5663:12",
   "offset": 735,
   "jp": "私が仕えている方が$nリースさんの命をお望みなんです。",
-  "en": "",
+  "en": "The person I serve wants Reith-san dead, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

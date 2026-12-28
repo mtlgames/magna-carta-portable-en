@@ -3,48 +3,48 @@
   "id": "5677:0",
   "offset": 80,
   "jp": "大丈夫ですか、リースさん？",
-  "en": "",
+  "en": "Are you all right, Reith-san?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5677:1",
   "offset": 106,
   "jp": "どうしたんだ？",
-  "en": "",
+  "en": "What's wrong?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5677:2",
   "offset": 120,
   "jp": "記憶を取り戻しているのでしょう。$n私達にはよくわかりませんが、$nリースさんには何か見えているようです。 ",
-  "en": "",
+  "en": "She must be regaining her memory. We cannot tell what it is, but Reith-san seems to be seeing something. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5677:3",
   "offset": 223,
   "jp": "次は…あの森。 ",
-  "en": "",
+  "en": "Next is... that forest. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5677:4",
   "offset": 238,
   "jp": "リース？",
-  "en": "",
+  "en": "Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5677:5",
   "offset": 246,
   "jp": "なんだか、とても妙な記憶…",
-  "en": "",
+  "en": "It's such a strange memory...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

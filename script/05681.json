@@ -3,24 +3,24 @@
   "id": "5681:0",
   "offset": 44,
   "jp": "久しぶりだな。ここには何の用だ？",
-  "en": "",
+  "en": "It's been a long time. What brings you here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5681:1",
   "offset": 76,
   "jp": "貴様らに用がある。",
-  "en": "",
+  "en": "It's you lot we're after.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5681:2",
   "offset": 94,
   "jp": "やはりな。$nお前達の狙いは、救援の光か。",
-  "en": "",
+  "en": "I thought as much. So it's the Light of Salvation you're after.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

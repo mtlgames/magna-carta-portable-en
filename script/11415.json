@@ -3,40 +3,40 @@
   "id": "11415:0",
   "offset": 68,
   "jp": "ちっ！　待ち伏せしてたのか！",
-  "en": "",
+  "en": "Tch! They were lying in wait for us!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11415:1",
   "offset": 96,
   "jp": "お前を逮捕する。$n抵抗をやめて、権威に服従しろ。",
-  "en": "",
+  "en": "You are under arrest. Cease your resistance and submit to authority.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11415:2",
   "offset": 144,
   "jp": "権威ねえ、あんたらのどこにあるのかな？ ",
-  "en": "",
+  "en": "Authority, huh? And just where are you people hiding that? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11415:3",
   "offset": 183,
   "jp": "ちょっとでもふれてみな、$nみんなぶっ飛ばしてやる！",
-  "en": "",
+  "en": "Lay so much as a finger on me and I'll send the whole lot of you flying!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11415:4",
   "offset": 233,
   "jp": "罪人は従おうとしない。$nやむをえん、制圧しろ！",
-  "en": "",
+  "en": "The criminal refuses to comply. We have no choice. Subdue them!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

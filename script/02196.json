@@ -3,104 +3,104 @@
   "id": "2196:27",
   "offset": 164,
   "jp": "＊＊このイベントは３Dが入るイベントですが、リソースの準備などの問題で制作が終わってないため、２D会話ウィンドウに臨時代替しておきました。",
-  "en": "",
+  "en": "**This event is meant to include 3D, but production is not finished due to resource preparation and other issues, so it has been temporarily replaced with 2D conversation windows.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:14",
   "offset": 300,
   "jp": "気がついたか？",
-  "en": "",
+  "en": "Are you awake?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:15",
   "offset": 314,
   "jp": "将軍…",
-  "en": "",
+  "en": "General...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:16",
   "offset": 320,
   "jp": "久しぶりだな、マノ。",
-  "en": "",
+  "en": "It has been a long time, Mano.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:17",
   "offset": 340,
   "jp": "えっ…？　まさか…",
-  "en": "",
+  "en": "What...? You can't be...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:18",
   "offset": 358,
   "jp": "ヒューゴだよ。$nこの短剣を見るのは、久しぶりだな。",
-  "en": "",
+  "en": "It's me, Hugo. It's been a long time since you've seen this dagger, hasn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:19",
   "offset": 408,
   "jp": "母上から聞いた。$nラエデ山に侵入したブラストワームを、$n紅の旋風が、倒してくれたそうだな。$nそんな事情も知らずにすまなかった。$n君をこんな目に遭わせてしまって。",
-  "en": "",
+  "en": "My mother told me the Tears of Blood defeated the Blast Worms that invaded Mt. Rhyde. I'm sorry I put you through all this without knowing what had happened.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:20",
   "offset": 568,
   "jp": "いえ、私の責任です、将軍。",
-  "en": "",
+  "en": "No, General. The responsibility is mine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:21",
   "offset": 594,
   "jp": "これからは昔のように…$nヒューゴと呼んでくれないか？$n二人でいる時は階級など忘れよう。$nしかし、まだ信じられない気分だよ。$nあの時、生き残ったんだな…$nずっと探していたんだ、君を。",
-  "en": "",
+  "en": "From now on... won't you call me Hugo, as you used to? When it is just the two of us, let us forget about rank. Still, I can hardly believe it. So you survived that day... I have been looking for you all this time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:22",
   "offset": 774,
   "jp": "あの時、生き残ったんだな…$nずっと探していたんだ、君を。",
-  "en": "",
+  "en": "So you survived that day... I have been looking for you all this time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:23",
   "offset": 830,
   "jp": "お前がラドリンヌ様の息子だったとは。",
-  "en": "",
+  "en": "To think that you're Ladrinne-sama's son.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:24",
   "offset": 866,
   "jp": "フフ、驚いただろう？$nとにかく、また会えて嬉しいよ、マノ。",
-  "en": "",
+  "en": "Heh heh, are you surprised? In any case, I am glad to see you again, Mano.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2196:25",
   "offset": 924,
   "jp": "こっちこそ。",
-  "en": "",
+  "en": "Same here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

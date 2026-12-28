@@ -3,88 +3,88 @@
   "id": "5684:0",
   "offset": 140,
   "jp": "何やってんだ！？",
-  "en": "",
+  "en": "What the hell are you doing!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:1",
   "offset": 156,
   "jp": "誤解しないで。$nマヤ、手当てをお願い。",
-  "en": "",
+  "en": "Don't get the wrong idea. Maya, please, treat her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:2",
   "offset": 194,
   "jp": "無駄だ。もう死んだ。",
-  "en": "",
+  "en": "It's no use. She's already dead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:3",
   "offset": 214,
   "jp": "カリンツ…なんで…？",
-  "en": "",
+  "en": "Calintz... Why...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:4",
   "offset": 234,
   "jp": "お前さんが殺したんじゃないなら$nその短剣はどう説明するつもりだ？$nいや、そもそも、何のためにここに来たんだ？",
-  "en": "",
+  "en": "If you didn't kill her, how do you plan to explain that dagger? Come to think of it, what'd you even come here for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:5",
   "offset": 342,
   "jp": "あんた達と同じ目的ではないって事は確かだな。",
-  "en": "",
+  "en": "One thing's for sure. We ain't here for the same reason you are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:6",
   "offset": 386,
   "jp": "あの…わたしの記憶を取り戻すためなの。$n新しく浮かんだ記憶の中に浮遊城が見えたから。",
-  "en": "",
+  "en": "Um... I came to get my memory back. I saw the Floating Castle in one of the memories that came to me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:7",
   "offset": 470,
   "jp": "紅の旋風隊長カリンツ、あなたを$n水の英雄イレイン・クレイン暗殺容疑で$n逮捕します。",
-  "en": "",
+  "en": "Calintz, Captain of the Tears of Blood, I am placing you under arrest on suspicion of assassinating the Water Hero, Elaine Crane.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:8",
   "offset": 552,
   "jp": "この子が水の英雄だって事を知ってたの？",
-  "en": "",
+  "en": "You knew this girl was the Water Hero?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:9",
   "offset": 590,
   "jp": "あなた達こそ、どうやって調べたのかしら。$n何のために暗殺までしたの？",
-  "en": "",
+  "en": "I should be asking how you found that out. And what could possibly have driven you to assassinate her?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5684:10",
   "offset": 658,
   "jp": "違う！　カリンツ…違うよね？",
-  "en": "",
+  "en": "No! Calintz... you didn't, did you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

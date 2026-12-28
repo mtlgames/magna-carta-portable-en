@@ -3,18 +3,18 @@
   "id": "11478@20",
   "offset": 20,
   "jp": "カリンツ！　わたしは元気でやってるよ。$n心配しないでね。",
-  "en": "",
+  "en": "Calintz! I'm doing just fine. Don't worry about me, okay?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11478@9756",
   "offset": 9756,
   "jp": "カリンツ！　わたしは元気でやってるよ。$n心配しないでね。",
-  "en": "",
+  "en": "Calintz! I'm doing just fine. Don't worry about me, okay?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

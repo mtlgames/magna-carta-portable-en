@@ -3,32 +3,32 @@
   "id": "9972:0",
   "offset": 56,
   "jp": "まだアマバト大寺院でやらなくては$nならない事があるんじゃない、カリンツ？",
-  "en": "",
+  "en": "Don't you still have something you need to do at the Great Temple of Amabat, Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9972:1",
   "offset": 128,
   "jp": "何でノティアの方に？　$n将軍の暗殺を謀った野郎を探す事が先決だろ？",
-  "en": "",
+  "en": "Why the hell are we headin' for Notia? Findin' the bastard who tried to assassinate the general comes first, don't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9972:2",
   "offset": 194,
   "jp": "リアンナのダンナさんの事を$n調べるのではなかったのか？$nこっちからラエデ山には行けないよ。",
-  "en": "",
+  "en": "Weren't we going to look into Rianna's husband? You can't get to Mt. Rhyde from here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9972:3",
   "offset": 284,
   "jp": "早くリアンナのダンナに会いに行こうじゃないか。$nどういう人なのか早く会ってみたいよな。",
-  "en": "",
+  "en": "Let's hurry and go meet Rianna's husband. I can't wait to see what kind of man he is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

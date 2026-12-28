@@ -3,128 +3,128 @@
   "id": "2220:0",
   "offset": 200,
   "jp": "プノセンといやぁ、呪われた図書館だって$nウワサだぜ。大体、エントレス砂漠をどうやって$n越えるつもりだ？$n砂漠を歩いて越えるなんざ、ムリムリ。",
-  "en": "",
+  "en": "Word is that Pnosen place is a cursed library. And how the hell are ya plannin' to get across the Entress Desert? Crossin' a desert on foot? No way, no how.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:1",
   "offset": 340,
   "jp": "じゃあ、飛んでいけばいいんだな。$nよし、俺の新しい飛行艇$n『クリス・ザ・グレート２３世号』で…",
-  "en": "",
+  "en": "Then we'll simply have to fly there. Very well, in my new airship, the 'Chris the Great XXIII', we shall...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:2",
   "offset": 434,
   "jp": "やめとけ。",
-  "en": "",
+  "en": "Forget it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:3",
   "offset": 444,
   "jp": "なんだよ…俺ばっかイジメてさ…",
-  "en": "",
+  "en": "What was that for...? It's always me you pick on...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:4",
   "offset": 474,
   "jp": "空を飛んで行くのなら…$nノティアのアジャ・ウィングはどう？ ",
-  "en": "",
+  "en": "If we're going to fly there... how about Aja Wing, in Notia? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:5",
   "offset": 533,
   "jp": "そっちの方が、確実に安全ですね。",
-  "en": "",
+  "en": "That would definitely be the safer choice.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:6",
   "offset": 565,
   "jp": "では、ノティアへ出発しよう。",
-  "en": "",
+  "en": "Then let's set out for Notia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:7",
   "offset": 593,
   "jp": "リースの事は、どうするの？",
-  "en": "",
+  "en": "What will we do about Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:8",
   "offset": 619,
   "jp": "できれば、救援の光探しには$n巻き込みたくない。$n$n…だが、ブロンクスの兄アレックスの病院は$nノティアにある。$n奥の部屋で今後の事を話してみるか。 ",
-  "en": "",
+  "en": "If I can help it, I don't want to drag her into the search for the Light of Salvation.$n$n...But Bronx's older brother Alex runs a hospital in Notia. Let's talk things over in the back room. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:9",
   "offset": 764,
   "jp": "やっぱ放っておけないんだな～。$nうんうん。$nこれこそ、戦火のなかで美しく咲き乱れる愛の…",
-  "en": "",
+  "en": "So you can't bring yourself to walk away from her after aaall. Mm-hmm. Ah, love, blossoming in all its splendor amid the flames of war...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:10",
   "offset": 852,
   "jp": "行くぞ！",
-  "en": "",
+  "en": "Let's go!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:11",
   "offset": 860,
   "jp": "あぁっ、待てよ！",
-  "en": "",
+  "en": "Aah, wait for me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:27",
   "offset": 876,
   "jp": "…無謀かもね。",
-  "en": "",
+  "en": "...That might be reckless.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:28",
   "offset": 890,
   "jp": "それはちょっと…",
-  "en": "",
+  "en": "That's a little too...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:29",
   "offset": 906,
   "jp": "リース、今日はもう休んだらどうだ？",
-  "en": "",
+  "en": "Reith, why don't you get some rest for today?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2220:30",
   "offset": 940,
   "jp": "うん、カリンツ。$nじゃあ、また明日ね。",
-  "en": "",
+  "en": "Okay, Calintz. See you tomorrow, then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

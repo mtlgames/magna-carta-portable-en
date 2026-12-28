@@ -3,8 +3,8 @@
   "id": "16831:0",
   "offset": 20,
   "jp": "カリンツは特殊能力「真紅の聖痕」を入手しました。$n$n$n「真紅の聖痕」はフェニックスによる保護能力で、$nカリンツに与えられる全てのダメージを$n半減させてくれます。$nこの能力は敵からの物理攻撃と魔法攻撃、$n全てに該当します。",
-  "en": "",
+  "en": "Calintz has obtained the special ability \"Crimson Stigma.\"$n$n\"Crimson Stigma\" is a protective ability granted by the Phoenix. It halves all damage dealt to Calintz. This ability applies to all enemy attacks, both physical and magical.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

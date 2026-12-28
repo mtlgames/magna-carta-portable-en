@@ -3,16 +3,16 @@
   "id": "5352:0",
   "offset": 32,
   "jp": "任務完了か？",
-  "en": "",
+  "en": "Mission accomplished?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5352:1",
   "offset": 44,
   "jp": "いいえ、まだ脱出できてないでしょう。$nヤソンが私達の進入に気づいている以上、$nそう簡単に帰らせてくれないわよ。",
-  "en": "",
+  "en": "No, we haven't gotten out yet, have we? Now that the Yason know we've broken in, they won't let us go home that easily, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

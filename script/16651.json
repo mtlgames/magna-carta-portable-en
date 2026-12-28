@@ -3,18 +3,18 @@
   "id": "16651@20",
   "offset": 20,
   "jp": "ロステイン様の代わりに、自分がロスティを$n操縦する事になりました。$n昔はアジャ・ウィングを操縦してましたが、$nよく故障するもので常に命の危険を感じながら$n操縦してたんですよ。$nそれに比べてロスティは安全でずっと速いんで$n操縦する楽しみがありますね。",
-  "en": "",
+  "en": "I'll be piloting the Rosti in Rostein-sama's place. I used to fly for Aja Wing, but those ships broke down so often that I always felt my life was in danger at the controls.$n$nCompared to that, the Rosti is safe and far faster, so it's a real pleasure to fly.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16651@9756",
   "offset": 9756,
   "jp": "さあ、何処でもあっという間にお連れします。$n行きたい所を言って下さい。",
-  "en": "",
+  "en": "All right, I'll have you anywhere you like in no time. Just tell me where you want to go.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

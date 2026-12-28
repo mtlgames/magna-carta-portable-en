@@ -3,113 +3,113 @@
   "id": "15226:0",
   "offset": 608,
   "jp": "人間とヤソンは十分共存できます。",
-  "en": "",
+  "en": "Humans and Yason are perfectly able to live side by side.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:1",
   "offset": 640,
   "jp": "もちろん、共存する以上はどちらも$n自ら歩み寄らねばなりません。",
-  "en": "",
+  "en": "Of course, if they are to do so, both sides must be willing to take steps toward each other.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:2",
   "offset": 702,
   "jp": "いつまで互いを憎しみあって、$nこのような戦いを続けなくては$nならないのですか？",
-  "en": "",
+  "en": "How long must we go on hating each other and fighting this war?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:3",
   "offset": 780,
   "jp": "正直、私達はあなた達を素直には$n歓迎できません。",
-  "en": "",
+  "en": "To be honest, we cannot welcome you with open arms.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:4",
   "offset": 828,
   "jp": "ここはいままでそれなりに平和でした。$nこれからもそうですし。 ",
-  "en": "",
+  "en": "Until now, this place has been peaceful in its own way. And it will be from now on, too. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:5",
   "offset": 889,
   "jp": "あなた達のようなよそ者が、$n問題を引き込まなければですがね。",
-  "en": "",
+  "en": "As long as outsiders like you don't bring trouble in with you, that is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:6",
   "offset": 949,
   "jp": "ここは理想郷や楽園ではありません。現実です。",
-  "en": "",
+  "en": "This is no utopia or paradise. This is reality.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:7",
   "offset": 993,
   "jp": "ただ、人間とヤソンが共に暮らしている事が$n違うだけの、平凡な村に過ぎません。 ",
-  "en": "",
+  "en": "It is just an ordinary village. The only difference is that humans and Yason live here together. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:8",
   "offset": 1070,
   "jp": "部外者があれこれ意味を付け足して$n理想郷のような扱いをしてるから$n問題が起きるのです。",
-  "en": "",
+  "en": "The trouble starts because outsiders read all kinds of meaning into it and treat it like some utopia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:9",
   "offset": 1156,
   "jp": "子供達はあなた達のような外部の人間を$n怖れています。",
-  "en": "",
+  "en": "The children are afraid of people from outside like you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:10",
   "offset": 1208,
   "jp": "あなた達がどのような目的で$nここに来たのかはわかりませんが、$nそれは関係ありません。",
-  "en": "",
+  "en": "I do not know what brought you here, and it does not matter.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:11",
   "offset": 1292,
   "jp": "しかし、ここの子供達に$n害になるような事があれば、$nあなた達を決して許しませんから。",
-  "en": "",
+  "en": "But if any harm comes to the children here, I will never forgive you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:12",
   "offset": 1376,
   "jp": "マラカット解放戦線は私達を憎んでいます。 ",
-  "en": "",
+  "en": "The Maracatte Liberation Front hates us. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:13",
   "offset": 1417,
   "jp": "私達が彼らに何をしたというのです？$nあなたは答えられますか？",
-  "en": "",
+  "en": "What did we ever do to them? Can you tell me that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:14",
@@ -124,89 +124,89 @@
   "id": "15226:15",
   "offset": 1478,
   "jp": "ここにいる者達は、$n人間からもヤソンからも$n見捨てられた者達ばかりです。",
-  "en": "",
+  "en": "The people here have all been abandoned, by humans and by Yason alike.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:16",
   "offset": 1550,
   "jp": "私達は、人間とヤソンの共存をしているのでは$nありません。",
-  "en": "",
+  "en": "What we have here is not humans and Yason living in harmony.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:17",
   "offset": 1606,
   "jp": "ただ、見捨てられた者同士で暮らしている$nだけです。 ",
-  "en": "",
+  "en": "We're simply outcasts living together. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:18",
   "offset": 1657,
   "jp": "君達のその目で、しっかり見極めなされ。",
-  "en": "",
+  "en": "See for yourselves, young ones, and make up your own minds.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:19",
   "offset": 1695,
   "jp": "人間とヤソンは本当に共存できないのか？",
-  "en": "",
+  "en": "Is it truly impossible for humans and Yason to live side by side?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:20",
   "offset": 1733,
   "jp": "光の園エモンでその答えを見つけられるだろう。",
-  "en": "",
+  "en": "Here in Emon, Garden of Light, you will surely find the answer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:21",
   "offset": 1777,
   "jp": "捨てられた者が行き場をなくし、集う場所。",
-  "en": "",
+  "en": "A place where the abandoned gather, once they have nowhere left to go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:22",
   "offset": 1817,
   "jp": "光の園エモンは、この世の端っこにある$n捨てられた者の居場所。",
-  "en": "",
+  "en": "Emon, Garden of Light, is a home for the abandoned, at the very edge of this world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:23",
   "offset": 1877,
   "jp": "世界の端っこ、捨てられた街へようこそ。",
-  "en": "",
+  "en": "Welcome to the abandoned town at the edge of the world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:24",
   "offset": 1915,
   "jp": "マグナカルタのこと、聞いた？",
-  "en": "",
+  "en": "Did you hear about the Magna Carta?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:25",
   "offset": 1943,
   "jp": "うちの族長がよくお話してくれるよ。",
-  "en": "",
+  "en": "Our chief tells us stories about it all the time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:26",
@@ -221,9 +221,9 @@
   "id": "15226:27",
   "offset": 1978,
   "jp": "どうして人間とヤソンってケンカするの？",
-  "en": "",
+  "en": "How come humans and Yason fight?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:28",
@@ -247,160 +247,160 @@
   "id": "15226:30",
   "offset": 2018,
   "jp": "いらっしゃいませ。$n光の園エモンの道具屋にございます。",
-  "en": "",
+  "en": "Welcome. This is the item shop of Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:31",
   "offset": 2072,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:32",
   "offset": 2132,
   "jp": "光の園エモンの道具屋",
-  "en": "",
+  "en": "Emon, Garden of Light Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:33",
   "offset": 2152,
   "jp": "光の園エモンの道具屋",
-  "en": "",
+  "en": "Emon, Garden of Light Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:34",
   "offset": 2172,
   "jp": "こんな野蛮な装備が無くなる時代に$nなってほしいです。$nでもその前に商品は売りつくさなくちゃ。",
-  "en": "",
+  "en": "I hope for an age when barbaric equipment like this disappears. Though I'll have to sell off all my stock before then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:35",
   "offset": 2264,
   "jp": "いつかこんな装備を売らなくてもすむ時代に$nなってほしいです。",
-  "en": "",
+  "en": "I hope an age will come someday when I won't have to sell equipment like this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:36",
   "offset": 2324,
   "jp": "光の園エモンの装備屋",
-  "en": "",
+  "en": "Emon, Garden of Light Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:37",
   "offset": 2344,
   "jp": "光の園エモンの装備屋",
-  "en": "",
+  "en": "Emon, Garden of Light Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:38",
   "offset": 2364,
   "jp": "ここエモンでも武器は必要でね。$nあんた達はどんなものが欲しいんだ？",
-  "en": "",
+  "en": "Even here in Emon, we need weapons, see. What are you folks after?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:39",
   "offset": 2430,
   "jp": "良い装備がほしければ、いつでもどうぞ。",
-  "en": "",
+  "en": "If you want good equipment, come by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:40",
   "offset": 2468,
   "jp": "光の園エモンの工房",
-  "en": "",
+  "en": "Emon, Garden of Light Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:41",
   "offset": 2486,
   "jp": "光の園エモンの工房の主人",
-  "en": "",
+  "en": "Emon, Garden of Light Workshop Owner",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:42",
   "offset": 2510,
   "jp": "私の占いはよく当たると評判ですよ。",
-  "en": "",
+  "en": "My fortunes are known for coming true, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:43",
   "offset": 2544,
   "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
-  "en": "",
+  "en": "I pray that good fortune will be with you on the journey ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:44",
   "offset": 2606,
   "jp": "光の園エモンの占い屋",
-  "en": "",
+  "en": "Emon, Garden of Light Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:45",
   "offset": 2626,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:46",
   "offset": 2644,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:47",
   "offset": 2668,
   "jp": "人間とヤソンが平和に暮らせる、$nそんな時代が来ればいいな。",
-  "en": "",
+  "en": "I hope a time will come when humans and Yason can live together in peace.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:48",
   "offset": 2726,
   "jp": "やはり簡単ではないだろうな。$n$n$n一日でも早くそんな日が来るように$nアマバトの大巫女様と話し合いを$nしてみたいと思うんだ。",
-  "en": "",
+  "en": "I don't suppose it'll be easy.$n$nI'd like to speak with the Grand Priestess in Amabat and see if we can bring that day a little closer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15226:49",
   "offset": 2848,
   "jp": "頼む。$nより良い世界を作るために、協力してくれ。",
-  "en": "",
+  "en": "Please. Lend us your help, so we can build a better world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

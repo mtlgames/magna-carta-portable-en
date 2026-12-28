@@ -3,32 +3,32 @@
   "id": "8086:0",
   "offset": 56,
   "jp": "う…ううっ…",
-  "en": "",
+  "en": "Ngh... Nnngh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8086:1",
   "offset": 68,
   "jp": "大丈夫か？",
-  "en": "",
+  "en": "Are you okay?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8086:2",
   "offset": 78,
   "jp": "薬を…こないだの薬を…くっ苦しい…",
-  "en": "",
+  "en": "The medicine... that medicine from the other day... Ngh, it hurts...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8086:3",
   "offset": 112,
   "jp": "わ、わかった。$nでも、よその村まで行かなきゃいけないんだ。$nもうちょっとだけ、ガマンして。",
-  "en": "",
+  "en": "O-okay. But I have to go all the way to another village. Just hang on a little longer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

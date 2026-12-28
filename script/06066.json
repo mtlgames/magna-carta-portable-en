@@ -3,56 +3,56 @@
   "id": "6066:0",
   "offset": 92,
   "jp": "ここまで入り込むとは、たいしたものだ。",
-  "en": "",
+  "en": "To make it in this far... I'm impressed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6066:1",
   "offset": 130,
   "jp": "どうしても、お前を生かしてはおけなくてな。$nおとなしく死んでもらおう！",
-  "en": "",
+  "en": "I just can't afford to let you live. Now be a good boy and die!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6066:2",
   "offset": 200,
   "jp": "ふ…私が静かに死を受け入れるはずないだろう？",
-  "en": "",
+  "en": "Heh... Do you really think I would quietly accept my death?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6066:3",
   "offset": 244,
   "jp": "それでもお前が死ぬ事に、変わりはない。",
-  "en": "",
+  "en": "Either way, you're going to die. That doesn't change.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6066:4",
   "offset": 282,
   "jp": "一体ここがどこだと思っているんだ？",
-  "en": "",
+  "en": "Just where do you think you are?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6066:5",
   "offset": 316,
   "jp": "刺客だ！$n誰かいないか！",
-  "en": "",
+  "en": "Assassin! Is anyone there!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6066:6",
   "offset": 340,
   "jp": "叫んでも、もう遅い！",
-  "en": "",
+  "en": "Scream all you like, it's too late!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

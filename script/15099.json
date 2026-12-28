@@ -3,32 +3,32 @@
   "id": "15099:0",
   "offset": 56,
   "jp": "現在大売出しの最中です。$nぜひ見てってください。",
-  "en": "",
+  "en": "I'm having a big sale right now. Please, come and take a look.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15099:1",
   "offset": 104,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15099:2",
   "offset": 164,
   "jp": "ミルナ街道の行商人",
-  "en": "",
+  "en": "Peddler on Mirna Road",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15099:3",
   "offset": 182,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

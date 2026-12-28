@@ -3,18 +3,18 @@
   "id": "13366@12",
   "offset": 12,
   "jp": "晴陰道場・皆伝",
-  "en": "",
+  "en": "Seiin Dojo: Expert",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13366@316",
   "offset": 316,
   "jp": "晴陰道場の皆伝をクリアする$nためには、道場の上級師範に$n勝たなければなりません。$n水連流は青術ですので、$n青術の使えるキャラクターのみ$n選べます。$nなお、師範の６回の攻撃に$n耐えてもクリアとなります。",
-  "en": "",
+  "en": "To clear the Expert rank of the Seiin Dojo, you must defeat the dojo's senior instructor. Suiren is a Blue Magic style, so only characters who can use Blue Magic can be selected. Withstanding 6 of the instructor's attacks also clears it.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

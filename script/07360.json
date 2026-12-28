@@ -3,9 +3,9 @@
   "id": "7360:0",
   "offset": 428,
   "jp": "お前が相当頑固な奴だってのはよくわかった。$nこれからは気楽に行こうぜ。$nいまお前達が集めているブツは、誰が持っている？",
-  "en": "",
+  "en": "Well, I can see you're one stubborn bastard. Let's take it easy from here on out. That stuff you've been collecting... Who's got it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:1",
@@ -20,25 +20,25 @@
   "id": "7360:2",
   "offset": 547,
   "jp": "頼みがあるんだが、$n誰か通訳してくれないか？",
-  "en": "",
+  "en": "I have a favor to ask. Could somebody interpret for me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:3",
   "offset": 591,
   "jp": "この野郎！　$n減らず口を叩きやがって！",
-  "en": "",
+  "en": "You bastard! Don't you get smart with us!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:4",
   "offset": 629,
   "jp": "お前の根性とプライドは認めてやるよ。$n正直、同じ戦士として尊敬している。",
-  "en": "",
+  "en": "I will give you credit for your guts and your pride. To be honest, I respect you as a fellow warrior.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:5",
@@ -53,232 +53,232 @@
   "id": "7360:6",
   "offset": 703,
   "jp": "尊敬されて、この扱いか。",
-  "en": "",
+  "en": "This is how you treat someone you respect?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:7",
   "offset": 727,
   "jp": "言ったじゃないか。$n人間ごときに親切にふるまったって$n何の得にもならないっ！",
-  "en": "",
+  "en": "Didn't I tell you!? There's nothing to gain from being nice to a mere human!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:8",
   "offset": 803,
   "jp": "こんな時は、どう挨拶すべきだろうな。$nヤソンロベンの感想はどうだ？",
-  "en": "",
+  "en": "How should I greet you at a time like this, I wonder. What do you think of Yason-Roven?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:9",
   "offset": 869,
   "jp": "ああ、好意には感謝しているよ。$n見てのとおり暴力と憎しみは$nたっぷりと味わっているが、$n親切と愛情が少し足りないな。",
-  "en": "",
+  "en": "Oh, I'm grateful for your hospitality. As you can see, I've had my fill of violence and hatred, but it's a little short on kindness and love.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:10",
   "offset": 985,
   "jp": "冗談が言える力が残っているとは、うれしいよ。",
-  "en": "",
+  "en": "I am glad to see you still have the strength to joke.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:11",
   "offset": 1029,
   "jp": "俺も手拍子でも打ってやりたいところだが…$nいま、俺の手はその余裕がないらしい。",
-  "en": "",
+  "en": "I'd love to give you a round of applause, too... but it looks like my hands are tied right now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:12",
   "offset": 1107,
   "jp": "答えろ。$nお前達が集めた救援の光は誰が持っている？",
-  "en": "",
+  "en": "Answer me. Who has the Light of Salvation that you people gathered?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:13",
   "offset": 1157,
   "jp": "…くっ、…救われたいのか？",
-  "en": "",
+  "en": "...Ngh... You want to be saved?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:14",
   "offset": 1183,
   "jp": "答えをはぐらかしても、無駄だ。$n俺達は、お前達人間が盗み出した$n救援の光を取り戻したい。$n…もともとヤソンのものだからな。",
-  "en": "",
+  "en": "It is no use dodging the question. We want to recover the Light of Salvation that you humans stole. ...It belonged to the Yason in the first place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:15",
   "offset": 1305,
   "jp": "俺たちは、お前たち人間が盗み出した$n救援の光を取り戻したい。$nもともとヤソンのものだからな。",
-  "en": "",
+  "en": "We want to recover the Light of Salvation that you humans stole. It belonged to the Yason in the first place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:16",
   "offset": 1397,
   "jp": "もはや知っていると思うが、$n取り戻さねばならない重大な理由もある。",
-  "en": "",
+  "en": "I think you already know this, but there is also a grave reason why we must have it back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:17",
   "offset": 1463,
   "jp": "マグナカルタ…の事か？",
-  "en": "",
+  "en": "You mean... the Magna Carta?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:18",
   "offset": 1485,
   "jp": "外で待機！　直ちに出ろ！　",
-  "en": "",
+  "en": "Wait outside! Get out, now! ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:19",
   "offset": 1511,
   "jp": "軽々しく口にする話ではないぞ！",
-  "en": "",
+  "en": "That is not something to be spoken of lightly!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:20",
   "offset": 1541,
   "jp": "いまさら秘密でもないだろう？$n救いようのない戦争が、$n最悪の事態へと暴走するだけだ。",
-  "en": "",
+  "en": "It's hardly a secret anymore, is it? There's no saving this war. It'll just spiral out of control until the worst happens.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:21",
   "offset": 1625,
   "jp": "我ら四天王でさえ、マグナカルタの実態を$n把握してはいない。ましてや一兵士に$n教えるのは、あまりにも危険だ。$n真実が知らされれば、$n人間もヤソンも破滅あるのみだぞ。",
-  "en": "",
+  "en": "Even we, the Four Warriors, do not grasp the true nature of the Magna Carta. To let a common soldier learn of it would be far too dangerous. If the truth were known, only ruin would await humans and Yason alike.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:22",
   "offset": 1787,
   "jp": "それまで共に戦っていた者同士までもが争い、$nマグナカルタを独り占めしようとするだろう。$n危険を犯してまで得る価値のある能力だからな。",
-  "en": "",
+  "en": "Even those who had fought side by side until then would turn on each other, trying to keep the Magna Carta for themselves. It is a power worth braving any danger to obtain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:23",
   "offset": 1919,
   "jp": "それまで共に戦っていた者同士までもが争い$nマグナカルタを独り占めしようとするだろう。",
-  "en": "",
+  "en": "Even those who had fought side by side until then would turn on each other, trying to keep the Magna Carta for themselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:24",
   "offset": 2003,
   "jp": "危険を犯してまで得る価値のある能力だからな。",
-  "en": "",
+  "en": "It is a power worth braving any danger to obtain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:25",
   "offset": 2047,
   "jp": "そうだ。だから救援の光が、$nマグナカルタと関連があるという話は、$n秘密にしなければならん。",
-  "en": "",
+  "en": "That is right. And so the fact that the Light of Salvation is connected to the Magna Carta must be kept secret.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:26",
   "offset": 2137,
   "jp": "俺が看守達に自白すれば、$nヤソン内部も面白くなりそうだが？ $n$n人間もヤソンも、噂におどらされる$nバカどもばかりだからな。",
-  "en": "",
+  "en": "If I told the guards everything, things might get interesting among the Yason, too.$n$nHumans, Yason... They're all fools who'll fall for any rumor.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:27",
   "offset": 2258,
   "jp": "人間もヤソンも、噂におどらされる$n馬鹿どもばかりだからな。",
-  "en": "",
+  "en": "Humans, Yason... They're all fools who'll fall for any rumor.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:28",
   "offset": 2316,
   "jp": "やはりお前は愚かだな。 $n救援の光やマグナカルタが、$n人間のために存在すると思っているのか？",
-  "en": "",
+  "en": "You truly are a fool. Do you think that the Light of Salvation and the Magna Carta exist for the sake of humans?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:29",
   "offset": 2407,
   "jp": "救援の光やマグナカルタが$n人間のために存在すると思っているのか？",
-  "en": "",
+  "en": "Do you think that the Light of Salvation and the Magna Carta exist for the sake of humans?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:30",
   "offset": 2471,
   "jp": "それは…",
-  "en": "",
+  "en": "That's...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:31",
   "offset": 2479,
   "jp": "愚かな…力と怒りに捕らわれた者達は目が眩む。$nお前がそうだ。救援の光が、$n人間の役に立つという幻想に縛られている…",
-  "en": "",
+  "en": "How foolish... Power and anger blind men to the truth. You are no exception. You cling to the illusion that the Light of Salvation will help humanity...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:32",
   "offset": 2593,
   "jp": "救援の光が$n人間の役に立つという幻想に縛られている…",
-  "en": "",
+  "en": "You cling to the illusion that the Light of Salvation will help humanity...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:33",
   "offset": 2645,
   "jp": "鉛色の心を持っている者は海にのまれる。$n力と怒りに捕らわれた者もまた愚かである。$nまさにお前がそうだ。じゃあな。",
-  "en": "",
+  "en": "He whose heart is lead-gray is swallowed by the sea. Those blinded by power and anger are just as foolish. That's you to a fault. See you around.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7360:34",
   "offset": 2757,
   "jp": "まさにお前がそうだ。じゃあな。",
-  "en": "",
+  "en": "That's you to a fault. See you around.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

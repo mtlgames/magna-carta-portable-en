@@ -3,96 +3,96 @@
   "id": "11133:0",
   "offset": 152,
   "jp": "そろそろ降伏したらどうだ？$nあくまでも逆らうというのなら、$n指名手配犯として処理せざるを得ないぞ。",
-  "en": "",
+  "en": "How about you give yourselves up? If you insist on resisting, we'll have no choice but to deal with you as wanted criminals.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:1",
   "offset": 250,
   "jp": "私達は、光の園エモンから来ました。$n一刻も早く、ラドリンヌ様にお目通りを…！",
-  "en": "",
+  "en": "We have come from Emon, Garden of Light. Please, we must have an audience with Ladrinne-sama as soon as possible...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:2",
   "offset": 326,
   "jp": "なに？　なぜエモンが出て来るんだ？ ",
-  "en": "",
+  "en": "What? What does Emon have to do with this? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:3",
   "offset": 361,
   "jp": "まったく！　用があるからに決まってんだろ！",
-  "en": "",
+  "en": "Oh, for crying out loud! Because we've got business here, obviously!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:4",
   "offset": 403,
   "jp": "あたし達は、光の園エモンから来たけど、$nヤソンのスパイなんかじゃない！　わかったか！",
-  "en": "",
+  "en": "We came from Emon, Garden of Light, but we're no Yason spies! You got that!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:5",
   "offset": 487,
   "jp": "それは…我々では判断できない事だ。$nまさか…お前達は、$n族長の死にまで関わっているのか？",
-  "en": "",
+  "en": "That... is not for us to judge. Wait... Don't tell me you people had a hand in the chief's death, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:6",
   "offset": 575,
   "jp": "なにっ？　死んだって、誰が？",
-  "en": "",
+  "en": "What!? Who's dead?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:7",
   "offset": 603,
   "jp": "お前達、本当にエモンから来たのか？$nセイトンという年寄りが族長だったろう？$n少し前に暗殺されたよ。$nまあ、逃走中なら知らなくても無理はないが。",
-  "en": "",
+  "en": "Did you really come from Emon? An old man named Seiton was the chief there, wasn't he? He was assassinated a little while ago. Well, if you were on the run, I suppose it's no wonder you didn't know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:8",
   "offset": 745,
   "jp": "まず、私達がいた場所に戻りましょう。$nそれから状況を見ながら、$n判断した方がいいと思うわ。",
-  "en": "",
+  "en": "First, let us go back to where we were. I think it would be better to see how things stand and decide from there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:9",
   "offset": 835,
   "jp": "もうこれ以上、$n巫者どもの警戒網を突破するのは無理だよ！",
-  "en": "",
+  "en": "There's no way we can break through any more of these priests' lines!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:10",
   "offset": 891,
   "jp": "私達を突破できるとでも思っているのか？",
-  "en": "",
+  "en": "Do you really think you can get past us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11133:11",
   "offset": 929,
   "jp": "うるせぇ！$nあんた達と付き合ってる時間はないんだよ。",
-  "en": "",
+  "en": "Shut up! We don't have time to waste on you lot.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

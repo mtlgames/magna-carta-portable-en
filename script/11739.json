@@ -3,264 +3,264 @@
   "id": "11739:0",
   "offset": 404,
   "jp": "ああ、苦痛に満ちた人生よ。$n俺が天才だからって$nどこまで試練を与えりゃ気がすむんだ？",
-  "en": "",
+  "en": "Ah, what a life of suffering! Just because I'm a genius, how many more trials must the heavens put me through?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:1",
   "offset": 488,
   "jp": "ふざけてる場合かっ！？　俺達がいながら$nカリンツを敵に渡しちまったんだぞ！",
-  "en": "",
+  "en": "Is this the time to be clownin' around!? We were right there, and we still let the enemy take Calintz, dammit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:2",
   "offset": 562,
   "jp": "早く、隊長を助けにいきましょう！",
-  "en": "",
+  "en": "Let's go and rescue the captain, quickly!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:3",
   "offset": 594,
   "jp": "そのために相談してるんだろ。$nキャンキャンわめいてるヒマがあったら$n作戦でも考えな！",
-  "en": "",
+  "en": "That's what we're talking it over for. If you've got time to yap like a puppy, try coming up with a plan!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:4",
   "offset": 678,
   "jp": "でも、簡単にはいかないでしょうね。$n私達は、ヤソンだけじゃなく$nアマバトまでを敵に回してしまったんだもの。",
-  "en": "",
+  "en": "But it won't be easy, you know. We've made enemies not only of the Yason, but of Amabat as well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:5",
   "offset": 784,
   "jp": "いっそ、アグレイアンに頼むってのはどうだい？",
-  "en": "",
+  "en": "Why don't we just ask Agreian for help?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:6",
   "offset": 828,
   "jp": "何を頼むんだ？　カリンツを助けるために$nヤソンロベンに攻めこんでくださいってか？",
-  "en": "",
+  "en": "Ask him for what? \"Please invade Yason-Roven so we can save Calintz\"?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:7",
   "offset": 908,
   "jp": "それはいい考えだな。",
-  "en": "",
+  "en": "Now, that's a good idea.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:8",
   "offset": 928,
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:9",
   "offset": 934,
   "jp": "ヤソンロベンに攻めこむ方法なら、あるぜ。",
-  "en": "",
+  "en": "If you want to invade Yason-Roven, I know a way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:10",
   "offset": 974,
   "jp": "クリス…",
-  "en": "",
+  "en": "Chris...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:11",
   "offset": 982,
   "jp": "なんで俺？",
-  "en": "",
+  "en": "Why me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:12",
   "offset": 992,
   "jp": "森の向こうに、このオジサマを捨てて来い。",
-  "en": "",
+  "en": "Take this fine old gentleman and dump him on the far side of the woods.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:13",
   "offset": 1032,
   "jp": "そんな事をしたら、道案内がいなくなっちまうぜ。$n俺は、あるルートから$nヤソンロベンに入った事があるんだ。",
-  "en": "",
+  "en": "Do that, and you'll lose your guide. I know a way into Yason-Roven. I've taken it before.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:14",
   "offset": 1136,
   "jp": "嘘だろ？$nヤソンロベンとガルートの国境地帯は戦場だよ。$n近づいただけでも命がないってのに。 ",
-  "en": "",
+  "en": "You're joking, right? The border between Yason-Roven and Garute is a battlefield, hon. Just going near it can cost you your life. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:15",
   "offset": 1227,
   "jp": "誰が戦場を横切ると言った？$nグレイトン山脈を越えるんだ。$n何年か前に行った時には、確かに道があった。",
-  "en": "",
+  "en": "Who said anything about crossing the battlefield? We go over Mt. Grayton. There was a path, all right, when I went there some years back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:16",
   "offset": 1327,
   "jp": "しっつもーん。$n何年か前って、正確にいつですか？",
-  "en": "",
+  "en": "I have a queeestion! When you say \"some years back,\" exactly when was that, sir?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:17",
   "offset": 1375,
   "jp": "ふっ　そうだな…５０年前かな？",
-  "en": "",
+  "en": "Heh. Let's see... Fifty years ago, maybe?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:18",
   "offset": 1405,
   "jp": "５０年前？　それって、八英雄のルートですわね！",
-  "en": "",
+  "en": "Fifty years ago? Then that is the route the Eight Heroes took!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:19",
   "offset": 1451,
   "jp": "よくわかったなぁ。$nお嬢さんの言うとおり初期遠征隊が通った道だ。$n遠征隊員が３人ほど死にそうになったから…$n半分以上は、無事にヤソンロベンまで$nたどりつける計算になるな。",
-  "en": "",
+  "en": "You catch on quick. It's just as the young lady says. It's the path the first expedition took. About three of the expedition's members nearly died, so... by my math, more than half of us should make it to Yason-Roven in one piece.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:20",
   "offset": 1621,
   "jp": "半分もかよ！　涙が出そうなくらい$n明るい未来だぜ。",
-  "en": "",
+  "en": "A whole half of us!? Our future's so damn bright, I could cry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:21",
   "offset": 1671,
   "jp": "わたし…行くわ。",
-  "en": "",
+  "en": "I... I'm going.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:22",
   "offset": 1687,
   "jp": "いつもカリンツに助けられてばかりだったんだもの。$n今度はわたしが助けるわ。",
-  "en": "",
+  "en": "Calintz has always been the one saving me. This time, I'll save him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:23",
   "offset": 1761,
   "jp": "リース、グレイトン山脈は、険しい上に$n草木よりもモンスターの方が多いって噂だよ。$nそのおかげで戦場にさえならないってんだから。",
-  "en": "",
+  "en": "Reith, they say Mt. Grayton is steep, and that it's got more monsters than plants. That's the only reason it hasn't even turned into a battlefield.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:24",
   "offset": 1887,
   "jp": "そんなところだから、潜入できたのさ。$nそりゃあ、ちょっとはきつかったけどな。",
-  "en": "",
+  "en": "That's exactly why we were able to sneak in. Sure, it was a little rough, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:25",
   "offset": 1963,
   "jp": "わたしは行く。",
-  "en": "",
+  "en": "I'm going.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:26",
   "offset": 1977,
   "jp": "僕も行きます！　隊長を助けるためですから。$nどんな逆境にも屈しない根性があれば$n山を超えられますよ！",
-  "en": "",
+  "en": "I'm going, too! It's to save the captain, after all. With the guts to stand up to any hardship, we can make it over those mountains!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:27",
   "offset": 2077,
   "jp": "この根性バカめっ…$nえ～い！　ままよっ、俺も行くぞ。",
-  "en": "",
+  "en": "You and your guts, ya little idiot... Aw, hell! Come what may, I'm goin' too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:28",
   "offset": 2129,
   "jp": "山脈を越えれば、エペンタードまでは一本道だ。$nかなりの強行突破になるだろう。",
-  "en": "",
+  "en": "Once we're over the mountains, it's a straight road to Epentar. We'll have a hell of a fight getting through.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:29",
   "offset": 2205,
   "jp": "それでも、わたしはカリンツのところに行きます。",
-  "en": "",
+  "en": "Even so, I'm going to Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:30",
   "offset": 2251,
   "jp": "奴の事だから、$n助けなんぞ待ってないと思うけどな。$nでも、一度くらい期待を裏切ってやるか。",
-  "en": "",
+  "en": "Knowing him, I doubt he's sitting around waiting to be rescued. How about we surprise him for once?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:31",
   "offset": 2341,
   "jp": "エペンタードに到着するまでは$nみんな覚悟した方がいいぞぉ。",
-  "en": "",
+  "en": "You'd all better brace yourselves for a looong trip to Epentar!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11739:32",
   "offset": 2399,
   "jp": "嬉しげに言う事じゃないっつーの。",
-  "en": "",
+  "en": "You don't have to sound so damn happy about it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

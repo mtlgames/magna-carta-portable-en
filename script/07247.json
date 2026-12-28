@@ -3,18 +3,18 @@
   "id": "7247@20",
   "offset": 20,
   "jp": "兄者には会ってみたかな？",
-  "en": "",
+  "en": "Have you been to meet my elder brother?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7247@9756",
   "offset": 9756,
   "jp": "兄者には会ってみたかな？",
-  "en": "",
+  "en": "Have you been to meet my elder brother?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

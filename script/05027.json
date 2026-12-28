@@ -3,56 +3,56 @@
   "id": "5027:0",
   "offset": 92,
   "jp": "陛下、オルハ将軍がお見えになりました。",
-  "en": "",
+  "en": "Your Majesty, General Orha has arrived.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5027:1",
   "offset": 130,
   "jp": "通せ。",
-  "en": "",
+  "en": "Let him in.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5027:2",
   "offset": 136,
   "jp": "陛下、本日もご機嫌麗しく。 ",
-  "en": "",
+  "en": "Your Majesty, I trust you are in good spirits today. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5027:3",
   "offset": 163,
   "jp": "…二人でいる時ぐらい$nそういう堅苦しいの、やめにしない？",
-  "en": "",
+  "en": "...Can't we drop the formalities, at least when it's just the two of us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5027:4",
   "offset": 219,
   "jp": "陛下、宮中では一時も気を緩めてはなりません。$nあちこちで陛下を見ている目があるのですよ。$n安全な場所ではない事くらいご存知のはずです。$nましてや今日は、３つの部族の長が集まる日です。$n陛下に、重大な知らせをお伝えしたいとか。",
-  "en": "",
+  "en": "Your Majesty, you must not let your guard down in the palace, even for a moment. There are eyes everywhere, watching you. You surely know that this is not a safe place.$nAll the more so today, when the chiefs of the three tribes are gathering. I am told they have grave news to give Your Majesty.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5027:5",
   "offset": 443,
   "jp": "ましてや今日は、３つの部族の長が集まる日です。陛下に、重大な知らせをお伝えしたいとか。",
-  "en": "",
+  "en": "All the more so today, when the chiefs of the three tribes are gathering. I am told they have grave news to give Your Majesty.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5027:6",
   "offset": 529,
   "jp": "わかった…",
-  "en": "",
+  "en": "I understand...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

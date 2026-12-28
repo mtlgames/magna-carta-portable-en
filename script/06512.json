@@ -3,32 +3,32 @@
   "id": "6512:0",
   "offset": 56,
   "jp": "まさか、本当にここに来るとはな。",
-  "en": "",
+  "en": "Well, well. I never thought you'd really come here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6512:1",
   "offset": 88,
   "jp": "待ち伏せしてる事くらい、お見通しだよ。",
-  "en": "",
+  "en": "We knew all along you'd be lying in wait for us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6512:2",
   "offset": 126,
   "jp": "なんだと？　$nそれでも来たっていうのか？",
-  "en": "",
+  "en": "What? You knew that, and you came anyway?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6512:3",
   "offset": 166,
   "jp": "ああ。$n邪魔する奴は…消すつもりでね。",
-  "en": "",
+  "en": "That's right. We came prepared to kill... anyone who gets in our way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

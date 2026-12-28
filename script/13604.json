@@ -3,56 +3,56 @@
   "id": "13604:0",
   "offset": 92,
   "jp": "ラドリンヌ様は？",
-  "en": "",
+  "en": "How is Ladrinne-sama?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13604:1",
   "offset": 108,
   "jp": "お変わりありません。$nもう…元には戻らないのかも…",
-  "en": "",
+  "en": "There has been no change. She may... never be herself again...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13604:2",
   "offset": 158,
   "jp": "ラウルさんを死なせたのは、私達だわ。$nあんなに忠告してくれたのに。",
-  "en": "",
+  "en": "We're the ones who got Raul-san killed. And after he tried so hard to warn us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13604:3",
   "offset": 224,
   "jp": "悔やんでいても仕方ないわ。$n$n$n彼が私達のために命を落とした以上、$nなんとしても私達が、$nあの怪物を倒さなければ。",
-  "en": "",
+  "en": "It's no use dwelling on our regrets.$n$nHe gave his life for us. Now we have to defeat that monster, no matter what it takes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13604:4",
   "offset": 338,
   "jp": "そうね。",
-  "en": "",
+  "en": "Yeah, you're right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13604:5",
   "offset": 346,
   "jp": "これからどうなるのかな？",
-  "en": "",
+  "en": "I wonder what's going to happen now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13604:6",
   "offset": 370,
   "jp": "…わたし、大変な事をしでかしたのね…$n何も知らないまま、人形みたいに操られて。$nわたし…いったい何をしてたんだろう？",
-  "en": "",
+  "en": "...I did something terrible, didn't I...? They pulled my strings like a puppet's, and I had no idea. What in the world... was I doing?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

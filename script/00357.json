@@ -3,256 +3,256 @@
   "id": "357:0",
   "offset": 392,
   "jp": "だれだ？",
-  "en": "",
+  "en": "Who's there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:1",
   "offset": 400,
   "jp": "(わたしは・・・だれ？)",
-  "en": "",
+  "en": "(Who... am I?)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:2",
   "offset": 422,
   "jp": "ヤソンじゃないだろうな？",
-  "en": "",
+  "en": "You're not a Yason, are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:3",
   "offset": 446,
   "jp": "わからない",
-  "en": "",
+  "en": "I don't know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:4",
   "offset": 456,
   "jp": "人間か？",
-  "en": "",
+  "en": "Are you human?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:5",
   "offset": 464,
   "jp": "では、お前はいったい誰だ？",
-  "en": "",
+  "en": "Then who exactly are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:6",
   "offset": 490,
   "jp": "冗談か？",
-  "en": "",
+  "en": "Is this a joke?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:7",
   "offset": 498,
   "jp": "・・・なにも思い出せない・・・",
-  "en": "",
+  "en": "...I can't remember anything...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:8",
   "offset": 528,
   "jp": "じゃあ、記憶をたどって話してみな",
-  "en": "",
+  "en": "Then think back. Tell me what you remember.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:9",
   "offset": 560,
   "jp": "それが・・・気がついたときには",
-  "en": "",
+  "en": "Well... when I came to...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:10",
   "offset": 590,
   "jp": "ここにいた。$nそれから・・・",
-  "en": "",
+  "en": "I was here. And then...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:11",
   "offset": 618,
   "jp": "あなたがそばにいた。$nおこそうとしても、目を覚まさなくて",
-  "en": "",
+  "en": "You were beside me. I tried to wake you, but you wouldn't open your eyes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:12",
   "offset": 674,
   "jp": "怖かった・・・",
-  "en": "",
+  "en": "I was scared...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:13",
   "offset": 688,
   "jp": "治してくれたのか？$n・・・あの光は回復術だったのか？",
-  "en": "",
+  "en": "Did you heal me? ...Was that light healing magic?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:14",
   "offset": 740,
   "jp": "回復術・・・",
-  "en": "",
+  "en": "Healing magic...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:15",
   "offset": 752,
   "jp": "大魔法作戦には、おおぜいの巫女や巫者が参加した・・・$nそこで事故にでもあったのか・・・",
-  "en": "",
+  "en": "A lot of Priestesses and Priests took part in the great magic operation... Maybe you were caught in an accident there...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:17",
   "offset": 838,
   "jp": "お前は多分・・・アマバドの巫女だろう。$nそれも能力の高い、回復術は巫女の特技だからな。",
-  "en": "",
+  "en": "You're probably... a Priestess of Amabat. A skilled one, too. Healing magic is what a Priestess does best.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:18",
   "offset": 924,
   "jp": "アマバドの巫女だろう。$nそれも能力の高い、回復術は巫女の特技だからな。",
-  "en": "",
+  "en": "You must be a Priestess of Amabat. A skilled one, too. Healing magic is what a Priestess does best.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:19",
   "offset": 994,
   "jp": "$D06アマバド？$D26 $D06巫女？",
-  "en": "",
+  "en": "$D06Amabat?$D26 $D06A Priestess?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:20",
   "offset": 1023,
   "jp": "$D08本当になにも思い出せないようだな。$D20 $n$D06名前は覚えているか？",
-  "en": "",
+  "en": "$D08You really can't remember anything, can you?$D20 $n$D06Do you remember your name?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:21",
   "offset": 1092,
   "jp": "じゃあ、リースにしよう",
-  "en": "",
+  "en": "Then let's go with Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:22",
   "offset": 1114,
   "jp": "$D08リース？？$D68 $D15リース！",
-  "en": "",
+  "en": "$D08Reith??$D68 $D15Reith!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:23",
   "offset": 1145,
   "jp": "リース！",
-  "en": "",
+  "en": "Reith!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:24",
   "offset": 1153,
   "jp": "そう、お前の名前だよ。$n記憶を取りもどすまでは、名前がないと困るだろう？",
-  "en": "",
+  "en": "That's right. It's your name. You'll need one until you get your memories back, won't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:25",
   "offset": 1225,
   "jp": "行こう！$n俺を助けてくれた礼というわけでもないが、アマバドまで送ってやろう",
-  "en": "",
+  "en": "Let's go! It's not much of a thank-you for saving my life, but I'll take you as far as Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:26",
   "offset": 1299,
   "jp": "$D06うん。あのぉ、$D52 $D03あなたは？",
-  "en": "",
+  "en": "$D06Okay. Um...$D52 $D03What's your name?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:27",
   "offset": 1336,
   "jp": "カリンツだ。",
-  "en": "",
+  "en": "Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:28",
   "offset": 1348,
   "jp": "さぁ、俺の手をとって！",
-  "en": "",
+  "en": "Come on, take my hand!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:29",
   "offset": 1370,
   "jp": "うん、カリンツ",
-  "en": "",
+  "en": "Okay, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:30",
   "offset": 1384,
   "jp": "行こう！",
-  "en": "",
+  "en": "Let's go!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:31",
   "offset": 1392,
   "jp": "(出口はむこうだな)",
-  "en": "",
+  "en": "(The exit must be that way.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "357:32",
   "offset": 1410,
   "jp": "気がついたときにはここにいた。それから・・・$nあなたがそばにいた。起しても目を覚まさなくて怖かった。",
-  "en": "",
+  "en": "When I came to, I was here. And then... you were beside me. I tried to wake you, but you wouldn't open your eyes. I was scared.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

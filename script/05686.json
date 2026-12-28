@@ -3,184 +3,184 @@
   "id": "5686:0",
   "offset": 284,
   "jp": "カリンツは私の忠実な部下です。$n確かに連合軍では問題をよく引き起こしますが、$nそんな危険な事までする人間ではありません。$n何かの事件に巻き込まれたのでは$nないでしょうか。",
-  "en": "",
+  "en": "Calintz is a loyal subordinate of mine. He does cause his share of trouble in the Alliance, it's true, but he is not a man who would do anything so dangerous. Might he not have been caught up in some incident?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:1",
   "offset": 454,
   "jp": "わかっています。$n私もカリンツを信じています。",
-  "en": "",
+  "en": "I know. I believe in Calintz, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:2",
   "offset": 500,
   "jp": "ジャスティーナ、$nイレイン様の死はとても悲しいけれど、$n$nそれだけで紅の旋風を逮捕するとは$n行き過ぎではありませんか？",
-  "en": "",
+  "en": "Justina, I am deeply saddened by Elaine-sama's death.$n$nBut was it not going too far to arrest the Tears of Blood on that basis alone?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:3",
   "offset": 618,
   "jp": "わかっています。$n大巫女様が、私にどのような罰を下そうと$n覚悟しています。ただ…",
-  "en": "",
+  "en": "I understand. I am prepared for whatever punishment the Grand Priestess sees fit to give me. It is only that...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:4",
   "offset": 698,
   "jp": "何です？",
-  "en": "",
+  "en": "What is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:5",
   "offset": 706,
   "jp": "こうでもしなければ、彼らがあの地に立ち入った$n理由を聞き出す事はできないと思ったのです。$n$n大巫女様なら、カリンツさんも$n打ち明けるかもしれないと…",
-  "en": "",
+  "en": "I believed that nothing short of this would get them to tell us why they had entered that place.$n$nI thought that if it were you, Grand Priestess, Calintz-san might open up...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:6",
   "offset": 854,
   "jp": "イレイン様は不老不死だと聞いています。$nそのような方を死に至らしめるだけの能力が$n紅の旋風にあるとは思えません。$n紅の旋風は、何者かに濡れ衣を着せられた$n可能性が高いと見ています。",
-  "en": "",
+  "en": "I have heard that Elaine-sama was ageless and undying. I cannot believe the Tears of Blood has the power to bring death to such a person. I think it very likely that someone has framed them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:7",
   "offset": 1034,
   "jp": "でもカリンツは、結局何も言わなかった。$nどんな判決にも従うとまで…$n$nとはいえ、$nそれが彼を捕らえておく理由にはなりません。$n$n確かに、あなたの言うとおり$n何か事情がありそうですね。$n$nジャスティーナ、やはりあなたは、$n紅の旋風と共に行動して見守ってやって。$n…あの子が危険にさらされないように。$nアグレイアン同様$nあの子も私の息子のようなものなのよ。",
-  "en": "",
+  "en": "But in the end, Calintz said nothing. He even told me he would accept any verdict...$n$nStill, that is no reason to keep him locked up.$n$nIt does seem, as you say, that there is more to this.$n$nJustina, I would like you to travel with the Tears of Blood after all, and watch over them... so that no harm comes to that boy. Just like Agreian, he is a son to me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:8",
   "offset": 1386,
   "jp": "でもカリンツは、結局何も言わなかった。$nどんな判決にも従うとまで…。とはいえ$nそれが彼を捕らえておく理由にはなりません。$nたしかに、あなたの言うとおり$n何か事情がありそうですね。ジャスティーナ$nやはりあなたは、紅の旋風と共に行動して$n見守ってやって。…$nあの子が危険にさらされないように。$nアグレイアン同様$nあの子も私の息子のようなものなのよ。 ",
-  "en": "",
+  "en": "But in the end, Calintz said nothing. He even told me he would accept any verdict... Still, that is no reason to keep him locked up. It does seem, as you say, that there is more to this. Justina, I would like you to travel with the Tears of Blood after all, and watch over them... so that no harm comes to that boy. Just like Agreian, he is a son to me. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:9",
   "offset": 1731,
   "jp": "たしかに、あなたの言うとおり$n何か事情がありそうですね。ジャスティーナ$nやはりあなたは、紅の旋風と共に行動して$n見守ってやって。…$nあの子が危険にさらされないように。",
-  "en": "",
+  "en": "It does seem, as you say, that there is more to this. Justina, I would like you to travel with the Tears of Blood after all, and watch over them... so that no harm comes to that boy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:10",
   "offset": 1897,
   "jp": "アグレイアン同様$nあの子も私の息子のようなものなのよ。 ",
-  "en": "",
+  "en": "Just like Agreian, he is a son to me. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:11",
   "offset": 1952,
   "jp": "わかりました。",
-  "en": "",
+  "en": "Understood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:12",
   "offset": 1966,
   "jp": "ラドリンヌ様？",
-  "en": "",
+  "en": "Ladrinne-sama?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:13",
   "offset": 1980,
   "jp": "リース？　いつからそこにいたの？",
-  "en": "",
+  "en": "Reith? How long have you been there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:14",
   "offset": 2012,
   "jp": "ちょっと前です。$n声をかけてみたんですけど…",
-  "en": "",
+  "en": "Just a little while. I tried calling out to you, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:15",
   "offset": 2056,
   "jp": "あ、ごめんなさい。$nちょっと他の事を考えていたの。",
-  "en": "",
+  "en": "Oh, I'm sorry. My mind was elsewhere for a moment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:16",
   "offset": 2106,
   "jp": "あの…カリンツの事でお話が…",
-  "en": "",
+  "en": "Um... I wanted to talk to you about Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:17",
   "offset": 2134,
   "jp": "その事ならもう心配ありません。$nジャスティーナが誤解したようね。$nカリンツを釈放してあげて。",
-  "en": "",
+  "en": "You needn't worry about that any longer. It seems Justina had misunderstood. Please, go and have Calintz released.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:18",
   "offset": 2226,
   "jp": "本当ですか？　$nありがとうございますっ！ ",
-  "en": "",
+  "en": "Really? Thank you so much! ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:19",
   "offset": 2267,
   "jp": "ありがとうございます、母上。",
-  "en": "",
+  "en": "Thank you, Mother.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:20",
   "offset": 2295,
   "jp": "どちらにしても、カリンツを$nそのままにするつもりではありませんでした。$nただ、なぜあそこに行ったのかがわからないわ。$nアグレイアン、あなたは知っていますか？",
-  "en": "",
+  "en": "Either way, I never intended to keep Calintz imprisoned. I just don't understand why he went there. Agreian, do you know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:21",
   "offset": 2451,
   "jp": "いいえ、私にもわかりません。$n何も言ってくれないので。",
-  "en": "",
+  "en": "No, I don't know either. He won't tell me anything.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5686:22",
   "offset": 2505,
   "jp": "なんだか…$n私の知らない事情があるようで心配だわ。$nあの子には幸せになって欲しいのに…",
-  "en": "",
+  "en": "It worries me... There seems to be something going on that I don't know about. I only want that boy to be happy...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

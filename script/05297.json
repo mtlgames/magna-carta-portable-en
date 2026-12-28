@@ -3,16 +3,16 @@
   "id": "5297:0",
   "offset": 32,
   "jp": "はやく、リースを助けに行かなければ…",
-  "en": "",
+  "en": "I have to hurry and save Reith...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5297:1",
   "offset": 68,
   "jp": "ううぅ、雷はウンザリだよ。",
-  "en": "",
+  "en": "Ughhh, I'm sick to death of lightning.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

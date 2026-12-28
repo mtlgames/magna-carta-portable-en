@@ -3,16 +3,16 @@
   "id": "6828:0",
   "offset": 32,
   "jp": "大巫女様を護衛して早く風月林まで行きましょう。",
-  "en": "",
+  "en": "Let us escort the Grand Priestess and hurry to Fuget Woods.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6828:1",
   "offset": 78,
   "jp": "まさか、ノティアに行こうとしてるのでは$nないでしょうね？$n$n私達はいま、大巫女様を護衛するという$nとても重要な任務の最中なのよ。",
-  "en": "",
+  "en": "You are not by any chance planning to go to Notia, are you?$n$nWe are in the middle of a very important mission, namely, escorting the Grand Priestess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

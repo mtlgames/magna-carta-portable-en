@@ -3,184 +3,184 @@
   "id": "11758:0",
   "offset": 284,
   "jp": "見て、星があんなにいっぱい。",
-  "en": "",
+  "en": "Look, there are so many stars.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:1",
   "offset": 312,
   "jp": "敵地でも、夜空だけはイフェリアと同じね。",
-  "en": "",
+  "en": "Even in enemy territory, the night sky's the same as Efferia's, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:2",
   "offset": 352,
   "jp": "夜空を見るのは初めてか。$n星の名前でも教えてやろうか？",
-  "en": "",
+  "en": "Is this your first time looking at the night sky? Want me to teach you the names of the stars?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:3",
   "offset": 406,
   "jp": "子供扱いしないで。",
-  "en": "",
+  "en": "Don't treat me like a child.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:4",
   "offset": 424,
   "jp": "心配するな。きっとなにもかも、うまくいく。",
-  "en": "",
+  "en": "Don't worry. Everything's going to work out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:5",
   "offset": 466,
   "jp": "あなたといる時の姉は、どうだった？",
-  "en": "",
+  "en": "What was my sister like when she was with you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:6",
   "offset": 500,
   "jp": "問題児だったというか。",
-  "en": "",
+  "en": "A problem child, I guess you could say.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:7",
   "offset": 522,
   "jp": "なに？",
-  "en": "",
+  "en": "What?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:8",
   "offset": 528,
   "jp": "あいつは、いつも見えないところまで$nよく気を配っていた。その場にいるだけで$n自ら光を放つ宝石のような奴だった。",
-  "en": "",
+  "en": "She was always looking out for people, even in the little ways no one noticed. She was like a jewel that gave off its own light just by being there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:9",
   "offset": 638,
   "jp": "でも、お前がリースになる必要はない。$nお前はお前にできる事を、やればいいんだ。$n$n他人の目なんか気にせず、勝手気ままに。$nお前らしく。",
-  "en": "",
+  "en": "But you don't have to become Reith. You just have to do what you can do.$n$nDon't worry about how other people see you. Do as you please. Be yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:10",
   "offset": 772,
   "jp": "カリンツになぐさめてもらうなんて…$n姉さんと別れる前に$nあなたの事を頼まれたのにな。",
-  "en": "",
+  "en": "And here you are comforting me, Calintz... When my sister and I parted, she asked me to look after you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:11",
   "offset": 856,
   "jp": "そんな話ばかりしてると$nいつまでたってもそのままだぞ。",
-  "en": "",
+  "en": "Keep talking like that and you'll be stuck this way forever.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:12",
   "offset": 910,
   "jp": "わかったわ。もうこれで最後にする。$nもう、姉さんの事で落ち込んだり、$n怒ったりしない。",
-  "en": "",
+  "en": "Okay. This is the last time. I won't get depressed or angry over my sister anymore.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:13",
   "offset": 996,
   "jp": "そりゃよかった。ところでお姫様、$n立ちっぱなしじゃ足が痛いだろう？$n座ったらどうだ？",
-  "en": "",
+  "en": "Glad to hear it. By the way, princess, don't your feet hurt from standing all this time? Why don't you sit down?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:14",
   "offset": 1080,
   "jp": "それが…もう座れないの。$n足が硬くなって、$n座ったら折れてしまうかもしれない…",
-  "en": "",
+  "en": "The thing is... I can't sit anymore. My legs have gone hard. If I sat down, they might snap...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:15",
   "offset": 1158,
   "jp": "お前…まさか…！",
-  "en": "",
+  "en": "You... Don't tell me...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:16",
   "offset": 1174,
   "jp": "そんな目で見ないで。病人あつかいは嫌よ。$n立っていても足が痛くならないから、いいでしょ？$n$nそれに、木になっても死ぬわけじゃないのよ。$nただ話せないだけで。",
-  "en": "",
+  "en": "Don't look at me like that. I don't want to be treated like a sick person. My feet don't hurt even when I stand, so it's fine, isn't it?$n$nBesides, turning into a tree doesn't mean I'll die. I just won't be able to talk.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:17",
   "offset": 1330,
   "jp": "すべてはお前次第だ。$n勝利すれば、救援の光はお前のもとへ集う。$nそれをどうするかは…お前次第だ。$nすべてはお前次第だ。",
-  "en": "",
+  "en": "Everything depends on you. If you are victorious, the Light of Salvation will come together in your hands. What you do with it... depends on you. Everything depends on you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:19",
   "offset": 1448,
   "jp": "エペンタードに行くぞ。$nそして、ヒューゴの野望を打ち破り$n人間とヤソンが共存できる世界を作ってみよう。",
-  "en": "",
+  "en": "We're going to Epentar. We'll put an end to Hugo's plans and try to build a world where humans and Yason can live together.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:20",
   "offset": 1550,
   "jp": "ありがとう、カリンツ。",
-  "en": "",
+  "en": "Thank you, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:21",
   "offset": 1572,
   "jp": "隊長！　アグレイアンと今の実力で$n戦ってもいいものでしょうか？$nやはり心配になります。勝てるんでしょうか？",
-  "en": "",
+  "en": "Captain! Are we really ready to fight Agreian with the strength we have now? I can't help worrying. Can we win?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:22",
   "offset": 1678,
   "jp": "勝てるさ。$n俺の無形剣ならヒューゴを倒せるだろう。$n$nだが心配なら、道場で新しい流派を得るか$nもっと準備をして行こうか。",
-  "en": "",
+  "en": "We can win. My Formless Sword should be able to bring Hugo down.$n$nBut if you're worried, we could learn a new style at a dojo, or prepare some more before we go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11758:23",
   "offset": 1798,
   "jp": "はい、隊長。",
-  "en": "",
+  "en": "Yes, Captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

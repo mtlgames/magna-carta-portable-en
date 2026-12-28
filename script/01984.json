@@ -3,144 +3,144 @@
   "id": "1984:0",
   "offset": 224,
   "jp": "リースさん幼い頃、風月林の近くに$n住んでいたようなんです。 ",
-  "en": "",
+  "en": "It seems that Reith-san lived near Fuget Woods when she was little. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:1",
   "offset": 283,
   "jp": "風月林っつーと、カリンツの故郷だぜ？",
-  "en": "",
+  "en": "Fuget Woods? That's where Calintz grew up, ain't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:2",
   "offset": 319,
   "jp": "他に思い出した事はない？　$n何か、四天王に追われる理由がわかるような…",
-  "en": "",
+  "en": "Has she remembered anything else? Something that might explain why the Four Warriors are after her, perhaps...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:3",
   "offset": 389,
   "jp": "さあ、どうでしょうか。$n風月林でちょっとおかしな反応を見せましたけど、$nこれといって特に何も話さないので…",
-  "en": "",
+  "en": "I'm not so sure. She did react a little strangely in Fuget Woods, but she hasn't really told us anything about it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:4",
   "offset": 495,
   "jp": "あいつは早く記憶を取り戻したほうがいいな。$n今回は大事に至らなかったが、また四天王に$n追われたら、たまったもんじゃないぜ。",
-  "en": "",
+  "en": "She'd better get that memory back quick. It turned out all right this time, but I ain't puttin' up with the Four Warriors comin' after us again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:5",
   "offset": 617,
   "jp": "なんなら四天王に直接聞けば？$nそれが一番手っ取り早いんじゃない？",
-  "en": "",
+  "en": "Why not just ask the Four Warriors yourselves, hon? Wouldn't that be the quickest way?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:6",
   "offset": 681,
   "jp": "そりゃそうだ！　聞いちゃえばいいんだよな！$n…なーんて簡単にはいかないんだけどさ。$nまあ、それはおいといて…$nさっきから気になってたんだけど、$n君はだれ？　新しい仲間かい？",
-  "en": "",
+  "en": "But of course! We'll simply ask them! ...If only it were that easy. Well, setting that aside... I've been wondering for a while now, but who might you be? A new companion, my dear?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:7",
   "offset": 853,
   "jp": "いいえ。$n偶然出会っただけです。",
-  "en": "",
+  "en": "No. We just happened to meet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:8",
   "offset": 885,
   "jp": "あんたね…いまのがあたしの紹介なの？$nあたしは、リアンナ。傭兵の経験があるわ。$nいまは放浪中のダンナを探してるの。",
-  "en": "",
+  "en": "Now look, you... Is that all the introduction I get? I'm Rianna. I've done my time as a mercenary. These days I'm looking for my husband, who's off wandering who knows where.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:9",
   "offset": 999,
   "jp": "だっ、ダンナ！？$n…ってことは、結婚してるの？　人妻？",
-  "en": "",
+  "en": "H-husband!? ...You mean you're married? Another man's wife?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:10",
   "offset": 1053,
   "jp": "うん。",
-  "en": "",
+  "en": "Yep.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:11",
   "offset": 1059,
   "jp": "…イイ女は、いっつも先に取られちゃうんだよな。",
-  "en": "",
+  "en": "...The good ones always get snatched up first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:12",
   "offset": 1105,
   "jp": "結婚かぁ、楽しいでしょ？",
-  "en": "",
+  "en": "Ah, marriage. It must be fun, no?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:13",
   "offset": 1129,
   "jp": "楽しいも何もないわ。$nもう３年になるしね。",
-  "en": "",
+  "en": "Fun's got nothing to do with it. It's been three years already, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:14",
   "offset": 1171,
   "jp": "信じてもいい人間なのか？$nあんたは。",
-  "en": "",
+  "en": "Can we trust ya or not, lady?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:15",
   "offset": 1207,
   "jp": "また？$nいいかい、あたしは結構役に立つよ？$nケンカなら任せて。それで、十分だろ。$nだいたい、傭兵ってのは、$n過去は問わないんじゃなかったっけ？",
-  "en": "",
+  "en": "This again? Listen, hon, I'm pretty handy to have around. If there's a brawl, leave it to me. That ought to be plenty. Besides, I thought mercenaries didn't ask about a person's past?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:16",
   "offset": 1349,
   "jp": "もちろん！$nそれに女性なら、過去よりも、$n共に過ごす未来のほうが大事だよ。",
-  "en": "",
+  "en": "Of course not! And with a lady, the future we'll spend together matters far more than the past.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1984:17",
   "offset": 1423,
   "jp": "バカ、調子に乗りすぎだ。",
-  "en": "",
+  "en": "You're gettin' carried away, ya idiot.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

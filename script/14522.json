@@ -3,16 +3,16 @@
   "id": "14522:0",
   "offset": 32,
   "jp": "なんだ？　拍子抜けしちまうな。$n前の奴と違って、えらく弱すぎるじゃねえか。",
-  "en": "",
+  "en": "What the hell? What a letdown. Unlike the last one, this guy's a damn weaklin'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14522:1",
   "offset": 106,
   "jp": "だな。俺達、なめられてんのかな？",
-  "en": "",
+  "en": "No kidding. You think they're taking us lightly?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

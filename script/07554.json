@@ -3,120 +3,120 @@
   "id": "7554:0",
   "offset": 188,
   "jp": "カリンツ…",
-  "en": "",
+  "en": "Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:1",
   "offset": 198,
   "jp": "ここまでよく持ったものだ。$nしかしそろそろ終わりにしよう。",
-  "en": "",
+  "en": "You held out well to get this far. But it's about time we finished this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:2",
   "offset": 256,
   "jp": "どうやってあんなのを…！？",
-  "en": "",
+  "en": "How are we supposed to beat a thing like that...!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:3",
   "offset": 282,
   "jp": "さらばだ。",
-  "en": "",
+  "en": "Farewell.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:4",
   "offset": 292,
   "jp": "隊長！！",
-  "en": "",
+  "en": "Captain!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:5",
   "offset": 300,
   "jp": "あっ…！",
-  "en": "",
+  "en": "Ah...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:6",
   "offset": 308,
   "jp": "だめぇーーーっ！！",
-  "en": "",
+  "en": "Nooooooo!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:7",
   "offset": 326,
   "jp": "そんな…！$nファミリアが主人に逆らうなんて！？",
-  "en": "",
+  "en": "It can't be...! A Familiar, turning on its own master!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:8",
   "offset": 372,
   "jp": "チャーンス！",
-  "en": "",
+  "en": "Here's our chaaance!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:9",
   "offset": 384,
   "jp": "天下のオルハ様までやられるとは、$n一大事だわね。",
-  "en": "",
+  "en": "So even the great Orha-sama has been beaten. My, what a calamity.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:10",
   "offset": 432,
   "jp": "貴官はいつからそのような口を$nきくようになったんだ？",
-  "en": "",
+  "en": "Since when have you taken to speaking to me in that manner?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:11",
   "offset": 484,
   "jp": "こやつを呼び出す度に新鮮な肉を与えるのだが…$n貴官も餌になりたいか？",
-  "en": "",
+  "en": "I feed this fellow fresh meat every time I summon it... Would you care to be its next meal?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:12",
   "offset": 552,
   "jp": "あの男…$n素性も知らず、守ろうとするとはな。",
-  "en": "",
+  "en": "That man... To think he'd protect someone without even knowing what she is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:13",
   "offset": 596,
   "jp": "どうやって割り込んだか知らぬが$nこれ以上首を突っ込むのはやめろ。$n貴官には他の任務を与えたはずだ。",
-  "en": "",
+  "en": "I do not know how you managed to get involved, but stay out of this from now on. I believe I gave you another mission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7554:14",
   "offset": 694,
   "jp": "フン。",
-  "en": "",
+  "en": "Hmph.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,24 +3,24 @@
   "id": "9954:0",
   "offset": 44,
   "jp": "俺達はアレックスをアマバトまで$n護衛する任務の最中じゃねぇか。$n当然アマバトに行かなきゃな。",
-  "en": "",
+  "en": "Ain't we in the middle of a mission to guard Alex all the way to Amabat? 'Course we gotta go to Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9954:1",
   "offset": 136,
   "jp": "ミルナの方はアレックスさんを$nアマバトまで無事に連れて行ってあげた後で$nどうかしら？",
-  "en": "",
+  "en": "Why don't we see to Mirna after we've brought Alex-san safely to Amabat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9954:2",
   "offset": 220,
   "jp": "まだアレックスに会ってもいないぞ。$nアマバトに行く前にまずアレックスに会おうぜ。",
-  "en": "",
+  "en": "We haven't even met up with Alex yet. Before we go to Amabat, let's go meet him first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,48 +3,48 @@
   "id": "9934:0",
   "offset": 80,
   "jp": "いやはや、よほどの事じゃないと驚かない$nクリス様も今度だけはたまげたね。",
-  "en": "",
+  "en": "My, my. It takes a lot to surprise the great Chris-sama, but even I was astonished this time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9934:1",
   "offset": 152,
   "jp": "あんなにいっぱい、一体どこからわいてくるんだ？",
-  "en": "",
+  "en": "Where the hell are they all swarmin' out from?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9934:2",
   "offset": 198,
   "jp": "奴らを見くびっていたようだ。$n隊長の、俺の責任だ。",
-  "en": "",
+  "en": "Looks like we underestimated them. I'm the captain. It's my responsibility.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9934:3",
   "offset": 248,
   "jp": "隊長！　信号弾です！$nあっ、本部が奇襲を受けたようです！",
-  "en": "",
+  "en": "Captain! It's a signal flare! Oh no, it looks like HQ has come under a surprise attack!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9934:4",
   "offset": 304,
   "jp": "本部の非常用信号弾なんて、初めて見たぜ。",
-  "en": "",
+  "en": "I've never even seen HQ's emergency signal flare before.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9934:5",
   "offset": 344,
   "jp": "ただちに帰還する。急げ！",
-  "en": "",
+  "en": "We're going back at once. Move!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

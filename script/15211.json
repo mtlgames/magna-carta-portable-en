@@ -3,113 +3,113 @@
   "id": "15211:0",
   "offset": 680,
   "jp": "大巫女のラドリンヌ様は、$nここレミエ出身の方と結婚して$nご子息をさずかったんだって。",
-  "en": "",
+  "en": "They say the Grand Priestess, Ladrinne-sama, married a man from right here in Remie and was blessed with a son.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:1",
   "offset": 764,
   "jp": "そのご子息こそ、アグレイアン将軍だよ。",
-  "en": "",
+  "en": "And that son is none other than General Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:2",
   "offset": 802,
   "jp": "つまり、アグレイアン将軍は$nシード・エスタロット将軍の$n直系の跡継ぎってわけさ。",
-  "en": "",
+  "en": "In other words, General Agreian is the direct heir of General Cid Estarot.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:3",
   "offset": 882,
   "jp": "マラカット解放戦線の敵はヤソンのはずなのに、$nどうして光の園エモンを苦しめるんだろう…",
-  "en": "",
+  "en": "The Maracatte Liberation Front's enemy is supposed to be the Yason, so why do they torment Emon, Garden of Light...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:4",
   "offset": 968,
   "jp": "解放戦線の奴らは、ひどいと思う。",
-  "en": "",
+  "en": "I think those Liberation Front people are awful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:5",
   "offset": 1000,
   "jp": "ヤソンと闘う勇気がないから、$n平和に暮らしてる奴らをいじめてるってわけさ。",
-  "en": "",
+  "en": "They don't have the guts to fight the Yason, so they pick on folks who are living in peace. That's all it is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:6",
   "offset": 1074,
   "jp": "マラカット解放戦線の気持ちは$n十分理解できるけど、度を越しているよ。",
-  "en": "",
+  "en": "I understand how the Maracatte Liberation Front feels, I really do, but they're going too far.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:7",
   "offset": 1142,
   "jp": "もとは同じ連合軍だけど、$n怒りでまわりが見えなくなっているんだ。$n連合軍の作戦全体を危うくするなんて。",
-  "en": "",
+  "en": "They were part of the same Alliance once, but they're blind with rage. To think they'd put the Alliance's whole operation at risk.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:8",
   "offset": 1244,
   "jp": "自分達のそんな行動が、$nマラカットの復讐のジャマになるって事を、$n理解してもらいたいなぁ。",
-  "en": "",
+  "en": "I wish they'd understand that acting like that only gets in the way of Maracatte's revenge.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:9",
   "offset": 1334,
   "jp": "砂漠のどこかに、捨てられた図書館が$nあるって話は、聞いた事あるわよ。",
-  "en": "",
+  "en": "I have heard there's an abandoned library somewhere out in the desert, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:10",
   "offset": 1402,
   "jp": "でも本当なのかしら？$nてっきり、誰かの作り話だと思ってたけど…",
-  "en": "",
+  "en": "But I wonder if it's really true? I was sure somebody just made it up...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:11",
   "offset": 1464,
   "jp": "あと、どうして砂漠の中に、$n図書館なんかがあるんだろうね？",
-  "en": "",
+  "en": "And besides, why would there be a library in the middle of the desert?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:12",
   "offset": 1522,
   "jp": "遠い昔、とある旅人から聞いた話です。 ",
-  "en": "",
+  "en": "This is something I heard from a certain traveler, long, long ago. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:13",
   "offset": 1559,
   "jp": "光の神器をすべて揃えた者は、$nその光の神器に精神をむしばまれ$n怪物と化する、と。",
-  "en": "",
+  "en": "Whoever gathers all the Sacred Relics of Light will find that the relics slowly devour their mind and turn them into a monster.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:14",
@@ -124,17 +124,17 @@
   "id": "15211:15",
   "offset": 1640,
   "jp": "北からやってきた人の話だと、$n北氷原の真ん中には、ある人物が$n隠れ住んでいるらしいのです。",
-  "en": "",
+  "en": "According to someone who came from the north, a certain person lives in hiding in the very middle of the North Icefield.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:16",
   "offset": 1730,
   "jp": "もしかしてその人なら、マグナカルタを$n引き起こせる境地に達したかもしれないと$n思えるほど強い剣士だそうです。 ",
-  "en": "",
+  "en": "They say he's such a powerful swordsman that he might even be able to awaken the Magna Carta. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:17",
@@ -149,65 +149,65 @@
   "id": "15211:18",
   "offset": 1840,
   "jp": "風月林の悲劇は有名なんじゃ。",
-  "en": "",
+  "en": "The tragedy of Fuget Woods is well known, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:19",
   "offset": 1868,
   "jp": "紅の旋風のカリンツもそっちの出身だと聞いたが？",
-  "en": "",
+  "en": "I hear that Calintz of the Tears of Blood comes from there, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:20",
   "offset": 1914,
   "jp": "ヤソンが燃やした風月林で多くの子供が$n犠牲になった。痛ましい事じゃ。",
-  "en": "",
+  "en": "Many children fell victim when the Yason burned Fuget Woods. A heartbreaking thing, it was.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:21",
   "offset": 1982,
   "jp": "人間とヤソンの間で生まれた存在もおるんじゃ。",
-  "en": "",
+  "en": "Some folk have a human parent and a Yason parent, y'see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:22",
   "offset": 2026,
   "jp": "人間とヤソンの両方に見捨てられる存在じゃよ。",
-  "en": "",
+  "en": "And both humans and Yason turn their backs on 'em.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:23",
   "offset": 2070,
   "jp": "正直に言ってあんまりじゃと思う。$n彼らの罪でもないのにな。",
-  "en": "",
+  "en": "To be honest, I think it's too cruel. It isn't as if it's any fault of theirs, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:24",
   "offset": 2128,
   "jp": "カンの秩序が崩れれば、$nそれを元に戻す事はできないかもしれません。 ",
-  "en": "",
+  "en": "If the order of Chi collapses, it may be impossible to restore it. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:25",
   "offset": 2195,
   "jp": "現在のようなカンの乱れは$n前例がないので、どのような災難が$n起きるのか誰も予測ができません。 ",
-  "en": "",
+  "en": "There is no precedent for Chi being as disturbed as it is now, so no one can predict what sort of disaster may occur. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:26",
@@ -222,41 +222,41 @@
   "id": "15211:27",
   "offset": 2289,
   "jp": "大巫女様は本当に立派な方なんですけど…",
-  "en": "",
+  "en": "The Grand Priestess truly is a splendid person, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:28",
   "offset": 2327,
   "jp": "人がよすぎるのが問題ですわ。$nいつか誰かに裏切られるかも知れません。",
-  "en": "",
+  "en": "The trouble is, she's far too trusting. I'm afraid someone may betray her someday.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:29",
   "offset": 2395,
   "jp": "あら、私ったら余計な事を…$n忘れてくださいね。",
-  "en": "",
+  "en": "Oh dear, listen to me, saying things I shouldn't... Please forget I said that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:30",
   "offset": 2441,
   "jp": "お腹ペコペコ！",
-  "en": "",
+  "en": "I'm staaarving!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:31",
   "offset": 2455,
   "jp": "お母さんが帰るまで待たなきゃいけないんだけど…$nでもお腹減ったな。",
-  "en": "",
+  "en": "I have to wait till Mommy comes home... But I'm hungry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:32",
@@ -271,184 +271,184 @@
   "id": "15211:33",
   "offset": 2522,
   "jp": "ボク知ってるんだ！　$nオトナはウソつくのがうまいんだよね？　",
-  "en": "",
+  "en": "I know something! Grown-ups are good at telling lies, aren't they? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:34",
   "offset": 2582,
   "jp": "ヤソンがうちの村にきたってホント？",
-  "en": "",
+  "en": "Is it true that the Yason came to our village?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:35",
   "offset": 2616,
   "jp": "母さんのウソだよね？？",
-  "en": "",
+  "en": "Mom's just fibbing, right??",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:36",
   "offset": 2638,
   "jp": "レミエの装備屋",
-  "en": "",
+  "en": "Remie Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:37",
   "offset": 2652,
   "jp": "いらっしゃいませ。$nレミエの装備屋でございます。",
-  "en": "",
+  "en": "Welcome. This is the equipment shop of Remie.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:38",
   "offset": 2700,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:39",
   "offset": 2726,
   "jp": "マラカットのレミエの$n装備屋",
-  "en": "",
+  "en": "Equipment Shop of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:40",
   "offset": 2754,
   "jp": "レミエの道具屋",
-  "en": "",
+  "en": "Remie Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:41",
   "offset": 2768,
   "jp": "レミエへようこそ！$nどんな道具をお探しですか？",
-  "en": "",
+  "en": "Welcome to Remie! What sort of items are you looking for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:42",
   "offset": 2814,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:43",
   "offset": 2874,
   "jp": "マラカットのレミエの$n道具屋",
-  "en": "",
+  "en": "Item Shop of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:44",
   "offset": 2902,
   "jp": "レミエの占い屋",
-  "en": "",
+  "en": "Remie Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:45",
   "offset": 2916,
   "jp": "私の占いはよく当たると評判ですよ。",
-  "en": "",
+  "en": "My fortunes are known for coming true, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:46",
   "offset": 2950,
   "jp": "神の御加護をお祈りいたします。",
-  "en": "",
+  "en": "I pray for the divine protection of the gods upon you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:47",
   "offset": 2980,
   "jp": "レミエの工房",
-  "en": "",
+  "en": "Remie Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:48",
   "offset": 2992,
   "jp": "ワシがレミエの工房の主人じゃ。$nどんな装備がほしいんだ？",
-  "en": "",
+  "en": "I'm the owner of the Remie workshop, I am. What kind of equipment are ya after, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:49",
   "offset": 3048,
   "jp": "強力な装備が必要なら、いつでも来な。",
-  "en": "",
+  "en": "If you need powerful equipment, come by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:50",
   "offset": 3084,
   "jp": "マラカットのレミエの$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:51",
   "offset": 3116,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:52",
   "offset": 3134,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:53",
   "offset": 3158,
   "jp": "グランジュ宝石商でございます。",
-  "en": "",
+  "en": "This is Grange Jewelers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:54",
   "offset": 3188,
   "jp": "当店ではおもに宝石を加工しております。",
-  "en": "",
+  "en": "Our shop deals mainly in the crafting of jewels.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15211:55",
   "offset": 3226,
   "jp": "どうぞ、ご覧になってください。",
-  "en": "",
+  "en": "Please, have a look around.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

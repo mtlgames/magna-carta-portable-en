@@ -3,33 +3,33 @@
   "id": "5557:0",
   "offset": 80,
   "jp": "やれ愉快愉快。$nもっとたっぷりと遊んでやろうか？",
-  "en": "",
+  "en": "Oh, what fun, what fun. Shall I play with you a good while longer?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5557:1",
   "offset": 128,
   "jp": "このまま戦い続けるのは無謀だわ。$nアサドは四天王でも一、二を争う強さなのよ。",
-  "en": "",
+  "en": "It would be reckless to go on fighting like this. Azhadi is one of the two strongest of the Four Warriors, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5557:2",
   "offset": 204,
   "jp": "んぁ？　あれは……！",
-  "en": "",
+  "en": "Hnh? Is that...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5557:3",
   "offset": 224,
   "jp": "リース…？",
-  "en": "",
+  "en": "Reith...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5557:6",
@@ -44,8 +44,8 @@
   "id": "5557:5",
   "offset": 235,
   "jp": "んぁ？",
-  "en": "",
+  "en": "Hnh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

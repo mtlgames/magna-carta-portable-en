@@ -3,104 +3,104 @@
   "id": "7685:0",
   "offset": 164,
   "jp": "今日のような天気では、砂漠は通れんぞ。",
-  "en": "",
+  "en": "You'll not cross the desert in weather like today's, y'hear?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:1",
   "offset": 202,
   "jp": "じゃが、方法はあるぞ。",
-  "en": "",
+  "en": "There is a way, though, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:2",
   "offset": 224,
   "jp": "「砂の風」ってもんがあれば、$nエントレス砂漠を無事に通れるのじゃ。",
-  "en": "",
+  "en": "If you've got yourself a thing called a \"Sand Wind,\" you can cross the Entress Desert safe and sound.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:4",
   "offset": 290,
   "jp": "あれはなぁ風のカンの力で、$n砂漠の風を操る事ができるのじゃ。",
-  "en": "",
+  "en": "That thing, you see, uses the power of Wind Chi to steer the desert winds, it does.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:5",
   "offset": 350,
   "jp": "３０００Sidで売ってやるが$n買うか？",
-  "en": "",
+  "en": "I'll sell you one for 3,000 Sid. Will you buy it, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:6",
   "offset": 385,
   "jp": "買う。",
-  "en": "",
+  "en": "Buy it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:7",
   "offset": 391,
   "jp": "買わない。",
-  "en": "",
+  "en": "Don't buy it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:8",
   "offset": 401,
   "jp": "うまく使いなされ。",
-  "en": "",
+  "en": "Use it well, now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:9",
   "offset": 419,
   "jp": "これだけじゃ、渡す訳にはいかんのぉ。",
-  "en": "",
+  "en": "Can't hand it over for just that much, I'm afraid.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:10",
   "offset": 455,
   "jp": "また、きなさい。",
-  "en": "",
+  "en": "Come again, y'hear?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:11",
   "offset": 471,
   "jp": "まだ行っとらんのか？",
-  "en": "",
+  "en": "Haven't you gone yet, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:12",
   "offset": 491,
   "jp": "風が強いわね。砂漠を通るのは無理よ！",
-  "en": "",
+  "en": "That's some strong wind. There's no crossing the desert in this!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7685:13",
   "offset": 527,
   "jp": "この村に長く住んでおられる方は、$n多分通る方法を知っているだろう。$n話を聞いてみようか。",
-  "en": "",
+  "en": "Someone who has lived in this village for many years will probably know a way across. Shall we go and ask?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,64 +3,64 @@
   "id": "16363:0",
   "offset": 104,
   "jp": "お…人間族なのに無事に入れましたね。$nま、自分は商人なので気にしませんが。$nさあ、いいものがありますから見て下さいね。",
-  "en": "",
+  "en": "Oh... You're humans, and yet you got in safely. Well, I'm a merchant, so it's all the same to me. Come now, I have some good things here, so please take a look.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16363:1",
   "offset": 222,
   "jp": "気をつけて下さいね。$n人間がここにいるとわかったら、$n大変な事になるかもしれません。",
-  "en": "",
+  "en": "Please be careful. If they find out there are humans here, there could be serious trouble.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16363:2",
   "offset": 306,
   "jp": "エペンタードの道具屋",
-  "en": "",
+  "en": "Epentar Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16363:3",
   "offset": 326,
   "jp": "ヤソンロベンの$n首都エペンタードの道具屋",
-  "en": "",
+  "en": "Item Shop of Epentar, Capital of Yason-Roven",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16363:4",
   "offset": 366,
   "jp": "あなた達…すごいですね、ここまで来るなんて。$nいい品物がありますので、見てみませんか。",
-  "en": "",
+  "en": "You people... It's amazing that you made it all the way here. We have some fine goods, so why not take a look?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16363:5",
   "offset": 452,
   "jp": "できるだけ早くここから出た方がいいですよ。",
-  "en": "",
+  "en": "You had better get out of here as soon as you can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16363:6",
   "offset": 494,
   "jp": "エペンタードの装備屋",
-  "en": "",
+  "en": "Epentar Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16363:7",
   "offset": 514,
   "jp": "ヤソンロベンの$n首都エペンタードの装備屋",
-  "en": "",
+  "en": "Equipment Shop of Epentar, Capital of Yason-Roven",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

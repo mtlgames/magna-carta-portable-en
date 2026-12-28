@@ -3,8 +3,8 @@
   "id": "2214:0",
   "offset": 20,
   "jp": "あなた方の任務はとても重要です。$nどうか、気をつけて。",
-  "en": "",
+  "en": "The mission you have been given is very important. Please, do be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

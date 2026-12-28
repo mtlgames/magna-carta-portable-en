@@ -3,160 +3,160 @@
   "id": "5682:0",
   "offset": 248,
   "jp": "あら、こんなに小さな子が、$nどうしてここに…？",
-  "en": "",
+  "en": "Oh my, what's such a little girl doing in a place like this...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:1",
   "offset": 294,
   "jp": "お嬢ちゃん、迷子になったのかなぁ？",
-  "en": "",
+  "en": "Hey there, little lady. Did you get lost?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:2",
   "offset": 328,
   "jp": "あなた達こそ、迷子なんじゃないの？",
-  "en": "",
+  "en": "Are you sure you're not the ones who are lost?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:3",
   "offset": 362,
   "jp": "俺達は、すんごいお宝を探しにきたのさ。",
-  "en": "",
+  "en": "We came here looking for one heck of a treasure.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:4",
   "offset": 400,
   "jp": "あら、あたしとおんなじね？",
-  "en": "",
+  "en": "Oh, then you're just like me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:5",
   "offset": 426,
   "jp": "あなた一人で？$n大変だったでしょう、私達でさえ、$nここまでたどりつくのに苦労したんだもの。",
-  "en": "",
+  "en": "All by yourself? That must have been hard. Even we had a rough time getting this far, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:6",
   "offset": 516,
   "jp": "だからこんな子供だましに引っかかるんじゃ$n愚か者め。",
-  "en": "",
+  "en": "And that's why it's child's play to fool the lot of you, you simpletons!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:7",
   "offset": 568,
   "jp": "くうっ…体が…動かない…",
-  "en": "",
+  "en": "Ngh... My body... won't move...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:8",
   "offset": 592,
   "jp": "ど…どうなっちゃってるんですか？",
-  "en": "",
+  "en": "Wh-what's happening to us!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:9",
   "offset": 624,
   "jp": "うふっ、ここには何を求めて来たんだ？$nお主らの企みなんぞ、わかるような気はするがな。",
-  "en": "",
+  "en": "Tee hee! Now, what did you come here seeking? Not that I can't guess what the lot of you are plotting.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:11",
   "offset": 708,
   "jp": "お主…$nもしや、ジェカルトの弟子なのかえ？",
-  "en": "",
+  "en": "You there... Might you be Zekart's pupil, by any chance?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:12",
   "offset": 750,
   "jp": "ああ。なぜわかった…？",
-  "en": "",
+  "en": "Yeah. How did you know...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:13",
   "offset": 772,
   "jp": "その剣術は…間違いなくあの人のものだな。",
-  "en": "",
+  "en": "That swordsmanship... There's no mistaking it. It's his.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:14",
   "offset": 812,
   "jp": "師匠を知っているのか？　あなたは？",
-  "en": "",
+  "en": "You know my master? Who are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:15",
   "offset": 846,
   "jp": "イレイン・クレインじゃ。",
-  "en": "",
+  "en": "Elaine Crane is the name.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:16",
   "offset": 870,
   "jp": "水の英雄か…！",
-  "en": "",
+  "en": "The Water Hero...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:17",
   "offset": 884,
   "jp": "んなわけないだろぉ！$nこんなちっちゃな子供だぜぇ！",
-  "en": "",
+  "en": "No way in hell! She's just a tiny little kid!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:18",
   "offset": 934,
   "jp": "水の欠片のおかげさ。$n欠片から流れ出す豊富なカンが$nわたしに永遠の若さと回復力を与えるのじゃ。",
-  "en": "",
+  "en": "It's all thanks to the Water Fragment. The abundant Chi flowing from it grants me eternal youth and the power to recover from wounds, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:19",
   "offset": 1028,
   "jp": "ほかの英雄は『救援の光』を封印したのに…$nあなたは何故…？",
-  "en": "",
+  "en": "The other heroes sealed away the 'Light of Salvation'... So why didn't you...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5682:20",
   "offset": 1086,
   "jp": "守るためじゃよ。$nヤソンに奪われないためには$n自分が持っているのが一番だ。$nヤソンがどれだけ狡猾なやつらかは、$nお主らのような若僧にはわかるまい。",
-  "en": "",
+  "en": "To protect it, of course. The surest way to keep the Yason from stealing it is to hold on to it myself. Young pups like you couldn't begin to know how cunning those Yason are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

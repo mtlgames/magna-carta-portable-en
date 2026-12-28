@@ -3,16 +3,16 @@
   "id": "8332:0",
   "offset": 32,
   "jp": "アグレイアン将軍の命令で、$n紅の旋風の皆様をノティアまで$nお連れするために参りました。",
-  "en": "",
+  "en": "By order of General Agreian, I have come to take the members of the Tears of Blood to Notia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8332:1",
   "offset": 118,
   "jp": "どうぞアジャ・ウィングにお乗り下さい。",
-  "en": "",
+  "en": "Please board the Aja Wing airship.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

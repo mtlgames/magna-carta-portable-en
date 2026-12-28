@@ -3,24 +3,24 @@
   "id": "3449:0",
   "offset": 44,
   "jp": "さっき…わたし、$nここを『左』に行った先にある部屋から$n来たような気がする…",
-  "en": "",
+  "en": "I think... I just came from a room down the passage to the 'left' of here...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3449:1",
   "offset": 120,
   "jp": "奥の机の上に何かあるようだな…$n確認してみよう。",
-  "en": "",
+  "en": "Looks like there's something on the desk in the back... Let's check it out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3449:2",
   "offset": 168,
   "jp": "うん、カリンツ。",
-  "en": "",
+  "en": "Okay, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

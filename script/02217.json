@@ -3,32 +3,32 @@
   "id": "2217:0",
   "offset": 56,
   "jp": "どうしたの？ ",
-  "en": "",
+  "en": "What is it? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2217:1",
   "offset": 69,
   "jp": "そう…将軍にちゃんとわかってもらえて$nよかったわね。",
-  "en": "",
+  "en": "I see... I'm glad you got the general to understand.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2217:2",
   "offset": 121,
   "jp": "リースの事が終わったら、すぐ本部に戻るよ。",
-  "en": "",
+  "en": "Once Reith's treatment is over, we'll head straight back to Headquarters.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2217:3",
   "offset": 163,
   "jp": "了解。それでは。",
-  "en": "",
+  "en": "Understood. That is all, then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

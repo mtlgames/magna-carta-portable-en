@@ -3,176 +3,176 @@
   "id": "13197:0",
   "offset": 272,
   "jp": "私は黒雲道場で修練中の者です。$n最高師範より『大地強破流』を習っております。$nあなたもご一緒に修練しませんか？",
-  "en": "",
+  "en": "I am in training at the Kokuun Dojo. I am learning 'Daichi Gouha' from our head instructor. Won't you join us in our training?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:1",
   "offset": 382,
   "jp": "修練します。",
-  "en": "",
+  "en": "I'll train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:2",
   "offset": 394,
   "jp": "修練しません。",
-  "en": "",
+  "en": "I won't train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:3",
   "offset": 408,
   "jp": "では、私についてきてください。",
-  "en": "",
+  "en": "Then please follow me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:4",
   "offset": 438,
   "jp": "道場から出ますか？",
-  "en": "",
+  "en": "Will you be leaving the dojo?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:5",
   "offset": 456,
   "jp": "出ます。",
-  "en": "",
+  "en": "I'm leaving.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:6",
   "offset": 464,
   "jp": "まだ出ません。",
-  "en": "",
+  "en": "I'm not leaving yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:7",
   "offset": 478,
   "jp": "私は黒雲道場の師範代です。",
-  "en": "",
+  "en": "I am the assistant instructor of the Kokuun Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:8",
   "offset": 504,
   "jp": "では、始めましょう。",
-  "en": "",
+  "en": "Then let us begin.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:9",
   "offset": 524,
   "jp": "なかなかやりますわね。$nあなたは初伝の修行を達成しました。",
-  "en": "",
+  "en": "My, you are rather good. You have completed the Beginner training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:10",
   "offset": 582,
   "jp": "まだ未熟ですね。$nカンの流れをもっと感じるべきです。",
-  "en": "",
+  "en": "You are still inexperienced. You must learn to feel the flow of Chi more deeply.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:11",
   "offset": 634,
   "jp": "では、またあとで。",
-  "en": "",
+  "en": "Until later, then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:12",
   "offset": 652,
   "jp": "私は黒雲道場の初級師範です。",
-  "en": "",
+  "en": "I am the junior instructor of the Kokuun Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:13",
   "offset": 680,
   "jp": "すばらしい魔法ですわ。$nあなたは中伝の修行を達成しました。",
-  "en": "",
+  "en": "What wonderful magic! You have completed the Intermediate training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:14",
   "offset": 738,
   "jp": "私は黒雲道場の中級師範です。",
-  "en": "",
+  "en": "I am the intermediate instructor of the Kokuun Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:15",
   "offset": 766,
   "jp": "すごい魔法ですね。$nあなたは奥伝の修行を達成しました。",
-  "en": "",
+  "en": "Your magic is amazing. You have completed the Advanced training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:16",
   "offset": 820,
   "jp": "私は黒雲道場の上級師範です。",
-  "en": "",
+  "en": "I am the senior instructor of the Kokuun Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:17",
   "offset": 848,
   "jp": "私を負かすとは驚きましたわ。$nあなたは皆伝の修行を達成しました。$nこれで流派継承の試験を受けられます。$nおめでとうございます。",
-  "en": "",
+  "en": "My, I never expected you to defeat me! You have completed your Expert training. You may now take the Master trial. Congratulations.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:18",
   "offset": 974,
   "jp": "わたくしは黒雲道場の最高師範です。",
-  "en": "",
+  "en": "I am the head instructor of the Kokuun Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:19",
   "offset": 1008,
   "jp": "流派継承の試練を受ける者よ、歓迎しますわ。$nわたくしは、この道場の最高師範です。$nどうぞ目を瞑ってみてください。$n大地の気の流れが感じられますか？$n流祖様はその息吹を感じる力をまとめ上げて、$n一つの流派として誕生させたのです。$n大地強破流は大地の力で敵を蹴散らす、$n強力でありながらとても危険な流派です。$nあなたが大地の力を使いたいと仰るのであれば、$n継承の資格があるかどうかを$nわたくしにお見せください。",
-  "en": "",
+  "en": "Welcome, challenger. You have come to take the Master trial. I am the head instructor of this dojo. Please close your eyes. Can you feel the energy of the earth flowing beneath you? Our founder took that ability to sense the very breath of the earth and made it the foundation of our style. Daichi Gouha harnesses the power of the earth to scatter our foes. It is a powerful style, but a very dangerous one. If you wish to wield the power of the earth, please show me that you are worthy of becoming a Master.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:20",
   "offset": 1414,
   "jp": "大した腕をお持ちですね。$nあなたは既にわたくしの力を超えています。$nあなたに『大地強破流』を伝授致しましょう。$nこれからも精進なさい。",
-  "en": "",
+  "en": "You have remarkable skill. You have already surpassed my own power. I shall teach you 'Daichi Gouha.' Do continue to devote yourself to your training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13197:21",
   "offset": 1548,
   "jp": "また修練したくなりましたら、$nどうぞいらしてください。",
-  "en": "",
+  "en": "If you should wish to train again, please do come and see us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

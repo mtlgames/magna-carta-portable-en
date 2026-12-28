@@ -3,64 +3,64 @@
   "id": "1972:0",
   "offset": 104,
   "jp": "お前達は…！",
-  "en": "",
+  "en": "You people...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1972:1",
   "offset": 116,
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1972:2",
   "offset": 118,
   "jp": "あら！$nみなさんも、道に迷ってしまったの？",
-  "en": "",
+  "en": "Oh! Did all of you get lost too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1972:3",
   "offset": 160,
   "jp": "間違いない、人間だぜ。",
-  "en": "",
+  "en": "No mistake, they're human.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1972:4",
   "offset": 182,
   "jp": "あのぉ～…",
-  "en": "",
+  "en": "Um, excuse me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1972:5",
   "offset": 192,
   "jp": "やめろ、リース！",
-  "en": "",
+  "en": "Stop it, Reith!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1972:6",
   "offset": 208,
   "jp": "…どうしたの？",
-  "en": "",
+  "en": "...What's wrong?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1972:7",
   "offset": 222,
   "jp": "奴らは、俺達を狙っているんだ。",
-  "en": "",
+  "en": "They're after us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

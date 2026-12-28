@@ -3,336 +3,336 @@
   "id": "6733:0",
   "offset": 512,
   "jp": "もうすぐレハスの誕生日なんだけど、$n…覚えてる？",
-  "en": "",
+  "en": "It will be Lehas's birthday soon... Do you remember?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:1",
   "offset": 560,
   "jp": "…そうなのか。",
-  "en": "",
+  "en": "...Will it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:2",
   "offset": 574,
   "jp": "私の期待を裏切らずに完璧に忘れてるのね。$nもう、がっかりだわ。",
-  "en": "",
+  "en": "Just as I thought. You forgot all about it, didn't you? Honestly, Calintz, I'm disappointed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:3",
   "offset": 636,
   "jp": "いままでは忙しくて、お祝いしてあげる$n余裕も無かったじゃない？$n$nレハスにはいつも苦労をかけている事だし、$n今年こそはちゃんとお祝いしてあげましょうよ。",
-  "en": "",
+  "en": "We've been so busy up to now that we've never had the time to celebrate it for her, have we?$n$nWe're always putting Lehas to so much trouble. This year, let's give her a proper celebration.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:4",
   "offset": 788,
   "jp": "…そうだな。",
-  "en": "",
+  "en": "...You're right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:5",
   "offset": 800,
   "jp": "彼女よく悪夢を見るらしいから、$n「月の魔法師」をプレゼントしようと思うの。$n$nあ、「月の魔法師」はバイエルでは$nいい夢を見られるようにって贈るお守りなの。",
-  "en": "",
+  "en": "I hear she often has nightmares, so I thought we could give her a \"Moon Mage.\"$n$nOh, a \"Moon Mage\" is a charm people in Bayer give each other, so that they'll have good dreams.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:6",
   "offset": 954,
   "jp": "『月の欠片』と『泥』、$nそれと『ジェギュラの骨』を組み合わせて作るのよ。$n$n調合はスミスさんに頼んでおいたわ。$n必要なアイテムがそろったら彼の所へ$n持って行きましょう。$nそれから、紅の旋風の本部にいる連中にも$n話を聞いてみるといいわね。$n$n必要なアイテムのいくつかは、$n彼らから入手出来るかもしれないわ。",
-  "en": "",
+  "en": "You make it by combining a 'Moon Fragment', 'Mud' and a 'Geckra Bone'.$n$nI've already asked Smith-san to do the mixing. Once we have all the items we need, let's take them to him. It might be good to ask around among the people at Tears of Blood HQ, too, you know.$n$nWe may be able to get some of the items we need from them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:7",
   "offset": 1258,
   "jp": "エオニスさんから話は聞いている。$nおお、材料がそろったようだな。$n早速調合に取りかかるよ。",
-  "en": "",
+  "en": "I've heard all about it from Eonis-san. Oh, looks like you've got all the materials together. I'll start mixing them right away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:8",
   "offset": 1348,
   "jp": "さあ、「月の魔法師」だよ。",
-  "en": "",
+  "en": "There you go, one \"Moon Mage.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:9",
   "offset": 1374,
   "jp": "お疲れさまです。",
-  "en": "",
+  "en": "Good work out there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:10",
   "offset": 1390,
   "jp": "何？",
-  "en": "",
+  "en": "What is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:11",
   "offset": 1394,
   "jp": "誕生日だって聞いたから。",
-  "en": "",
+  "en": "I heard it was your birthday.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:12",
   "offset": 1418,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:13",
   "offset": 1422,
   "jp": "私の誕生日を覚えてるなんて、珍しいわね。$nエオニスから聞いたわね？",
-  "en": "",
+  "en": "You, remembering my birthday? That's rare. Eonis told you, didn't she?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:14",
   "offset": 1488,
   "jp": "嘘はつけないな。",
-  "en": "",
+  "en": "I can't lie to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:15",
   "offset": 1504,
   "jp": "いいわよ。$n私もあなたの誕生日を知らないから。",
-  "en": "",
+  "en": "That's fine. I don't know when your birthday is, either.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:16",
   "offset": 1550,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:17",
   "offset": 1554,
   "jp": "仲間達からのプレゼントだ。$n大したものじゃないけど。",
-  "en": "",
+  "en": "It's a present from all of us. It's nothing much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:18",
   "offset": 1606,
   "jp": "これは…",
-  "en": "",
+  "en": "This is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:19",
   "offset": 1614,
   "jp": "「月の魔法師」という、悪霊を追い出す$nお守りのようなものらしいんだ。",
-  "en": "",
+  "en": "It's called a \"Moon Mage.\" It's supposed to be a sort of charm that drives out evil spirits.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:20",
   "offset": 1682,
   "jp": "うん…",
-  "en": "",
+  "en": "Yes...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:21",
   "offset": 1688,
   "jp": "君が悪夢をよく見る方だと聞いて。",
-  "en": "",
+  "en": "I heard you have a lot of nightmares.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:22",
   "offset": 1720,
   "jp": "そうなの？　私は覚えていないのだけど…$nエオニスがそう言っていたのね？",
-  "en": "",
+  "en": "Do I? I don't remember them, but... Eonis told you that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:23",
   "offset": 1790,
   "jp": "昔の事か？",
-  "en": "",
+  "en": "Is it about the past?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:24",
   "offset": 1800,
   "jp": "もう忘れたと思っていたわ…$nでも…無意識に覚えているみたいね。",
-  "en": "",
+  "en": "I thought I had already forgotten... But... it seems some part of me still remembers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:25",
   "offset": 1862,
   "jp": "そう……あと…$n$n$n誕生日おめでとう。",
-  "en": "",
+  "en": "I see... And also...$n$nHappy birthday.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:26",
   "offset": 1900,
   "jp": "…カリンツらしくないわね。$nちょっと変な気分だけど…ありがとう。$nみんなからのプレゼント大切にするわ。",
-  "en": "",
+  "en": "...That's not like you, Calintz. It feels a little strange, but... thank you. I'll treasure what you all gave me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:27",
   "offset": 2002,
   "jp": "お疲れさま。じゃあこれ、依頼のお返し。",
-  "en": "",
+  "en": "Good work. Here, then. This is in return for the job.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:28",
   "offset": 2040,
   "jp": "あ、カリンツ、さっき言ってたジョシュアさんの$n回顧録に将軍から依頼をされたアレのある$n場所について書いてあったと思うんだけど…",
-  "en": "",
+  "en": "Oh, Calintz. Joshua-san's memoir, the one we talked about earlier. I believe it had something about the location of that thing the general asked you for...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:29",
   "offset": 2166,
   "jp": "ふむ。まずは執務室に行って、話を聞こうか。",
-  "en": "",
+  "en": "Hm. Let's go to my office first, and I'll hear what you have to say.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:30",
   "offset": 2208,
   "jp": "それから…ジョシュアさんの回顧録も$n一度読んでみて。",
-  "en": "",
+  "en": "And one more thing... Read through Joshua-san's memoir yourself, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:31",
   "offset": 2260,
   "jp": "…イージャは戻ってこなかった。モーリアを$n待つことにも疲れ、あれから７、８年後に$nフェイセン火山が急速に活動を始めたという知らせを$n聞いてはじめて、私はイージャが何をしに$n行ったのかを知った。",
-  "en": "",
+  "en": "...Ija never returned. I grew weary of waiting for Moria, too. Seven or eight years later, I heard that Mt. Feissen had suddenly become active. Only then did I understand what Ija had gone there to do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:32",
   "offset": 2452,
   "jp": "そしてその頃から、$n私も悪夢にうなされるようになった。$n$n楽園のような世界に独り立っていると、いつも風に$n乗ってささやき声が聞こえてくる。『救援の光』を$nひとつに集め、この世界を支配しよう、と。$nまるで甘い悪魔の誘惑のように。私はイージャや",
-  "en": "",
+  "en": "And from around that time, I, too, came to be tormented by nightmares.$n$nI am standing alone in a world like paradise, and always, a whispering voice comes to me on the wind. Gather the 'Light of Salvation' into one, it says, and let us rule this world. It is like the sweet temptation of a devil. What terror Ija and",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:33",
   "offset": 2692,
   "jp": "ビリュウが経験した恐怖がどんなものかを十分に$n予測することができた。$n$n私は結局、イージャの行方がわからなくなった後、$nノティアを離れ片田舎のミルナで隠遁生活を始めた$nモーリアに会った。長い沈黙の後口を開いた",
-  "en": "",
+  "en": "Biryu must have endured, I could now well imagine.$n$nEventually, I met with Moria. After Ija disappeared, she had left Notia to live in seclusion in the remote countryside of Mirna. After a long silence, she spoke.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:34",
   "offset": 2900,
   "jp": "モーリアは、イフェリアに到着するや否や持っていた$n山の欠片を封印したという。彼女は早くから$n『救援の光』の尋常ではない気を感じていたようだ。$n$n ",
-  "en": "",
+  "en": "Moria said that as soon as she arrived in Efferia, she had sealed away the Mountain Fragment she carried. It seems she had sensed early on that there was something unnatural about the aura of the 'Light of Salvation'. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:35",
   "offset": 3045,
   "jp": "彼女の物ではないことを十分知ることができた。$nそして、『北氷原』の地形が隆起しているという$n報告も、このとき入ってきたのだった。$n$n モーリアは江の欠片を早く封印したほうがいいと$n忠告した。一番安全に保管できる場所があるでは",
-  "en": "",
+  "en": "I could see well enough that it was not her own. And it was at this time that a report also came in, saying that the land of the 'North Icefield' was rising.$n$nMoria advised me that it would be best to seal away the Ice Fragment soon. \"Is there not a place where it can be kept most safely?\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:36",
   "offset": 3268,
   "jp": "ないかと言う彼女の何気ない言葉に、私も$nだいぶ前からそこがいいと思っていた、と答えた。$nこのまま悪戯に時が流れ私の精神が壊れてしまう前に$n大巫者の座を誰かに譲らなくては…。",
-  "en": "",
+  "en": "she said, quite casually, and I answered that I, too, had long thought that place would be best. Before more time slips idly by and my mind breaks, I must hand over the seat of Grand Priest to someone...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:37",
   "offset": 3440,
   "jp": "ジェギュラの骨については、$nいまレスターの森や風月林に行くと、$nあの四天王に発見されるかも知れないわ。$nジェギュラはランカ山脈にも住んでいるし、$nそっちで集めましょう。",
-  "en": "",
+  "en": "About those Geckra Bones... If we go to Lester Woods or Fuget Woods now, the Four Warriors might spot us. Geckra live on Mt. Ranca, too, so let's gather the bones there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:38",
   "offset": 3608,
   "jp": "カリンツ、お前の執務室は…$n２階の右側にある部屋だったか？",
-  "en": "",
+  "en": "Calintz, your office is... that room on the right side of the second floor, ain't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:39",
   "offset": 3666,
   "jp": "君キミ、まだそんな事も覚えてないのかぁ？$n当たり前の事だぞぉ。紅の旋風の隊員であれば、$nみーんな知ってるよ。",
-  "en": "",
+  "en": "My dear fellow, you still haven't learned even that? It's common knowledge. Every single member of the Tears of Blood knows that much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:40",
   "offset": 3774,
   "jp": "あの…クリスさん、隊長の執務室は$n２階の左の一番奥にある部屋ですよ？$n$n右側の部屋は…男性専用の寝室ですけれども…",
-  "en": "",
+  "en": "Um... Chris-san, the captain's office is the room at the far left end of the second floor, you know?$n$nThe room on the right side is... the men's bedroom, though...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6733:41",
   "offset": 3888,
   "jp": "あ…そ、そうだったのか。$nじゃ、じゃあ早く２階に上がって、左奥にある$nカリンツの執務室に行こうぜ。",
-  "en": "",
+  "en": "Ah... I-is that so? W-well then, let's hurry on up to the second floor, and go to Calintz's office at the far left end.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

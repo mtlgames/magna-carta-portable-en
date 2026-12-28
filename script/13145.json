@@ -3,40 +3,40 @@
   "id": "13145:0",
   "offset": 68,
   "jp": "おそれながら陛下。$n私めにはどうにも理解しがたい事でございます。$nこのような戦時に、陛下が北にいらしたとは…$nしかも、代理まで立てられて。",
-  "en": "",
+  "en": "With all due respect, Your Majesty, I find this terribly difficult to understand. That Your Majesty should have gone to the north in a time of war... and even left a substitute in your place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13145:1",
   "offset": 206,
   "jp": "何度同じことを繰り返せば気が済むのやら。$nセリュン族長はしばらく見ないうちに、$n口数が増えたようだ。",
-  "en": "",
+  "en": "How many times must you repeat the same thing before you are satisfied? It seems the chief of the Seryun has become more talkative since I last saw her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13145:2",
   "offset": 306,
   "jp": "お、恐れ入ります。",
-  "en": "",
+  "en": "F-forgive me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13145:3",
   "offset": 324,
   "jp": "陛下が無事に戻られたことが、$n何よりの幸いでございます。",
-  "en": "",
+  "en": "That Your Majesty has returned safely is the greatest of blessings.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13145:4",
   "offset": 380,
   "jp": "ありがとう。$n北方を視察し、人間達を観察して、$n戦争を効果的に終わらせる方法がわかった。$n何も心配せず、$nこれまでのように私に従っていればよい。",
-  "en": "",
+  "en": "I thank you. I have inspected the north and observed the humans, and I now know how to end the war effectively. Do not worry about anything. You need only follow me as you always have.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

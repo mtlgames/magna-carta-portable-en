@@ -3,40 +3,40 @@
   "id": "11955:0",
   "offset": 68,
   "jp": "心を空にして、カンの流れを感じろ。$nそうすれば相手の攻撃が予測できるだろう。",
-  "en": "",
+  "en": "Empty your heart, and feel the flow of Chi. Then you will be able to foresee your opponent's attacks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11955:1",
   "offset": 144,
   "jp": "あせらない事だ。$nお前ならアグレイアンに勝てる。",
-  "en": "",
+  "en": "Do not be hasty. You can defeat Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11955:2",
   "offset": 192,
   "jp": "過去から逃れる準備はできたか？",
-  "en": "",
+  "en": "Are you ready to break free of the past?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11955:3",
   "offset": 222,
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11955:4",
   "offset": 226,
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

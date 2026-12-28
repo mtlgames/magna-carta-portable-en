@@ -3,18 +3,18 @@
   "id": "7308@20",
   "offset": 20,
   "jp": "これからは、より慎重を期してもらいたい。$n母上に救援の光の事を知られては困るんだ。 ",
-  "en": "",
+  "en": "From now on, I'd like you to be even more discreet. It would be a problem if my mother were to learn about the Light of Salvation. ",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7308@9756",
   "offset": 9756,
   "jp": "これからは、より慎重を期してもらいたい。$n母上に救援の光の事を知られては困るんだ。 ",
-  "en": "",
+  "en": "From now on, I'd like you to be even more discreet. It would be a problem if my mother were to learn about the Light of Salvation. ",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

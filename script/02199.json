@@ -3,160 +3,160 @@
   "id": "2199:41",
   "offset": 248,
   "jp": "＊＊このイベントは３Dが入るイベントですが、リソースの準備などの問題で制作が終わってないため、２D会話ウィンドウに臨時代替しておきました。",
-  "en": "",
+  "en": "**This event is meant to include 3D, but production is not finished due to resource preparation and other issues, so it has been temporarily replaced with 2D conversation windows.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:21",
   "offset": 384,
   "jp": "リースさんは、回復術ではなく、$n自らの神力で毒を治療したのかもしれませんわ。",
-  "en": "",
+  "en": "Perhaps Reith-san cured the poison not with healing arts, but with her own divine power.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:22",
   "offset": 460,
   "jp": "ええ、かなりの力の持ち主のようですね。$n彼女ならば、大巫女候補にも入れるでしょう。",
-  "en": "",
+  "en": "Yes, she seems to possess considerable power. She could even take her place among the Grand Priestess Candidates.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:23",
   "offset": 542,
   "jp": "記憶を取り戻せたら$nぜひアマバトに帰依してほしいくらい。",
-  "en": "",
+  "en": "If she can regain her memory, I would dearly like to see her devote herself to Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:24",
   "offset": 598,
   "jp": "それで私に？",
-  "en": "",
+  "en": "And that is why you have called for me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:25",
   "offset": 610,
   "jp": "お願いしますね。$nそろそろ次の大巫女を探すべき時期が$n近づいているのです。",
-  "en": "",
+  "en": "I am counting on you. The time is drawing near when we must search for the next Grand Priestess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:26",
   "offset": 684,
   "jp": "でも、まだ、ラドリンヌ様ほどの方はいませんわ。",
-  "en": "",
+  "en": "But there is still no one who can compare to you, Ladrinne-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:27",
   "offset": 730,
   "jp": "ラドリンヌ様。「紅の旋風」隊長、$nカリンツ様がお見えになりました。",
-  "en": "",
+  "en": "Ladrinne-sama. Calintz-sama, the captain of the Tears of Blood, is here to see you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:28",
   "offset": 796,
   "jp": "お通ししなさい。",
-  "en": "",
+  "en": "Show him in.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:29",
   "offset": 812,
   "jp": "気が付いたのね。お体の方は？",
-  "en": "",
+  "en": "So you have come to. How are you feeling?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:30",
   "offset": 840,
   "jp": "はい…おかげさまで。",
-  "en": "",
+  "en": "I'm fine... Thanks to all of you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:31",
   "offset": 860,
   "jp": "カリンツ。$nあなたはもっと体を大事にしなくてはなりません。$n戦いに明け暮れていたら後で大変な事になりますよ。$n…体中、あんなに傷だらけになって…",
-  "en": "",
+  "en": "Calintz. You must take better care of your body. If you spend all your days in battle, you will pay dearly for it later. ...To think that you are covered in so many scars...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:32",
   "offset": 1004,
   "jp": "われわれ傭兵はそれが仕事ですから。",
-  "en": "",
+  "en": "That's the job for us mercenaries.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:33",
   "offset": 1038,
   "jp": "何の用で呼ばれたのか、早く知りたそうですね。$nふふ、他でもない、リースさんの事です。$n$nあのお嬢さんが記憶を取り戻したら$n大巫女候補に挙げたいと思っているのです。",
-  "en": "",
+  "en": "You seem eager to learn why I called you here. Heh... It concerns Reith-san.$n$nOnce that young lady regains her memory, I would like to put her forward as a Grand Priestess Candidate.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:34",
   "offset": 1200,
   "jp": "彼女に、それほどの神力があるのですか？",
-  "en": "",
+  "en": "Is her divine power really that great?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:35",
   "offset": 1238,
   "jp": "正式な指導を受ければ、私などよりも、$nもっと優れた巫女になれますとも。$n$nそこでジャスティーナをリースさんの$n傍におきたいのです。まずは$n彼女の記憶を取り戻すお手伝いをさせましょう。",
-  "en": "",
+  "en": "With formal training, she could become a far finer priestess than I.$n$nThat is why I would like to have Justina stay at Reith-san's side. To begin with, I shall have her help the young lady regain her memory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:36",
   "offset": 1420,
   "jp": "先ほどはどうも。$nジャスティーナです。",
-  "en": "",
+  "en": "We met a short while ago. I am Justina.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:37",
   "offset": 1458,
   "jp": "カリンツです。",
-  "en": "",
+  "en": "I'm Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:38",
   "offset": 1472,
   "jp": "では、お願いしますよ。$nカリンツ、リースさんをよろしく。",
-  "en": "",
+  "en": "Then I leave it to you. Calintz, please look after Reith-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2199:39",
   "offset": 1528,
   "jp": "仰せのとおりに。",
-  "en": "",
+  "en": "As you wish.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

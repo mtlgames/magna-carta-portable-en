@@ -3,18 +3,18 @@
   "id": "7341@20",
   "offset": 20,
   "jp": "アマバトでアグレイアン将軍が$n襲われたというウワサが広まっていますが、$n本当なのですか？",
-  "en": "",
+  "en": "There's a rumor going around that General Agreian was attacked in Amabat. Is it true?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7341@9756",
   "offset": 9756,
   "jp": "アマバトでアグレイアン将軍が$n襲われたというウワサが広まっていますが、$n本当なのですか？",
-  "en": "",
+  "en": "There's a rumor going around that General Agreian was attacked in Amabat. Is it true?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

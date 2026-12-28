@@ -3,16 +3,16 @@
   "id": "5624:0",
   "offset": 32,
   "jp": "大きな山ですねぇ。",
-  "en": "",
+  "en": "That's one big mountain, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5624:1",
   "offset": 50,
   "jp": "これでも、できてからまだ数十年しか$nたっていないのよ。 ",
-  "en": "",
+  "en": "And yet it's only been a few decades since it formed, you know. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

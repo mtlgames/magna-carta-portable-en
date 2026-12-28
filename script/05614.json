@@ -3,32 +3,32 @@
   "id": "5614:0",
   "offset": 56,
   "jp": "ジョシュアの回顧録どおりなら、$n山の欠片は北氷原にあるはずだ。$nエオニスは、確かバイエルの出身だったな。",
-  "en": "",
+  "en": "If Joshua's memoir is right, the Mountain Fragment should be in the North Icefield. Eonis, you're from Bayer, aren't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5614:1",
   "offset": 160,
   "jp": "ええ。$nでも、あそこに行った事はないわ。$n$n凍てつく大地に、$n何人もの冒険家が足をふみ入れた。$nでも、誰も帰ってこなかったそうよ。",
-  "en": "",
+  "en": "Yes. But I've never been out there.$n$nMany explorers have ventured into that frozen land. They say not one of them ever came back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5614:2",
   "offset": 290,
   "jp": "火山の次は氷原かよ。$n…まったく。",
-  "en": "",
+  "en": "First a volcano, now an icefield. ...Sheesh.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5614:3",
   "offset": 324,
   "jp": "準備が整い次第、出発しよう。$nレハスと将軍にも話しておいた方がいいな。",
-  "en": "",
+  "en": "We leave as soon as we're ready. We should let Lehas and the general know, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

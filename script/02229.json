@@ -3,104 +3,104 @@
   "id": "2229:0",
   "offset": 164,
   "jp": "任務は中止した。",
-  "en": "",
+  "en": "We called off the mission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:1",
   "offset": 180,
   "jp": "逃したのか？",
-  "en": "",
+  "en": "You let them get away?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:2",
   "offset": 192,
   "jp": "いや、リースのおかげで…",
-  "en": "",
+  "en": "No. Thanks to Reith...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:3",
   "offset": 216,
   "jp": "またか！$n最近の君は、公私混同しているようだな。$n$n紅の旋風に加わった仲間とはいえ、$n彼女を重大な任務に参加させるのは$n賢明な判断とは言えないな。",
-  "en": "",
+  "en": "Again!? It seems to me that you have been mixing your private affairs with your duty of late.$n$nShe may be a companion who has joined the Tears of Blood, but I cannot call it a wise decision to let her take part in a critical mission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:4",
   "offset": 362,
   "jp": "話を最後まで聞いてくれ。$nリースがいなかったら、$n俺は巫者を殺すところだったんだ。",
-  "en": "",
+  "en": "Hear me out. If it weren't for Reith, I would have killed priests.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:5",
   "offset": 444,
   "jp": "巫者だと？",
-  "en": "",
+  "en": "Priests, you say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:6",
   "offset": 454,
   "jp": "そうだ。彼らはヤソンではなかった。$nヤソンに変装した巫者を、$nアマバトが密偵として送り込んでいたんだ。",
-  "en": "",
+  "en": "That's right. They weren't Yason. They were priests disguised as Yason. Amabat was sending them in as secret agents.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:7",
   "offset": 556,
   "jp": "アマバトが…なぜそんな事を？",
-  "en": "",
+  "en": "Amabat was...? But why would they do such a thing?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:8",
   "offset": 584,
   "jp": "驚く事でもないだろう。$n連合軍も同じような事をしているじゃないか。$n慈愛のアマバトは、公にできないだけだ。",
-  "en": "",
+  "en": "It's nothing to be surprised at. The Alliance does the same kind of thing, doesn't it? Merciful Amabat just can't admit to it in public.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:9",
   "offset": 690,
   "jp": "すまない、カリンツ。$n私の誤解だったようだ。",
-  "en": "",
+  "en": "I am sorry, Calintz. It seems I misunderstood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:10",
   "offset": 734,
   "jp": "リースがいなかったら、$n俺もヤソンだと信じ込んでいただろう。$n彼女のおかげであやうく回避できた。 ",
-  "en": "",
+  "en": "If it weren't for Reith, I'd still believe they were Yason, too. She saved us from making a terrible mistake. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:11",
   "offset": 831,
   "jp": "そうか。$nとにかく、ご苦労だった。",
-  "en": "",
+  "en": "I see. In any case, well done.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2229:13",
   "offset": 865,
   "jp": "ちょっと遅くなったけど、そろそろノティアに出発したほうがいいでしょう。",
-  "en": "",
+  "en": "It has grown a little late, but we had better be setting out for Notia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

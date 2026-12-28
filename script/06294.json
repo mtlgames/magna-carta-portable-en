@@ -3,112 +3,112 @@
   "id": "6294:0",
   "offset": 176,
   "jp": "やはり、生きていたのか。",
-  "en": "",
+  "en": "So you're alive after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:1",
   "offset": 200,
   "jp": "あなたは、あの時の…",
-  "en": "",
+  "en": "You're the one from back then...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:2",
   "offset": 220,
   "jp": "お知り合いですか？",
-  "en": "",
+  "en": "Is this someone you know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:3",
   "offset": 238,
   "jp": "カリンツが、四天王って呼んでたわ。",
-  "en": "",
+  "en": "Calintz said she was one of the Four Warriors.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:4",
   "offset": 272,
   "jp": "なにっ、四天王！？　",
-  "en": "",
+  "en": "What, the Four Warriors!? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:5",
   "offset": 292,
   "jp": "事実ですか？",
-  "en": "",
+  "en": "Is that true?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:6",
   "offset": 304,
   "jp": "ええ。$n私は四天王の一角、ロッシィ・ミドカ。",
-  "en": "",
+  "en": "Yes. I am one of the Four Warriors. Roxy Midka.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:7",
   "offset": 348,
   "jp": "ご用件は？",
-  "en": "",
+  "en": "What is your business here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:8",
   "offset": 358,
   "jp": "その娘に用がある。$n他の者に危害を加えるつもりはない。",
-  "en": "",
+  "en": "My business is with that girl. I do not intend to harm the others.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:9",
   "offset": 412,
   "jp": "だから何の用なんだよ！？",
-  "en": "",
+  "en": "So what the hell do you want with her!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:10",
   "offset": 436,
   "jp": "この前も、わたしを捕まえようとしてたよね。$nどうして？",
-  "en": "",
+  "en": "You tried to catch me last time, too, didn't you? Why?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:11",
   "offset": 490,
   "jp": "あなたに会いたがっている方がいる。$nそれだけだ。",
-  "en": "",
+  "en": "There is someone who wishes to see you. That is all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:12",
   "offset": 538,
   "jp": "もちろん、思いどおりにいかないって事は$n承知の上でしょうね？",
-  "en": "",
+  "en": "You do realize, of course, that this will not go the way you want it to?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6294:13",
   "offset": 598,
   "jp": "一筋縄じゃいかない事ぐらい、$n予想していたわ。",
-  "en": "",
+  "en": "I expected it would not be simple.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

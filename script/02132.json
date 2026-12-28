@@ -3,40 +3,40 @@
   "id": "2132:0",
   "offset": 68,
   "jp": "巫者様達を、お連れしました。",
-  "en": "",
+  "en": "We've brought the Priests.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2132:1",
   "offset": 96,
   "jp": "ご苦労だった。$n少ないが報酬だ。下がってよいぞ。 ",
-  "en": "",
+  "en": "Good work. It isn't much, but here is your payment. You may go. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2132:2",
   "offset": 145,
   "jp": "はい。それでは。 ",
-  "en": "",
+  "en": "Yes, sir. We'll be going, then. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2132:3",
   "offset": 162,
   "jp": "紅の旋風のおかげで助かりました。$n荒っぽい部隊という噂でしたが、$n穏やかそうな方達ですね。",
-  "en": "",
+  "en": "It is thanks to the Tears of Blood that we were saved. Rumor had it that they were a rough bunch, but they seem to be quite gentle people.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2132:4",
   "offset": 252,
   "jp": "礼儀をわきまえた者には、礼儀をもって接する。$n紅の旋風は、そういう連中なのです。 ",
-  "en": "",
+  "en": "The Tears of Blood treats those who show courtesy with courtesy in return. That's the kind of company it is. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

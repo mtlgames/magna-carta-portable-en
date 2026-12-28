@@ -3,48 +3,48 @@
   "id": "14380:0",
   "offset": 80,
   "jp": "やっともどってきやがったか。$nで、うまくいったんだろうな？",
-  "en": "",
+  "en": "So ya finally dragged yourself back, huh? And? It went all right, didn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14380:1",
   "offset": 138,
   "jp": "ああ。師匠に会って、答えを見つけた。",
-  "en": "",
+  "en": "Yeah. I met my master, and I found my answer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14380:2",
   "offset": 174,
   "jp": "やったね！$nアグレイアンの奴を、$nギャフンと言わせてやりな！",
-  "en": "",
+  "en": "You did it! Now go make that Agreian eat his words, hon!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14380:3",
   "offset": 234,
   "jp": "ヒューゴか…いまごろは…$n救援の光の力を前にして、$n後悔しているだろう。",
-  "en": "",
+  "en": "Hugo, huh... Right about now... he must be regretting it, face to face with the power of the Light of Salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14380:4",
   "offset": 306,
   "jp": "あいつが？　どうして？",
-  "en": "",
+  "en": "Him? How come?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14380:5",
   "offset": 328,
   "jp": "すぐにわかるさ。",
-  "en": "",
+  "en": "You'll see soon enough.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,176 +3,176 @@
   "id": "11463:0",
   "offset": 272,
   "jp": "私は流星道場の門下の者でございます。$n最高師範様の『流星一光流・改』を修得するため$n精進しております。$nあなたもうちの道場で修練をしてみますか？",
-  "en": "",
+  "en": "I am a student of the Ryusei Dojo. I am devoting myself to my training in order to master our head instructor's 'Ryusei Ikko Kai.' Would you care to train at our dojo as well?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:1",
   "offset": 416,
   "jp": "修練します。",
-  "en": "",
+  "en": "I will train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:2",
   "offset": 428,
   "jp": "修練しません。",
-  "en": "",
+  "en": "I will not train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:3",
   "offset": 442,
   "jp": "では、こちらにどうぞ。",
-  "en": "",
+  "en": "Then please come this way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:4",
   "offset": 464,
   "jp": "道場を出るのですか？",
-  "en": "",
+  "en": "Are you leaving the dojo?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:5",
   "offset": 484,
   "jp": "出ます。",
-  "en": "",
+  "en": "I will leave.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:6",
   "offset": 492,
   "jp": "まだ出ません。",
-  "en": "",
+  "en": "I will not leave yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:7",
   "offset": 506,
   "jp": "俺は流星道場の師範代だ。",
-  "en": "",
+  "en": "I'm the assistant instructor of the Ryusei Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:8",
   "offset": 530,
   "jp": "では、始めよう。",
-  "en": "",
+  "en": "Then let's begin.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:9",
   "offset": 546,
   "jp": "俺を倒すとはいい腕だ。$nお前は初伝の修行を達成した。",
-  "en": "",
+  "en": "It takes real skill to beat me. You've completed your Beginner training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:10",
   "offset": 598,
   "jp": "まだまだ未熟だな。$nもうちょっと修練するように。",
-  "en": "",
+  "en": "You're still green. Go and train some more.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:11",
   "offset": 646,
   "jp": "では、またの機会にな。",
-  "en": "",
+  "en": "Another time, then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:12",
   "offset": 668,
   "jp": "自分は流星道場の初級師範だ。",
-  "en": "",
+  "en": "I am the junior instructor of the Ryusei Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:13",
   "offset": 696,
   "jp": "なかなかの腕前だ。$n君は中伝の修行を達成した。",
-  "en": "",
+  "en": "You're quite skilled. You have completed the Intermediate training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:14",
   "offset": 742,
   "jp": "私は流星道場の中級師範だ。",
-  "en": "",
+  "en": "I am the intermediate instructor of the Ryusei Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:15",
   "offset": 768,
   "jp": "お手前には感服しました。$n貴殿は奥伝の修行を達成されました。",
-  "en": "",
+  "en": "I am most impressed by your skill, good sir. You have completed the Advanced training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:16",
   "offset": 828,
   "jp": "私は流星道場の上級師範だ。",
-  "en": "",
+  "en": "I am the senior instructor of the Ryusei Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:17",
   "offset": 854,
   "jp": "すばらしい剣術だ。$n君を流派皆伝とする。$nよって、流派継承の試験を$n受ける資格が与えられた。$nおめでとう。",
-  "en": "",
+  "en": "Magnificent swordsmanship. I hereby grant you the rank of Expert. You have earned the right to take the Master trial. Congratulations.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:18",
   "offset": 960,
   "jp": "我輩はこの流星道場の$n最高師範である。",
-  "en": "",
+  "en": "I am the head instructor of this Ryusei Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:19",
   "offset": 998,
   "jp": "よくここまで来れたな。$n我輩はこの道場の最高師範だ。$n$n我輩に勝てたら、$n我が『流星一光流・改』を伝授しよう。$nしかし、簡単には勝たせんぞ。$n我が流派は流星一光流より$nもっと強力だからな。",
-  "en": "",
+  "en": "You have done well to come this far. I am the head instructor of this dojo.$n$nIf you can defeat me, I shall teach you my 'Ryusei Ikko Kai.' But I shall not let you win easily. My style is even more powerful than Ryusei Ikko, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:20",
   "offset": 1186,
   "jp": "見事だ。$n君は我輩の流派を継承する資格がある。$n$n君に『流星一光流・改』の$n秘伝書を差し上げよう。$nこれからも精進しなさい。",
-  "en": "",
+  "en": "Splendid. You are worthy of inheriting my style.$n$nI shall present you with the Scroll of 'Ryusei Ikko Kai.' Continue to devote yourself to your training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11463:21",
   "offset": 1310,
   "jp": "また、修練したい時は$nいつでも来てください。",
-  "en": "",
+  "en": "Please come again whenever you wish to train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

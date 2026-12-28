@@ -3,18 +3,18 @@
   "id": "16921@20",
   "offset": 20,
   "jp": "「山・山のこだま」と「水・若葉のように」を$n合成すると「風・天使の声」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Mountain: Echoes\" with \"Water: Young Leaf\" makes \"Wind: Angel Voice\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16921@9756",
   "offset": 9756,
   "jp": "「山・山のこだま」と「水・若葉のように」を$n合成すると「風・天使の声」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Mountain: Echoes\" with \"Water: Young Leaf\" makes \"Wind: Angel Voice\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

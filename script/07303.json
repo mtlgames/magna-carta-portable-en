@@ -3,18 +3,18 @@
   "id": "7303@20",
   "offset": 20,
   "jp": "気をつけろよ。",
-  "en": "",
+  "en": "Watch yourself.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7303@9756",
   "offset": 9756,
   "jp": "気をつけろよ。",
-  "en": "",
+  "en": "Watch yourself.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

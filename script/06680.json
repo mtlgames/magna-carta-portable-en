@@ -3,128 +3,128 @@
   "id": "6680:0",
   "offset": 200,
   "jp": "パパ！　パパーっ！",
-  "en": "",
+  "en": "Papa! Papaaa!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:1",
   "offset": 218,
   "jp": "リースさん？　大丈夫ですか？",
-  "en": "",
+  "en": "Reith-san? Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:2",
   "offset": 246,
   "jp": "落ち着いて、ゆっくり息を吸って…$nさあ、話してごらん。なにが見えたんだね？",
-  "en": "",
+  "en": "Calm down, and breathe in slowly... Now, tell me about it. What did you see?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:3",
   "offset": 320,
   "jp": "パパが…死んじゃった。$nわたし、パパを置いていきたくなかった。$nなのに、誰かに引っ張られて…$n逃げるしかなかったの…！",
-  "en": "",
+  "en": "Papa... Papa died. I didn't want to leave him behind. But someone was pulling me away... All I could do was run...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:4",
   "offset": 438,
   "jp": "リースさん、それはもう過ぎたことなのよ。",
-  "en": "",
+  "en": "Reith-san, that is all in the past now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:5",
   "offset": 478,
   "jp": "そうだよ。ほかに何か、見えなかったかい？　",
-  "en": "",
+  "en": "That's right. Did you see anything else? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:6",
   "offset": 520,
   "jp": "村が見えました。$n高い丘の上で子供たちが遊んでいる村でした。$n道場…みたいな感じ。",
-  "en": "",
+  "en": "I saw a village. It was a village with children playing on top of a high hill. It was kind of like... a dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:7",
   "offset": 602,
   "jp": "うむ、風月林かな？",
-  "en": "",
+  "en": "Hmm, could that be Fuget Woods?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:8",
   "offset": 620,
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:9",
   "offset": 626,
   "jp": "40年ほど前に作られた道場で$n身寄りのない子供たちの面倒もみていたそうだ。$n剣術大会の優勝者を出したこともあったが…$n10年前に、ヤソンの襲撃を受けて$n滅んでしまったんだよ。",
-  "en": "",
+  "en": "It was a dojo founded some forty years ago, and I hear they also looked after children who had no family. It even produced a champion of the swordsmanship tournament... but ten years ago, the Yason attacked it, and it was destroyed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:10",
   "offset": 796,
   "jp": "風月林って…カリンツの故郷だわ。",
-  "en": "",
+  "en": "Fuget Woods... That's Calintz's hometown.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:11",
   "offset": 828,
   "jp": "そうなんですか？",
-  "en": "",
+  "en": "Is it really?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:12",
   "offset": 844,
   "jp": "うん、まちがいないわ。",
-  "en": "",
+  "en": "Yeah, no doubt about it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:13",
   "offset": 866,
   "jp": "一度行ってみる必要がありそうね。$n何か手がかりをつかめるかもしれませんわ。",
-  "en": "",
+  "en": "It seems we should pay it a visit. We may be able to find some sort of clue.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:14",
   "offset": 940,
   "jp": "リースさん。$n二人きりではやはり戦闘は苦しくなるでしょう。$nできれば戦闘は避けて風月林に行きましょうか。",
-  "en": "",
+  "en": "Reith-san, with only the two of us, battles are sure to be difficult. Shall we avoid fighting if we can and make our way to Fuget Woods?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6680:15",
   "offset": 1044,
   "jp": "うん。そうするわ。",
-  "en": "",
+  "en": "Yes. Let's do that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

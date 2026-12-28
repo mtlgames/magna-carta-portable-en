@@ -3,120 +3,120 @@
   "id": "11740:0",
   "offset": 188,
   "jp": "わーお！　あんなに素敵な別荘が、$n俺達を迎えてくれるなんて！　カンゲキだなぁ～。",
-  "en": "",
+  "en": "Wowee! To think such a lovely villa is here to welcome us! I'm so moved!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:1",
   "offset": 268,
   "jp": "まったくよぉ、$nてめえの口は、どうやったら閉じてくれるんだ？",
-  "en": "",
+  "en": "For cryin' out loud, what's it gonna take to get that mouth of yours shut?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:2",
   "offset": 328,
   "jp": "みんなお疲れのようだから、$n励まそうと思ってさ…",
-  "en": "",
+  "en": "Everybody looked so tired, so I thought I'd cheer them up...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:3",
   "offset": 376,
   "jp": "だまってる方が励ましになるってんだよ！",
-  "en": "",
+  "en": "You'd cheer us up more by shuttin' your trap, dammit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:4",
   "offset": 414,
   "jp": "ちょっとぉ！$nケンカするなら向こうでやってくれる？",
-  "en": "",
+  "en": "Hey, you two! If you're going to fight, could you do it over there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:5",
   "offset": 464,
   "jp": "うるさいのが２人もいるから、$n頭がガンガンするよ。",
-  "en": "",
+  "en": "With two loudmouths around, my head's pounding.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:6",
   "offset": 514,
   "jp": "ははは。$nみんな、ここの素晴らしい状況に$n順応するのが早いな。",
-  "en": "",
+  "en": "Ha ha ha! You're all settling in nicely in this little paradise!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:7",
   "offset": 576,
   "jp": "まさか八英雄って、$nみんなこんな悪趣味じゃないだろうな？",
-  "en": "",
+  "en": "Don't tell me all of the Eight Heroes had taste this bad.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:8",
   "offset": 632,
   "jp": "大丈夫？$n疲れているんじゃなくて？",
-  "en": "",
+  "en": "Are you all right? You must be tired, aren't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:9",
   "offset": 666,
   "jp": "カリンツは大丈夫かな？",
-  "en": "",
+  "en": "I wonder if Calintz is all right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:10",
   "offset": 688,
   "jp": "どうかしら…$nヤソンは人間を忌み嫌ってるから…",
-  "en": "",
+  "en": "I wonder... The Yason do loathe humans, after all...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:11",
   "offset": 734,
   "jp": "こんな言い方をするのもおかしいけれど、$nオルハを信じるしかないわね。",
-  "en": "",
+  "en": "It's an odd thing to say, but we have no choice but to trust Orha.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:12",
   "offset": 802,
   "jp": "彼がカリンツの身柄を確保していると。",
-  "en": "",
+  "en": "We have to trust that Calintz is still in his hands.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:13",
   "offset": 838,
   "jp": "いつも、わたしがカリンツのお荷物になってた…",
-  "en": "",
+  "en": "I was always a burden to Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11740:14",
   "offset": 882,
   "jp": "でも今度は、わたしが彼の役に立ちたい。",
-  "en": "",
+  "en": "But this time, I want to be of help to him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

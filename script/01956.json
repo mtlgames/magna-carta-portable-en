@@ -3,112 +3,112 @@
   "id": "1956:0",
   "offset": 176,
   "jp": "来たか。",
-  "en": "",
+  "en": "There you are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:1",
   "offset": 184,
   "jp": "アグレイアン将軍、準備完了いたしました。",
-  "en": "",
+  "en": "General Agreian, our preparations are complete.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:2",
   "offset": 224,
   "jp": "いよいよだな。",
-  "en": "",
+  "en": "The time has come at last.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:3",
   "offset": 238,
   "jp": "さすがの君でも、$n今度ばかりは緊張するだろう？",
-  "en": "",
+  "en": "I imagine even you must be nervous this time?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:4",
   "offset": 284,
   "jp": "ご冗談を。",
-  "en": "",
+  "en": "You must be joking, sir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:5",
   "offset": 294,
   "jp": "ふふ、頼もしいな。$n老将軍のお気には召さなかったようだが…",
-  "en": "",
+  "en": "Heh, how reassuring. Though it seems you were not to the old general's liking...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:6",
   "offset": 352,
   "jp": "なんでもお見通しですね。$n先ほどお叱りを受けました。",
-  "en": "",
+  "en": "Nothing gets past you, sir. He gave me a scolding just now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:7",
   "offset": 404,
   "jp": "あの方は、ガルート盟主の信頼が厚く$n若い頃は戦場で「黄金の獅子」と呼ばれた猛将だ。$n私も下手に逆らえない。",
-  "en": "",
+  "en": "The Leader of Garute trusts him deeply. In his youth, he was a fearsome commander known on the battlefield as the \"Golden Lion.\" Even I have to think twice before crossing him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:8",
   "offset": 510,
   "jp": "わかっております。",
-  "en": "",
+  "en": "I understand, sir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:9",
   "offset": 528,
   "jp": "今度の作戦が成功すれば、我々連合軍が$n圧倒的優位に立てるはずだ。だが、万一$n大魔法が失敗すれば逆に、ブラストワームが…",
-  "en": "",
+  "en": "If this operation succeeds, we of the Alliance should gain an overwhelming advantage. But if by some chance the great magic should fail, then the Blast Worms will...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:10",
   "offset": 646,
   "jp": "作戦は、必ず成功させます。",
-  "en": "",
+  "en": "We will make this operation succeed, sir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:11",
   "offset": 672,
   "jp": "もちろん、君達の働きを信じている。$nだが、危険と判断したら、直ちに撤退しろ。",
-  "en": "",
+  "en": "Of course, I have faith in you and your unit. But if you judge it too dangerous, withdraw at once.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:12",
   "offset": 748,
   "jp": "くれぐれも、無理はしないでくれ。$n君は失うには惜しい人材だ。",
-  "en": "",
+  "en": "Please, don't take any unnecessary risks. You're far too valuable to lose.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1956:13",
   "offset": 808,
   "jp": "ご心配なく。$n私も、まだ死ぬつもりはありませんから。",
-  "en": "",
+  "en": "Don't worry, sir. I have no intention of dying yet, either.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

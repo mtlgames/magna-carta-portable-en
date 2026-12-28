@@ -31,3 +31,5 @@ evidence/private/
 !docs/release/
 !tools/asm/
 !tools/emu-config/
+# rebuilt by tools/gfx_*.py from the disc and gfx/*.tsv
+gfx/out/

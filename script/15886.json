@@ -3,16 +3,16 @@
   "id": "15886:0",
   "offset": 32,
   "jp": "【鍛冶技術（冶金術）の起源と現在】$nイフェリアで鍛冶技術が進んだのは、$n飛行艇を製作できるようになってからである。$n飛行艇の製作で必修不可欠な要素となるのが$n丈夫で軽い骨格と外皮だが、$nこの二つはあくまでも鍛冶技術に$n依存するものなのである。",
-  "en": "",
+  "en": "'The Origins and Present State of Smithing (Metallurgy)'$nSmithing advanced in Efferia only after it became possible to build airships.$n$nA sturdy, light frame and outer skin are indispensable to building an airship, and both of these depend entirely on the art of smithing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15886:1",
   "offset": 274,
   "jp": "最初、人間が使っていた金属の素材は…",
-  "en": "",
+  "en": "The first metal that humans used as a material was...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

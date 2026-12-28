@@ -3,136 +3,136 @@
   "id": "11413:0",
   "offset": 212,
   "jp": "ここは？",
-  "en": "",
+  "en": "Where am I?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:1",
   "offset": 220,
   "jp": "気がついた？$nいきなり倒れたから心配したのよ。$nひどい傷かと思って…",
-  "en": "",
+  "en": "Are you awake? You collapsed so suddenly, we were worried. I thought you might be badly hurt...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:2",
   "offset": 288,
   "jp": "アスタルは…",
-  "en": "",
+  "en": "What about Astal...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:3",
   "offset": 300,
   "jp": "もう…手の施しようがなかったの。",
-  "en": "",
+  "en": "There was... nothing more we could do for him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:4",
   "offset": 332,
   "jp": "…あなたの傷は、急所をそれていた。$n彼、わざとはずしたんじゃないかしら。",
-  "en": "",
+  "en": "...The blow missed all your vital organs. I wonder if he did that on purpose.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:5",
   "offset": 404,
   "jp": "そんな事されたって…ぜんぜん嬉しくないよ。$nあたしを裏切ったくせに…",
-  "en": "",
+  "en": "You think that makes me happy...? Not one bit. Not after he betrayed me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:6",
   "offset": 472,
   "jp": "でも、あなたにだけは 真実を$n打ち明けたかったんだと思うわ。$n$nでなければ、最期にあんな話を$nするわけないもの。",
-  "en": "",
+  "en": "But I think that you were the one person he wanted to tell the truth.$n$nOtherwise, he would never have said such things at the very end.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:7",
   "offset": 583,
   "jp": "第三の男と秘密結社、そして…$n破壊の闇という存在も。",
-  "en": "",
+  "en": "About the third man and the secret society, and... about something called the Darkness of Destruction, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:8",
   "offset": 635,
   "jp": "破壊の闇？$nそんな事、言ってなかったよ。",
-  "en": "",
+  "en": "The Darkness of Destruction? He never said anything about that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:9",
   "offset": 675,
   "jp": "私は読唇術を心得てるの。$nだから、死ぬ間際の唇の動きを$n読み取ったんです。",
-  "en": "",
+  "en": "I can read lips. That's how I knew what he was saying just before he died.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:10",
   "offset": 749,
   "jp": "だからなんだっての？$nあたしを裏切って利用した事に$nかわりないじゃないか！",
-  "en": "",
+  "en": "So what if he did!? It doesn't change the fact that he betrayed me and used me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:11",
   "offset": 823,
   "jp": "あいつが今まで何をしてたのか、$nやっとわかったわ。$nカリンツ達と戦ってた正体不明の奴ら…",
-  "en": "",
+  "en": "Now I finally know what he's been doing all this time. Those mystery men Calintz and the others were fighting...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:12",
   "offset": 911,
   "jp": "アスタルもその仲間だったんでしょ！？$nなんてバカなんだろう、$nそんな事も知らずに、あたしは…",
-  "en": "",
+  "en": "Astal was one of them, wasn't he!? What an idiot I am. I didn't even know, and all that time I...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:13",
   "offset": 1003,
   "jp": "ただ…彼が歩もうとした道と、$n私達の道が違っていただけよ。$n誰のせいでもないわ。",
-  "en": "",
+  "en": "It's just... he chose a different path than we did. It wasn't anyone's fault.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:14",
   "offset": 1083,
   "jp": "よしてよ、慰めなんて…",
-  "en": "",
+  "en": "Don't. I don't need you to comfort me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:15",
   "offset": 1105,
   "jp": "あのバカ！$n私の手で死ねば、気が楽になったっての…！？",
-  "en": "",
+  "en": "That idiot! Did he think he'd feel better if I was the one who killed him...!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11413:16",
   "offset": 1159,
   "jp": "リアンナ…",
-  "en": "",
+  "en": "Rianna...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

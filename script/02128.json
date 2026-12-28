@@ -3,64 +3,64 @@
   "id": "2128:0",
   "offset": 104,
   "jp": "カリンツか…？",
-  "en": "",
+  "en": "Calintz...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2128:1",
   "offset": 118,
   "jp": "アグレイアン将軍、ご無事でなによりです。",
-  "en": "",
+  "en": "General Agreian. I'm glad to see you safe.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2128:2",
   "offset": 158,
   "jp": "それはこちらの台詞だ。$nいきなり姿を消したと思ったら、$nまたいきなり現れるのだからな。$nカリンツ、$n君は私の寿命を縮めるつもりか？",
-  "en": "",
+  "en": "I should be saying that to you. First you vanish without warning, then you turn up again just as suddenly. Calintz, are you trying to take years off my life?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2128:3",
   "offset": 288,
   "jp": "ご心配をおかけしてすみません、将軍。",
-  "en": "",
+  "en": "I'm sorry to have worried you, General.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2128:4",
   "offset": 324,
   "jp": "まあ、君なら無事に戻ってくると信じていたが…$n…で、変わりはなかったのか？",
-  "en": "",
+  "en": "Well, I did believe that you, of all people, would come back safely... So, has anything unusual happened?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2128:5",
   "offset": 398,
   "jp": "はい。実は…$nご相談したい事が…",
-  "en": "",
+  "en": "Yes, sir. Actually... there's something I'd like to ask your advice on...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2128:6",
   "offset": 430,
   "jp": "では、アマバトで治療を受けるといい。$n巫女の事なら、私の母に聞けばわかるだろう。",
-  "en": "",
+  "en": "In that case, she should be treated in Amabat. If it concerns a Priestess, my mother will surely know something.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2128:7",
   "offset": 510,
   "jp": "直ちに、彼女を護衛する兵士を手配しよう。",
-  "en": "",
+  "en": "I will arrange for soldiers to escort her at once.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

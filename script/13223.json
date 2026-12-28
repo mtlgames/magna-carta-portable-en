@@ -3,48 +3,48 @@
   "id": "13223:0",
   "offset": 80,
   "jp": "リース！　リースはどこだっ！？",
-  "en": "",
+  "en": "Reith! Where is Reith!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13223:1",
   "offset": 110,
   "jp": "アミラ…",
-  "en": "",
+  "en": "Amila...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13223:2",
   "offset": 118,
   "jp": "アミラは未練なく背を向けブラストワームがいるところに消える。",
-  "en": "",
+  "en": "Amila turns her back without regret and disappears toward the Blast Worms.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13223:3",
   "offset": 178,
   "jp": "これで、$n先程の答えになったかな？",
-  "en": "",
+  "en": "Does that answer your earlier question?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13223:4",
   "offset": 212,
   "jp": "お前らはっ！！",
-  "en": "",
+  "en": "You bastards!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13223:5",
   "offset": 226,
   "jp": "このままでは危険だ！　いったん退却しよう！",
-  "en": "",
+  "en": "We're in danger if we stay here! Let's retreat for now!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

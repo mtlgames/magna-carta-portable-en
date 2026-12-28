@@ -3,18 +3,18 @@
   "id": "16914@20",
   "offset": 20,
   "jp": "「江・江のうるおい」と「水・薄れ行く毒」を$n合成すると「風・束縛からの自由」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Ice: River Dew\" with \"Water: Poison Ebb\" makes \"Wind: Unshackled\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16914@9756",
   "offset": 9756,
   "jp": "「江・柔らかな肌」と「水・水のせせらぎ」を$n合成すると「風・静かな世界」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Ice: Soft Skin\" with \"Water: Murmur\" makes \"Wind: Silent World\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

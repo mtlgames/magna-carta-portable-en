@@ -3,136 +3,136 @@
   "id": "2890:0",
   "offset": 212,
   "jp": "リアンナって奥さんなのね？$nかっこいい♪",
-  "en": "",
+  "en": "So you're somebody's wife, Rianna? That's so cool!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:1",
   "offset": 252,
   "jp": "ちっとも、かっこよくなんかないよ。$nダンナはカンとカルタの研究に明け暮れて、$n女房なんて眼中にもないしさ。",
-  "en": "",
+  "en": "There's nothing cool about it, hon. My husband spends day and night studying Chi and the Carta. Half the time he doesn't even notice his own wife.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:2",
   "offset": 358,
   "jp": "それで、これからどこに行くの？",
-  "en": "",
+  "en": "So, where are you going now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:3",
   "offset": 388,
   "jp": "そうだねぇ、 ダンナがね…$n行く価値があるって言ってたところ。$n今は廃墟だけど、風の英雄が作ったんだって。$n「風月林」って…言っても知らないか。",
-  "en": "",
+  "en": "Let's see. My husband, you know... told me about a place worth going to. It's just ruins now, but they say the Wind Hero built it. It's called \"Fuget Woods\"... Not that you'd know it, hon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:4",
   "offset": 531,
   "jp": "うわぁ！　わたし達もそこへ行くところなの。$n一緒に行きましょう！",
-  "en": "",
+  "en": "Wow! We're on our way there, too. Let's go together!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:5",
   "offset": 595,
   "jp": "リースさん…何度も言うけど、$n他人をたやすく信じるのはよくないわ。 ",
-  "en": "",
+  "en": "Reith-san... How many times must I tell you? You should not be so quick to trust strangers. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:6",
   "offset": 662,
   "jp": "面と向かって言うなんて、失礼じゃないかい？",
-  "en": "",
+  "en": "Saying that right to my face? Isn't that a little rude?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:7",
   "offset": 704,
   "jp": "あなたの素性がわからないのは、事実でしょう？",
-  "en": "",
+  "en": "It is a fact that we do not know who you are, is it not?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:8",
   "offset": 748,
   "jp": "へえ、そっちは巫女だから$n信用できるっていうの？",
-  "en": "",
+  "en": "Oh? And you're saying you can be trusted, 'cause you're a priestess?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:9",
   "offset": 796,
   "jp": "私を信じて下さいなんて、$nお願いした覚えはありませんわ。",
-  "en": "",
+  "en": "I do not recall ever asking you to trust me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:10",
   "offset": 852,
   "jp": "一緒に戦った仲なのに、つれないね。$nずっとひとりだったから、退屈なのよ。$n女同士なら安心でしょ？ ",
-  "en": "",
+  "en": "That's cold, after we fought side by side. I've been on my own all this time, so I'm bored, you know. And you've got nothing to worry about if we're all women, right? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:11",
   "offset": 949,
   "jp": "そうよ。$nリアンナはひとり旅だし、危ないわ。",
-  "en": "",
+  "en": "That's right. Rianna's traveling all by herself, and that's dangerous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:12",
   "offset": 993,
   "jp": "彼女なら、全然危なくなさそうだけど…",
-  "en": "",
+  "en": "She does not strike me as someone who would be in any danger at all...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:13",
   "offset": 1029,
   "jp": "いいでしょう。$n「風月林」までは、ご一緒しましょう。$nでも、あなたを信じたわけではありませんからね。",
-  "en": "",
+  "en": "Very well. We will travel together as far as \"Fuget Woods.\" But that does not mean I trust you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:14",
   "offset": 1129,
   "jp": "はいはい、わかったわよ。$nほんっと冷たいのね、あんたって。$nあんたが男だったら、一発殴ってやるとこだわ。",
-  "en": "",
+  "en": "Yeah, yeah, I got it. You're a real cold one, aren't you? If you were a man, I'd have socked you one by now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:15",
   "offset": 1233,
   "jp": "ヨロシクね。",
-  "en": "",
+  "en": "I'm glad you're coming with us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2890:16",
   "offset": 1245,
   "jp": "うん、うん。",
-  "en": "",
+  "en": "Mm-hm, mm-hm.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

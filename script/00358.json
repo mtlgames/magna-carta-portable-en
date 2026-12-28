@@ -3,117 +3,117 @@
   "id": "358:0",
   "offset": 188,
   "jp": "어디까지 갈 수 있을까?",
-  "en": "",
+  "en": "How far do you think you can go?",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:1",
   "offset": 210,
   "jp": "슬슬 가볼까.",
-  "en": "",
+  "en": "Shall we be on our way?",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:2",
   "offset": 222,
   "jp": "원수는 외나무 다리에서 만난다던가. 인간들한텐 그런 말이 있다지?",
-  "en": "",
+  "en": "'Foes are bound to meet on a narrow bridge.' You humans have a saying like that, do you not?",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:3",
   "offset": 285,
   "jp": "잘 어울리는군.",
-  "en": "",
+  "en": "How fitting.",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:4",
   "offset": 299,
   "jp": "검을 뽑았으니, 간단히 죽여선 안 되겠군. 너뿐만 아니라. 뒤의 그 여자도 말이야.",
-  "en": "",
+  "en": "Now that you've drawn your sword, I won't grant you a quick death. And that goes for the woman behind you as well.",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:5",
   "offset": 376,
   "jp": "레스티에다 너희들의 목을 보내주지.",
-  "en": "",
+  "en": "I will send your heads to Lester.",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:6",
   "offset": 410,
   "jp": "대장!",
-  "en": "",
+  "en": "Captain!",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:7",
   "offset": 415,
   "jp": "리스!",
-  "en": "",
+  "en": "Reith!",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:8",
   "offset": 420,
   "jp": "어?",
-  "en": "",
+  "en": "Huh?",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:9",
   "offset": 423,
   "jp": "어째서...말도 안 돼.",
-  "en": "",
+  "en": "Why...? It can't be.",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:10",
   "offset": 443,
   "jp": "마그나카르타는 언제 나오는 걸까? -_-ㅗ KIN~",
-  "en": "",
+  "en": "When is Magna Carta ever coming out, anyway? -_- Get lost!",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:11",
   "offset": 486,
   "jp": "그건 너하곤 상관 없는 일이다.",
-  "en": "",
+  "en": "That is no concern of yours.",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
   "id": "358:12",
   "offset": 515,
   "jp": "너, 너무해...",
-  "en": "",
+  "en": "Th-that's so mean...",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  },
  {
@@ -130,9 +130,9 @@
   "id": "358:14",
   "offset": 535,
   "jp": "...-_-ㅗ",
-  "en": "",
+  "en": "... -_- ,,!,,",
   "box": "message",
-  "status": "todo",
+  "status": "done",
   "encoding": "cp949"
  }
 ]

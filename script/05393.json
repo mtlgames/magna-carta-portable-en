@@ -3,48 +3,48 @@
   "id": "5393:0",
   "offset": 80,
   "jp": "リース達、何かあったのかしら。",
-  "en": "",
+  "en": "I wonder if something's happened to Reith and the others.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5393:1",
   "offset": 110,
   "jp": "どうしましょう、隊長？",
-  "en": "",
+  "en": "What should we do, Captain?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5393:2",
   "offset": 132,
   "jp": "行こう。ここからそう遠くない。",
-  "en": "",
+  "en": "Let's go. It's not far from here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5393:3",
   "offset": 162,
   "jp": "ほう、そのまま行かせると思ってるのか？",
-  "en": "",
+  "en": "Oh? And you think I'll just let you go?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5393:4",
   "offset": 200,
   "jp": "まだやろうってのか！？",
-  "en": "",
+  "en": "Ya still want more!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5393:5",
   "offset": 222,
   "jp": "もう遊んでるヒマはないっつーのに！",
-  "en": "",
+  "en": "We don't have time for these games anymore, dammit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

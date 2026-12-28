@@ -3,32 +3,32 @@
   "id": "13826:0",
   "offset": 56,
   "jp": "ブラストワーム…！",
-  "en": "",
+  "en": "Blast Worms...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13826:1",
   "offset": 74,
   "jp": "隊長、ここは自分に任せて先に行って下さい！",
-  "en": "",
+  "en": "Captain, please leave this to me and go on ahead!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13826:2",
   "offset": 116,
   "jp": "そう、俺とアゼルとマヤが引き受けるから$n先に行きな。",
-  "en": "",
+  "en": "That's right. Azel, Maya and I will take care of them, so off you go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13826:3",
   "offset": 168,
   "jp": "…アゼル、クリス、そしてマヤ…頼んだぞ。",
-  "en": "",
+  "en": "...Azel, Chris, and Maya... I'm counting on you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

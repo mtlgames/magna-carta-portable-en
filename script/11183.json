@@ -3,45 +3,45 @@
   "id": "11183@40",
   "offset": 40,
   "jp": "天の遺跡で、天の欠片を探して来る。",
-  "en": "",
+  "en": "I'm going to the Celestial Ruins to look for the Celestial Fragment.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11183@588",
   "offset": 588,
   "jp": "もう一度テュルボのアジトに行ってみよう。",
-  "en": "",
+  "en": "Let's go to Turvo's hideout one more time.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11183@1136",
   "offset": 1136,
   "jp": "大寺院の江の欠片を持って、$nアスティネ湖に行かないと…",
-  "en": "",
+  "en": "I have to take the Ice Fragment from the Great Temple to Lake Astine...",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11183@1684",
   "offset": 1684,
   "jp": "とりあえず、ラドリンヌ様の部屋に入って$n身を隠そう！",
-  "en": "",
+  "en": "For now, let's get into Ladrinne-sama's room and hide!",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11183@2232",
   "offset": 2232,
   "jp": "アスティネ湖へ行こう。",
-  "en": "",
+  "en": "Let's go to Lake Astine.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

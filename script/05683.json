@@ -3,248 +3,248 @@
   "id": "5683:0",
   "offset": 380,
   "jp": "お主…$nもしや、ジェカルトの弟子なのかえ？",
-  "en": "",
+  "en": "You there... Might you be Zekart's pupil, by any chance?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:1",
   "offset": 422,
   "jp": "ああ。なぜわかった…？",
-  "en": "",
+  "en": "Yeah. How did you know...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:2",
   "offset": 444,
   "jp": "その剣術は…間違いなくあの人のものだな。",
-  "en": "",
+  "en": "That swordsmanship... There's no mistaking it. It's his.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:3",
   "offset": 484,
   "jp": "師匠を知っているのか？あなたは？",
-  "en": "",
+  "en": "You know my master? Who are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:4",
   "offset": 516,
   "jp": "イレイン・クレインじゃ。",
-  "en": "",
+  "en": "Elaine Crane is the name.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:5",
   "offset": 540,
   "jp": "水の英雄か…！",
-  "en": "",
+  "en": "The Water Hero...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:6",
   "offset": 554,
   "jp": "んなわけないだろぉ！$nこんなちっちゃな子供だぜぇ！",
-  "en": "",
+  "en": "No way in hell! She's just a tiny little kid!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:7",
   "offset": 604,
   "jp": "水の欠片のおかげさ。$n欠片から流れ出す豊富なカンが$nわたしに永遠の若さと回復力を与えるのじゃ。",
-  "en": "",
+  "en": "It's all thanks to the Water Fragment. The rich Chi flowing out of it grants me eternal youth and the power to heal, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:8",
   "offset": 698,
   "jp": "他の英雄は救援の光を封印したのに…$nあなたはなぜ…？",
-  "en": "",
+  "en": "The other heroes sealed away the Light of Salvation... So why didn't you...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:9",
   "offset": 750,
   "jp": "守るためじゃよ。$nヤソンに奪われないためには$n自分が持っているのが一番だ。$nヤソンがどれだけ狡猾な奴らかは、$nお主らのような若僧にはわかるまい。",
-  "en": "",
+  "en": "To protect it, of course. The surest way to keep the Yason from stealing it is to hold on to it myself. Young pups like you couldn't begin to know how cunning those Yason are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:10",
   "offset": 894,
   "jp": "さて、救援の光を探してどうするつもりだ？$n救援の光がどれだけ危険なものか$n知っておるのか？$nあれを一つに集めようなんぞ$n馬鹿な真似はせぬ方がいい。$nあれは生きておる。$n己の意志で周りのものすべてを利用する$n邪悪な存在だ。$n 使い方も知らずに持っていては大変な…",
-  "en": "",
+  "en": "Now then, what do you mean to do with the Light of Salvation once you find it? Do you have any idea how dangerous it is? You'd best not be foolish enough to bring all the Fragments together. That thing is alive. It's an evil being with a will of its own. It'll use everything around it to get what it wants. If you carry it without even knowing how to use it, something terrible will...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:11",
   "offset": 1153,
   "jp": "あれを一つに集めようなんぞ$n馬鹿な真似はせぬほうがいい。あれは生きておる。己れの意志で周りのものすべてを利用する$n邪悪な存在だ。",
-  "en": "",
+  "en": "You'd best not be foolish enough to bring all the Fragments together. That thing is alive. It's an evil being with a will of its own. It'll use everything around it to get what it wants.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:12",
   "offset": 1281,
   "jp": "使い方も知らずに持っていては大変な…",
-  "en": "",
+  "en": "If you carry it without even knowing how to use it, something terrible will...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:13",
   "offset": 1317,
   "jp": "ふふ…こんなもので私を倒せると思っておるのか？　何度忍びこんでも無駄じゃ、愚か者どもめ。 ",
-  "en": "",
+  "en": "Hee hee... Did you think you could bring me down with a toy like this? Sneak in as often as you please, it won't do you any good, you fools. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:14",
   "offset": 1406,
   "jp": "こっちも、何の策もなしには動かない。$nこれが見えないのか？",
-  "en": "",
+  "en": "We don't make a move without a plan, either. Can't you see this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:15",
   "offset": 1464,
   "jp": "！　…いつの間に！？",
-  "en": "",
+  "en": "...! When did you...!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:16",
   "offset": 1484,
   "jp": "悪いな。$n戦いの最中に隙を狙うなんて真似をしてしまって。",
-  "en": "",
+  "en": "Sorry about that. Going for an opening in the middle of a fight... not very sporting of me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:17",
   "offset": 1540,
   "jp": "う…ううっ…",
-  "en": "",
+  "en": "Ugh... Nngh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:18",
   "offset": 1552,
   "jp": "やっと痛みがわかったか、あんたも。",
-  "en": "",
+  "en": "So even you finally know what pain is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:19",
   "offset": 1586,
   "jp": "またっ…お前らかよ！",
-  "en": "",
+  "en": "You... again!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:20",
   "offset": 1606,
   "jp": "また会ったな。$nもはや偶然というより縁というしかない。$nこう立て続けに出会うとは。",
-  "en": "",
+  "en": "We meet again. We keep running into each other far too often for it to be a coincidence. It must be fate.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:21",
   "offset": 1688,
   "jp": "それを…渡すわけにはいかないんだっ！",
-  "en": "",
+  "en": "We can't... let you have that!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:22",
   "offset": 1724,
   "jp": "フン。皮肉なもんだな、バァさんの魔法陣が$nお前達の動きをとめてるんだからな。",
-  "en": "",
+  "en": "Hmph. Ironic, isn't it? It's the old hag's own magic circle that's holding you in place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:23",
   "offset": 1800,
   "jp": "それでは、安らかにお休みください。 ",
-  "en": "",
+  "en": "Well then, do rest in peace. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:24",
   "offset": 1835,
   "jp": "ジェカルト…",
-  "en": "",
+  "en": "Zekart...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:25",
   "offset": 1847,
   "jp": "あ、体が動きます！",
-  "en": "",
+  "en": "Ah, I can move again!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:26",
   "offset": 1865,
   "jp": "マヤ、短剣を抜いたらすぐ回復術だ。",
-  "en": "",
+  "en": "Maya, use your healing the moment I pull the dagger out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:27",
   "offset": 1899,
   "jp": "無駄じゃ…この短剣には…毒が…$nすでに体中に…広がっておる…",
-  "en": "",
+  "en": "It's no use... The poison... on this dagger... has already spread... throughout my body...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:28",
   "offset": 1959,
   "jp": "きゃつらは…闇のヤソンだ。$nビリュウも…アリアンも…そして私にまで$n復讐しに来たのだ…",
-  "en": "",
+  "en": "Those wretches... are Dark Yason. They came for revenge... first against Biryu... and Arian... and now... even me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:29",
   "offset": 2045,
   "jp": "ううっ！",
-  "en": "",
+  "en": "Ngh!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5683:30",
   "offset": 2053,
   "jp": "あっ！",
-  "en": "",
+  "en": "Ah!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

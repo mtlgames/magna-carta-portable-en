@@ -3,18 +3,18 @@
   "id": "11440@12",
   "offset": 12,
   "jp": "流星道場・皆伝",
-  "en": "",
+  "en": "Ryusei Dojo: Expert",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "11440@316",
   "offset": 316,
   "jp": "流星道場の皆伝のクリア条件は$n道場の上級師範に勝つ事です。$n流星一光流・改は剣術ですので$n剣術を使うキャラクターだけ$n選択可能になります。",
-  "en": "",
+  "en": "To clear the Expert rank of the Ryusei Dojo, you must defeat the dojo's senior instructor. Ryusei Ikko Kai is a sword style, so only characters who use swords can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

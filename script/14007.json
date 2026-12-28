@@ -3,24 +3,24 @@
   "id": "14007:0",
   "offset": 44,
   "jp": "もう一度テュルボのアジトに出発する。$nまた奴らが数で押しこんでくるかも知れないから、$n一応到着したあと状況を見た方がいいと思う。",
-  "en": "",
+  "en": "We're heading out for the Turvo hideout again. They may try to overwhelm us with numbers again, so once we get there, I think we should see how things stand first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14007:1",
   "offset": 172,
   "jp": "またそうやってくるんなら、$n全部掃除しちまおうぜ。",
-  "en": "",
+  "en": "If they try that again, let's just clean out the whole damn lot of 'em.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14007:2",
   "offset": 222,
   "jp": "危ない事はもうやめて！　$nとにかく出発しましょう。",
-  "en": "",
+  "en": "Please, stop taking such risks! Come on, let's get going.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

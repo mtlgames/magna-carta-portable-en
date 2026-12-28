@@ -3,18 +3,18 @@
   "id": "7212@20",
   "offset": 20,
   "jp": "戦闘が多いせいか、最近、負傷者が多いんだ。$n巫女も巫者も、毎日目が回るような忙しさだよ。",
-  "en": "",
+  "en": "There are a lot of wounded these days, maybe because of all the fighting. Priestesses and priests alike are run off their feet every single day.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7212@9756",
   "offset": 9756,
   "jp": "戦闘が多いせいか、最近、負傷者が多いんだ。$n巫女も巫者も、毎日目が回るような忙しさだよ。",
-  "en": "",
+  "en": "There are a lot of wounded these days, maybe because of all the fighting. Priestesses and priests alike are run off their feet every single day.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

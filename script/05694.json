@@ -3,96 +3,96 @@
   "id": "5694:0",
   "offset": 152,
   "jp": "カリンツさんを釈放するよう、$n大巫女様にはたらきかけたのは$nリースさんです。$n黙って見ていただけのあなた達に、$n文句は言わせませんよ。",
-  "en": "",
+  "en": "It was Reith-san who appealed to the Grand Priestess to have Calintz-san released. The rest of you did nothing but stand by and watch, so I will not hear any complaints from you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:1",
   "offset": 286,
   "jp": "また本部が攻撃されたら、$nどう落とし前をつけるつもりだ！？$n奴らの攻撃で結界を失ったままなんだぞ。",
-  "en": "",
+  "en": "And if HQ gets hit again, how the hell are ya gonna make up for it!? We ain't had a barrier since they took it down in that attack!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:2",
   "offset": 384,
   "jp": "神力で本部の周りに$n三重の結界を張るつもりです。$n私には不可能ですが、リースさんならできます。$nこれなら、四天王でも$n破る事はできないでしょう。",
-  "en": "",
+  "en": "We intend to use divine power to put up a triple barrier around HQ. It is beyond me, but Reith-san can do it. With that in place, not even the Four Warriors should be able to break through.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:3",
   "offset": 528,
   "jp": "チッ…",
-  "en": "",
+  "en": "Tch...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:4",
   "offset": 534,
   "jp": "すべて、俺の責任だ。本部を危険にさらし、$n守る事もできなかった。$n$nリースとは関係なく、いつヤソンに襲われても$nおかしくない状態だったんだ。",
-  "en": "",
+  "en": "It's all my fault. I put HQ in danger, and I couldn't protect it.$n$nWith or without Reith, the way things were, the Yason could have attacked us at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:5",
   "offset": 674,
   "jp": "責任を取って、俺は隊長を辞める。",
-  "en": "",
+  "en": "I'll take responsibility and step down as captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:6",
   "offset": 706,
   "jp": "隊長！？",
-  "en": "",
+  "en": "Captain!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:7",
   "offset": 714,
   "jp": "カリンツ…？",
-  "en": "",
+  "en": "Calintz...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:8",
   "offset": 726,
   "jp": "おい…ふざけんな。$n途中で投げ出すなんて、許さねえぞ。$n本部もリースも、お前が守れ！　わかったか？$nまたこんな事を言い出したら、$nただじゃおかねぇぞ。",
-  "en": "",
+  "en": "Hey... Cut the crap. I ain't lettin' ya bail on us halfway. HQ, Reith, you're the one who's gonna protect 'em both! Got that? Pull this on me again and I'll make ya regret it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:9",
   "offset": 876,
   "jp": "そうそう。お前が辞めたら、$n俺が隊長やらなきゃいけないじゃん。$nそんなのごめんだよ。",
-  "en": "",
+  "en": "Hear, hear. If you quit, I'd have to be the captain. And I'll pass on that, thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:10",
   "offset": 960,
   "jp": "誰が隊長だぁ？$nこれ以上俺を怒らせないでくれねぇか？",
-  "en": "",
+  "en": "Who'd be the captain? Mind not pissin' me off any more than I already am?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5694:11",
   "offset": 1012,
   "jp": "おお、こわ。",
-  "en": "",
+  "en": "Ooh, scary.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,128 +3,128 @@
   "id": "16752:0",
   "offset": 200,
   "jp": "俺の下で戦っていた兵士達を、$nこの手で殺す事になるとは。",
-  "en": "",
+  "en": "To think I would kill with my own hands the very soldiers I once commanded.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:1",
   "offset": 256,
   "jp": "女王陛下…",
-  "en": "",
+  "en": "Your Majesty...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:2",
   "offset": 266,
   "jp": "あなたの兵士を殺した罪は、$nセリナ様を安全な場所に避難させた後、$n必ず償います。",
-  "en": "",
+  "en": "Once I have brought Serina-sama to a safe place, I swear I will atone for the crime of killing your soldiers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:3",
   "offset": 346,
   "jp": "ああっ！",
-  "en": "",
+  "en": "Aah!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:4",
   "offset": 354,
   "jp": "一体、何の真似だ？",
-  "en": "",
+  "en": "What do you think you are doing?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:5",
   "offset": 372,
   "jp": "オルハ将軍…！",
-  "en": "",
+  "en": "General Orha...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:6",
   "offset": 386,
   "jp": "セリナ様をどこに連れて行くつもりだ？",
-  "en": "",
+  "en": "Where do you intend to take Serina-sama?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:7",
   "offset": 422,
   "jp": "処刑場にきまっているだろう。",
-  "en": "",
+  "en": "To the execution ground, of course.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:8",
   "offset": 450,
   "jp": "いや！　やめて！",
-  "en": "",
+  "en": "No! Stop it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:9",
   "offset": 466,
   "jp": "てこずらせるようならここで始末しろ。$nキャリアン様のご命令だ。",
-  "en": "",
+  "en": "If she gives you any trouble, finish her off right here. Carian-sama's orders.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:10",
   "offset": 528,
   "jp": "なぜ、わたしを殺そうとするの！？",
-  "en": "",
+  "en": "Why are you trying to kill me!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:11",
   "offset": 560,
   "jp": "女王陛下の名をかたった罪は、死に値する。",
-  "en": "",
+  "en": "Passing yourself off as Her Majesty the Queen is a crime that deserves death.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:12",
   "offset": 600,
   "jp": "しかも、人間どもと共謀して$n女王陛下を殺したんだ。$n２度死んだっておかしくない罪だぜ。",
-  "en": "",
+  "en": "And on top of that, you conspired with those filthy humans to kill Her Majesty. Hell, you deserve to die twice over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:13",
   "offset": 686,
   "jp": "人間と共謀をした？　あきれるわ。$n勝手に女王に祭り上げておいて、$n今度はそのために死んでというの？",
-  "en": "",
+  "en": "Conspired with the humans? Unbelievable. You're the ones who put me on the throne without even asking, and now you want me to die for it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:14",
   "offset": 784,
   "jp": "面倒だなぁ。$n適当に刺して、黙らせるか。",
-  "en": "",
+  "en": "What a pain. Let's just stick a blade in her and shut her up.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16752:15",
   "offset": 824,
   "jp": "いい加減にしろぉ！！",
-  "en": "",
+  "en": "That is enough!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

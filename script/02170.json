@@ -3,24 +3,24 @@
   "id": "2170:0",
   "offset": 44,
   "jp": "うわぁあっ！　ひどい天気だなぁ。",
-  "en": "",
+  "en": "Wh-whoa! What awful weather!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2170:1",
   "offset": 76,
   "jp": "１０年以上前から、こうみたいね。$n最近では、出入りする人も減ったらしいわ。",
-  "en": "",
+  "en": "It seems it's been this way for more than ten years. I hear that fewer people pass through here these days, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2170:2",
   "offset": 150,
   "jp": "ウワサでは聞いてたけど…ホントすごいですね。",
-  "en": "",
+  "en": "I'd heard the rumors, but... it really is incredible.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

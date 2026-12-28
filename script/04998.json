@@ -3,32 +3,32 @@
   "id": "4998:0",
   "offset": 56,
   "jp": "わーお！　ちゃんと飛べるじゃん！",
-  "en": "",
+  "en": "Wowww! It really does fly!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4998:1",
   "offset": 88,
   "jp": "おめでとうございます。大成功ですね！",
-  "en": "",
+  "en": "Congratulations. It's a huge success!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4998:2",
   "offset": 124,
   "jp": "寿命が１０年は縮んだけどな。",
-  "en": "",
+  "en": "Took a good ten years off my life, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4998:3",
   "offset": 152,
   "jp": "おいおい、そりゃひどいよぉ～。 ",
-  "en": "",
+  "en": "Oh, come now, that's just cruel... ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

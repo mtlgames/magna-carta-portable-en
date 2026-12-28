@@ -3,144 +3,144 @@
   "id": "1644:0",
   "offset": 224,
   "jp": "みなさんのおかげで助かりました。$nありがとうございます。",
-  "en": "",
+  "en": "You really saved me, everyone. Thank you so much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:1",
   "offset": 280,
   "jp": "ヤソンに間違われるなんざ、キレイな顔も$nいい事ばっかじゃないんだねえ。",
-  "en": "",
+  "en": "Getting taken for a Yason, huh? Guess a pretty face isn't all good news, hon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:2",
   "offset": 350,
   "jp": "あっははは、マラカットに行くと$n一日に何度も疑われるんです。$n$nやっぱ当分、ガルートに行ってた方が$nいいみたいですね。",
-  "en": "",
+  "en": "Ah ha ha ha! In Maracatte, people suspect me of being a Yason several times a day.$n$nI suppose I'd better stick to Garute for a while after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:3",
   "offset": 468,
   "jp": "大丈夫ですか？",
-  "en": "",
+  "en": "Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:4",
   "offset": 482,
   "jp": "ありがとう、お嬢さん。$nかばってくれて嬉しかったですよ。$n失礼ですが、お名前は？",
-  "en": "",
+  "en": "Thank you, miss. I was so happy that you stood up for me. Pardon me for asking, but what's your name?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:5",
   "offset": 562,
   "jp": "わたし、リース。",
-  "en": "",
+  "en": "I'm Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:6",
   "offset": 578,
   "jp": "私はスデイ。他の方達のお名前も、$n教えて頂けますか？",
-  "en": "",
+  "en": "And I'm Sdei. Might I ask the names of the others, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:7",
   "offset": 630,
   "jp": "ジャスティーナです。",
-  "en": "",
+  "en": "I am Justina.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:8",
   "offset": 650,
   "jp": "あたしは、リアンナ。",
-  "en": "",
+  "en": "The name's Rianna.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:9",
   "offset": 670,
   "jp": "ゆっくりお礼をしたいところですが、$n急いでいるので、この辺で…$nあっ、これはたいしたものではありませんが…",
-  "en": "",
+  "en": "I'd love to take my time and thank you all properly, but I'm in a hurry, so I'd best be off... Oh! It's nothing much, but please take this...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:10",
   "offset": 776,
   "jp": "お礼をもらう為にしたわけではありませんわ。$nただ、巫女を侮辱されて不愉快だっただけ。",
-  "en": "",
+  "en": "We did not do it for a reward. I simply took offense at hearing a priestess insulted.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:11",
   "offset": 860,
   "jp": "まあそうおっしゃらずに、受け取ってくださいよぉ。$nじゃないと本当に申し訳なくってぇ。",
-  "en": "",
+  "en": "Oh, now don't say that. Please, just take iiit. I'd feel simply awful if you didn't.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:12",
   "offset": 944,
   "jp": "あんた、これからどこへ行くんだ？",
-  "en": "",
+  "en": "Where are you headed now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:13",
   "offset": 976,
   "jp": "さあ？$nノティアにでも行こうかと思っています。",
-  "en": "",
+  "en": "Who knows? I was thinking I might go to Notia or somewhere.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:14",
   "offset": 1022,
   "jp": "どっかで、あんたみたいにヘラヘラしてる$nやさ男を見かけなかったか？$n$nカンやらカルタやらを研究してる冒険家で$n名前は…行く先々で変えてるから$nわからないんだけど。",
-  "en": "",
+  "en": "You haven't seen some pretty boy around, have you? Always grinning like a fool, same as you?$n$nHe's an adventurer who studies Chi and the Carta and whatnot, and his name is... well, he changes it everywhere he goes, so I couldn't tell you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:15",
   "offset": 1184,
   "jp": "んー、わからないものはわかりませんねえ。",
-  "en": "",
+  "en": "Hmm... Well, I can't tell you what I don't know, can I?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:16",
   "offset": 1224,
   "jp": "ちぇっ、やっぱそう簡単には見つからないか。$nじゃあな。",
-  "en": "",
+  "en": "Tch, figures I wouldn't find him that easy. See ya, kid.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1644:17",
   "offset": 1278,
   "jp": "はい。みなさんとは、またお会いできるでしょう。$nご縁がありそうですから…ね？",
-  "en": "",
+  "en": "Yes. I'm sure that I'll be seeing you all again. Something tells me we're bound by fate... aren't we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

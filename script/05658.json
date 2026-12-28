@@ -3,16 +3,16 @@
   "id": "5658:0",
   "offset": 32,
   "jp": "やっぱり…いない。",
-  "en": "",
+  "en": "I knew it... He's not here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5658:1",
   "offset": 50,
   "jp": "あ、本部からだわ。$n何かあったのかな？",
-  "en": "",
+  "en": "Oh, it's from HQ. I wonder if something happened?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

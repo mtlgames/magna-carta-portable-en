@@ -3,128 +3,128 @@
   "id": "4673:0",
   "offset": 200,
   "jp": "いらっしゃいませ。$nどちらまでのご利用ですか？",
-  "en": "",
+  "en": "Welcome. Where will you be flying today?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:1",
   "offset": 246,
   "jp": "エントレス砂漠のプノセン図書館まで。",
-  "en": "",
+  "en": "To Pnosen Library, in the Entress Desert.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:2",
   "offset": 282,
   "jp": "エントレス砂漠、ですか？$nお客さん、ご冗談でしょう？$nあそこは危険すぎますよ。",
-  "en": "",
+  "en": "The Entress Desert, sir? Surely you are joking? It is far too dangerous there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:9",
   "offset": 360,
   "jp": "それでも、行かなくてはならないんです。",
-  "en": "",
+  "en": "Even so, we have to go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:10",
   "offset": 398,
   "jp": "うーん、困りましたね。$nどうしてもとおっしゃるのなら…$n少なくとも、１００００Sidはかかりますよ。",
-  "en": "",
+  "en": "Hmm, this is a problem. If you absolutely insist... it will cost you 10,000 Sid, at the very least.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:3",
   "offset": 495,
   "jp": "はぁ？$nそんなに高いんですか？",
-  "en": "",
+  "en": "Huh? Is it really that expensive?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:4",
   "offset": 525,
   "jp": "エントレス砂漠までは距離もかなりありますし…$nなにしろ非常に危険ですから。",
-  "en": "",
+  "en": "It is quite a distance to the Entress Desert, you see... and above all, it is extremely dangerous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:5",
   "offset": 599,
   "jp": "くそっ、足元見やがって。$nそんな商売があるか！$nこのぼったくり野郎め！",
-  "en": "",
+  "en": "Dammit, you're takin' advantage of us! What the hell kinda business is that!? You rotten rip-off artist!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:6",
   "offset": 669,
   "jp": "は？",
-  "en": "",
+  "en": "I beg your pardon?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:7",
   "offset": 673,
   "jp": "あはは…こいつ、昨日バクチで負けちゃって…$nスッカラカンだもんで気が立ってるんです。$nカンベンしてやってくださいネ。$nどうも失礼しました～。",
-  "en": "",
+  "en": "Ahaha... This fellow lost at the gambling table yesterday, you see... He's flat broke, so he's a touch on edge. Do forgive him, won't you? So sorry to have troubled you...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:15",
   "offset": 813,
   "jp": "『アジャ・ウィング』を利用しますか？",
-  "en": "",
+  "en": "Use 'Aja Wing'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:14",
   "offset": 849,
   "jp": "おい、なに考えてやがる？$nあんなに払うつもりかよ！",
-  "en": "",
+  "en": "Hey, what the hell are you thinkin'? You're really gonna pay that much!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:13",
   "offset": 899,
   "jp": "たしかに高いが、払えなくはない。$nアジャ・ウィング以外に方法がないんだ。",
-  "en": "",
+  "en": "It's expensive, but we can afford it. Aja Wing is our only option.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:12",
   "offset": 971,
   "jp": "ご利用ありがとうございます。$nささ、こちらです。",
-  "en": "",
+  "en": "Thank you for choosing us. Now then, right this way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:16",
   "offset": 1019,
   "jp": "使わせてもらおう。",
-  "en": "",
+  "en": "We'll take the flight.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4673:17",
   "offset": 1037,
   "jp": "いや、結構だ。",
-  "en": "",
+  "en": "No, thanks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -39,11 +39,9 @@ The short unit marker in stress is 1Ui for [19U]. Upgrade signs use the actual A
 Read the filled probes as well as the short ones. For instance, a 120 px material name in Upgrade
 ran into the count. Use 106 px and allow for two digits. The stat change sign starts three pixels
 too early for a 32 px stat label. The rightmost world-map legend starts at x455, leaving only 23 px
-with a two-pixel margin. The longer map description lost its ending even though the pixels fit.
-The monster book cut off the third line of a 90-byte sample. The status biography also lost part of
-its third line and all later rows. `marker.DISPLAY_BYTES` adds a total length limit on top of line
-count, pixel width and the native 24-character wrap. Treat these as tested safe lengths. To expand
-them, first test a longer numbered sample and check the last row, even if the last baseline fits.
+with a two-pixel margin. The map description, monster book and status biography type their text out:
+early shots that seemed to lose the last rows were taken before the typing ended. Later stress shots
+show every row, so there is no display limit in bytes, only the slot sizes in the tables.
 
 `saves` loads the new save into PPSSPP's slot picker. In `save/slot230.png`, TITLE is [1FC],
 SAVEDATA_TITLE is [1FF] with a location, time and money, and SAVEDATA_DETAIL is [1FH] with
@@ -67,17 +65,10 @@ i is 3 px, W is 10 px, digits are 7 px. Avoid pipe, backslash (yen) and literal 
 Dollar introduces commands. The price test in `proof/dollar.png` lost the rest of the text.
 Preserve the original `$n` and `$Dnn` syntax where appropriate.
 
-Intro 1944 wraps every 24 Latin characters regardless of width. `proof/ruler.png` shows three
-lines of 24 digits and `stress/dialogue.png` includes 24 Ws. The six-line test stays on First through
-Third after the first press (`proof/more.png`), advances to Fourth through Sixth (`proof/more1.png`)
-and then changes to the next string. Instructor 11463:12 uses two visible lines of 24.
-Other messages use the smaller chat budget until their caller is known. Use the list limit for
-choices, including 11463:1,2,5,6. Flag additional choices during translation.
-
-Rows in boxes.tsv describe one screen. The eight-line SetChatText probes with and without a portrait
-reach Seven and Last in the two-row viewport before confirm. Timing and wait behaviour depend on the
-caller. Keep the conservative single-screen lint until a longer translation is tested through its last
-line. For long rows use the page size when wrapping and verify the actual pauses in context.
+The unpatched game wraps every 24 Latin characters regardless of width (`proof/ruler.png`).
+`tools/eboot.py` lifts that and `tools/fit.py` lays the English out in pixels: see "Line breaks" in
+[text.md](text.md). Every message window shows three rows and waits for the button when they are full.
+Use the list limit for choices, including 11463:1,2,5,6.
 
 ## Additional routes and findings
 

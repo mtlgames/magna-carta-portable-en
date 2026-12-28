@@ -3,18 +3,18 @@
   "id": "13498@20",
   "offset": 20,
   "jp": "カリンツ、急いでアレモリ山に来てくれ。$n私はそこで君達の到着を待つ事にする。",
-  "en": "",
+  "en": "Calintz, please come to Mt. Aremori at once. I will be waiting there for you and your unit to arrive.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "13498@9756",
   "offset": 9756,
   "jp": "カリンツ、急いでアレモリ山に来てくれ。$n私はそこで君達の到着を待つ事にする。",
-  "en": "",
+  "en": "Calintz, please come to Mt. Aremori at once. I will be waiting there for you and your unit to arrive.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

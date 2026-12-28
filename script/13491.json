@@ -3,584 +3,584 @@
   "id": "13491:0",
   "offset": 884,
   "jp": "アゼル、攻撃してみろ。$nやり方はわかってるな？",
-  "en": "",
+  "en": "Azel, try an attack. You know how it's done, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:1",
   "offset": 930,
   "jp": "もちろんです、隊長。$nタイミングをぴったり合わせて、$nカンを使えば攻撃が出来るんでしょう？",
-  "en": "",
+  "en": "Of course, Captain. I just have to get the timing exactly right and use my Chi to attack, don't I?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:2",
   "offset": 1020,
   "jp": "では、『カン』の事はわかってるのか？",
-  "en": "",
+  "en": "Then do you know what 'Chi' is?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:3",
   "offset": 1056,
   "jp": "う～ん、それはちょっと自信がありませんけど…",
-  "en": "",
+  "en": "Hmmm... I'm afraid I'm not so confident about that one...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:4",
   "offset": 1100,
   "jp": "この世界を構成する$n『力』の根源とも言えるものだ。$n$nカンは身の周りにあるものであって、$nまた体の中にも存在している。$n$nそのカンの活かし方次第で$n数多くの技や魔法を生み出す事ができるのさ。$n$nアゼル、カンを利用するための$n『トリニティ・サークル』については$n理解しているのか？",
-  "en": "",
+  "en": "You could call it the source of the 'power' that makes up this world. Chi is all around you, and it exists inside your body too.$n$nDepending on how you put that Chi to use, you can create any number of skills and spells.$n$nAzel, do you understand the 'Trinity Ring'? It's what you use to harness Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:5",
   "offset": 1378,
   "jp": "はい、それならわかります。$n敵に近づいて気を集中させると、$n心の中から一つの円が浮かびますよね。$nその円の中には、陰と陽の力が混ざっているので$nタイミングに合わせて○ボタンか×ボタンを$n押すとその力が解放され、$nカンの『力』を具現化する事ができます。",
-  "en": "",
+  "en": "Yes, that one I do know. When you get close to an enemy and focus your mind, a single ring rises up from your heart. The forces of yin and yang are mingled inside it, so if you press the ○ or × button with the right timing, that force is released and you can give form to the 'power' of Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:6",
   "offset": 1628,
   "jp": "よく知ってるな。それじゃあ、あそこにいる$nバスピに近づいて、心の円に浮き出てきた表示に$n合わせてボタンを３回押してみろ。",
-  "en": "",
+  "en": "You know it well. All right, get close to that Baspi over there and press the buttons three times, following the signs that appear in the ring in your heart.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:7",
   "offset": 1748,
   "jp": "ところでアゼル、『統率力』の事は知ってるのか？",
-  "en": "",
+  "en": "By the way, Azel, do you know about 'Leadership'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:8",
   "offset": 1794,
   "jp": "トウソツリョク？",
-  "en": "",
+  "en": "Lead-er-ship?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:9",
   "offset": 1810,
   "jp": "右上にある、$nいま指で差している二つのゲージが統率力さ。$n上の方は敵の、下の方は味方の統率力だ。",
-  "en": "",
+  "en": "See the two gauges at the upper right, where I'm pointing? That's Leadership. The top one is the enemy's. The bottom one is ours.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:10",
   "offset": 1906,
   "jp": "あ、ありますね。",
-  "en": "",
+  "en": "Oh, there they are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:11",
   "offset": 1922,
   "jp": "敵を攻撃する際、または魔法を使うために$n必要な行動力だと思っていいだろう。$n$n動かずにじっとしていれば、少しずつ回復するが、$nなんらかの行動をするためには$n一定分の統率力が必要になる。$n一回の行動にどれほどの統率力が$n必要になるのかは、ゲージの下のバーで判断しろ。",
-  "en": "",
+  "en": "Think of it as the energy you need to attack an enemy or use magic.$n$nStay still and it recovers little by little, but any action takes a set amount of Leadership. Go by the bar under the gauge to judge how much a single action will cost.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:12",
   "offset": 2186,
   "jp": "なんで統率力って呼ぶんですか？",
-  "en": "",
+  "en": "Why is it called Leadership?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:13",
   "offset": 2216,
   "jp": "バーの位置は通常、味方と敵のカリスマの$n合計値によって決められる。$n$n敵の数が味方よりも多かったり、$n強力なカリスマを持つ敵が現れたりすると、$n苦しい戦いになるってわけさ。$nそれを紅の旋風の隊長である$n俺の立場から見ると、メンバーをより効率良く$n動かすために必要となるポイントだから、$n統率力と呼ぶのさ。",
-  "en": "",
+  "en": "The position of the bar is normally decided by the total Charisma of our side and the enemy's. If they outnumber us, or an enemy with powerful Charisma shows up, we're in for a hard fight.$n$nFrom where I stand, as captain of the Tears of Blood, those are the points I need to move my people more efficiently. That's why it's called Leadership.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:14",
   "offset": 2520,
   "jp": "それじゃ、隊長。逆に言えば、$n敵を倒して味方の数の方が多くなったら、$n味方に有利な戦いになるわけですね？",
-  "en": "",
+  "en": "Then to put it the other way around, Captain, if we defeat enemies until there are more of us than them, the battle turns in our favor, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:15",
   "offset": 2624,
   "jp": "そういう事だ。$nそれにまったく同じ状況でも、仲間がより親密に$nなっていけばバーは味方に有利に調整されるから、$n紅の旋風のみんなとの友好度も$n重要になってくるわけさ。$n$n俺と隊員が親しくなればなるほど、$n思い通りに動かすのに手間が、かからないからな。",
-  "en": "",
+  "en": "That's right. Even under the same conditions, the closer we get, the more the bar shifts in our favor. That's why my Friendship with everyone in the Tears of Blood matters, too.$n$nThe closer I am to my men, the easier it is to get them to follow my orders.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:16",
   "offset": 2872,
   "jp": "じゃあ、隊長と僕の関係も$nより親密にしないと駄目ですよね？$n$nそういうわけで、この間レスターで見つけた$n『黄金のペンダント』を買ってくれたらもう、$n隊長の命令なら何がなんでも…",
-  "en": "",
+  "en": "Then you and I will have to become closer too, won't we, Captain?$n$nSo, you see, if you were to buy me that 'Golden Pendant' I found in Lester the other day, why, I'd follow any order you gave me, no matter what...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:17",
   "offset": 3048,
   "jp": "アゼル、修行はこの辺にして$n掃除でもするか？",
-  "en": "",
+  "en": "Azel, how about we stop training here and you do some cleaning?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:18",
   "offset": 3092,
   "jp": "い、いえ。$n隊長、修行を続けましょう。",
-  "en": "",
+  "en": "N-no, sir! Captain, let's go on with the training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:19",
   "offset": 3130,
   "jp": "戦闘に入る前に、注意すべき事がある。$n自分が使おうとする技のカンは、$n常に確認しておく必要があるんだ。",
-  "en": "",
+  "en": "There's something to watch for before you go into battle. You need to always keep an eye on the Chi of the skill you're about to use.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:20",
   "offset": 3232,
   "jp": "いま、僕が使う技のカンは…",
-  "en": "",
+  "en": "The Chi of the skill I'm using now is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:21",
   "offset": 3258,
   "jp": "あ、『天』ですね。",
-  "en": "",
+  "en": "Oh, it's 'Celestial'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:22",
   "offset": 3276,
   "jp": "そうだ。次は周辺のカンの様子を調べてみろ。",
-  "en": "",
+  "en": "Right. Next, check the state of the Chi around you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:23",
   "offset": 3318,
   "jp": "なんだか、全体的に安定している感じですね。",
-  "en": "",
+  "en": "It feels rather stable overall.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:24",
   "offset": 3360,
   "jp": "そうだ。いまは八つのカンが、$n全部普通の状態になっている。$n$nしかし、お前が天のカンを使う技を出すと$n周りの天のカンが減る事になる。$n$nもちろん、他のカンを使う技なら$nそれに値する周りのカンが減っていく。$nしばらく時間がすぎるとカンは回復するけどな。",
-  "en": "",
+  "en": "Right. All eight kinds of Chi are at their normal level now.$n$nBut when you use a skill that runs on Celestial Chi, the Celestial Chi around you drops. Use a skill with another Chi, of course, and it's that Chi around you that drops. Give it some time and it recovers, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:25",
   "offset": 3610,
   "jp": "じゃ、カンが減ったらどうなります？",
-  "en": "",
+  "en": "Then what happens when the Chi drops?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:26",
   "offset": 3644,
   "jp": "周りのカンが減ってきたら、$n当然そのカンを使用する技のパワーも$n落ちてしまう。$nまあ、技も魔法もすべてカンの力を$n利用してるから、こればかりは仕方ない事だ。$n$nカンを使いすぎて完全に無くなったら、$nもうそのカンを使う技は出せなくなるから$n注意しろよ。",
-  "en": "",
+  "en": "When the Chi around you drops, naturally the skills that use it lose power too. Skills and magic all draw on the power of Chi, so there's no getting around that.$n$nBe careful. If you overuse a Chi until it's completely gone, you can't use its skills at all anymore.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:27",
   "offset": 3894,
   "jp": "えっ？　じゃあ、天のカンが無くなったら$n僕はどうやって戦えばいいんですか？",
-  "en": "",
+  "en": "Huh? Then how am I supposed to fight if the Celestial Chi runs out?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:28",
   "offset": 3968,
   "jp": "そうなったら他のカンを使う技を出すか、$nまたは流派を切り替えるかだな。$nしかし戦闘に参加するのはお前一人だけじゃない。$n紅の旋風の仲間達が、一緒に戦うはずだろう？$nみんなが主に使うカンは流派によって$n異なるわけだから、カンの状況を良く判断して$nより有利な隊員が攻撃すればいいんだ。",
-  "en": "",
+  "en": "Then you either use a skill that runs on another Chi, or switch styles. But you're not in the battle by yourself. Your comrades in the Tears of Blood will be fighting beside you, won't they?$n$nThe Chi each of us mainly uses differs by style. So read the state of the Chi well, and let whoever has the advantage attack.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:29",
   "offset": 4248,
   "jp": "という事は、メニュー画面の『編成』で$n戦闘組のメンバーがそれぞれ別のカンを$n使うように組めば、戦闘が楽になりますね。",
-  "en": "",
+  "en": "So if we use 'Formation' on the menu screen to put together a battle party whose members each use a different Chi, the fighting gets easier.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:30",
   "offset": 4364,
   "jp": "そういう事だ。",
-  "en": "",
+  "en": "That's right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:31",
   "offset": 4378,
   "jp": "ふむ、頑張ってるな。$nアゼル、『トリニティ・ドライブ』の事は$n知ってるのか？",
-  "en": "",
+  "en": "Hm, you're working hard. Azel, do you know about the 'Trinity Drive'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:32",
   "offset": 4454,
   "jp": "いえ、なんの事ですか？",
-  "en": "",
+  "en": "No, what is that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:33",
   "offset": 4476,
   "jp": "戦闘中、カンの入力を全部$n『GREAT』で決めれば、$nトリニティ・ドライブポイントが溜まる。",
-  "en": "",
+  "en": "In battle, you'll earn Trinity Drive points if you get a 'GREAT' on every Chi input.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:34",
   "offset": 4563,
   "jp": "この数値が３０％以上溜まると、$n□ボタンを押してトリニティ・ドライブを$n使う事が出来るのさ。$nすごいじゃないか、アゼル。$nカンの入力を全て「GREAT」で成功させて、$nいつの間にか１００％まで溜まってるじゃないか。$n１００％フルになるまで溜めてから使えば、$n通常の２倍の攻撃力で技を使えるぞ。",
-  "en": "",
+  "en": "Once you reach 30 percent, press the □ button to activate Trinity Drive.$n$nNot bad, Azel. You got a \"GREAT\" on every Chi input, and you're already at 100 percent! Wait until the gauge is full before using Trinity Drive and your skill will have twice its normal attack power.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:35",
   "offset": 4850,
   "jp": "それは、すごいですね！$n一度トリニティ・ドライブを使ってみましょうか？",
-  "en": "",
+  "en": "That's amazing! Shall I give Trinity Drive a try?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:36",
   "offset": 4920,
   "jp": "いやぁ、本当にすごい威力なんですね。",
-  "en": "",
+  "en": "Wow, it really is incredibly powerful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:37",
   "offset": 4956,
   "jp": "そうだが、入力をミスすると$nせっかく溜めておいたトリニティ・ドライブの$n威力も半分に減るから気をつけろ。",
-  "en": "",
+  "en": "It is. But if you miss an input, the power of the Trinity Drive you worked to build up is cut in half too, so be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:38",
   "offset": 5060,
   "jp": "はい、わかりました。",
-  "en": "",
+  "en": "Yes, Captain. Understood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:39",
   "offset": 5080,
   "jp": "アゼル、『流派』は、知っているな。",
-  "en": "",
+  "en": "Azel, you know what a 'Style' is, don't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:40",
   "offset": 5114,
   "jp": "はい、もちろん知っています。$n戦闘中で使う技を同じ系統でまとめ、$n一つの流れにしたものですよね。$nちなみに、僕の流派は「流星一光流」です。",
-  "en": "",
+  "en": "Yes, of course! It's a set of related battle skills arranged in a sequence, right? My own style is \"Ryusei Ikko\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:41",
   "offset": 5252,
   "jp": "そうだ。しかしお前はまだ「流星一光流」の技を$n全部使えるわけではないんだよな。$n$n一つの流派は２つ以上の技で構成されるが、$nみんな最初はいまのお前の様に、$nその流派の基本形の技しか使えないんだ。",
-  "en": "",
+  "en": "Right. But you can't use all the skills of \"Ryusei Ikko\" yet, can you?$n$nA single style is made up of two or more skills, but everyone starts out like you are now, able to use only its most basic one.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:42",
   "offset": 5446,
   "jp": "そうですか、隊長。$nでは他の技はどうやって覚えるのですか？",
-  "en": "",
+  "en": "I see, Captain. Then how do I learn the other skills?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:43",
   "offset": 5504,
   "jp": "技を繰り返すうちに、ある瞬間「悟る」のさ。$nそうなったら次の攻撃からは、$n新しく悟った技を出す事ができる。$nしかし「悟り」には条件があるんだ。$nそれは技を出す際、完璧な形で$n出さなければいけないということ。$nトリニティ・サークルを$n全部「GREAT」にしないと、$n新しい技を悟ることはまず無理だろう。",
-  "en": "",
+  "en": "Keep practicing a skill and eventually you'll have a flash of \"Insight\". You can use the new skill you've learned on your very next attack.$n$nBut there's one condition for \"Insight\". You have to execute your skill perfectly. Unless you get a \"GREAT\" on every input in the Trinity Ring, you've got almost no chance of learning a new skill.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:44",
   "offset": 5799,
   "jp": "はい、隊長。わかりました。",
-  "en": "",
+  "en": "Yes, Captain. I understand.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:45",
   "offset": 5825,
   "jp": "流派を変更する方法についてはわかっているか？",
-  "en": "",
+  "en": "Do you know how to change your style?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:46",
   "offset": 5869,
   "jp": "えっと…それはどうすれば良いのでしょうか？",
-  "en": "",
+  "en": "Um... How would I go about that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:47",
   "offset": 5911,
   "jp": "△ボタンを押してみろ。",
-  "en": "",
+  "en": "Try pressing the △ button.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:48",
   "offset": 5933,
   "jp": "メニュー画面が出ますね。",
-  "en": "",
+  "en": "A menu screen comes up.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:49",
   "offset": 5957,
   "jp": "そのメニュー画面の中に『流派変更』という$n項目がある。その項目を選択すると、$n流派を変更する事ができる。$n新しく流派を修得して、その流派に切り替えたい時は$nここで変更するんだ。$n$n次に説明するのは、流派を極めるにあたって$n必ず知っておく必要のある、『修羅』に関する事だ。",
-  "en": "",
+  "en": "On that menu screen there's an item called 'Change Style'. Select it and you can change your style. When you've learned a new style and want to switch to it, this is where you do it.$n$nThe next thing I'll explain is something you must know to master a style. It's called 'Standard'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:50",
   "offset": 6227,
   "jp": "『修羅』ですか。",
-  "en": "",
+  "en": "'Standard', sir?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:51",
   "offset": 6243,
   "jp": "全ての流派は最初から修羅の状態で技を出すが、$nこれは技を一つずつ使う状態を意味するんだ。$n$nより強い技を出したい場合は、$nその技よりも弱い技から順に出した後$n使えるようになる。$n例えばアゼル、$nお前が流星一光流の四つの技を 全部悟っていて、$nその中の最高レベルの技を使いたいのなら$nその技の前にある三つの技を$n全部最初から使わなければならない。$n$n高レベルの技になるとその前に必ず出すべき$n基礎のような技があるからだ。",
-  "en": "",
+  "en": "Every style starts out using its skills in Standard. That means you use the skills one at a time.$n$nIf you want to use a stronger skill, you can only do it after using the weaker ones before it, in order. Say, Azel, that you've grasped all four skills of Ryusei Ikko and want to use the highest of them. You'd have to use all three skills that come before it, from the very first.$n$nA high-level skill always has others that must come before it, like a foundation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:52",
   "offset": 6660,
   "jp": "はい、わかりました。",
-  "en": "",
+  "en": "Yes, sir. Understood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:53",
   "offset": 6680,
   "jp": "以上で修羅に関する基本は教えた。$n修羅になってる場合の優れた点は、$nその流派が持っているシールドが利用できる事だ。$n各流派は１個以上のシールドを$n持っている場合がほとんどだ。$n$nこのシールドを使うと、自分の防御力（物防）に$n比例して敵から受けるダメージを$n激減させる事ができる。",
-  "en": "",
+  "en": "That covers the basics of Standard. Its strong point is that you can use the Shields your style has. Nearly every style has at least one Shield.$n$nUse a Shield, and the damage you take from the enemy drops sharply, in proportion to your own defense (Physical Defense).",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:54",
   "offset": 6958,
   "jp": "へぇ…そうなんですか。",
-  "en": "",
+  "en": "Oh... So that's how it works.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:55",
   "offset": 6980,
   "jp": "そして、ある流派全ての技をマスターすると$n『羅刹』になって、その流派の奥義が$n使えるようになるんだ。$nもちろん全ての流派が$n羅刹を使用できるわけではないが、$n俺の「風月流」は羅刹を使う事ができる。$n修羅から羅刹へは、戦闘中に方向キー上下を$n押す事により変更ができるぞ。$n$n羅刹になると、通常より多く$nトリニティ・サークルが回転する。$nそのトリニティ・サークルの入力を$n全部成功させれば、羅刹での真髄である$n連続攻撃が可能となり、敵のシールドを$n全て壊して大きなダメージを与える事ができる。",
-  "en": "",
+  "en": "And once you master every skill in a style, you gain 'Combo' and can use that style's secret technique. Not every style can use Combo, of course, but my \"Fuget\" can.$n$nYou change from Standard to Combo by pressing up or down on the directional buttons in battle.$n$nIn Combo, the Trinity Ring turns more times than usual. Land every input in that Trinity Ring and you can unleash the very essence of Combo, a chain attack. It breaks all of the enemy's Shields and deals heavy damage.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:56",
   "offset": 7468,
   "jp": "わあ…すごい事ですね。",
-  "en": "",
+  "en": "Wow... That's incredible.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:57",
   "offset": 7490,
   "jp": "だが全てのトリニティ・サークルをミス無しで$n成功させるのは簡単じゃない。$n$nもしミスしたら、何の技も出せないまま$n統率力だけが消費される事になるから、$n気をつけろ。$nそして…羅刹になったら$nシールドを使えなくなって$n大きなダメージを受ける事になる。$n羅刹になる時はくれぐれも$n注意しておくんだな。",
-  "en": "",
+  "en": "But getting every Trinity Ring input right isn't easy. Make one mistake and you'll spend your Leadership without getting off a single skill.$n$nAnd... in Combo, you can't use your Shields, so you'll take heavy damage. Be extra careful when you switch to Combo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:58",
   "offset": 7786,
   "jp": "はい、隊長。",
-  "en": "",
+  "en": "Yes, Captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:59",
   "offset": 7798,
   "jp": "そして最後に、『夜叉』というのがある。",
-  "en": "",
+  "en": "And last, there's one called 'Counter'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:60",
   "offset": 7836,
   "jp": "え…それは何ですか？",
-  "en": "",
+  "en": "Um... what is that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:61",
   "offset": 7856,
   "jp": "相手がどんな技を使うか、先に予測して$n反撃をする上級者向けの流派の応用法だ。$n夜叉への切り替えの操作は羅刹の時と一緒となる。$n敵が攻撃して来る時クエスチョンマークで隠された$nトリニティ・サークルが表示される。$n$nこのトリニティ・サークルを完璧に当てれば、$n敵の攻撃を避けながら反撃することができる。$nこの時、味方は統率力を使わないが、$n敵は統率力を使うことになるから、$n一石二鳥の効果を狙えるんだ。",
-  "en": "",
+  "en": "It's an advanced way to use a style. You predict which skill your opponent will use, then strike back. You switch to Counter the same way you switch to Combo. When an enemy attacks, a Trinity Ring appears with its inputs hidden behind question marks.$n$nGuess every input correctly and you can dodge the attack and strike back. We spend no Leadership, but the enemy does. Two birds with one stone.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:62",
   "offset": 8254,
   "jp": "へえ…けっこうおいしい話ですね。",
-  "en": "",
+  "en": "Oh... That sounds like a pretty sweet deal.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:63",
   "offset": 8286,
   "jp": "ただ羅刹と同様、シールドを使えなくて$nより大きいダメージを受ける危険がある。",
-  "en": "",
+  "en": "Just know that, as with Combo, you can't use your Shields, so you risk taking heavier damage.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:64",
   "offset": 8362,
   "jp": "はい、気をつけます。",
-  "en": "",
+  "en": "Yes, sir. I'll be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:65",
   "offset": 8382,
   "jp": "得な事があれば損な事もあるさ。$n今日の修練はここまでにして、$n早くアレモリ山に向かって出発しよう。$nアグレイアン将軍の今度の作戦を$n必ず成功させるのだ、アゼル。",
-  "en": "",
+  "en": "Every gain has its cost. That's enough training for today. Let's hurry and set out for Mt. Aremori. We're going to make General Agreian's operation a success, Azel. No matter what.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:66",
   "offset": 8542,
   "jp": "もちろんです、隊長！",
-  "en": "",
+  "en": "Of course, Captain!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:67",
   "offset": 8562,
   "jp": "もし、強い技を使った後でより低いレベルの技を$n出そうというのなら、現状で使える$n技の中から任意に技を変える事もできる。$nこれは、いま使おうとする技の環境のカンが$n完全に切れて、統率力があっても$n技を出せない場合に利用すれば便利だろう。$n技を変える方法は、$n戦闘中に方向キーの左右を押せばいい。",
-  "en": "",
+  "en": "If you've used a strong skill and want to go back to a lower-level one, you can also change freely among the skills you have available. It's handy when the surrounding Chi for the skill you want is completely gone and you can't use it even with Leadership to spare.$n$nTo change skills, press left or right on the directional buttons in battle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:68",
   "offset": 8854,
   "jp": "隊長、あの…もしかしたら学んだ内容を、$n実戦で思い出せないかも知れませんので$nもう一度簡単に説明して下さいませんか？",
-  "en": "",
+  "en": "Um, Captain... I might not be able to remember what I've learned in a real battle, so would you please explain it briefly once more?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:69",
   "offset": 8970,
   "jp": "ふむ。よくわからないのなら、$n本部の練習場に行って紅の旋風の隊員に$n質問してみろ。",
-  "en": "",
+  "en": "Hm. If there's something you don't understand, go to the training hall here at headquarters and ask the members of the Tears of Blood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:70",
   "offset": 9052,
   "jp": "あ、はい、隊長。",
-  "en": "",
+  "en": "Oh, yes, Captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:71",
   "offset": 9068,
   "jp": "よくやった。$n3回ともタイミングがあっていれば$n敵に大きなダメージを与えることができる。$nしかし、一回でもミスすれば通常の半分しか$nダメージを与えられないから気をつけろ。",
-  "en": "",
+  "en": "Well done. Get the timing right all three times and you can deal heavy damage to the enemy. But miss even once and you only deal half the usual damage, so be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13491:72",
   "offset": 9237,
   "jp": "はい、隊長。",
-  "en": "",
+  "en": "Yes, Captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,18 +3,18 @@
   "id": "7278@20",
   "offset": 20,
   "jp": "行った事はないのだが、$nバイエルは閉ざされた土地らしいな。",
-  "en": "",
+  "en": "I've never been there myself, but I hear Bayer is a land closed off to outsiders.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7278@9756",
   "offset": 9756,
   "jp": "行った事はないのだが、$nバイエルは閉ざされた土地らしいな。",
-  "en": "",
+  "en": "I've never been there myself, but I hear Bayer is a land closed off to outsiders.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

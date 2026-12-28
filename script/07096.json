@@ -3,32 +3,32 @@
   "id": "7096:0",
   "offset": 56,
   "jp": "さあ、ラドリンヌ様を守る任務も終わったし、$n本部に戻ろう。",
-  "en": "",
+  "en": "Well, we're done guarding Ladrinne-sama. Let's head back to HQ.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7096:1",
   "offset": 114,
   "jp": "でも紅の旋風が…ラウルさんを受け入れて$nくれるのでしょうか。この人を見たら$nまず疑わしく思うだろうけど…",
-  "en": "",
+  "en": "But will the Tears of Blood really... accept Raul-san? I imagine they will be suspicious of him the moment they see him...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7096:2",
   "offset": 218,
   "jp": "大丈夫だと思う。$nきっと受け入れてくれるはずだわ。$nぜーったい、悪い人じゃないんだから。",
-  "en": "",
+  "en": "I think it'll be all right. I'm sure they'll take him in. He is absolutely, positively not a bad person.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7096:3",
   "offset": 306,
   "jp": "お～ありがとう、俺を信じてくれて。$nこれからすごく力になるから、$nそこのお嬢さん達もこのラウルを信じてよ！",
-  "en": "",
+  "en": "Ohh, thank you for believing in me. I'm going to be a huge help from here on, so you young ladies over there, put some faith in ol' Raul too!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

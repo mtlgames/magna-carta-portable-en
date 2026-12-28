@@ -3,41 +3,41 @@
   "id": "15214:0",
   "offset": 632,
   "jp": "水の英雄？　さぁ、俺はよく知らないが。",
-  "en": "",
+  "en": "The Water Hero? Hmm, I don't really know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:1",
   "offset": 670,
   "jp": "大昔に死んだ人を覚えているわけないだろう。",
-  "en": "",
+  "en": "There's no way I'd remember somebody who died ages ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:2",
   "offset": 712,
   "jp": "それに、俺と知り合いだったわけでもないし。  ",
-  "en": "",
+  "en": "Besides, it's not like we knew each other. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:3",
   "offset": 756,
   "jp": "わがバイエルには優れた魔法師が大勢います。 ",
-  "en": "",
+  "en": "Here in Bayer, we have a great many outstanding Mages. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:4",
   "offset": 799,
   "jp": "それが私の誇りです。$nガルートやマラカットがバイエルに$n追いつくには１００年はかかるでしょう。 ",
-  "en": "",
+  "en": "I take great pride in that. It would take Garute or Maracatte a hundred years to catch up with Bayer. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:5",
@@ -52,368 +52,368 @@
   "id": "15214:6",
   "offset": 895,
   "jp": "バイエルの気候は厳しいですよ。$n冬には雪が多くとても寒いんです。 ",
-  "en": "",
+  "en": "Bayer's climate is a harsh one. In winter we get a great deal of snow, and it is terribly cold. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:7",
   "offset": 960,
   "jp": "魔法師がいなかったら、$nここの人々はみんな凍え死んで$nしまったかもしれません。",
-  "en": "",
+  "en": "Without the Mages, everyone here might well have frozen to death.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:8",
   "offset": 1038,
   "jp": "ここの冬がどれほど寒いかは、$n経験してみない事には$n決してわからないでしょう。　",
-  "en": "",
+  "en": "You could never understand just how cold the winters here are until you have lived through one yourself. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:9",
   "offset": 1118,
   "jp": "納得できないわ。",
-  "en": "",
+  "en": "I can't accept it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:10",
   "offset": 1134,
   "jp": "なぜ罪のないバイエルの男達が$n戦争に行かなければならないんですか？ ",
-  "en": "",
+  "en": "Why should the innocent men of Bayer have to go off to war? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:11",
   "offset": 1201,
   "jp": "あなた達の利己的な欲のために、バイエルの$n人々が血を流さなければならないのなら、$nあなた達もバイエルの敵です。",
-  "en": "",
+  "en": "If the people of Bayer must shed blood for the sake of your selfish greed, then you are Bayer's enemies too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:12",
   "offset": 1311,
   "jp": "私達にとっては、ヤソンも$nマラカットもガルートも、みんな同じよ。 ",
-  "en": "",
+  "en": "To us, the Yason, Maracatte and Garute are all the same. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:13",
   "offset": 1376,
   "jp": "私達の魔法を利用しようってわけでしょ？$nでもあなた達が私達にしてくれた事は何？",
-  "en": "",
+  "en": "You just want to use our magic, isn't that it? But what have you ever done for us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:14",
   "offset": 1454,
   "jp": "南部の輩は、不平不満ばかり並べる上に、$n戦う事しか頭に無いおバカさん達だわ。 ",
-  "en": "",
+  "en": "Those fools down south do nothing but complain, and the only thing on their minds is fighting. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:15",
   "offset": 1531,
   "jp": "ウワサによれば、ヤソンってすごく$n気持ち悪い姿らしいですね。",
-  "en": "",
+  "en": "Rumor has it the Yason are really disgusting to look at.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:16",
   "offset": 1591,
   "jp": "地獄から這い出てきた怪物みたいに$n不気味で凶暴だと聞きました。$n本当なんですか？",
-  "en": "",
+  "en": "I've heard they're as eerie and savage as monsters that crawled up out of hell. Is it true?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:17",
   "offset": 1671,
   "jp": "ヤソンは人間を主食にしているとも聞きましたわ。",
-  "en": "",
+  "en": "I've also heard that humans are what the Yason mostly eat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:18",
   "offset": 1717,
   "jp": "いつか死ぬのが人生じゃ…",
-  "en": "",
+  "en": "Life means dying someday, eh...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:19",
   "offset": 1741,
   "jp": "復讐なんぞばかり考えておると、$nその真実が見えなくなってしまうぞ。",
-  "en": "",
+  "en": "If you think of nothing but revenge, you'll lose sight of that truth, y'know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:20",
   "offset": 1807,
   "jp": "一体復讐はなんのために存在するのじゃ？",
-  "en": "",
+  "en": "What good does revenge ever do, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:21",
   "offset": 1845,
   "jp": "ヤソンの動きが最近変わったようじゃ。",
-  "en": "",
+  "en": "Seems to me the Yason have been moving differently of late.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:22",
   "offset": 1881,
   "jp": "長く生きてるとな、それくらいわかるんじゃよ。",
-  "en": "",
+  "en": "When you've lived as long as I have, you can tell that much, y'see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:23",
   "offset": 1925,
   "jp": "彼らは何かを探しておるんじゃ。$n探し物が人か物かはわからんのじゃが……",
-  "en": "",
+  "en": "They're looking for something, y'see. Whether it's a person or a thing, I couldn't say...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:24",
   "offset": 1995,
   "jp": "水の英雄？　$nどこかで聞いた事のあるような…",
-  "en": "",
+  "en": "The Water Hero? Feels like I've heard that somewhere...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:25",
   "offset": 2039,
   "jp": "あ！　そういえばどこかの村で、$n水の英雄と知り合いだって言いはってる$nジイさんがいたな。",
-  "en": "",
+  "en": "Oh! Come to think of it, there was an old geezer in some village who kept insisting he knew the Water Hero.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:26",
   "offset": 2127,
   "jp": "そのジイさんたら、大昔死んだ人間の事を、$nまるでつい最近まで会っていたかのように$n話すんだ。",
-  "en": "",
+  "en": "That old geezer talks about somebody who died ages ago as if he'd been seeing them right up until the other day.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:27",
   "offset": 2219,
   "jp": "バイエルの村がなんで空中に浮いてるかですって？  ",
-  "en": "",
+  "en": "Why does the village of Bayer float in the air, you ask? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:28",
   "offset": 2267,
   "jp": "もともとは地上にある普通の村だったんだけど、$nそれが、ある日モンスターの襲撃で危機に$nおちいったのよ。 ",
-  "en": "",
+  "en": "It used to be an ordinary village on the ground, but then one day monsters attacked, and it was in terrible danger, you know. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:29",
   "offset": 2370,
   "jp": "その時、ある旅人がモンスターを避けるために$n村を全部空中に浮かばせてしまったの。 ",
-  "en": "",
+  "en": "That's when a certain traveler made the whole village float up into the air, to get it away from the monsters. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:30",
   "offset": 2451,
   "jp": "ボクはまだヤソンを見たことないんだ。",
-  "en": "",
+  "en": "I've never seen a Yason yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:31",
   "offset": 2487,
   "jp": "ヤソンってどんな姿なの？",
-  "en": "",
+  "en": "What do Yason look like?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:32",
   "offset": 2511,
   "jp": "大人の話のように腕は４本あるし$n目から炎が出る怪物なの？",
-  "en": "",
+  "en": "Are they monsters with four arms and fire coming out of their eyes, like the grown-ups say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:33",
   "offset": 2567,
   "jp": "ヤソンは悪い子をさらっちゃうんだってさ。",
-  "en": "",
+  "en": "They say the Yason come and take away bad kids.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:34",
   "offset": 2607,
   "jp": "ボクはいい子だから大丈夫なんだよね？",
-  "en": "",
+  "en": "I'm a good boy, so I'm okay, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:35",
   "offset": 2643,
   "jp": "バイルックスの装備屋",
-  "en": "",
+  "en": "Bairux Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:36",
   "offset": 2663,
   "jp": "いらっしゃいませ。$nバイルックスの装備屋でございます。",
-  "en": "",
+  "en": "Welcome. This is the equipment shop of Bairux.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:37",
   "offset": 2717,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:38",
   "offset": 2777,
   "jp": "バイエルのバイルックスの$n装備屋",
-  "en": "",
+  "en": "Equipment Shop of Bairux in Bayer",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:39",
   "offset": 2809,
   "jp": "バイルックスの道具屋",
-  "en": "",
+  "en": "Bairux Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:40",
   "offset": 2829,
   "jp": "魔法都市バイルックスの道具屋でございます。",
-  "en": "",
+  "en": "This is the item shop of Bairux, the city of magic.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:41",
   "offset": 2871,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:42",
   "offset": 2931,
   "jp": "バイエルのバイルックスの$n道具屋",
-  "en": "",
+  "en": "Item Shop of Bairux in Bayer",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:43",
   "offset": 2963,
   "jp": "バイルックスの占い屋",
-  "en": "",
+  "en": "Bairux Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:44",
   "offset": 2983,
   "jp": "いらっしゃいませ！$n占いはいかがですか？",
-  "en": "",
+  "en": "Welcome! Would you care to have your fortune told?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:45",
   "offset": 3023,
   "jp": "これからの道中のご無事をお祈りいたします。",
-  "en": "",
+  "en": "I pray for your safety on the road ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:46",
   "offset": 3065,
   "jp": "バイルックスの工房",
-  "en": "",
+  "en": "Bairux Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:47",
   "offset": 3083,
   "jp": "私がバイルックスの工房の主人です。$n最高の装備を作っております。",
-  "en": "",
+  "en": "I am the owner of the Bairux workshop. We make the finest equipment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:48",
   "offset": 3147,
   "jp": "強力な装備がご入用でしたら、$nいつでもお越し下さい。",
-  "en": "",
+  "en": "Should you need powerful equipment, please come at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:49",
   "offset": 3199,
   "jp": "バイエルのバイルックスの$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Bairux in Bayer",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:50",
   "offset": 3235,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15214:51",
   "offset": 3253,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

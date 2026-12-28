@@ -3,40 +3,40 @@
   "id": "15890:0",
   "offset": 68,
   "jp": "【トリカスとユースティン】$nそしてトリカスは剣を握ったまま、切ない声で叫ぶ。$n「なんという残酷な運命の悪戯なのだ？！$n君が！　わが永遠の恋人、ユースティンが$nヤソンの娘だとは！$nああ！　残酷な運命の女神よ！！」$nユースティンは涙を流しながらすすり泣く。",
-  "en": "",
+  "en": "'Tricas and Justin'$nThen Tricas, still clutching his sword, cries out in anguish. \"What cruel trick of fate is this!? You! Justin, my eternal beloved! How can you be a daughter of the Yason!? Ah! O cruel goddess of fate!!\" Justin sobs, tears streaming down her face.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15890:1",
   "offset": 320,
   "jp": "「ごめんなさい！　ごめんなさい！$nこのわたしに一握りの勇気さえあれば、$nあなたに告げたのでしょう。$nでもこの哀れな女は、$nあなたのそのあふれる愛情を$n失いたくなかったのです。」",
-  "en": "",
+  "en": "\"Forgive me! Forgive me! Had I possessed even a little courage, I would have told you. But this wretched woman could not bear to lose the boundless love you gave her.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15890:2",
   "offset": 496,
   "jp": "トリカスが剣を握った手を震わせながら叫ぶ。$n「この残酷な運命の悪戯なんか、$nこの剣で切り捨ててやる！　こんな運命なんか$nあの昇り日の強い日差しの下で解けてしまえ！$nこの世のすべての者よ！　俺を責め立てるがいい！$nこの世のすべての者よ！　俺を呪うがいい！",
-  "en": "",
+  "en": "The hand gripping his sword trembles as Tricas cries out. \"With this very sword, I shall cut down this cruel trick of fate! Let such a fate melt away beneath the fierce light of the rising sun! All you people of this world! Condemn me if you will! All you people of this world! Curse me if you will!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15890:3",
   "offset": 748,
   "jp": "ガルート一の戦士トリカスは、ヤソンの娘$nユースティンに愛の告白をしたのだ！$nそうだ！　責め立てるがいい！$n俺を責めるこの世の中なんて、$nこの剣でぶっ壊してやる！$nこの愛を諦めるくらいなら、俺の名誉と$n俺が守ろうとしたこの世を俺の手で始末してやる！」",
-  "en": "",
+  "en": "Tricas, the greatest warrior in Garute, has declared his love for Justin, a daughter of the Yason! Yes! Condemn me if you will! I'll smash this world that condemns me to pieces with my sword! Before I surrender this love, I shall destroy with my own hands both my honor and the world I swore to protect!\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15890:4",
   "offset": 996,
   "jp": "トリカスの悲痛な叫びが響いても、$nユースティンの処刑は$nすでに決められた運命であった。$n故にトリカスは…",
-  "en": "",
+  "en": "Yet even as Tricas's anguished cries rang out, Justin's fate was already sealed. She was to be executed. And so Tricas...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

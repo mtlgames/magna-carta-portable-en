@@ -3,9 +3,9 @@
   "id": "11185@40",
   "offset": 40,
   "jp": "光の園エモンに帰ろう。$n多分あそこに全員いるだろう。",
-  "en": "",
+  "en": "Let's go back to Emon, Garden of Light. Everyone's probably there.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

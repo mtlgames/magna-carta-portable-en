@@ -3,96 +3,96 @@
   "id": "2174:0",
   "offset": 152,
   "jp": "カリンツ！",
-  "en": "",
+  "en": "Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:1",
   "offset": 162,
   "jp": "リース、無事だったのね。",
-  "en": "",
+  "en": "Reith, you're safe. Thank goodness.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:2",
   "offset": 186,
   "jp": "もう…会えないと思ってた…",
-  "en": "",
+  "en": "I thought... I'd never see you again...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:3",
   "offset": 212,
   "jp": "ケガはないか？",
-  "en": "",
+  "en": "Are you hurt?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:4",
   "offset": 226,
   "jp": "うん。",
-  "en": "",
+  "en": "No, I'm okay.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:5",
   "offset": 232,
   "jp": "オイオイ、ちょっといい感じじゃない？",
-  "en": "",
+  "en": "Well, well, aren't those two getting along rather nicely?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:6",
   "offset": 268,
   "jp": "そうなんですよね。",
-  "en": "",
+  "en": "They really are, aren't they?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:7",
   "offset": 286,
   "jp": "カリンツが来てくれるといいなって$n思ったら、本当に来てくれるんだもの。$nびっくりしたわ！",
-  "en": "",
+  "en": "I was thinking how nice it would be if you came, Calintz, and then you really did. I was so surprised!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:8",
   "offset": 374,
   "jp": "連合軍の兵士が、お前が捕まった事を$n本部まで知らせてくれたんだ。$n一体何があったんだ？",
-  "en": "",
+  "en": "An Alliance soldier made it all the way to Headquarters to tell us you'd been captured. What happened?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:9",
   "offset": 460,
   "jp": "わたしもよくわからないの。$nいきなりヤソン達に襲われて…$n$n夢中でここに隠れたんだけど…$n見つかっちゃったの…",
-  "en": "",
+  "en": "I don't really know, either. All of a sudden, the Yason attacked us...$n$nI just ran and hid in here, but... they found me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:10",
   "offset": 570,
   "jp": "もう大丈夫だ。$n早くここから出よう。",
-  "en": "",
+  "en": "You're safe now. Let's hurry and get out of here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2174:11",
   "offset": 606,
   "jp": "リース！",
-  "en": "",
+  "en": "Reith!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

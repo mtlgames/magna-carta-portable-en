@@ -3,48 +3,48 @@
   "id": "11306:0",
   "offset": 80,
   "jp": "ここは…一体どこだ？",
-  "en": "",
+  "en": "Where... am I?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11306:1",
   "offset": 100,
   "jp": "まいったな…",
-  "en": "",
+  "en": "This is bad...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11306:2",
   "offset": 112,
   "jp": "こ、これは！$n…これが、アミュート病なのか？",
-  "en": "",
+  "en": "Wh-what is this!? Is this... Amyut Disease?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11306:3",
   "offset": 156,
   "jp": "俺は…いままで何を…$n誰を憎んでいたんだ？",
-  "en": "",
+  "en": "What have I been hating all this time...? Who have I been hating?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11306:4",
   "offset": 198,
   "jp": "俺の怒りは、憎しみは…$nあの者達に向けられていたのか？　$n$n俺がなしとげようとしていた…$nヤソンへの復讐は、あんなものだったのか？",
-  "en": "",
+  "en": "My anger, my hatred... Was it aimed at these people?$n$nThe thing I was trying to achieve... My revenge on the Yason... Is this all it was?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11306:5",
   "offset": 328,
   "jp": "…違う！　違うんだ！",
-  "en": "",
+  "en": "...No! That's not it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

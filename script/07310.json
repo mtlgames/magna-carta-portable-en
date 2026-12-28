@@ -3,18 +3,18 @@
   "id": "7310@20",
   "offset": 20,
   "jp": "紅の旋風の本部が攻撃されたそうだが、$n大丈夫だったかい？",
-  "en": "",
+  "en": "I heard the Tears of Blood HQ was attacked. Are you all right?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7310@9756",
   "offset": 9756,
   "jp": "紅の旋風の本部が攻撃されたそうだが、$n大丈夫だったかい？",
-  "en": "",
+  "en": "I heard the Tears of Blood HQ was attacked. Are you all right?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

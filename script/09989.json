@@ -3,16 +3,16 @@
   "id": "9989:0",
   "offset": 32,
   "jp": "こっちは、いま行くようなところでは$nありません。$n一般人の出入りは統制されています。",
-  "en": "",
+  "en": "There is no call for you to go this way at present. Access by the public is restricted.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9989:1",
   "offset": 116,
   "jp": "こっちは一般人の出入りを統制していると、$nジャスティーナから聞いたわ。$nまだ行っちゃだめよ。",
-  "en": "",
+  "en": "I heard from Justina that they're restricting public access this way. You mustn't go there yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

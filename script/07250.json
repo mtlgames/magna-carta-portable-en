@@ -3,18 +3,18 @@
   "id": "7250@20",
   "offset": 20,
   "jp": "四天王とは、オルハを中心にした、$nロッシィ、キャリアン、アサドの四人の事です。$nアミラ女王を補佐する、恐ろしい存在です。",
-  "en": "",
+  "en": "The Four Warriors are Orha, their leader, along with Roxy, Carian and Azhadi. They're a fearsome group who serve at Queen Amila's side.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7250@9756",
   "offset": 9756,
   "jp": "四天王とは、オルハを中心にした、$nロッシィ、キャリアン、アサドの四人の事です。$nアミラ女王を補佐する、恐ろしい存在です。",
-  "en": "",
+  "en": "The Four Warriors are Orha, who leads them, and Roxy, Carian and Azhadi. They're the fearsome bunch who serve as Queen Amila's right hand.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

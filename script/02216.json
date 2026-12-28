@@ -3,80 +3,80 @@
   "id": "2216:0",
   "offset": 128,
   "jp": "リースさんは、神力を持っています。",
-  "en": "",
+  "en": "Reith-san possesses divine power.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216:1",
   "offset": 162,
   "jp": "ほう、アマバトの巫女なのかい？",
-  "en": "",
+  "en": "Oh? Is she a priestess of Amabat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216:2",
   "offset": 192,
   "jp": "いえ、そうではありません。",
-  "en": "",
+  "en": "No, she is not.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216:3",
   "offset": 218,
   "jp": "ふむ…さぁ、目を閉じて…$n心を落ち着けるんだよ。$n力を抜いて…",
-  "en": "",
+  "en": "Hmm... Now then, close your eyes... Calm your mind. Let your body relax...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216:4",
   "offset": 280,
   "jp": "なにも考えずに、気持ちを自然な流れに$nまかせてみなさい。$n$nだんだん、心に浮かんでくるだろう。$n何かが見えないかい？$n何が聞こえてくる？",
-  "en": "",
+  "en": "Clear your mind. Just let your thoughts come and go naturally.$n$nLittle by little, things will come to mind. Can you see anything? What can you hear?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216:5",
   "offset": 416,
   "jp": "なんとしても防ぐのよ！$nみんなを助けだすの！",
-  "en": "",
+  "en": "Stop it, no matter what it takes! We have to save everyone!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216:6",
   "offset": 460,
   "jp": "リース…",
-  "en": "",
+  "en": "Reith...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216:7",
   "offset": 468,
   "jp": "落ちついて…$nすべては過去のことだ。",
-  "en": "",
+  "en": "Calm down... It is all in the past.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216:8",
   "offset": 504,
   "jp": "…なんだか、とても悲しくて…激しい感情が…$nでも、よくわからないんです。なにがなんだか…",
-  "en": "",
+  "en": "...It was so sad, somehow... such strong feelings... But I don't really understand. I don't know what any of it means...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2216:9",
   "offset": 592,
   "jp": "もう大丈夫だよ。$n安心しなさい。",
-  "en": "",
+  "en": "It's all right now. You can rest easy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

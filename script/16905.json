@@ -3,18 +3,18 @@
   "id": "16905@20",
   "offset": 20,
   "jp": "どんなものを組み合わせれば良いか$nよく分からない方には、$n私は以下の組み合わせをお勧めします。$n「山・暗黒の空」と「風・風のささやき」を$n組み合わせてみて下さい。$n「風・傷は消える」が合成されます。$n「風・傷は消える」は体力の回復が出来るので、$nとても役に立つと思いますよ。",
-  "en": "",
+  "en": "For those who are not sure what to combine, I recommend the following.$n$nPlease try combining \"Mountain: Eclipse\" with \"Wind: Whisper\". You will get \"Wind: Fading Scars\".$n$n\"Wind: Fading Scars\" can restore HP, so I think you will find it very helpful.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16905@9756",
   "offset": 9756,
   "jp": "どんなものを組み合わせれば良いか$nよく分からない方には、$n私は以下の組み合わせをお勧めします。$n「山・暗黒の空」と「風・風のささやき」を$n組み合わせてみて下さい。$n「風・傷は消える」が合成されます。$n「風・傷は消える」は体力の回復が出来るので、$nとても役に立つと思いますよ。",
-  "en": "",
+  "en": "For those who are not sure what to combine, I recommend the following.$n$nPlease try combining \"Mountain: Eclipse\" with \"Wind: Whisper\". You will get \"Wind: Fading Scars\".$n$n\"Wind: Fading Scars\" can restore HP, so I think you will find it very helpful.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

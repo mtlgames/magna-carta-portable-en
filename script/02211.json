@@ -3,104 +3,104 @@
   "id": "2211:0",
   "offset": 164,
   "jp": "紅の旋風が妨害してきたか…$n予想してはいたが。",
-  "en": "",
+  "en": "So the Tears of Blood got in the way... Just as I expected.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:1",
   "offset": 210,
   "jp": "でも、あの娘はファミリアの攻撃で毒に冒されたわ。$n今頃はたぶん…",
-  "en": "",
+  "en": "But that girl was poisoned when my Familiar attacked. By now, she's probably...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:2",
   "offset": 274,
   "jp": "愚かな事を…傷つけるなと言ったはずだ。$nなぜ毒を使った？　俺が人間の女を追うのが、$nそんなに気に入らないか？",
-  "en": "",
+  "en": "What a foolish thing to do... I told you not to harm her. Why did you use poison? Does it displease you that much to see me go after a human woman?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:3",
   "offset": 382,
   "jp": "勘違いしないで。$nファミリアが本能で行動する時は$n私でも、コントロールできないわ。",
-  "en": "",
+  "en": "Don't misunderstand. When a Familiar acts on instinct, even I can't control it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:4",
   "offset": 464,
   "jp": "（…毒などでやられはしない）",
-  "en": "",
+  "en": "(...Poison won't be enough to kill her.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:5",
   "offset": 492,
   "jp": "どうして、そこまでこだわるの？",
-  "en": "",
+  "en": "Why are you so set on her?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:6",
   "offset": 522,
   "jp": "…それより、紅の旋風の他に、$n邪魔をする輩はいなかったか？",
-  "en": "",
+  "en": "...More to the point, was there anyone besides the Tears of Blood who got in your way?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:7",
   "offset": 580,
   "jp": "…どういう意味？",
-  "en": "",
+  "en": "...What do you mean?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:8",
   "offset": 596,
   "jp": "ブラストワームの中にスパイがいる。$n大魔法作戦を連合軍が企てたのはなぜだと思う？$nヤソンロベンの地理に明るい者がいたという事だ。 ",
-  "en": "",
+  "en": "There's a spy among the Blast Worms. How do you think the Alliance was able to plan its great magic operation? They had someone who knew the terrain of Yason-Roven well. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:9",
   "offset": 725,
   "jp": "捕まった捕虜達が拷問を受けて、$n情報を聞きだされた可能性もあるわ。",
-  "en": "",
+  "en": "They could have tortured the information out of our prisoners.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:10",
   "offset": 791,
   "jp": "いや、連合軍はブラストワームが配置されない$n場所を選んで大魔法陣を敷いていた。$nその上、もっとも防御が手薄になる場所に、$n連合軍を進撃させ、我々の注意をそらそうと$nしたのだ。 ",
-  "en": "",
+  "en": "No. The Alliance picked a place where no Blast Worms were stationed to lay down the Magic Circle. On top of that, they sent their troops against the spot where our defenses would be thinnest, to draw our attention away. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:11",
   "offset": 966,
   "jp": "…並の捕虜がもらすような情報ではないわね。",
-  "en": "",
+  "en": "...An ordinary prisoner couldn't leak that kind of information.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2211:12",
   "offset": 1008,
   "jp": "スパイがいる。$n連合軍に情報を提供している者がいるのだ。$n早く見つけ出さなくてはならん。",
-  "en": "",
+  "en": "There is a spy. Someone is feeding information to the Alliance. We must find him, and quickly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

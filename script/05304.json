@@ -3,24 +3,24 @@
   "id": "5304:0",
   "offset": 44,
   "jp": "ヤソンの地域には、入りたくねぇんだ。",
-  "en": "",
+  "en": "I ain't keen on settin' foot in Yason territory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5304:1",
   "offset": 80,
   "jp": "アスティネ沼ですね。$n行くのはあとにしましょう。",
-  "en": "",
+  "en": "That's Astine Marsh. Let's go there later.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5304:3",
   "offset": 128,
   "jp": "ここは立ち入り禁止だ、帰れ！",
-  "en": "",
+  "en": "This area is off-limits. Go home!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

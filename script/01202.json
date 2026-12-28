@@ -3,184 +3,184 @@
   "id": "1202:0",
   "offset": 284,
   "jp": "見かけない顔じゃが、ここの出身ではないな？$n最近、戦争のせいで連合軍がいつも出入り$nしてはいるからのぉ",
-  "en": "",
+  "en": "Haven't seen you around before. You're not from these parts, eh? What with the war, we've had Alliance soldiers coming and going all the time lately...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:1",
   "offset": 386,
   "jp": "じゃが、ここはアグレイアン将軍のおかげで平穏じゃよ。$nあの方はこんな田舎の村にまで$n気を配ってくださる。",
-  "en": "",
+  "en": "But thanks to General Agreian, it's peaceful here, it is. That man looks out even for a backwater village like ours.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:2",
   "offset": 490,
   "jp": "おぬしのような傭兵には、わしらのような力のない者の$n気持ちは理解できないじゃろうなぁ",
-  "en": "",
+  "en": "A mercenary like you couldn't understand how weak folk like us feel, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:3",
   "offset": 574,
   "jp": "マグナカルタって、本当に不思議だよ。$n神器を集めるとその力で空から雨を降らせたり、$n地震もおこせるって話があるんだ",
-  "en": "",
+  "en": "The Magna Carta's a real mystery. They say if you gather the Sacred Relics, you can use their power to make rain fall from the sky, or even cause earthquakes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:4",
   "offset": 688,
   "jp": "この村にもマグナカルタの伝説があるんだ。$n１００年前にこの村はすごい日照りにあって$n人々が祈りを捧げたことがあったんだ",
-  "en": "",
+  "en": "This village has its own Magna Carta legend, too. A hundred years ago there was a terrible drought here, and everyone offered up prayers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:5",
   "offset": 806,
   "jp": "そのとき村の女の子が雨を降らせたんだ。$n女の子はお父さんの遺品という不思議なナイフを$n持っていて、それが輝いたんだってさ",
-  "en": "",
+  "en": "And then a village girl made it rain. She had this mysterious knife her father left her when he died, and they say it started to shine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:6",
   "offset": 926,
   "jp": "アミラ女王を見たことがあるか？まるで女王蜂の$nように恐ろしいよ。戦場で傷を負ってから、仮面で$n顔を隠しているんだ。",
-  "en": "",
+  "en": "Ever seen Queen Amila? She's as scary as a queen bee. She's hidden her face behind a mask ever since she was wounded on the battlefield.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:7",
   "offset": 1040,
   "jp": "あの女が剣を振りまわすのを見たことあるか？$n恐ろしいほど鋭い剣先なんだが、なんだか美しいと$n思うことさえあるんだよ。",
-  "en": "",
+  "en": "Ever seen that woman swing a sword? Her blade's so sharp it's terrifying, but there are times I even catch myself thinking it's beautiful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:8",
   "offset": 1156,
   "jp": "アミラの部下の四天王の剣の腕もすごいんだ。$nやつらは自分のファミリアだって持っているしな。",
-  "en": "",
+  "en": "Amila's underlings, the Four Warriors, are amazing with a sword too. And every one of 'em's got a Familiar of their own.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:9",
   "offset": 1246,
   "jp": "最近、巫女様が村を訪れたよ。神力で病の者たちを$n治すためにな巫女様の手に触れると、本当に病気が$n治るんだよ。",
-  "en": "",
+  "en": "A Priestess visited the village not long ago, to heal the sick with her divine power. When you touch her hand, your illness really does get better.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:10",
   "offset": 1354,
   "jp": "不思議じゃないかね？神力はそれをもって$n生まれた者だけにあつかえるらしい。幼いころ$nからその力を発揮する者もいるらしいな。",
-  "en": "",
+  "en": "Strange, isn't it? They say only those born with divine power can use it. Some even show that power from the time they're little.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:11",
   "offset": 1476,
   "jp": "じつはわしの兄弟も神力を持っていてな、巫者$nになったんだよ。あいつは大巫者の地位につき$nたがっていた。",
-  "en": "",
+  "en": "As it happens, my own brother had divine power too, and he became a Priest. Had his heart set on becoming Grand Priest, that one did.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:12",
   "offset": 1578,
   "jp": "装備屋です。$nいい武器を用意していますから$nぜひご覧ください。",
-  "en": "",
+  "en": "Welcome to the equipment shop. We have some fine weapons ready, so please take a look.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:13",
   "offset": 1640,
   "jp": "毎度ありがとうございます。$nまたお願いします。",
-  "en": "",
+  "en": "Thank you for your business. Please come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:14",
   "offset": 1686,
   "jp": "ロングソード！グッドシールド！",
-  "en": "",
+  "en": "Long swords! Good shields!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:15",
   "offset": 1716,
   "jp": "今日はこれといった$nお知らせはありません。",
-  "en": "",
+  "en": "There are no particular notices today.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:16",
   "offset": 1758,
   "jp": "噂の雑貨店",
-  "en": "",
+  "en": "The Talk-of-the-Town General Store",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:17",
   "offset": 1768,
   "jp": "来週にエレスティンから$n新鮮な薬草を仕入れます。期待してね！",
-  "en": "",
+  "en": "Fresh medicinal herbs arriving from Erestine next week. Don't miss them!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:18",
   "offset": 1828,
   "jp": "鋼鉄のブラックスミス",
-  "en": "",
+  "en": "Blacksmith of Steel",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:19",
   "offset": 1848,
   "jp": "いらっしゃい。$nわたしにまかせてくれたら$nどんな武器でも強くしますぜ。",
-  "en": "",
+  "en": "Welcome. Leave it to me, and I'll make any weapon stronger for ya.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:20",
   "offset": 1918,
   "jp": "またお越しくださいませ。",
-  "en": "",
+  "en": "Please come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:21",
   "offset": 1942,
   "jp": "今週は剣類のみ１０％オフのお値段で$nご奉仕いたします。ぜひこのチャンスを見逃さないで下さい。",
-  "en": "",
+  "en": "This week, we're offering 10 percent off swords only. Don't miss this opportunity!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1202:22",
   "offset": 2034,
   "jp": "いらっしゃいませ。$n道具屋でございます。",
-  "en": "",
+  "en": "Welcome. This is the item shop.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

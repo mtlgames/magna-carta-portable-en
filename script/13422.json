@@ -3,120 +3,120 @@
   "id": "13422:0",
   "offset": 188,
   "jp": "久しぶりだな。会いたかったよ。",
-  "en": "",
+  "en": "It's been a while. I missed you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:1",
   "offset": 218,
   "jp": "やはり、お前も裏切ったのか。",
-  "en": "",
+  "en": "So you have turned traitor as well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:2",
   "offset": 246,
   "jp": "あんたとは、前から一度戦ってみたかった。$n四天王の中で誰が一番強いか、いまここで…$n          $n…ふえっ！！",
-  "en": "",
+  "en": "I've always wanted to fight you, just once. Which of the Four Warriors is the strongest? Right here, right now, we'll...$n$n...Whoa!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:3",
   "offset": 354,
   "jp": "惜しかったなぁ。$n当たっていれば、お前の罪深き人生も$n終わったろうに。",
-  "en": "",
+  "en": "What a pity. Had that struck home, it would have put an end to your sinful life.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:4",
   "offset": 424,
   "jp": "てめえ…！$nくっ…やれっ！",
-  "en": "",
+  "en": "You bastard...! Kh... Get them!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:5",
   "offset": 450,
   "jp": "この方に危害を与えるつもりか？$n陛下の肉親でいらっしゃるのだぞ！",
-  "en": "",
+  "en": "Do you mean to harm this lady? She is Her Majesty's own flesh and blood!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:6",
   "offset": 514,
   "jp": "陛下ぁ？$n裏切り者は、国の事さえ知らんらしい。$nヤソンロベンに王などいないぞ。$nさーて、処刑を始めるとするか！",
-  "en": "",
+  "en": "Her Majestyyy? Looks like a traitor doesn't even know what's going on in his own country. There is no ruler in Yason-Roven. Now then, shall we begin the execution!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:7",
   "offset": 624,
   "jp": "愚か者め。",
-  "en": "",
+  "en": "You fool.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:8",
   "offset": 634,
   "jp": "きゃああっ！　オルハ！！",
-  "en": "",
+  "en": "Eeeek! Orha!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:9",
   "offset": 658,
   "jp": "セリナ様！　クウッ！",
-  "en": "",
+  "en": "Serina-sama! Ngh!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:10",
   "offset": 678,
   "jp": "おやおや…このアサド様を忘れちゃ困るなあ。$n四天王最強なんて名声は$n名ばかりだったようだな、オルハ。",
-  "en": "",
+  "en": "Well, well... Don't forget about the great Azhadi-sama. Strongest of the Four Warriors, are you? In name only, it seems, Orha.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:11",
   "offset": 778,
   "jp": "物足りないなら、俺が邪魔してもいいかな？",
-  "en": "",
+  "en": "If that's not enough for you, mind if I cut in?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:12",
   "offset": 818,
   "jp": "カ、カリンツ！？$nあの紅の…紅の旋風が、近くにいるぞぉ！",
-  "en": "",
+  "en": "C-Calintz!? The Tears... the Tears of Blood is somewhere nearby!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:13",
   "offset": 874,
   "jp": "カ、カリンツ！？",
-  "en": "",
+  "en": "C-Calintz!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13422:14",
   "offset": 890,
   "jp": "こしゃくな！！　一緒に始末しろ！",
-  "en": "",
+  "en": "Impudent whelp!! Finish him off along with them!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,184 +3,184 @@
   "id": "2186:0",
   "offset": 284,
   "jp": "カリンツ。",
-  "en": "",
+  "en": "Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:1",
   "offset": 294,
   "jp": "もういいのか？",
-  "en": "",
+  "en": "Are you all right now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:2",
   "offset": 308,
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:3",
   "offset": 314,
   "jp": "よかった。$nどうなる事かと思って心配したのよ。",
-  "en": "",
+  "en": "Thank goodness. I was so worried about you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:4",
   "offset": 360,
   "jp": "ヤソンはアマバト街道にいきなり現れたのか？$n奴らがあれほど北まで来るのはめったにない。",
-  "en": "",
+  "en": "So the Yason just popped up outta nowhere on the Road to Amabat? Those bastards hardly ever come that far north.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:5",
   "offset": 446,
   "jp": "おいおい、見舞いに来てする話じゃないだろ。",
-  "en": "",
+  "en": "Hey, come on. Is that any way to talk to someone who's still recovering?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:6",
   "offset": 488,
   "jp": "…歩いてたら、いきなりヤソンが襲ってきたの。$n誰かが逃げろって私を連れて走ったんだけど…$nその人も結局…",
-  "en": "",
+  "en": "...We were walking when the Yason suddenly attacked us. Someone told me to run and took me along, but... they got him, too...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:7",
   "offset": 592,
   "jp": "でも、リースさんが無事でよかったですね。$nあと、ラドリンヌ様におうかがいしたんですけど、$nリースさんは巫女じゃなかったみたいです。",
-  "en": "",
+  "en": "But I'm glad that you're safe, Reith-san. Also, I asked Ladrinne-sama, and it seems that you weren't a priestess after all, Reith-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:8",
   "offset": 722,
   "jp": "…そ、そうなの？",
-  "en": "",
+  "en": "...R-really?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:9",
   "offset": 738,
   "jp": "大丈夫さ！$n記憶は逃げちまったわけじゃなくて、$nお嬢さんの心の中のどこかに隠れてるだけなんだ。$nどこに置いてきたのか、$nちょっと忘れちゃってるだけだもんね～？  ",
-  "en": "",
+  "en": "Not to worry! Your memories haven't run away, my dear. They're just hiding somewhere in your heart. You've only forgotten where you left them, riiight? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:10",
   "offset": 898,
   "jp": "フン！　人間がヤソンに追われるなんて、$n普通じゃないぜ？$nヤソンのスパイじゃねえのか？ ",
-  "en": "",
+  "en": "Hmph! A human gettin' chased by Yason? That ain't normal. You sure ya ain't a Yason spy? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:11",
   "offset": 985,
   "jp": "わたし…",
-  "en": "",
+  "en": "I...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:12",
   "offset": 993,
   "jp": "記憶を取り戻しても、$nそんな風に可愛い顔していられるか見ものだな。",
-  "en": "",
+  "en": "I'd like to see if ya can still make that cute little face once ya get your memory back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:13",
   "offset": 1059,
   "jp": "リースは俺の命の恩人だ。$n約束したからには、俺は彼女を守る。 ",
-  "en": "",
+  "en": "Reith saved my life. I made a promise, so I'm going to protect her. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:14",
   "offset": 1120,
   "jp": "なぜヤソンがリースを狙ったのか、彼女の記憶が$n戻ればわかるかもしれない。$nそれまでは、彼女を紅の旋風に置く事にする。$n反対があれば、俺はリースと共に紅の旋風を去る。",
-  "en": "",
+  "en": "If her memory comes back, we may find out why the Yason were after her. Until then, she stays with the Tears of Blood. If anyone objects, I'll leave the Tears of Blood along with Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:15",
   "offset": 1284,
   "jp": "何を言ってるんですか！$n隊長が辞めるなんて！$n自分は反対なんてしません。",
-  "en": "",
+  "en": "What are you saying!? You can't quit, Captain! I would never object.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:16",
   "offset": 1356,
   "jp": "私も。",
-  "en": "",
+  "en": "Neither would I.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:17",
   "offset": 1362,
   "jp": "俺も。",
-  "en": "",
+  "en": "Nor I.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:46",
   "offset": 1368,
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:18",
   "offset": 1370,
   "jp": "なんだよ、みんなそろってグルかよ。$nクソッ！$nあとで後悔しても、俺ぁ知らないからな。 ",
-  "en": "",
+  "en": "What the hell, you're all in on it together? Dammit! Don't come cryin' to me when ya regret it later. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:19",
   "offset": 1455,
   "jp": "聞いたわね？",
-  "en": "",
+  "en": "You heard that, didn't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:20",
   "offset": 1467,
   "jp": "ごめんなさい、わたしのために…",
-  "en": "",
+  "en": "I'm sorry. You're all doing this for me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2186:21",
   "offset": 1497,
   "jp": "こういう時は、「よろしく」って言うものよ。",
-  "en": "",
+  "en": "This is where you say, \"I'm glad to be one of you.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

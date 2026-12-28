@@ -3,240 +3,240 @@
   "id": "2198:31",
   "offset": 368,
   "jp": "どこも兵力が足りなくなっているとはいえ、$n大寺院にまで侵入を許してしまうとは…",
-  "en": "",
+  "en": "We may be short of troops everywhere, but to think that we let an intruder into the Great Temple itself...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:32",
   "offset": 446,
   "jp": "奴の狙いは、奇妙な欠片だったようだ。$nその欠片をラエデ山で見つけた直後にも、$n仮面を付けた奴らが襲ってきたんだ。",
-  "en": "",
+  "en": "It looks like he was after a strange fragment. Right after we found that fragment on Mt. Rhyde, some people in masks attacked us, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:33",
   "offset": 558,
   "jp": "仮面を…付けた…？",
-  "en": "",
+  "en": "In... masks...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:34",
   "offset": 576,
   "jp": "ああ。妙な服装で…$nどういう奴らなのか、正体を暴かないと…",
-  "en": "",
+  "en": "Yeah. Strangely dressed... We have to find out who they really are...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:35",
   "offset": 634,
   "jp": "やめておけ。 ",
-  "en": "",
+  "en": "Leave it alone. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:36",
   "offset": 647,
   "jp": "えっ？",
-  "en": "",
+  "en": "What?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:37",
   "offset": 653,
   "jp": "襲われたのは君だけではない。$n奴らはただの盗賊ではなく、$n明確な目的を持った秘密結社だと思われる。",
-  "en": "",
+  "en": "You are not the only one who has been attacked. They are no mere thieves. I believe they are a secret society with a definite purpose.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:38",
   "offset": 751,
   "jp": "ここ最近、連合軍の作戦が何度も見抜かれたり、$n作戦に関わる者たちが暗殺されたりしたのも$nおそらく奴らの仕業だろう。 ",
-  "en": "",
+  "en": "Lately, our enemies have anticipated the Alliance's plans time and again. Several people involved in those operations have also been assassinated. I suspect the same group is behind it all. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:39",
   "offset": 866,
   "jp": "では、まさか…$n連合軍の内部にスパイでもいると言うのか？",
-  "en": "",
+  "en": "Then you don't mean... there's a spy inside the Alliance?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:40",
   "offset": 922,
   "jp": "そう考えている…しかし、$nまだ尻尾をつかんでいないんだ。$nすまない…実は、一時は君の事も疑っていた。 ",
-  "en": "",
+  "en": "That's what I suspect... But I have yet to find any proof. I'm sorry... The truth is, for a time I even suspected you. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:41",
   "offset": 1023,
   "jp": "仕方ないさ。",
-  "en": "",
+  "en": "You had no choice.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:42",
   "offset": 1035,
   "jp": "しかし、心の片隅では絶対違うと信じていた。",
-  "en": "",
+  "en": "But deep down, I was certain it couldn't be you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:43",
   "offset": 1077,
   "jp": "じゃあ、いまからでもその裏を暴けば…",
-  "en": "",
+  "en": "Then if we start now and find out who's behind it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:44",
   "offset": 1113,
   "jp": "そこまでだ。これ以上は関わらないでくれ。$n連合軍の中でも、誰が信じられるのかさえ、$nわからない状況なんだ。$n…この話は内密にしてくれ。さもないと$n君の命も危うくなる。調査を命じた部下が、$nすでに何人も命を落としているんだ。",
-  "en": "",
+  "en": "That is far enough. Please do not involve yourself any further. As things stand, I cannot even tell who within the Alliance is to be trusted. ...Keep this between us. Otherwise your life will be in danger, too. Several of the men I ordered to investigate have already lost theirs.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:45",
   "offset": 1335,
   "jp": "だから、この件は私が直接調べる事にする。$nそこで君には$n他の任務を頼みたいのだが… ",
-  "en": "",
+  "en": "That is why I will look into this matter personally. As for you, there is another mission I would like to ask of you... ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:46",
   "offset": 1418,
   "jp": "他の任務とは？",
-  "en": "",
+  "en": "What other mission?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:47",
   "offset": 1432,
   "jp": "君がさっき言っていた奇妙な欠片は、$n雷の欠片というものだ。",
-  "en": "",
+  "en": "The strange fragment you spoke of just now is known as the Lightning Fragment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:48",
   "offset": 1490,
   "jp": "雷の欠片…？$n何か知っているようだな。",
-  "en": "",
+  "en": "The Lightning Fragment...? You seem to know something about it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:49",
   "offset": 1528,
   "jp": "…こうなっては仕方がないな。 ",
-  "en": "",
+  "en": "...I suppose it cannot be helped now. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:50",
   "offset": 1557,
   "jp": "八英雄について調べてみるといい。$n雷の欠片は救援の光のひとつなんだ。",
-  "en": "",
+  "en": "You should look into the Eight Heroes. The Lightning Fragment is one part of the Light of Salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:58",
   "offset": 1625,
   "jp": "俺は真剣に聞いているんだぞ。",
-  "en": "",
+  "en": "I'm asking you a serious question.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:51",
   "offset": 1653,
   "jp": "私は、ばらばらに散った救援の光をすべて$n回収するつもりだ。$nこの計画は母上でさえご存知ない極秘事項だ。$n…君にも隠しておくつもりだった。$nこんな危険な事に、巻き込みたくはないのだ。",
-  "en": "",
+  "en": "I intend to recover every scattered Fragment of the Light of Salvation. This plan is top secret. Not even my mother knows of it. ...I meant to keep it from you as well. I don't want to drag you into something so dangerous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:52",
   "offset": 1833,
   "jp": "君は私にとって、かけがえのない友人だからな。",
-  "en": "",
+  "en": "You are a friend I could never replace, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:53",
   "offset": 1877,
   "jp": "ふぅ…$n部下は使うためにいるものだろう?",
-  "en": "",
+  "en": "Hah... What's the point of having men under your command if you won't use them?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:54",
   "offset": 1916,
   "jp": "しかし、君に何かあったら困るのは私だ。$n思いを寄せる相手もできたようだしな。",
-  "en": "",
+  "en": "But I am the one who would suffer if anything happened to you. And it seems you have found someone dear to your heart, besides.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:55",
   "offset": 1992,
   "jp": "ヒューゴ！　違うんだ、リースは…",
-  "en": "",
+  "en": "Hugo! It's not like that. Reith is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:59",
   "offset": 2024,
   "jp": "いつ私が、リースさんだと言った？",
-  "en": "",
+  "en": "And when did I say it was Reith-san?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:60",
   "offset": 2056,
   "jp": "ホント、変わってないなぁ。",
-  "en": "",
+  "en": "You really haven't changed a bit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:61",
   "offset": 2082,
   "jp": "いや、…もう昔とは違う。$nフレイア先生は、忌々しいヤソンの$n手にかかって、亡くなったのだから。 ",
-  "en": "",
+  "en": "No... things are not as they used to be. Freya-sensei died at the hands of those accursed Yason, after all. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2198:62",
   "offset": 2177,
   "jp": "……そう、そうだったな。  ",
-  "en": "",
+  "en": "...Right. That's right. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

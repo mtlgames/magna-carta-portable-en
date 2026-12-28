@@ -3,32 +3,32 @@
   "id": "15895:0",
   "offset": 56,
   "jp": "【ヤソンと人間の言語】$n本来、人間とヤソンは別の言語を$n用いていたと推定される。$n移住したばかりの人間がヤソンとは違う言葉を$n使用していたということは、$n様々な史料からその根拠となる記述を$n見つける事ができる。",
-  "en": "",
+  "en": "'The Languages of Yason and Humans'$nHumans and Yason are believed to have originally spoken different languages. Various historical records support the view that the first human settlers spoke a language distinct from that of the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15895:1",
   "offset": 266,
   "jp": "例えば、現在は殆んど残っていない、$n移住初期の記録を見ると、$n一般の人には読めない文字で記録されている。$nこれは少なくとも移住初期に限っては$n人間の言葉が現在の物とは$n異なっていたということを示す。$nさらにヤソンにも古語という言葉が",
-  "en": "",
+  "en": "For example, if we look at records from the early days of the migration, of which hardly any remain today, they are written in characters that ordinary people cannot read. This shows that, at least in the early days of the migration, the human tongue was different from what it is now. Furthermore, judging from the fact that the Yason, too, have what is called an ancient tongue,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15895:2",
   "offset": 498,
   "jp": "存在することから推測すると、$n彼らもまた別の言葉が存在していた可能性がある。$n今の人間とヤソンが共に使う言語は、$nフロンティア時代に制限的物々交換をする中で$n自然に形成されたものだと思われる。$n皮肉なことだが、ここ数世紀の間、$n争い続けてきた人間とヤソンが",
-  "en": "",
+  "en": "it is possible that they also had a different language of their own. The language that humans and Yason share today is thought to have formed naturally through limited barter during the Frontier Era. Ironic as it is, the fact that humans and Yason, who have gone on fighting for the last several centuries,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15895:3",
   "offset": 754,
   "jp": "共通の言語を使うということは、$nずっと昔から互いに交流してきたという$n証拠ともなりうるのだ。",
-  "en": "",
+  "en": "use a common language may also serve as proof that they have been in contact with one another since long, long ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

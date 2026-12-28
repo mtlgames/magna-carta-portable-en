@@ -3,40 +3,40 @@
   "id": "8299:0",
   "offset": 68,
   "jp": "あれを見て！　非常用の信号弾です。",
-  "en": "",
+  "en": "Look at that! It's an emergency signal flare.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8299:1",
   "offset": 102,
   "jp": "カリンツ達の信号弾じゃあないな。$n本部のものじゃないか？",
-  "en": "",
+  "en": "That's not a signal flare from Calintz's group. Isn't it one of HQ's?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8299:2",
   "offset": 158,
   "jp": "チッ！　緊急事態か。",
-  "en": "",
+  "en": "Tch! An emergency, huh.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8299:3",
   "offset": 178,
   "jp": "急いで本部に帰りましょう！$nわたし達の力を、必要とする人がいるかもしれない！",
-  "en": "",
+  "en": "Let's hurry back to HQ! Someone might need our help!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8299:4",
   "offset": 254,
   "jp": "カリンツ…無理しないで。",
-  "en": "",
+  "en": "Calintz... please don't push yourself too hard.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

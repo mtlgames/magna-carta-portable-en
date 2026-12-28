@@ -3,272 +3,272 @@
   "id": "7488:0",
   "offset": 416,
   "jp": "カリンツ？",
-  "en": "",
+  "en": "Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:1",
   "offset": 426,
   "jp": "どうしたんだ？",
-  "en": "",
+  "en": "What is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:25",
   "offset": 440,
   "jp": "レスターの森に凶悪な火炎獣が現れたらしいの。$nそれも相当手ごわい奴らしいわ。",
-  "en": "",
+  "en": "They say a vicious fire beast has appeared in Lester Woods. And a very tough one, at that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:2",
   "offset": 516,
   "jp": "そう…連合軍は？",
-  "en": "",
+  "en": "I see... What about the Alliance?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:3",
   "offset": 532,
   "jp": "連合軍は二度もやられたんですって。$nいまはどこかに身を潜めているらしいんだけど、$nいつまた現れるか、わからないの。$nこのまま放っておいたら、レスターまで$n危ないわ。奴を倒さないと。",
-  "en": "",
+  "en": "I hear the beast has beaten the Alliance twice already. It's lying low somewhere now, but there's no telling when it'll show up again. If we leave it alone, even Lester will be in danger. We have to bring it down.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:4",
   "offset": 712,
   "jp": "しかし火のカンを、身にまとっている$nモンスターだから…それを破壊しない限り、$n勝ち目はないだろう。$n火のカンを凍らせる事ができれば、話は別だが。",
-  "en": "",
+  "en": "But that monster's surrounded by Fire Chi... We don't stand a chance unless we destroy it. If we could freeze the Fire Chi, though, that'd be a different story.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:5",
   "offset": 856,
   "jp": "ふーむ。じゃあ江のカンを利用して$n火のカンを凍らせちゃえばいいじゃん。$n俺様にお任せしろ、ステキな奴を作ってやるぜ。",
-  "en": "",
+  "en": "Hmm. Then why not just use Ice Chi to freeze the Fire Chi? Leave it to yours truly. I'll build you something marvelous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:6",
   "offset": 972,
   "jp": "あ、ただし江のカンがたくさん$n入っているものが必要なんだけど…",
-  "en": "",
+  "en": "Oh, but I'll need something with plenty of Ice Chi in it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:8",
   "offset": 1034,
   "jp": "それなら、ランカ山脈で見たことあるわ。",
-  "en": "",
+  "en": "I've seen something like that on Mt. Ranca.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:9",
   "offset": 1072,
   "jp": "この辺か？　江のカンで満たされたものが$nある場所というのは？",
-  "en": "",
+  "en": "Is this the area? The place with something filled with Ice Chi?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:10",
   "offset": 1132,
   "jp": "そうらしいわね。　辺りを詳しく探してみましょう。",
-  "en": "",
+  "en": "It seems so. Let's search around here carefully.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:11",
   "offset": 1180,
   "jp": "これだと思うわ…江のカンが、強く感じられる。",
-  "en": "",
+  "en": "I think this is it... I can feel strong Ice Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:12",
   "offset": 1224,
   "jp": "そうだな。とりあえず本部に持って行こう。",
-  "en": "",
+  "en": "You're right. Let's take it back to HQ for now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:13",
   "offset": 1264,
   "jp": "オッケー、これなら十分だ。$nすぐ作るから、休んでな。",
-  "en": "",
+  "en": "Okay, this'll be plenty. I'll have it built in no time, so go and rest.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:14",
   "offset": 1316,
   "jp": "みろ、俺の天才的な腕であっという間に$nつくっちまったよ。すごいだろ？$n名づけて、「氷の世界」。",
-  "en": "",
+  "en": "Behold! A genius like me can whip up a masterpiece in the blink of an eye. Impressive, isn't it? I call it the \"World of Ice.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:15",
   "offset": 1410,
   "jp": "俺が名づけたわりには、けっこう詩的だろう？$n自分でも驚いたぜ。満足だ。",
-  "en": "",
+  "en": "Pretty poetic for a name I came up with, wouldn't you say? I've even surprised myself. I'm quite pleased with it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:16",
   "offset": 1480,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:17",
   "offset": 1484,
   "jp": "はは、早速行ってみよっかー。",
-  "en": "",
+  "en": "Ha ha, let's go try it out right away, shall we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:18",
   "offset": 1512,
   "jp": "……ああ。",
-  "en": "",
+  "en": "...Yeah.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:19",
   "offset": 1522,
   "jp": "お前か…",
-  "en": "",
+  "en": "Oh, it's you...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:20",
   "offset": 1530,
   "jp": "お疲れ様。",
-  "en": "",
+  "en": "Good work out there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:21",
   "offset": 1540,
   "jp": "「氷の世界」は君に預けるよ。$n君のその冷たいまなざしを浮かべながら$n作った力作なんだ。受け取ってくれるね？",
-  "en": "",
+  "en": "I'll leave the \"World of Ice\" in your care. It's my masterpiece, and I made it with that cold gaze of yours in mind. You will accept it, won't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:22",
   "offset": 1646,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:23",
   "offset": 1650,
   "jp": "あまり使い物になりそうもないけど、$n万が一のために頂いておくわ。",
-  "en": "",
+  "en": "It doesn't look very useful, but I'll take it, just in case.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:24",
   "offset": 1714,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:26",
   "offset": 1718,
   "jp": "このままじゃ、ダメだわ！$n火のカンを凍らせる江のカンが必要よ！",
-  "en": "",
+  "en": "We can't win like this! We need Ice Chi to freeze its Fire Chi!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:27",
   "offset": 1780,
   "jp": "一先ず撤退だ！",
-  "en": "",
+  "en": "Fall back for now!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:28",
   "offset": 1794,
   "jp": "よぉーし！　$nこの「氷の世界」で凍らせて攻撃しようぜ。",
-  "en": "",
+  "en": "All riiight! Let's freeze it with this \"World of Ice\" and then attack!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:29",
   "offset": 1848,
   "jp": "前回はまあまあ使えるもんだったが、$n今回も信用していいのか？　",
-  "en": "",
+  "en": "That thing worked okay last time, but can we trust it this time, too? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:30",
   "offset": 1910,
   "jp": "心配すんなって！$nこの天才クリス様に失敗なんてあり得ないからな。$n凍っちまえ！　このバケモノ！",
-  "en": "",
+  "en": "Not to worry! Failure is impossible for the genius Chris-sama. Now freeze, you monster!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:31",
   "offset": 2004,
   "jp": "ふふん、完全に凍ったな。$nあとは弓の一発でケリをつける！",
-  "en": "",
+  "en": "Heh heh, frozen solid. Now a single arrow will finish it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:32",
   "offset": 2060,
   "jp": "この天才にできない事はない！$nみんな、これから俺の事を$n麗しき美貌の天才クリス様と呼んでくれたまえ。",
-  "en": "",
+  "en": "There's nothing this genius can't do! From now on, you may all call me the Ravishingly Handsome Genius, Chris-sama!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:33",
   "offset": 2160,
   "jp": "みんな急いで浮遊城に向かうぞ。",
-  "en": "",
+  "en": "Everyone, let's hurry to the Floating Castle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7488:34",
   "offset": 2190,
   "jp": "お…おい…",
-  "en": "",
+  "en": "H... Hey...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

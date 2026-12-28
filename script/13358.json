@@ -3,18 +3,18 @@
   "id": "13358@12",
   "offset": 12,
   "jp": "太坤道場・奥伝",
-  "en": "",
+  "en": "Takon Dojo: Advanced",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13358@316",
   "offset": 316,
   "jp": "太坤道場の奥伝をクリア$nするためには、道場の中級師範に$n勝たなければなりません。$n泰山激層流は拳術ですので、$n拳術の使えるキャラクターのみ$n選べます。$nただし、５回の行動で相手を$n倒さねばなりません。$nご注意下さい。",
-  "en": "",
+  "en": "To clear the Advanced rank of the Takon Dojo, you must defeat the dojo's intermediate instructor. Taizan Gekiso is a fist style, so only characters who can use fist arts can be selected. Note that you must defeat your opponent within 5 actions.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

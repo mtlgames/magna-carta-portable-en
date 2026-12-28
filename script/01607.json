@@ -3,32 +3,32 @@
   "id": "1607:0",
   "offset": 56,
   "jp": "ここは？",
-  "en": "",
+  "en": "Where are we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1607:1",
   "offset": 64,
   "jp": "俺んち。",
-  "en": "",
+  "en": "My house.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1607:2",
   "offset": 72,
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1607:3",
   "offset": 76,
   "jp": "ただいま、父さん！",
-  "en": "",
+  "en": "I'm home, Father!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

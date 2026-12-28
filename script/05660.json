@@ -3,32 +3,32 @@
   "id": "5660:0",
   "offset": 56,
   "jp": "何これ…",
-  "en": "",
+  "en": "What is this...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5660:1",
   "offset": 64,
   "jp": "襲撃を…受けたようね。",
-  "en": "",
+  "en": "It appears... there has been an attack.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5660:2",
   "offset": 86,
   "jp": "カリンツは…？",
-  "en": "",
+  "en": "Where's Calintz...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5660:3",
   "offset": 100,
   "jp": "俺達も行こう。",
-  "en": "",
+  "en": "Let's go too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

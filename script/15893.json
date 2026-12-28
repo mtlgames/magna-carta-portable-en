@@ -3,24 +3,24 @@
   "id": "15893:0",
   "offset": 44,
   "jp": "【イフェリア戦争史】$n上で言及した理由の他にも、$n人間達連合軍が戦争の初期にヤソンよりも$n優勢な立場に立ったのには、$n決定的な要因がある。$n人間には集団的な戦術運用についての$n技術的知識があったという点だ。",
-  "en": "",
+  "en": "'A History of War in Efferia'$nBesides the reasons mentioned above, one decisive factor gave the Human Alliance an advantage over the Yason in the early days of the war. Humans knew how to coordinate the movements of large numbers of troops.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15893:1",
   "offset": 250,
   "jp": "一人の人間と一人のヤソンの戦いは、$n身体的能力で勝るヤソンが有利だ。$nそして戦いに参加した人数、即ち兵力数が増えるほど$n戦闘力は何倍の開きを見せるようになる。$n両側の兵力が１万名単位になると、$nこの差は数十倍から数百倍の開きを$n見せるようになるというのが戦術の常識だ。",
-  "en": "",
+  "en": "In single combat, the physically stronger Yason has the advantage over a human. As the number of combatants increases, the disparity in fighting strength multiplies. It is a basic principle of tactics that when both sides field tens of thousands of troops, one force may be tens or even hundreds of times stronger than the other.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15893:2",
   "offset": 518,
   "jp": "しかし、ヤソンにはこのような戦術的な常識が$n全く無かったのである。そのため…",
-  "en": "",
+  "en": "The Yason, however, had no such common tactical knowledge whatsoever. As a result...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

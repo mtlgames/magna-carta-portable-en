@@ -3,18 +3,18 @@
   "id": "7273@20",
   "offset": 20,
   "jp": "(オフライン)",
-  "en": "",
+  "en": "(Offline)",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7273@9756",
   "offset": 9756,
   "jp": "(オフライン)",
-  "en": "",
+  "en": "(Offline)",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

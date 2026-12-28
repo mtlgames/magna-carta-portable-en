@@ -3,72 +3,72 @@
   "id": "4762:0",
   "offset": 116,
   "jp": "やはり、驚かせてしまったようですね。",
-  "en": "",
+  "en": "So I did startle you, it seems.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4762:1",
   "offset": 152,
   "jp": "ヤソンに密偵を送りこむなど……$nそんな事は連合軍がいくらでもやります。$n万が一、この事実が外部にもれたら、$nアマバトの威信はどうなるとお思いですか？",
-  "en": "",
+  "en": "Sending spies among the Yason... The Alliance would gladly handle that for you. If word of this ever got out, what do you suppose would become of Amabat's reputation?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4762:2",
   "offset": 300,
   "jp": "アマバトが綺麗事ばかり言っていると$n思ったら大間違いですよ。$nいつの時代も、見えないところで世の中を$n動かしてきたのは、アマバトなのですから。",
-  "en": "",
+  "en": "You are sorely mistaken if you think Amabat does nothing but preach lofty ideals. Throughout history, Amabat has guided the course of events from behind the scenes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4762:3",
   "offset": 442,
   "jp": "アマバトには、それなりの力があるとでも？",
-  "en": "",
+  "en": "Do you mean to say that Amabat has that much power?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4762:4",
   "offset": 482,
   "jp": "そうではありません。$nこのところエリュネド聖会は連合軍に近づいて、$n権力を握ろうと画策しているようですが…",
-  "en": "",
+  "en": "That is not what I mean. The Elyuned Order has been drawing closer to the Alliance of late, and seems to be scheming to seize power...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4762:5",
   "offset": 588,
   "jp": "母上のおっしゃりたい事は$nわかっているつもりです。$nアマバトは、イフェリアの平和のために$n動いているという事ですね？",
-  "en": "",
+  "en": "I believe I understand what you wish to say, Mother. Amabat is acting for the sake of peace in Efferia. Is that not so?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4762:6",
   "offset": 704,
   "jp": "そのとおりです。そのためには、$n手を汚す事を怖れるわけにはいきません。",
-  "en": "",
+  "en": "Precisely. And for that, we cannot be afraid to dirty our hands.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4762:7",
   "offset": 774,
   "jp": "しかし…今回の事は、$n私にもお知らせいただきたかった…",
-  "en": "",
+  "en": "Even so... I would have liked you to inform me about this matter as well...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4762:8",
   "offset": 828,
   "jp": "これはアマバトに関わる事だと思ったからよ。$nそしてあなたには、連合軍指揮官としての$n仕事があるから。",
-  "en": "",
+  "en": "I did not, because I thought of this as Amabat's concern. And because you have your own work to do, as a commander of the Alliance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

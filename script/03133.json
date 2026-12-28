@@ -3,136 +3,136 @@
   "id": "3133:0",
   "offset": 212,
   "jp": "どうした？　何かあるのか？",
-  "en": "",
+  "en": "What's wrong? Is something there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:1",
   "offset": 238,
   "jp": "そう。戦争を終わらせるには、それしかないわ。",
-  "en": "",
+  "en": "Yes. It's the only way to end the war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:2",
   "offset": 282,
   "jp": "リースさん、どうしたの？$n大丈夫？",
-  "en": "",
+  "en": "Reith-san, what is the matter? Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:3",
   "offset": 316,
   "jp": "う、うん…急に何かが目の前に$nぶわーって広がって見えて…",
-  "en": "",
+  "en": "Y-yes... All of a sudden, something spread out before my eyes... like a big rush of images...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:4",
   "offset": 372,
   "jp": "記憶が戻ったんですか？",
-  "en": "",
+  "en": "Has your memory returned?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:5",
   "offset": 394,
   "jp": "なに、あんた記憶喪失なの？$nうちのダンナに見せれば、治せるのになあ。$n$nカンやらカルタの研究に夢中で、$nこんなに可愛い妻をほっぽって$n放浪してるくらいなんだからさ。",
-  "en": "",
+  "en": "What, you've got amnesia, kid? If I could get my husband to take a look at you, he'd fix you right up.$n$nHe's so wrapped up in his research into Chi and the Carta and whatnot that he's gone off wandering and left a wife as cute as me behind.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:6",
   "offset": 558,
   "jp": "それはともかく、リースさんの場合は$n少し違うようなんです。",
-  "en": "",
+  "en": "Be that as it may, Reith-san's case appears to be somewhat different.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:7",
   "offset": 616,
   "jp": "カンがない！？　珍しいな、それ。$n巫者が診察したのかい？",
-  "en": "",
+  "en": "She's got no Chi!? Well, that's a rare one. Did a priest examine her?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:8",
   "offset": 672,
   "jp": "ええ。リースさんに残っている記憶から$n風月林という手がかりを得たんです。$n$nここに来てよかったわ。ほんの少しでも$n記憶が戻ったようですから。",
-  "en": "",
+  "en": "Yes. What little Reith-san remembers gave us a clue. Fuget Woods.$n$nI am glad we came here. It seems she has recovered at least a little of her memory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:9",
   "offset": 812,
   "jp": "うちのダーリンが聞いたら、興味津々だね。$nちょっと聞いてよ、あの人ったら、巫者にも$n治せなかった病人を治した事もあったんだよ。",
-  "en": "",
+  "en": "My darling would be fascinated if he heard about this. Get this, hon. That man once cured a patient that even the priests couldn't.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:10",
   "offset": 938,
   "jp": "じゃあ、その人なら、$nわたしの記憶を取り戻せるの？",
-  "en": "",
+  "en": "Then, could he bring back my memory?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:11",
   "offset": 988,
   "jp": "さあ、わかんないけど…たぶん、ばっちり！",
-  "en": "",
+  "en": "Well, I can't say for sure, but... I'll bet he can fix you right up!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:12",
   "offset": 1028,
   "jp": "会えるかな？$nリアンナと一緒にその人を捜せば…",
-  "en": "",
+  "en": "I wonder if I could meet him. If I look for him together with you, Rianna...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:13",
   "offset": 1074,
   "jp": "リースさん…大丈夫ですか？",
-  "en": "",
+  "en": "Reith-san... are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:14",
   "offset": 1100,
   "jp": "もちろんよ。わたし、記憶を取り戻したいの。$nううん…",
-  "en": "",
+  "en": "Of course. I want to get my memory back. No...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:15",
   "offset": 1152,
   "jp": "戦争を終わらせるには、それしかないわ。",
-  "en": "",
+  "en": "It's the only way to end the war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3133:16",
   "offset": 1190,
   "jp": "必ず取り戻すわ。",
-  "en": "",
+  "en": "I'll get my memory back. I know I will.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

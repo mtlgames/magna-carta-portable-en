@@ -3,16 +3,16 @@
   "id": "11841:0",
   "offset": 32,
   "jp": "まさか、何も策を講じずに大寺院に入ろうと$nしているんじゃないでしょうね？$n$n正面から行ったら、アグレイアンのところに$n行く前に力尽きてしまうわ。",
-  "en": "",
+  "en": "Surely you do not intend to enter the Great Temple without any sort of plan?$n$nIf we go in through the front, our strength will give out before we ever reach Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11841:1",
   "offset": 176,
   "jp": "例えいまは敵であっても、巫者達も人間なんだ。$n我々の行く手を妨害しない限り、$n彼らとの戦闘は避けて進みたい。$nわざわざアマバト大寺院に入って$n彼らと戦う必要はないんじゃないか。",
-  "en": "",
+  "en": "They may be our enemies now, but the Priests are human, too. As long as they don't stand in our way, I want to move ahead without fighting them. We don't need to go out of our way to enter the Great Temple of Amabat and do battle with them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

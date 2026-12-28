@@ -3,113 +3,113 @@
   "id": "6280:0",
   "offset": 320,
   "jp": "危ないっ！　逃げて！",
-  "en": "",
+  "en": "Look out! Run!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:1",
   "offset": 340,
   "jp": "ぼーっと突っ立ってないで！　逃げろって！",
-  "en": "",
+  "en": "Don't just stand there! I said run!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:2",
   "offset": 380,
   "jp": "なに？　$nうちのダンナになに言ってんの？",
-  "en": "",
+  "en": "What? What do you think you're saying to my husband?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:3",
   "offset": 420,
   "jp": "あれれぇ？　$nどうなっちゃってんの？",
-  "en": "",
+  "en": "Uh-oh, what's going on here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:4",
   "offset": 456,
   "jp": "下がってろ、リアンナ。 $n後で行くから、先に逃げろ。",
-  "en": "",
+  "en": "Stand back, Rianna. I'll follow later. You run on ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:5",
   "offset": 507,
   "jp": "どういう事なの？　$nカリンツ達を知ってるの？",
-  "en": "",
+  "en": "What's this all about? You know Calintz and the others?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:6",
   "offset": 551,
   "jp": "もちろんご存知だろうな。$nブラストワームのスパイなんだから。",
-  "en": "",
+  "en": "'Course he knows us. He's a Blast Worm spy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:7",
   "offset": 611,
   "jp": "水の英雄を殺したのも、俺達を襲撃したのも$nすべてこいつの仕業だ。",
-  "en": "",
+  "en": "Killing the Water Hero, attacking us... All of it was his doing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:8",
   "offset": 675,
   "jp": "嘘だろっ！",
-  "en": "",
+  "en": "You're lying!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:9",
   "offset": 685,
   "jp": "カンだのカルタだの研究してるって$nあんなに熱心に話してたじゃないか！$nあれも嘘だったの？",
-  "en": "",
+  "en": "You used to get so excited telling me about your research, all that stuff about Chi and the Magna Carta! Was that a lie, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:10",
   "offset": 773,
   "jp": "…本当だ。純粋な研究が目的ではなかったが$nお前に嘘はついていない。",
-  "en": "",
+  "en": "...It was true. My aim was not pure research, but I have told you no lies.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:11",
   "offset": 839,
   "jp": "なるほど、またそのすばらしい演技力を$n披露したのか？",
-  "en": "",
+  "en": "I see. Showing off those marvelous acting skills of yours again, were you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:12",
   "offset": 891,
   "jp": "誰かさんも$nまんまと騙されてくれたっけな。",
-  "en": "",
+  "en": "And a certain someone fell for it completely, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:13",
   "offset": 933,
   "jp": "ふん、茶番はおしまいだ。$n俺は１０年もお前を探し歩いた。$n$n忍耐なんかもうとっくに$n使い果たしちまったんだよ。",
-  "en": "",
+  "en": "Hmph. The farce is over. I've been searching for you for ten years.$n$nI ran out of patience a long time ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:14",
@@ -124,57 +124,57 @@
   "id": "6280:15",
   "offset": 1046,
   "jp": "１０年もかかったのは$nお前さんが未熟なだけだろうが。",
-  "en": "",
+  "en": "If it took you ten years, that's only because you're still green.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:16",
   "offset": 1098,
   "jp": "ちょっと！！　あたしの話が終わってないよ！",
-  "en": "",
+  "en": "Hold it!! I'm not done talking!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:17",
   "offset": 1140,
   "jp": "あんた、本当にヤソンのスパイなの？$nあたしを利用してたの？",
-  "en": "",
+  "en": "Are you really a Yason spy? Were you using me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:18",
   "offset": 1198,
   "jp": "ヤソンのスパイでもなければ、$nお前を利用した覚えもない。",
-  "en": "",
+  "en": "I am no Yason spy, and I don't recall ever using you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:19",
   "offset": 1254,
   "jp": "じゃあどうして！？　ちゃんと説明してよ！",
-  "en": "",
+  "en": "Then why!? Explain it to me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:20",
   "offset": 1294,
   "jp": "…己の信念のためだ。$nあるいは、プライドとも言えるかな？",
-  "en": "",
+  "en": "...For the sake of my convictions. Or you could call it pride, perhaps?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:21",
   "offset": 1350,
   "jp": "信念だと？　どんなご立派な信念のために$n風月林を滅ぼしたんだ？$n今度は、人間を滅ぼすのか？　マグナカルタで！",
-  "en": "",
+  "en": "Convictions? What noble convictions made you destroy Fuget Woods? And now you're going to wipe out humanity? With the Magna Carta!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:22",
@@ -189,9 +189,9 @@
   "id": "6280:23",
   "offset": 1460,
   "jp": "あっはっはっは…マグナカルタだと！？ $nとんだ道化野郎だぜ。",
-  "en": "",
+  "en": "Ah ha ha ha... The Magna Carta!? What a damn clown you are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6280:24",
@@ -206,8 +206,8 @@
   "id": "6280:25",
   "offset": 1521,
   "jp": "カリンツ…お願い…",
-  "en": "",
+  "en": "Calintz... please...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

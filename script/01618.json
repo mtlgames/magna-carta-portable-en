@@ -3,56 +3,56 @@
   "id": "1618:0",
   "offset": 92,
   "jp": "はぁ？　「ロスティ２８号」を作るって$nいばってたくせに、なんにも準備してないのかよ！",
-  "en": "",
+  "en": "Huh? You were bragging about how you'd build the \"Rosti 28,\" and you haven't got a single thing ready!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1618:1",
   "offset": 176,
   "jp": "準備はできとる。$nあとは、「オーマレブの羽根」が$n１０本ほどあればいいだけじゃ！",
-  "en": "",
+  "en": "It's all ready. Now all we need is ten or so \"Omareb Feathers,\" and that's it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1618:2",
   "offset": 256,
   "jp": "いいだけじゃ！　って…あのな、$nそいつを捕まえるのが、どんなに難しいか、$nわかってんのかよ！",
-  "en": "",
+  "en": "\"And that's it!\" he says... Look here, do you have any idea how hard it is to catch one of those things!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1618:3",
   "offset": 348,
   "jp": "こんな時のために、弓を練習してたんだろうが。$nあいつの羽さえあれば、機体が重くても風のような$nスピードが出せるんだからな。",
-  "en": "",
+  "en": "What'd you practice that bow for, if not for a time like this? With that thing's feathers, she'll fly as fast as the wind, however heavy the hull is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1618:4",
   "offset": 470,
   "jp": "ロスティ２８号まで墜落させるわけには$n…いかんからな。",
-  "en": "",
+  "en": "I can't let the Rosti 28... go and crash, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1618:5",
   "offset": 524,
   "jp": "わかった、わかったよ。",
-  "en": "",
+  "en": "All right, all right already.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1618:6",
   "offset": 546,
   "jp": "聞いたろ？$n行こうぜ。",
-  "en": "",
+  "en": "You heard him, didn't you? Let's go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

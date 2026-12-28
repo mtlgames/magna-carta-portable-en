@@ -3,176 +3,176 @@
   "id": "13294:0",
   "offset": 272,
   "jp": "私はこの天道道場で最高師範様の$n「天命継心流」を会得するため修行を重ねて$nおります。$n厳しい修行ですがあなたも一緒に修練しますか？",
-  "en": "",
+  "en": "I train diligently here at the Tendo Dojo to master our head instructor's \"Tenmei Keishin.\" The training is demanding, but would you care to join us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:1",
   "offset": 402,
   "jp": "修練します。",
-  "en": "",
+  "en": "I'll train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:2",
   "offset": 414,
   "jp": "修練しません。",
-  "en": "",
+  "en": "I won't train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:3",
   "offset": 428,
   "jp": "では、私についてきなさい。",
-  "en": "",
+  "en": "Then follow me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:4",
   "offset": 454,
   "jp": "道場から出るか？",
-  "en": "",
+  "en": "Leaving the dojo?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:5",
   "offset": 470,
   "jp": "出ます。",
-  "en": "",
+  "en": "I'm leaving.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:6",
   "offset": 478,
   "jp": "まだ出ません。",
-  "en": "",
+  "en": "I'm not leaving yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:7",
   "offset": 492,
   "jp": "私は天道道場の師範代です。",
-  "en": "",
+  "en": "I am the assistant instructor of the Tendo Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:8",
   "offset": 518,
   "jp": "さあ、始めましょう。",
-  "en": "",
+  "en": "Now, let us begin.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:9",
   "offset": 538,
   "jp": "鋭い太刀筋ですね。$nあなたの腕前は初伝に達しているようです。",
-  "en": "",
+  "en": "You have a keen stroke. Your skill appears to have reached the Beginner rank.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:10",
   "offset": 598,
   "jp": "もっと修練してきなさい。",
-  "en": "",
+  "en": "Go and train some more.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:11",
   "offset": 622,
   "jp": "では、またお会いしましょう。",
-  "en": "",
+  "en": "Until we meet again, then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:12",
   "offset": 650,
   "jp": "私は天道道場の初級師範です。",
-  "en": "",
+  "en": "I am the junior instructor of the Tendo Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:13",
   "offset": 678,
   "jp": "剣にカンが宿っていますね。$nあなたの腕前は中伝に達しているようです。",
-  "en": "",
+  "en": "Chi dwells within your sword. Your skill appears to have reached the Intermediate rank.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:14",
   "offset": 746,
   "jp": "私は天道道場の中級師範です。",
-  "en": "",
+  "en": "I am the intermediate instructor of the Tendo Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:15",
   "offset": 774,
   "jp": "私が負けるとは…$nあなたの腕前は奥伝に達しているようです。",
-  "en": "",
+  "en": "To think that I would lose... Your skill appears to have reached the Advanced rank.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:16",
   "offset": 832,
   "jp": "私は天道道場の上級師範です。",
-  "en": "",
+  "en": "I am the senior instructor of the Tendo Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:17",
   "offset": 860,
   "jp": "迷いの無いすばらしい剣術だ。$nこれで、流派継承の試練を受けられるように$nなりました。おめでとうございます。",
-  "en": "",
+  "en": "Magnificent swordsmanship. Not a trace of hesitation. You may now take the Master trial. Congratulations.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:18",
   "offset": 966,
   "jp": "私はこの天道道場を率いている最高師範です。",
-  "en": "",
+  "en": "I am the head instructor in charge of the Tendo Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:19",
   "offset": 1008,
   "jp": "流派継承に名乗りを上げし者よ。$n私がこの道場の最高師範である。$n$n『天命継心流』は剣を学ぶ事により$n天の志と意思を受け継ぐ事を目標とする。$nゆえに剣とカンと心が一体となった人物にしか$n伝授はせぬ。心して参れ！",
-  "en": "",
+  "en": "So, you have come to claim the rank of Master. I am the head instructor of this dojo.$n$nThrough the study of the sword, those who practice 'Tenmei Keishin' seek to carry on the purpose and will of heaven. I shall teach it only to those whose sword, Chi, and heart are one. Come at me with all your resolve!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:20",
   "offset": 1216,
   "jp": "剣とカンと心が一体となった見事な剣術だ。$n『天命継心流』の秘伝書だ。$nこの秘伝書から剣の真髄を学び取ってほしい。",
-  "en": "",
+  "en": "Splendid swordsmanship, with sword, Chi, and heart as one. This is the Scroll of 'Tenmei Keishin.' I hope that you will learn the true essence of the sword from it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13294:21",
   "offset": 1328,
   "jp": "修練したい時にまた来なさい。",
-  "en": "",
+  "en": "Come again when you wish to train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

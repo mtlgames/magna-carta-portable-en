@@ -3,88 +3,88 @@
   "id": "13227:0",
   "offset": 140,
   "jp": "ついに、ここまで来たか。",
-  "en": "",
+  "en": "So, you've come this far at last.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:1",
   "offset": 164,
   "jp": "来ると思ってたろう？",
-  "en": "",
+  "en": "You knew I'd come, didn't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:2",
   "offset": 184,
   "jp": "もちろん。",
-  "en": "",
+  "en": "Of course.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:3",
   "offset": 194,
   "jp": "結局は、こうなるんだな。",
-  "en": "",
+  "en": "So this is how it ends up after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:4",
   "offset": 218,
   "jp": "運命とあきらめるしかない。$nお前を失うのは惜しいが。",
-  "en": "",
+  "en": "We can only resign ourselves to fate. Though it is a shame to lose you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:5",
   "offset": 270,
   "jp": "ヒューゴ、$n俺は、お前に返すものがあって来たんだ。",
-  "en": "",
+  "en": "Hugo, I came because I have something to give back to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:6",
   "offset": 320,
   "jp": "なんだと？",
-  "en": "",
+  "en": "What?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:7",
   "offset": 330,
   "jp": "これはもう、必要ない。",
-  "en": "",
+  "en": "I don't need this anymore.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:8",
   "offset": 352,
   "jp": "ふっふふふ…$n昔の情など忘れて戦おうという訳か？",
-  "en": "",
+  "en": "Heh heh heh... So you would cast aside our old friendship and fight me, would you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:9",
   "offset": 400,
   "jp": "もうこのナイフには、何の意味もない。",
-  "en": "",
+  "en": "This knife doesn't mean anything now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13227:10",
   "offset": 436,
   "jp": "そうか…$nこれでお互い…ただの敵だな。",
-  "en": "",
+  "en": "I see... Then from here on... we are simply enemies.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

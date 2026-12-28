@@ -3,249 +3,249 @@
   "id": "15236:0",
   "offset": 500,
   "jp": "ここも戦場となりそうだぜ。",
-  "en": "",
+  "en": "Looks like this place is gonna turn into a battlefield, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:1",
   "offset": 526,
   "jp": "モンスターとヤソンが何度も$n攻めてきやがるんだ。",
-  "en": "",
+  "en": "The monsters and the Yason just keep on comin' at us, over and over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:2",
   "offset": 574,
   "jp": "このまま、ここも焼き尽くされるかもしれねぇ。$nああ、最悪だ。ちくしょう！",
-  "en": "",
+  "en": "Keeps up like this, this place might get burned to the ground, too. Ahh, this is the worst. Dammit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:3",
   "offset": 646,
   "jp": "アグレイアン将軍が、ものすごい力を$n手に入れたって？",
-  "en": "",
+  "en": "They say General Agreian's gotten hold of some incredible power?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:4",
   "offset": 698,
   "jp": "その力のこと、なんか知らないかい？",
-  "en": "",
+  "en": "You wouldn't happen to know anything about that power, would you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:5",
   "offset": 732,
   "jp": "ここに住んでると連合軍内部の話は$nあまり伝わってこないな。",
-  "en": "",
+  "en": "Living out here, we don't hear much about what goes on inside the Alliance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:6",
   "offset": 790,
   "jp": "戦争がなかったら、俺達はもっとすごい$n飛行艇を作れたかもしれん。",
-  "en": "",
+  "en": "If it weren't for the war, we might've been able to build even more amazing airships.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:7",
   "offset": 854,
   "jp": "最高の飛行艇の作り手が兵士となって$n戦死する事が繰り返されてる。",
-  "en": "",
+  "en": "One after another, our finest airship builders become soldiers and die in battle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:8",
   "offset": 918,
   "jp": "結局、俺達の飛行艇技術は、後退してるのさ。$nこのままじゃ誰も飛行艇を作れなくなるだろう。",
-  "en": "",
+  "en": "So in the end, our airship technology's going backward. At this rate, there won't be anybody left who can build one.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:9",
   "offset": 1006,
   "jp": "女王アミラが死んだとしても、ヤソンが$nいなくなるわけじゃない。",
-  "en": "",
+  "en": "Even if Queen Amila is dead, that doesn't mean the Yason will disappear.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:10",
   "offset": 1068,
   "jp": "女王が登場する前から、ヤソンは$n存在してたんでしょう？",
-  "en": "",
+  "en": "The Yason were around before the queen ever appeared, weren't they?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:11",
   "offset": 1122,
   "jp": "みんな勘違いしてるの。女王が死んだとしても$nヤソンは消えないわ。",
-  "en": "",
+  "en": "Everybody's got it wrong. Even if the queen is dead, the Yason won't vanish.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:12",
   "offset": 1186,
   "jp": "ある魔法師から聞いたけど…",
-  "en": "",
+  "en": "I heard this from a certain Mage, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:13",
   "offset": 1212,
   "jp": "カンは急激に飛び散った後、またどこかに$n集まってるって。",
-  "en": "",
+  "en": "They say the Chi suddenly scattered every which way, and now it's gathering again somewhere.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:14",
   "offset": 1268,
   "jp": "まさか、個人の力でそんな事ができるの？",
-  "en": "",
+  "en": "You don't suppose one person's power could do something like that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:15",
   "offset": 1306,
   "jp": "マグナカルタを手に入れた者が味方だって、$nどうして信じられるっていうの？",
-  "en": "",
+  "en": "How can anyone believe that whoever gets hold of the Magna Carta is on our side?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:16",
   "offset": 1378,
   "jp": "逆に私達を滅ぼす事も可能なわけでしょう？",
-  "en": "",
+  "en": "They could just as well use it to destroy us, couldn't they?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:17",
   "offset": 1418,
   "jp": "私達にはそれを防ぐ方法がないわよね？$nもしそうなったらとんだ茶番劇ね。",
-  "en": "",
+  "en": "And we'd have no way to stop them, would we? If it came to that, what a ridiculous farce it would be.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:18",
   "offset": 1488,
   "jp": "なんと、３０年じゃ！　３０年もじゃ！！",
-  "en": "",
+  "en": "Thirty years, I tell you! Thirty whole years!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:19",
   "offset": 1526,
   "jp": "わしゃ、３０年も戦場でヤソンと$n戦うためにすごし、そして生きて帰って$n来たんじゃ！",
-  "en": "",
+  "en": "Thirty years I spent on the battlefield, fighting the Yason, and I came back alive, I did!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:20",
   "offset": 1608,
   "jp": "しかし、いまのわしには何も残っておらん。$n３０年戦ったところでこんなもんじゃよ。$nお主らも手遅れになる前に考えてみなされ…",
-  "en": "",
+  "en": "But now I've got nothing left to show for it. Fight for thirty years, and this is all it comes to, eh? You lot had best think on that before it's too late...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:21",
   "offset": 1730,
   "jp": "この世のすべての痛みと悲しみ、願いを$n同時に解消できると思うのか？",
-  "en": "",
+  "en": "Do you really think all the world's pain and sorrow can be eased and every wish granted at once?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:22",
   "offset": 1796,
   "jp": "マグナカルタの力がどんなものなのか、$nわしのようなもんにはわからん。",
-  "en": "",
+  "en": "An old man like me couldn't tell you what kind of power the Magna Carta holds.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:23",
   "offset": 1864,
   "jp": "だが、この世のすべての問題を解決する$n力ってのは、存在しない。それが自然界の$n摂理だと覚えておくがいい。",
-  "en": "",
+  "en": "But there is no power that can solve every problem in this world. That is the law of nature, and you'd do well to remember it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:24",
   "offset": 1968,
   "jp": "アグレイアン将軍が俺達を勝利に導くさ。",
-  "en": "",
+  "en": "General Agreian's going to lead us to victory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:25",
   "offset": 2006,
   "jp": "俺は確信している。",
-  "en": "",
+  "en": "I'm sure of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:26",
   "offset": 2024,
   "jp": "将軍の力さえあれば、$n俺達はヤソンを滅ぼす事ができるはずだ！",
-  "en": "",
+  "en": "With the General's power, we'll be able to wipe out the Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:27",
   "offset": 2084,
   "jp": "俺が見る限り、アグレイアン将軍は変わったね。",
-  "en": "",
+  "en": "The way I see it, General Agreian's changed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:28",
   "offset": 2128,
   "jp": "何が変わったのか、はっきり言えないけど…",
-  "en": "",
+  "en": "I can't put my finger on exactly what's changed, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:29",
   "offset": 2168,
   "jp": "俺の直感さ。",
-  "en": "",
+  "en": "Call it a gut feeling.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:30",
   "offset": 2180,
   "jp": "あたしになにかよう？$nはなしかけないで！",
-  "en": "",
+  "en": "You want somethin'? Don't talk to me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:31",
@@ -269,17 +269,17 @@
   "id": "15236:33",
   "offset": 2222,
   "jp": "お人形がほしいの。",
-  "en": "",
+  "en": "I want a dolly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:34",
   "offset": 2240,
   "jp": "れんごーぐんのあぐれいあん人形がほしいの。$nヤソンをやっつけるのよ！",
-  "en": "",
+  "en": "I want a dolly of General Agreian from the Alliance! I'm gonna beat up the Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:35",
@@ -294,40 +294,40 @@
   "id": "15236:36",
   "offset": 2309,
   "jp": "エフォートの占い屋",
-  "en": "",
+  "en": "Efor Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:37",
   "offset": 2327,
   "jp": "あなた方の未来について占って$n差し上げましょうか。",
-  "en": "",
+  "en": "Shall I tell you what your future holds?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:38",
   "offset": 2377,
   "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
-  "en": "",
+  "en": "I pray that good fortune will be with you on the journey ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:39",
   "offset": 2439,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15236:40",
   "offset": 2457,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,56 +3,56 @@
   "id": "5173:0",
   "offset": 92,
   "jp": "しかし、いきなりミルナみたいな田舎に$n行けなんて、どういう事なんだ？ ",
-  "en": "",
+  "en": "Still, what the hell's the idea, sendin' us off to some backwater like Mirna outta nowhere? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5173:1",
   "offset": 161,
   "jp": "多分、気を遣ってくれたのよ。 $nタヅマ将軍の目に付かないようにね。",
-  "en": "",
+  "en": "He was probably being considerate, you know. So that General Tazma won't have to see us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5173:2",
   "offset": 226,
   "jp": "一体何をしでかしたの？$nあなた達だけの紅の旋風じゃないんですからね。",
-  "en": "",
+  "en": "What on earth have you done? The Tears of Blood doesn't belong to you alone, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5173:3",
   "offset": 294,
   "jp": "ここでぬくぬく過ごしてる奴に、$nとやかく言われたくねぇな。 ",
-  "en": "",
+  "en": "I ain't takin' any lip from somebody who sits around here all nice and cozy. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5173:4",
   "offset": 353,
   "jp": "そこまでですよ、ハレンさん。$nまったく…レハスさんとハレンさんは$nいつになったら仲良くしてくれるんですか？",
-  "en": "",
+  "en": "That's enough, Haren-san. Honestly... When are you and Lehas-san ever going to get along?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5173:5",
   "offset": 459,
   "jp": "とにかく、しばらくミルナへ行く事になる。$n君には話しておくべきだと思って。",
-  "en": "",
+  "en": "Anyway, we'll be going to Mirna for a while. I thought I should let you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5173:6",
   "offset": 533,
   "jp": "そう…あなた達はいつもそうよね。$n私が何を言おうと、$n勝手に決めてしまうんだから。 ",
-  "en": "",
+  "en": "I see... It's always like this with you people. No matter what I say, you go and decide everything on your own. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

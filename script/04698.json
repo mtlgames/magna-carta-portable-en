@@ -3,216 +3,216 @@
   "id": "4698:0",
   "offset": 332,
   "jp": "雑貨屋",
-  "en": "",
+  "en": "General Store",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:1",
   "offset": 338,
   "jp": "道具屋",
-  "en": "",
+  "en": "Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:2",
   "offset": 344,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:3",
   "offset": 362,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:4",
   "offset": 386,
   "jp": "仕事であちこち行っていると、$n面白い人と知り合うこともあるんだよ。$nこの間も…",
-  "en": "",
+  "en": "When you travel all over for work, you sometimes get to know some interesting people. Just the other day...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:5",
   "offset": 464,
   "jp": "武器を売っている行商人なんだけど、$n商売になるのならどんな場所にでも行くそうだ。",
-  "en": "",
+  "en": "I met this peddler who sells weapons. He says he'll go anywhere, as long as there's business to be done.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:6",
   "offset": 544,
   "jp": "普通の商人なら、戦場は避けるだろう？$nでもその行商人は、そういう所でこそ武器が$n売れるっていうんだ。怖いもの知らずだよな。",
-  "en": "",
+  "en": "An ordinary merchant would stay away from battlefields, right? But this peddler says those are just the places where weapons sell. The guy doesn't know what fear is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:7",
   "offset": 666,
   "jp": "名前は…えっと…思い出せないけど、$n本当に愉快な男でした。",
-  "en": "",
+  "en": "His name was... um... I can't remember it, but he really was a fun fellow.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:8",
   "offset": 724,
   "jp": "結構使えそうな武器を$nたくさん売っていましたよ。",
-  "en": "",
+  "en": "He was selling plenty of weapons that looked pretty useful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:9",
   "offset": 772,
   "jp": "不思議なんですが…武器が必要そうな地域には、$nいつもその行商人がいるんです。",
-  "en": "",
+  "en": "It's a strange thing, but... wherever people seem to need weapons, that peddler is always there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:17",
   "offset": 848,
   "jp": "昔、一度だけ$n本物の闇のヤソンを見たことがあるんだ。",
-  "en": "",
+  "en": "Just once, a long time ago, I saw a real Dark Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:16",
   "offset": 900,
   "jp": "外見は人間そっくりだったなぁ。$n違いもわからないほど…",
-  "en": "",
+  "en": "He looked just like a human. You couldn't even tell the difference...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:15",
   "offset": 954,
   "jp": "でも、体にビンディがあるのが$n見つかって殺されちまった。",
-  "en": "",
+  "en": "But then they found the Vindhi on his body and went and killed him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:14",
   "offset": 1010,
   "jp": "アグレイアン将軍は、$nここアマバトで成長したのではありません。",
-  "en": "",
+  "en": "General Agreian did not grow up here in Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:13",
   "offset": 1072,
   "jp": "事情があって他のところで幼少時代をすごされ、$nあとで大巫女のご子息である事が$n明らかになってから、アマバトに戻ったんです。",
-  "en": "",
+  "en": "Circumstances led him to spend his childhood elsewhere. Later it came to light that he is the Grand Priestess's son, and he returned to Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:12",
   "offset": 1194,
   "jp": "少し冷たく現実的な面があるので、誤解される事も$nありますが、本当に心温かい方なんです。$n情に厚く、親切で紳士的な方なんです。",
-  "en": "",
+  "en": "He has a slightly cold, practical side, so he is sometimes misunderstood, but he truly is a warm-hearted man. He is compassionate, kind, and a real gentleman.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:10",
   "offset": 1318,
   "jp": "カンの流れが正常でない場合、$n魔法師や私達、巫女は混乱します。",
-  "en": "",
+  "en": "When the flow of Chi is disturbed, Mages and Priestesses like us become disoriented.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:11",
   "offset": 1380,
   "jp": "なんと言えばいいのかしら？$n体の中で知らないうちに傷が悪化していく、$nそんな感じかしら。",
-  "en": "",
+  "en": "How should I put it, I wonder? It's as if a wound inside your body were getting worse without your knowing it. Something like that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:18",
   "offset": 1468,
   "jp": "それなのに、いまだに$nカンの流れに異常が生じる原因は$nわかっていないの。",
-  "en": "",
+  "en": "And even so, we still don't know what is causing the disturbance in the flow of Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:19",
   "offset": 1540,
   "jp": "全品目２５％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 25 percent off everything!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:20",
   "offset": 1568,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:21",
   "offset": 1596,
   "jp": "占い屋",
-  "en": "",
+  "en": "Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:22",
   "offset": 1602,
   "jp": "商人",
-  "en": "",
+  "en": "Merchant",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:23",
   "offset": 1606,
   "jp": "工房の主人",
-  "en": "",
+  "en": "Workshop Owner",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:24",
   "offset": 1616,
   "jp": "ラドリンヌ様のご命令により、$n私はここの管理をしています。",
-  "en": "",
+  "en": "I look after this place on Ladrinne-sama's orders.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:25",
   "offset": 1674,
   "jp": "ここを管理するのは、楽しいです。",
-  "en": "",
+  "en": "I enjoy taking care of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4698:26",
   "offset": 1706,
   "jp": "ここにいるとなんだか、$n心がさわやかになるような気がしますから。",
-  "en": "",
+  "en": "There's something about this place that lifts my spirits.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

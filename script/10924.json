@@ -3,136 +3,136 @@
   "id": "10924:0",
   "offset": 212,
   "jp": "リース！　どこにいるんだ！",
-  "en": "",
+  "en": "Reith! Where are you!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:1",
   "offset": 238,
   "jp": "無駄だ。$nエペンタードの、ど真ん中で消えたんだ。$n見つけ出すのは不可能だろう。",
-  "en": "",
+  "en": "It's no use. She vanished right in the middle of Epentar. There's no way we'll be able to find her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:2",
   "offset": 316,
   "jp": "あきらめろって、言うんじゃないだろうね！",
-  "en": "",
+  "en": "You're not telling me to give up, are you!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:3",
   "offset": 356,
   "jp": "隊長もいないし、困ったな！",
-  "en": "",
+  "en": "And the captain isn't here, either. What are we going to do!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:4",
   "offset": 382,
   "jp": "お前たち…",
-  "en": "",
+  "en": "You're all...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:5",
   "offset": 392,
   "jp": "ここで何をしているんだ？",
-  "en": "",
+  "en": "What are you doing here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:6",
   "offset": 416,
   "jp": "何って、隊長を助けに来たんですよ！",
-  "en": "",
+  "en": "What do you mean, what? We came to rescue you, Captain!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:7",
   "offset": 450,
   "jp": "危険を冒して、こんなところまで…",
-  "en": "",
+  "en": "You risked your lives to come all this way...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:8",
   "offset": 482,
   "jp": "だったら…ほっとけっての？",
-  "en": "",
+  "en": "So what... You'd rather we'd left you to rot?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:9",
   "offset": 508,
   "jp": "みんな、$n大事な事を忘れちゃいないか？",
-  "en": "",
+  "en": "Hey, everybody, aren't we forgetting something important?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:10",
   "offset": 546,
   "jp": "何の事だ？",
-  "en": "",
+  "en": "What do you mean?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:11",
   "offset": 556,
   "jp": "戦闘中に、$nリースが行方不明になったの。",
-  "en": "",
+  "en": "Reith went missing during the fighting.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:12",
   "offset": 596,
   "jp": "リースが！？$nエペンタードでいなくなったのか！？",
-  "en": "",
+  "en": "Reith did!? She disappeared in Epentar!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:13",
   "offset": 644,
   "jp": "みんな！$n一体何をしていたんだ！",
-  "en": "",
+  "en": "What the hell were you all doing!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:14",
   "offset": 676,
   "jp": "あたしたちはねえ、あんたを助けに来たんだよ！$n命懸けで闘ってさ！$n…なのに、なんだいその言いぐさは！",
-  "en": "",
+  "en": "Now, you listen here. We came to rescue you! We fought with our lives on the line! ...And that's what you've got to say to us!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:15",
   "offset": 776,
   "jp": "そんな事より、$nリースを探しましょう！",
-  "en": "",
+  "en": "Never mind that now. Let's look for Reith!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10924:16",
   "offset": 814,
   "jp": "悠長に探している時間はないぞ。$n急げ！",
-  "en": "",
+  "en": "We don't have time for a leisurely search. Hurry!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -87,6 +87,21 @@ and preload copies above. Binary image and mesh data also produce spurious kana 
 paths. No additional script tables were identified there. The gate covers the identified tables, not
 graphics, movie subtitles, code-generated labels or text in a still unknown encoding.
 
+## Line breaks
+
+**verified** in the running game (RAM-patched texts, then the stress ISO with the patched EBOOT).
+
+- Every message window is `MrtsDynamicTextArea`. `AddText` calls native `execSetAutoNewLine` (vaddr 0x1D0B50, worker
+  0x1CF05C), which inserted `$N` after 24 characters of any width. The constant sits at seven places;
+  `tools/eboot.py` raises it from 24 to 96, so only our own `$n` breaks count.
+- `$n` and `$N` start a row. When all three rows are full the engine inserts `$W$E` (wait for circle, erase): text of
+  any length pages by itself. Callers pass delay and wait -1.0, which means wait for the button. Earlier probes passed
+  0 or 1.0 and advanced by themselves: a test artefact.
+- Codes: `$D`nn delay, `$I` interval, `$C` colour, `$W` wait, `$E` erase.
+- `tools/fit.py` lays the English out: `$n` in `script/` is a wanted break, `$n$n` a wanted page break; it wraps to the
+  box's pixels, evens out the rows and pads a short page to three rows. Text with `%` and one-row boxes stay as written.
+- Fixed fields still have byte limits (`max`): conversation 511, gift 69, ui 127, order 239, hint 199.
+
 ## Font
 
 The original NormalFont supports proportional ASCII. [Marker findings](marker.md) give the physical font

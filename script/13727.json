@@ -3,104 +3,104 @@
   "id": "13727:0",
   "offset": 164,
   "jp": "アサドを倒したのか。",
-  "en": "",
+  "en": "So you defeated Azhadi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:1",
   "offset": 184,
   "jp": "お前も、俺達と戦うのか？",
-  "en": "",
+  "en": "Are you going to fight us, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:2",
   "offset": 208,
   "jp": "ふん、すごい顔ぶれね。人間側についたの？",
-  "en": "",
+  "en": "Hmph, what an impressive lineup. So you've taken the humans' side?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:3",
   "offset": 248,
   "jp": "利用されているお前に、言われたくないわ！",
-  "en": "",
+  "en": "I don't want to hear that from you, when you're the one being used!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:4",
   "offset": 288,
   "jp": "あら、アグレイアンとの関係は、$nお互いに利用し合ってるのよ。",
-  "en": "",
+  "en": "Oh, my dear. Agreian and I are using each other.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:5",
   "offset": 348,
   "jp": "ヤソンロベンが滅びても構わないの？$nこのままでは、すべてが終わってしまうわ。",
-  "en": "",
+  "en": "Don't you care if Yason-Roven is destroyed? If this goes on, everything will be over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:6",
   "offset": 424,
   "jp": "うるさいわね。武器をとりなさいよ。",
-  "en": "",
+  "en": "Oh, do be quiet. Draw your weapons.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:7",
   "offset": 458,
   "jp": "カリンツ、早く行って。",
-  "en": "",
+  "en": "Calintz, hurry and go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:8",
   "offset": 480,
   "jp": "セリナ…",
-  "en": "",
+  "en": "Serina...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:9",
   "offset": 488,
   "jp": "あなたの役に立ちたいの。$n終わったら、すぐに追いかけるわ。",
-  "en": "",
+  "en": "I want to be of some help to you. When it's over, I'll come right after you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:10",
   "offset": 546,
   "jp": "カリンツ、先に行け。",
-  "en": "",
+  "en": "Calintz, go on ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:11",
   "offset": 566,
   "jp": "オルハ…",
-  "en": "",
+  "en": "Orha...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13727:12",
   "offset": 574,
   "jp": "…すまない。",
-  "en": "",
+  "en": "...I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

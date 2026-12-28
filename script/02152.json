@@ -3,24 +3,24 @@
   "id": "2152:0",
   "offset": 44,
   "jp": "アゼルは、順調に回復している。$nだが、当分は安静が必要だ。$nあと数日は、ここに留まる事にする。",
-  "en": "",
+  "en": "Azel is recovering well. But he'll need rest for a while yet. We're staying here a few more days.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2152:1",
   "offset": 138,
   "jp": "じゃあ、何か仕事でも探した方がよくない？$n本部に戻ったら、レハスに言われるぜぇ。$n「長居した分の稼ぎはどこかしら？」ってな。",
-  "en": "",
+  "en": "Then shouldn't we find ourselves some work? You know what Lehas will say when we get back to Headquarters. \"And just how much did you earn in all that extra time?\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2152:2",
   "offset": 262,
   "jp": "違いねぇ…$nまた、耳の痛い小言を聞くはめになりそうだな。",
-  "en": "",
+  "en": "Ain't that the truth... Sounds like we're in for another earful of her naggin'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

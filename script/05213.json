@@ -3,104 +3,104 @@
   "id": "5213:0",
   "offset": 164,
   "jp": "ハレンさん、$n『流派』の事はご存知ですか？",
-  "en": "",
+  "en": "Haren-san, do you know about 'Styles'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:1",
   "offset": 206,
   "jp": "人をバカにするんじゃねえ！$n戦闘中に使う『技（ワザ）』の事じゃねえか！",
-  "en": "",
+  "en": "Whaddaya take me for, an idiot!? They're the 'skills' ya use in battle, ain't they!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:2",
   "offset": 276,
   "jp": "流派によって必要なカンが違うから、周囲の状況、$nつまり戦闘フィールドのカンに適合した流派を$n使うのが有利だって事は知ってるな？$nあたりのカンの情報を調べたければ、$nSELECTボタンを押してくれ。",
-  "en": "",
+  "en": "Each style needs a different Chi, so it pays to use one that suits your surroundings, meaning the Chi of the battlefield. You know that much, right? If you want to check the Chi around you, press the SELECT button.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:3",
   "offset": 466,
   "jp": "それぞれの流派は、$n三つから七つまでの技が使えるけど、$n最初は一つの技しか使えないの。",
-  "en": "",
+  "en": "Each style has anywhere from three to seven skills, but you can only use one of them at first, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:4",
   "offset": 552,
   "jp": "流派の上位の技は、$n戦闘していくうちに悟っていくだろう。",
-  "en": "",
+  "en": "As you keep fighting, you'll learn the more advanced skills of your style.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:5",
   "offset": 608,
   "jp": "流派のすべての技を悟ると、$nその流派をマスターした事になります。",
-  "en": "",
+  "en": "Once you have grasped every skill of a style, you have mastered that style.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:6",
   "offset": 672,
   "jp": "流派をマスターすれば、$n流派によっては別の『モード』を使う事も$n可能になるわよね。",
-  "en": "",
+  "en": "And once you master it, some styles let you use other 'modes' as well, don't they?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:7",
   "offset": 754,
   "jp": "最初から選べる『修羅（シュラ）』は、$n一度にひとつずつの技を使うモードですが、$n防御シールドが有効な攻防一体型のモードです。",
-  "en": "",
+  "en": "'Standard', which you can choose from the start, is a mode where you use skills one at a time. Your defensive Shields work in it, so it covers both offense and defense.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:8",
   "offset": 878,
   "jp": "それぞれの流派には、$n５段階の防御シールドがある。$n$n防御に成功した場合、$n自分の防御力（DEF)に比例して$n自分が受けるダメージが軽減する。",
-  "en": "",
+  "en": "Every style has five Shield levels.$n$nWhen you defend successfully, the damage you take is reduced in proportion to your defense (DEF).",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:9",
   "offset": 1016,
   "jp": "流派をマスターしてから使えるようになる$n『羅刹（ラセツ）』は、流派のすべての技を$nコンボで一気に使えるようになるが、$n防御シールドが有効でない$n攻撃優先のモードだなんてことは、$n俺でも知ってるぜ！",
-  "en": "",
+  "en": "Then there's 'Combo', which ya get after ya master a style. Lets ya use every skill in the style all at once in one big combo, but your defensive Shields don't work, so it's a mode that puts attackin' first. Hell, even I know that much!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:10",
   "offset": 1212,
   "jp": "敵がシールドを持っている場合、$n普通の攻撃ではそれほどダメージを$n与えられないけど、$n「羅刹」を選べば、連続攻撃ができるから$n一気にシールドを破って、$nダメージを与える事だってできます。",
-  "en": "",
+  "en": "When the enemy has Shields, normal attacks don't do all that much damage. But if you choose \"Combo\", you can attack in a chain, so you can even smash through the Shields in one go and do real damage.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:11",
   "offset": 1398,
   "jp": "また別のモードの『夜叉（ヤシャ）』だが、$n敵の技を予測して反撃ができるというモードだ。",
-  "en": "",
+  "en": "Then there's another mode, 'Counter'. It lets you predict the enemy's skill and strike back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5213:12",
   "offset": 1484,
   "jp": "ただし、魔法系の流派はマスターしても、$n「羅刹」と「夜叉」はないって事も忘れないでね。",
-  "en": "",
+  "en": "But don't forget, magic styles don't have \"Combo\" or \"Counter\", even once you've mastered them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

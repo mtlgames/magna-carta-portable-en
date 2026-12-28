@@ -3,24 +3,24 @@
   "id": "5619:0",
   "offset": 44,
   "jp": "あたしとアサドが、$n大祈願祭に合わせて出発するわ。約束は必ず守る。$nそっちも、あたしの言葉を忘れないで欲しいわね。",
-  "en": "",
+  "en": "Azhadi and I will set out in time for the Great Prayer Festival. I always keep my promises. I should hope you won't forget what I told you, either.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5619:1",
   "offset": 158,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5619:2",
   "offset": 162,
   "jp": "ふふ、$nロッシィがどんな顔で帰ってくるか、見ものね。$n自信満々に出発したのにさ。",
-  "en": "",
+  "en": "Hm hm... I can hardly wait to see the look on Roxy's face when she returns. She was so terribly sure of herself when she left.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

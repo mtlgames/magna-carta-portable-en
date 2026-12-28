@@ -3,63 +3,63 @@
   "id": "5267@20",
   "offset": 20,
   "jp": "ジョシュアの回顧録か…聞いた事がある。$nもともとは彼の生家にあったんだが、$n盗まれて競売にかけられたらしい。",
-  "en": "",
+  "en": "Joshua's memoir... I've heard of it. It was originally kept in the house where he was born, but they say it was stolen and put up for auction.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5267@532",
   "offset": 532,
   "jp": "競売に？",
-  "en": "",
+  "en": "For auction?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5267@1044",
   "offset": 1044,
   "jp": "高値がついたが、バラバラにされて$n数多くの収集家の手に渡ったそうだ。$n君が見たのはその一部だろう。",
-  "en": "",
+  "en": "It fetched a high price, but then it was split up, and the pieces passed to a great many collectors. What you saw must have been one of them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5267@1556",
   "offset": 1556,
   "jp": "という事は、イフェリアのどこかに、$nまだ回顧録が残っているんだな。",
-  "en": "",
+  "en": "Which means the rest of the memoir is still out there, somewhere in Efferia.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5267@2068",
   "offset": 2068,
   "jp": "ああ。収集家にとっては、$n聖者の直筆という点に価値があるから、$n大切に保管しているだろう。$n内容を読んだとしても、$n誰も信じなかっただろうな。$n$n晩年のジョシュアは、$n奇妙な言動ばかりだったそうだから。",
-  "en": "",
+  "en": "Yes. To a collector, its value lies in being written in a saint's own hand, so I'm sure they're keeping it safe. Even if they read what it said, I doubt any of them believed it.$n$nIn his last years, they say, Joshua did and said nothing but strange things.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5267@2580",
   "offset": 2580,
   "jp": "ウワサかと思っていたが、本当だったんだな。$nこの回顧録、残りを探してみる価値はありそうだ。",
-  "en": "",
+  "en": "I thought that was just a rumor, but it was true. Looks like it's worth hunting down the rest of this memoir.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5267@9756",
   "offset": 9756,
   "jp": "ジョシュアの回顧録か…",
-  "en": "",
+  "en": "Joshua's memoir...",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

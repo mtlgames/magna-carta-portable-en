@@ -3,24 +3,24 @@
   "id": "7466:0",
   "offset": 44,
   "jp": "わたし…風月林を$nもっと見回してみたいの、カリンツ。",
-  "en": "",
+  "en": "I... want to look around Fuget Woods some more, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7466:1",
   "offset": 96,
   "jp": "（いまは本部に戻るタイミングではない…）",
-  "en": "",
+  "en": "(Now's not the time to go back to HQ...)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7466:2",
   "offset": 136,
   "jp": "もうちょっと見回すのはだめ？$nそうしたいんだけど…",
-  "en": "",
+  "en": "Can't we look around just a little longer? I'd really like to...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

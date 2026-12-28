@@ -3,16 +3,16 @@
   "id": "11411:0",
   "offset": 32,
   "jp": "こんなに近くにいたとはな…$nここで、息の根を止めてやる。",
-  "en": "",
+  "en": "To think you were this close by... I'll finish you off right here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11411:1",
   "offset": 88,
   "jp": "できるのなら、やってみるがいい。",
-  "en": "",
+  "en": "If you can, go ahead and try.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

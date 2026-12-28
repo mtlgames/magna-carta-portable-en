@@ -3,104 +3,104 @@
   "id": "11500:0",
   "offset": 164,
   "jp": "リース……リース……リース…",
-  "en": "",
+  "en": "Reith... Reith... Reith...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:1",
   "offset": 192,
   "jp": "よくもリースを…！$nお前がリースを殺したんだっ！",
-  "en": "",
+  "en": "How dare you... How dare you do that to Reith...! You killed Reith!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:2",
   "offset": 240,
   "jp": "ゴホッ！　リース！　リースは帰ってくる！$n嘘つくな！　リースは死んでいないっ！",
-  "en": "",
+  "en": "Ghk! Reith! Reith's coming back! Don't lie to me! Reith isn't dead!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:3",
   "offset": 318,
   "jp": "うぐぐっ！！",
-  "en": "",
+  "en": "Nggh!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:4",
   "offset": 330,
   "jp": "これは…リースじゃないっ！！",
-  "en": "",
+  "en": "This... isn't Reith!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:5",
   "offset": 358,
   "jp": "一緒にいられないならっ…$nすべて壊してやる！！",
-  "en": "",
+  "en": "If we can't be together... I'll destroy everything!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:6",
   "offset": 404,
   "jp": "お前…どうしてここにいるんだ？$nリースは死んだ。$n$nファミリアは、主人だけに$n服従するんじゃないのか？",
-  "en": "",
+  "en": "You... Why are you here? Reith is dead.$n$nDoesn't a Familiar obey only its master?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:7",
   "offset": 506,
   "jp": "皮肉だな…お前に助けられるとは。",
-  "en": "",
+  "en": "How ironic... Being saved by you, of all things.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:8",
   "offset": 538,
   "jp": "ここは…風月林？$n昔の風月林じゃないか。",
-  "en": "",
+  "en": "Is this... Fuget Woods? It's Fuget Woods the way it used to be.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:9",
   "offset": 578,
   "jp": "懐かしいな…あの頃が…",
-  "en": "",
+  "en": "It takes me back... Those days...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:10",
   "offset": 600,
   "jp": "リース？$nあの時の女の子は…リースだったのか？$nこんな事を忘れてたなんて…$n俺は大バカ野郎だ！",
-  "en": "",
+  "en": "Reith? The girl from back then... was Reith? How could I have forgotten something like this...? I'm such a damn fool!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:11",
   "offset": 694,
   "jp": "そう…すべてを忘れたとしても、$nお前の事は忘れない。$n何もかもが、望みどおりになると思うなよ。$n大切なものを奪われる苦しみを、$n骨の髄まで味あわせてやる。$nヒューゴ…お前はきっと、後悔する事になるぞ。",
-  "en": "",
+  "en": "That's right... Even if I forget everything else, I won't forget you. Don't think you'll get everything you want. I'll make you feel what it's like to lose everything you hold dear. You'll feel it in your bones. Hugo... You're going to regret this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11500:12",
   "offset": 894,
   "jp": "俺は…夢を見ていたんだろうか？",
-  "en": "",
+  "en": "Was I... dreaming?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

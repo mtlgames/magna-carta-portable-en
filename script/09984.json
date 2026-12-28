@@ -3,40 +3,40 @@
   "id": "9984:0",
   "offset": 68,
   "jp": "ここなの？$n雷の神器があるって場所は？",
-  "en": "",
+  "en": "Is this it? The place where the Sacred Relic of Lightning is?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9984:1",
   "offset": 106,
   "jp": "奥に入ってリアンナの旦那さんの痕跡を$n調べてみましょうよ。",
-  "en": "",
+  "en": "Let's go inside and look for traces of Rianna's husband.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9984:2",
   "offset": 164,
   "jp": "気をつけて。ここはモンスターがいるようだから、$n装備を整えてから入りましょう。",
-  "en": "",
+  "en": "Be careful. There seem to be monsters here, so let us see to our equipment before we go in.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9984:3",
   "offset": 242,
   "jp": "では、雷の神器を探しに行きましょうか！",
-  "en": "",
+  "en": "Then let's go and find the Sacred Relic of Lightning!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9984:4",
   "offset": 280,
   "jp": "よし、行くぞ。",
-  "en": "",
+  "en": "All right, let's go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

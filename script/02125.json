@@ -3,80 +3,80 @@
   "id": "2125:0",
   "offset": 128,
   "jp": "クリスさん…これで何回目でしょうね。",
-  "en": "",
+  "en": "Chris-san... How many times does this make, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125:1",
   "offset": 164,
   "jp": "たっはっはっはっ…$n逃走用にブースターなんかをつけたのが、$n裏目にでちゃったかなぁ。",
-  "en": "",
+  "en": "Tah ha ha ha... Maybe sticking on boosters for the getaway kind of backfired on me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125:2",
   "offset": 248,
   "jp": "でもおかげで、隊長を助けられたじゃないですか。$nクリスさんホントにすごいですよ！$n発明ができる上に、弓も上手なんですから。",
-  "en": "",
+  "en": "But thanks to them, we were able to save the captain. You really are amazing, Chris-san! You can invent things, and you're good with a bow on top of that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125:3",
   "offset": 370,
   "jp": "なっはっはっはっはっ。$n天才、とでも呼んでくれ。",
-  "en": "",
+  "en": "Nah ha ha ha ha! Do feel free to call me a genius.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125:4",
   "offset": 418,
   "jp": "もうちょっとで、みんなで仲良く…$nあの世へ逝くところでしたけどね…",
-  "en": "",
+  "en": "Of course, we did almost take a nice little trip together... to the next world...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125:5",
   "offset": 484,
   "jp": "は、はははは…はは…はぁ。",
-  "en": "",
+  "en": "Ha, ha ha ha... ha ha... haah.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125:6",
   "offset": 510,
   "jp": "大丈夫か？",
-  "en": "",
+  "en": "Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125:7",
   "offset": 520,
   "jp": "カリンツは？　ケガしているでしょう？$n治してあげようか？",
-  "en": "",
+  "en": "What about you, Calintz? You're hurt, aren't you? Do you want me to heal you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125:8",
   "offset": 576,
   "jp": "平気だ。たいした事ない。",
-  "en": "",
+  "en": "I'm fine. It's nothing serious.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2125:9",
   "offset": 600,
   "jp": "不時着という予想外のアクシデントに$n見舞われたが…ここからなら、$nレスターは目と鼻の先だぜぇ。",
-  "en": "",
+  "en": "So we had a little... unscheduled landing. But lucky for us, Lester's just a stone's throw from here!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,32 +3,32 @@
   "id": "14378:0",
   "offset": 56,
   "jp": "それでは、これで失礼します。",
-  "en": "",
+  "en": "With that, I'll be on my way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14378:1",
   "offset": 84,
   "jp": "そうか。$nどんな知らせが届くか、楽しみにしているぞ。",
-  "en": "",
+  "en": "I see. I look forward to whatever news may reach me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14378:2",
   "offset": 136,
   "jp": "うまくいった？",
-  "en": "",
+  "en": "Did it go well?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14378:3",
   "offset": 150,
   "jp": "まぁ、そうだな。",
-  "en": "",
+  "en": "Yeah, I guess it did.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

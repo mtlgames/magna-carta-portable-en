@@ -3,24 +3,24 @@
   "id": "15897:0",
   "offset": 44,
   "jp": "【我執の歴史】$n人間とヤソンが戦争を始めたきっかけについては$n色々な仮説があるが、もっとも説得力があるのは$nヤソンが人間の村を焼き尽くした事件が$n原因だという仮説である。$nこの事件から人間の中では$n報復を主張する声が高まり、",
-  "en": "",
+  "en": "'A History of Obstinacy'$nMany theories seek to explain how the war between humans and Yason began. The most convincing holds that the Yason burned a human village to the ground. In the aftermath, more and more humans demanded revenge,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15897:1",
   "offset": 268,
   "jp": "結局戦争にまで発展したという。$nしかし、当時のこの事件に関しては$nいくつかの疑問が残る。$n一つは、当時のヤソンは$n火を嫌っていたということである。$n火を嫌う種族がわざわざ火を使って$n人間の村を焼き尽くすのが可能なのか？",
-  "en": "",
+  "en": "and in the end, they say, it developed into war. However, several questions remain about this incident. One is that the Yason of the time hated fire. Is it possible that a race that hated fire would go out of its way to use fire to burn a human village to the ground?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15897:2",
   "offset": 486,
   "jp": "なぜそのような方法を使ったのか？$n結局、人間とヤソンの戦争は初めから$n何か気になる展開を見せていたのである。",
-  "en": "",
+  "en": "And why would they have used such a method? In the end, the war between humans and Yason took a somewhat suspicious course from the very beginning.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

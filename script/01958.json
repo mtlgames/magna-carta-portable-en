@@ -3,56 +3,56 @@
   "id": "1958:0",
   "offset": 92,
   "jp": "よくもここまで。",
-  "en": "",
+  "en": "So you've made it this far.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1958:1",
   "offset": 108,
   "jp": "貴様…四天王か。",
-  "en": "",
+  "en": "You... One of the Four Warriors?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1958:2",
   "offset": 124,
   "jp": "いかにも。俺は四天王筆頭のオルハだ。$n紅の旋風にはこれまで部下達が$nずいぶん世話になったそうだな。",
-  "en": "",
+  "en": "Indeed. I am Orha, first among the Four Warriors. I hear the Tears of Blood has given my men no end of trouble.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1958:3",
   "offset": 222,
   "jp": "お互いさまだ。",
-  "en": "",
+  "en": "Your men have given us plenty of trouble, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1958:4",
   "offset": 236,
   "jp": "だが、お前達はここまでだ。$nすでに女王陛下は人間どもの$n企みを見抜いておられる。",
-  "en": "",
+  "en": "But this is as far as you go. Her Majesty the Queen has already seen through what you humans are plotting.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1958:5",
   "offset": 316,
   "jp": "見抜いたところで、大魔法を防ぐすべはないぞ。",
-  "en": "",
+  "en": "Seeing through it won't help you. There's no way to stop the great magic.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1958:6",
   "offset": 360,
   "jp": "防ぐさ、あのお方なら。",
-  "en": "",
+  "en": "Her Majesty will stop it. Of that I'm certain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

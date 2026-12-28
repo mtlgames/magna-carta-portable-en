@@ -3,81 +3,81 @@
   "id": "6068:0",
   "offset": 164,
   "jp": "真っ先に…お前を殺しておくべきだった。",
-  "en": "",
+  "en": "You... I should've killed you first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:1",
   "offset": 202,
   "jp": "アグレイアン！",
-  "en": "",
+  "en": "Agreian!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:2",
   "offset": 216,
   "jp": "アグレイアン！　大丈夫か？",
-  "en": "",
+  "en": "Agreian! Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:3",
   "offset": 242,
   "jp": "あぁ、大丈夫だ。",
-  "en": "",
+  "en": "Yes, I'm fine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:4",
   "offset": 258,
   "jp": "男のプロポーズなんてごめんだと言ったら$n殺されそうになったよ。",
-  "en": "",
+  "en": "I told him I had no intention of marrying a man, and he very nearly killed me for it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:5",
   "offset": 320,
   "jp": "うひゃあ、ふられ男の暴れっぷりはスゴイねぇ。$nところで最近、大寺院はブラストワームも$n受け入れてるのか？",
-  "en": "",
+  "en": "Whew, a jilted man sure can throw a fit. By the way, is the Great Temple taking in Blast Worms these days?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:6",
   "offset": 424,
   "jp": "バカ、そんなわけないだろうが！",
-  "en": "",
+  "en": "'Course it ain't, you idiot!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:7",
   "offset": 454,
   "jp": "奴を捕まえてくる。",
-  "en": "",
+  "en": "I'll go catch him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:8",
   "offset": 472,
   "jp": "あいつは…知っていた。マグナカルタの事を。$n俺達がなぜ救援の光を$n集めようとしているかを。",
-  "en": "",
+  "en": "He... knew. About the Magna Carta. About why we are trying to gather the Light of Salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:9",
   "offset": 562,
   "jp": "わかった。ならば永遠に口をふさいでやる。$n奴はヤソンロベンに帰れないだろう。",
-  "en": "",
+  "en": "Got it. Then I'll shut his mouth for good. He won't make it back to Yason-Roven.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:10",
@@ -92,16 +92,16 @@
   "id": "6068:11",
   "offset": 643,
   "jp": "カリンツ…無理はするなよ。",
-  "en": "",
+  "en": "Calintz... don't push yourself too hard.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6068:12",
   "offset": 669,
   "jp": "お前がやられた分、必ず返してやる。",
-  "en": "",
+  "en": "I'll pay him back for what he did to you. Count on it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

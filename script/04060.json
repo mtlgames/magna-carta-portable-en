@@ -3,104 +3,104 @@
   "id": "4060:0",
   "offset": 164,
   "jp": "隊長に対する仲間の『友好度』$nというものがあります。$nこれは『キャンプモード』で調整します。$n『キャンプモード』に入るには、$nセーブポイントに接触して○ボタンを$n押して下さい。",
-  "en": "",
+  "en": "Your companions each have a level of 'Friendship' toward you, Captain. You can adjust it in 'Camp Mode'. To enter 'Camp Mode', touch a Save Point and press the ○ button.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:1",
   "offset": 340,
   "jp": "『キャンプモード』に入ったら、$nパーティーの仲間のうちのひとりを選んで、$n会話をしたりプレゼントをあげる事ができます。",
-  "en": "",
+  "en": "Once you're in 'Camp Mode', you can choose one of the companions in your party and talk with them or give them a gift.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:2",
   "offset": 458,
   "jp": "会話の時には、どういう答えを$n選んだかによって、また、プレゼントの時には、$nどういうものをあげたかによって、$nその仲間の隊長への『友好度』が変わります。",
-  "en": "",
+  "en": "That companion's 'Friendship' toward you will change depending on which answers you choose when you talk, and on what you give them as a gift.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:3",
   "offset": 610,
   "jp": "何をしたかによって、『友好度』は、$n上がる事もあれば下がる事もあります。",
-  "en": "",
+  "en": "Depending on what you do, 'Friendship' can go up, but it can also go down.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:4",
   "offset": 682,
   "jp": "『友好度』は、戦闘でどれだけ行動できるかを$nしめす『統率力』に影響を与えます。$n$nたとえば、『友好度』が高いと、$n『統率力』が同じ時でも、さらに$n多くの行動をとる事ができるのです。",
-  "en": "",
+  "en": "'Friendship' affects 'Leadership', which shows how much you can do in battle.$n$nFor example, when 'Friendship' is high, you can take more actions with the same amount of 'Leadership'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:5",
   "offset": 862,
   "jp": "ですが、会話やプレゼントで変わる$n『友好度』は、一時的な感情なので、$n$n時間がたつにつれて、$n本来の感情に戻っていきます。",
-  "en": "",
+  "en": "However, changes in 'Friendship' from conversations and gifts are only temporary.$n$nOver time, each companion's 'Friendship' will gradually return to its original level.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:6",
   "offset": 984,
   "jp": "それから、注意しなければいけない事は、$nプレゼントで『友好度』を上げようとするとき、$nひとりの仲間にだけ連続してプレゼントをしても$n効果は期待できません。",
-  "en": "",
+  "en": "There's one more thing to watch out for. When you want to raise 'Friendship' with gifts, giving one after another to the same companion won't have much effect.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:7",
   "offset": 1138,
   "jp": "おいしい料理でも$nいつも食べていれば、飽きちゃいますよね。$nまぁ、それと同じ事です。",
-  "en": "",
+  "en": "Even the most delicious food gets boring if you eat it all the time, doesn't it? Well, it's the same thing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:8",
   "offset": 1222,
   "jp": "あと『キャンプモード』では、$n仲間の『友好度』の他にも、$nいろんな情報がわかります。$n時々、チェックしてみてください。",
-  "en": "",
+  "en": "Besides your companions' 'Friendship', you can find all sorts of other information in 'Camp Mode'. Please check it from time to time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:9",
   "offset": 1340,
   "jp": "隊長、ところで、$n『キャンプモード』については、$nご存知でしょうか？",
-  "en": "",
+  "en": "By the way, Captain, do you know about 'Camp Mode'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:10",
   "offset": 1408,
   "jp": "いや、知らない。",
-  "en": "",
+  "en": "No, I don't.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:11",
   "offset": 1424,
   "jp": "ああ、知っている。",
-  "en": "",
+  "en": "Yeah, I know about it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4060:12",
   "offset": 1442,
   "jp": "さすがですね、隊長！　では、行きましょうか。",
-  "en": "",
+  "en": "I knew you would, Captain! Well then, shall we go?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

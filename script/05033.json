@@ -3,16 +3,16 @@
   "id": "5033:0",
   "offset": 32,
   "jp": "なんの反応もない。ただの本のようだ。",
-  "en": "",
+  "en": "There is no reaction. It seems to be an ordinary book.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5033:1",
   "offset": 68,
   "jp": "なんの反応もないが、どこか怪しい。",
-  "en": "",
+  "en": "There is no reaction, but something about it is suspicious.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

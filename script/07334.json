@@ -3,18 +3,18 @@
   "id": "7334@20",
   "offset": 20,
   "jp": "できれば、あの恐ろしいファミリアとは$n出くわしたくないな。",
-  "en": "",
+  "en": "If I can help it, I'd rather not run into that horrible Familiar.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7334@9756",
   "offset": 9756,
   "jp": "できれば、あの恐ろしいファミリアとは$n出くわしたくないな。",
-  "en": "",
+  "en": "If I can help it, I'd rather not run into that horrible Familiar.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

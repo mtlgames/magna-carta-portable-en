@@ -3,18 +3,18 @@
   "id": "13367@12",
   "offset": 12,
   "jp": "晴陰道場・流派継承",
-  "en": "",
+  "en": "Seiin Dojo: Master",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13367@316",
   "offset": 316,
   "jp": "流派継承の試練をクリアする$nためには、道場の最高師範に$n勝たなければなりません。$n水連流は青術ですので、$n青術の使えるキャラクターのみ$n選べます。$nなお、師範の７回の攻撃に$n耐えてもクリアとなります。",
-  "en": "",
+  "en": "To pass the Master trial and inherit the style, you must defeat the dojo's head instructor. Suiren is a Blue Magic style, so only characters who can use Blue Magic can be selected. Withstanding 7 of the instructor's attacks also clears it.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

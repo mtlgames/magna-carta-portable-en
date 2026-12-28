@@ -3,54 +3,54 @@
   "id": "11175@40",
   "offset": 40,
   "jp": "早くアレックス様を迎えに行きましょう。",
-  "en": "",
+  "en": "Let's hurry and go get Alex-sama.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11175@588",
   "offset": 588,
   "jp": "アレックス様をアマバト大寺院までお送りしよう。",
-  "en": "",
+  "en": "Let's escort Alex-sama to the Great Temple of Amabat.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11175@1136",
   "offset": 1136,
   "jp": "では、アグレイアン将軍のところに$n行ってみようか。",
-  "en": "",
+  "en": "Well then, shall we go to General Agreian?",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11175@1684",
   "offset": 1684,
   "jp": "早く将軍を襲撃した奴を捕まえに行こう。$nまだそんなに遠くまでは行ってないはずだ。",
-  "en": "",
+  "en": "Let's hurry and catch whoever attacked the general. He can't have gotten that far yet.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11175@2232",
   "offset": 2232,
   "jp": "あいつ…絶対許せない。$n俺が地獄まで追って行く。",
-  "en": "",
+  "en": "That bastard... I'll never forgive him. I'll chase him all the way to hell.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11175@2780",
   "offset": 2780,
   "jp": "多分、あいつはヤソンロベンの方にいったはずだ。$n南の方にずっと行ってみるか。エフォートの方に。",
-  "en": "",
+  "en": "He probably went toward Yason-Roven. Let's keep heading south toward Efor.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

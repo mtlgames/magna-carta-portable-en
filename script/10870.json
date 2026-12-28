@@ -3,72 +3,72 @@
   "id": "10870:0",
   "offset": 116,
   "jp": "クソッ！　この野郎！",
-  "en": "",
+  "en": "Damn it! You bastard!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10870:1",
   "offset": 136,
   "jp": "手間取らせやがって！",
-  "en": "",
+  "en": "You've wasted enough of my time!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10870:2",
   "offset": 156,
   "jp": "これで…最後だ！",
-  "en": "",
+  "en": "This... ends it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10870:3",
   "offset": 172,
   "jp": "二人ともやめて！",
-  "en": "",
+  "en": "Stop it, both of you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10870:4",
   "offset": 188,
   "jp": "下がってろ！　お前と戦うつもりはないっ！",
-  "en": "",
+  "en": "Stand back! I have no intention of fighting you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10870:5",
   "offset": 228,
   "jp": "もらったぁ。",
-  "en": "",
+  "en": "You're mine!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10870:6",
   "offset": 240,
   "jp": "ア…アスタル…？",
-  "en": "",
+  "en": "A... Astal...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10870:7",
   "offset": 256,
   "jp": "リアンナ！",
-  "en": "",
+  "en": "Rianna!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10870:8",
   "offset": 266,
   "jp": "貴様っ…正気か？",
-  "en": "",
+  "en": "You bastard... Have you lost your mind?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

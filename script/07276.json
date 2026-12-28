@@ -3,18 +3,18 @@
   "id": "7276@20",
   "offset": 20,
   "jp": "バイルックスに行くといい。$nあそこは情報が集まるところだからな。",
-  "en": "",
+  "en": "You should go to Bairux. That's a good place to pick up information.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7276@9756",
   "offset": 9756,
   "jp": "バイルックスに行くといい。$nあそこは情報が集まるところだからな。",
-  "en": "",
+  "en": "You should go to Bairux. That's where information gathers.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

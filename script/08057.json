@@ -3,104 +3,104 @@
   "id": "8057:0",
   "offset": 164,
   "jp": "なぁみんな…$n俺、いまものすごく重要な問題に$n気づいてしまったんだが。",
-  "en": "",
+  "en": "Hey, everybody... I've just realized something terribly important.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:1",
   "offset": 234,
   "jp": "言うな！　山脈を越えたばっかりなのに$n疲れて死にそうだ。",
-  "en": "",
+  "en": "Don't say it! We just got over those mountains, and I'm dead on my feet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:2",
   "offset": 290,
   "jp": "そうだよ！　あんたが考えつく事なんて$nろくな事じゃないね！",
-  "en": "",
+  "en": "Yeah! Nothing you come up with is ever any good!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:3",
   "offset": 348,
   "jp": "山脈を越えながら考えたんだけどぉ…$n隊長を助けたら…また俺達はあの山を$n越えなきゃいけないんだよなぁ？",
-  "en": "",
+  "en": "I was thinking about it while we were crossing the mountains, and, weeell... once we save the captain... we've got to cross those mountains all over again, don't we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:4",
   "offset": 450,
   "jp": "うわあぁぁ！　くそぉ！",
-  "en": "",
+  "en": "Uwaaagh! Dammit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:5",
   "offset": 472,
   "jp": "想像しちまったじゃねえかっ！$nだから言うなっていったのに！",
-  "en": "",
+  "en": "Now ya went and made me picture it! That's why I told ya not to say it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:6",
   "offset": 530,
   "jp": "さあ、これからが本番よ。$n私達は、とうとうヤソンの土地に入り込んだのよ。",
-  "en": "",
+  "en": "All right, this is where things get serious. We've finally made it into Yason territory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:7",
   "offset": 602,
   "jp": "本気で命がけになるから覚悟しろ。",
-  "en": "",
+  "en": "From here on, we'll be putting our lives on the line for real, so brace yourselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:8",
   "offset": 634,
   "jp": "うっ……っ！",
-  "en": "",
+  "en": "Ngh... Ah!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:9",
   "offset": 646,
   "jp": "どうした！？　リース、大丈夫か？",
-  "en": "",
+  "en": "What's wrong!? Reith, are you okay?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:10",
   "offset": 678,
   "jp": "記憶が…戻っている…？",
-  "en": "",
+  "en": "My memory... is coming back...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:11",
   "offset": 700,
   "jp": "リースさん、どうしたの？　苦しいの？",
-  "en": "",
+  "en": "Reith-san, what is it? Are you in pain?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8057:12",
   "offset": 736,
   "jp": "ううん。大丈夫…ごめん…$nみんな…ごめんなさい…",
-  "en": "",
+  "en": "No. I'm fine... I'm sorry... Everyone... I'm so sorry...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

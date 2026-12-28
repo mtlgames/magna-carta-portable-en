@@ -3,40 +3,40 @@
   "id": "5300:0",
   "offset": 68,
   "jp": "エントレス砂漠へ本当に行くの？$n行っても意味がないわ。",
-  "en": "",
+  "en": "Are you really going to the Entress Desert? There's no point in going there, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5300:1",
   "offset": 122,
   "jp": "はやくノティアに急ごう。$n他へ立ち寄るヒマはない。",
-  "en": "",
+  "en": "Let's hurry to Notia. There's no time to stop off anywhere else.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5300:2",
   "offset": 172,
   "jp": "早くリースにも知らせないと！",
-  "en": "",
+  "en": "We have to hurry and let Reith know, too!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5300:3",
   "offset": 200,
   "jp": "おい、まだこの辺りで$nやるべき事が残ってるんだぜ？",
-  "en": "",
+  "en": "Hey, we still got stuff to do around here, ya know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5300:4",
   "offset": 250,
   "jp": "ブロンクス様のお宅は宿と医院を兼ねて$nいるのです。レミエの南東にあります。$n早く探してみましょう。",
-  "en": "",
+  "en": "Bronx-sama's home serves as both an inn and a clinic. It is in the southeast of Remie. Let us hurry and look for it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

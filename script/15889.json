@@ -3,16 +3,16 @@
   "id": "15889:0",
   "offset": 32,
   "jp": "【美食家のためのマラカット特選料理】$n…このような物以外にも、マラカットが誇る$n料理は数多い。森で狩ったウズラを$n季節酒に漬けた後、スモモの実の煮物と$n一緒に蒸した料理は、マラカットでは$nめずらしくない家庭料理の一つである。",
-  "en": "",
+  "en": "'Maracatte Specialties for the Gourmet'$n...Maracatte boasts many other fine dishes as well. One common household favorite is wild quail from the forest, marinated in seasonal liquor and steamed with stewed plums.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15889:1",
   "offset": 256,
   "jp": "他にも森で狩った猪のモモ肉を$n塩漬けして、これを薄くスライスして、$n香料と澄んだ油で炒めた豆を入れて…",
-  "en": "",
+  "en": "Another uses the thigh of a wild boar hunted in the forest. It is salted, then sliced thin, and beans fried in spices and clear oil are added...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

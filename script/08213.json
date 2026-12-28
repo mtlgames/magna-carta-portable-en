@@ -3,208 +3,208 @@
   "id": "8213:0",
   "offset": 320,
   "jp": "やめろっ！！",
-  "en": "",
+  "en": "Stop!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:1",
   "offset": 332,
   "jp": "久しぶりだな。元気だったか？",
-  "en": "",
+  "en": "It has been a while. Have you been well?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:2",
   "offset": 360,
   "jp": "おかげさまで元気すぎるぐらいだ。$nお前をぶっ飛ばせると思うたび$nワクワクしてたぜ。",
-  "en": "",
+  "en": "Almost too well, thanks to you. I've been itching for the chance to knock you flat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:3",
   "offset": 442,
   "jp": "彼女はいないようだな。",
-  "en": "",
+  "en": "It seems she is not here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:4",
   "offset": 464,
   "jp": "リースに指一本でも触れてみろ。$n地獄を見せてやるからな。",
-  "en": "",
+  "en": "Lay one finger on Reith, and I'll show you hell.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:5",
   "offset": 520,
   "jp": "警告したいのはこっちの方だ。$n…あれを見てもそんなことが言えるか？",
-  "en": "",
+  "en": "I am the one giving the warnings here. ...Can you still talk like that after seeing this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:6",
   "offset": 586,
   "jp": "セコい野郎だ！",
-  "en": "",
+  "en": "You dirty coward!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:7",
   "offset": 600,
   "jp": "お前が私と来るのなら、$n他の人間はみな無事でいられる。",
-  "en": "",
+  "en": "If you come with me, all of the others will be left unharmed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:8",
   "offset": 654,
   "jp": "ヤソンの言う事を、信じると思うか？",
-  "en": "",
+  "en": "You think I'd believe anything a Yason says?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:9",
   "offset": 688,
   "jp": "信じようと信じまいとそれはお前の自由だ。$nしかし、お前には選択の余地などない。 ",
-  "en": "",
+  "en": "Believe it or not, as you please. But you have no choice in the matter. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:10",
   "offset": 767,
   "jp": "しかし、お前には選択の余地などない。",
-  "en": "",
+  "en": "But you have no choice in the matter.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:11",
   "offset": 803,
   "jp": "卑怯だぞ！！",
-  "en": "",
+  "en": "That's low!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:12",
   "offset": 815,
   "jp": "私の提案を拒めば、人質を一人ずつ殺す。$nお前達が余計な真似をしても彼らは死ぬ。$n$nしかし、カリンツが私と共に来るなら$nみな生き残ることができる。$nどちらが賢明なのかは、目に見えているだろう？",
-  "en": "",
+  "en": "If you refuse my offer, I will kill the hostages one by one. If any of you try anything, they die as well.$n$nBut if Calintz comes with me, everyone gets to live. It is plain to see which is the wiser choice, is it not?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:13",
   "offset": 1005,
   "jp": "お前たちが余計な真似をしても彼らは死ぬ。$n",
-  "en": "",
+  "en": "If any of you try anything, they die as well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:14",
   "offset": 1047,
   "jp": "しかし、カリンツが私とともに来るなら$nみな生き残ることができる。",
-  "en": "",
+  "en": "But if Calintz comes with me, everyone gets to live.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:15",
   "offset": 1111,
   "jp": "どちらが賢明なのかは、目に見えているだろう？",
-  "en": "",
+  "en": "It is plain to see which is the wiser choice, is it not?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:16",
   "offset": 1155,
   "jp": "わかった。降伏する。$nその代わり約束は守ってもらうぞ。",
-  "en": "",
+  "en": "All right. I surrender. But you'd better keep your promise.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:17",
   "offset": 1209,
   "jp": "もちろんさ。俺とてここで長居する気はない。$nヤソンロベンを留守にして来たのだからな。$n$n…総員、帰還するぞ！",
-  "en": "",
+  "en": "Of course. I have no wish to linger here, either. I have been away from Yason-Roven long enough.$n$n...All troops, return to base!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:18",
   "offset": 1317,
   "jp": "ヤソンロベンを留守にして来たのだからな。",
-  "en": "",
+  "en": "I have been away from Yason-Roven long enough.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:19",
   "offset": 1357,
   "jp": "総員、帰還するぞ！",
-  "en": "",
+  "en": "All troops, we are going home!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:20",
   "offset": 1375,
   "jp": "紅の旋風は、現時点をもって解散する。",
-  "en": "",
+  "en": "As of this moment, the Tears of Blood is disbanded.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:21",
   "offset": 1411,
   "jp": "なんだって？",
-  "en": "",
+  "en": "What did you say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:22",
   "offset": 1423,
   "jp": "なんですって！？",
-  "en": "",
+  "en": "You can't mean that!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:23",
   "offset": 1439,
   "jp": "リースという女にも用がある。$nリースをヤソンロベンまで連れてくれば$nリースとカリンツ、二人の無事は保証する。$nもちろん、俺のこの提案を呑むかどうかは$nお前達次第だ。",
-  "en": "",
+  "en": "I also have business with the woman called Reith. If you bring Reith to Yason-Roven, I guarantee the safety of both Reith and Calintz. Of course, whether you accept my offer is up to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:24",
   "offset": 1603,
   "jp": "リースをヤソンロベンまで連れてくれば$nリースとカリンツ、二人の無事は保証する。",
-  "en": "",
+  "en": "If you bring Reith to Yason-Roven, I guarantee the safety of both Reith and Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8213:25",
   "offset": 1681,
   "jp": "もちろん、俺のこの提案を呑むかどうかは$nお前たち次第だ。",
-  "en": "",
+  "en": "Of course, whether you accept my offer is up to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,48 +3,48 @@
   "id": "2147:0",
   "offset": 80,
   "jp": "どうだ、$nアゼルの具合は？",
-  "en": "",
+  "en": "How is Azel?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2147:1",
   "offset": 106,
   "jp": "応急処置は終わったわ。あとは意識が戻れば…$nでも、ここでは負傷兵が多すぎて、$nアゼルまで診てもらえる余裕はないみたいね。$n本部に戻ったほうがいいかもしれないわ。",
-  "en": "",
+  "en": "I've given him first aid. Now we just have to wait for him to wake up... But there are so many wounded soldiers here, I don't think anyone has time to treat Azel. Maybe we'd better head back to Headquarters.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2147:2",
   "offset": 266,
   "jp": "そうか…$n君も疲れただろう。俺が交代する。$n…少し休むといい。",
-  "en": "",
+  "en": "I see... You must be tired, too. I'll take over. ...Get some rest.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2147:3",
   "offset": 328,
   "jp": "あなたこそ、ひどい顔よ。$n何かあったの？",
-  "en": "",
+  "en": "You're the one who looks terrible. Did something happen?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2147:4",
   "offset": 368,
   "jp": "いや、何も。 ",
-  "en": "",
+  "en": "No. Nothing. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2147:5",
   "offset": 381,
   "jp": "…じゃあ、ちょっと仮眠でもとろうかな。$nあと、お願いね。",
-  "en": "",
+  "en": "...Well then, maybe I'll go take a little nap. I leave him to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

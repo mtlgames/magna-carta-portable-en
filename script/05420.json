@@ -3,320 +3,320 @@
   "id": "5420:0",
   "offset": 488,
   "jp": "闇のヤソンか…光の樹が封印されてたあと、$nエペンタードから追放されたんだよな。",
-  "en": "",
+  "en": "The Dark Yason, huh... After the Tree of Light was sealed, they got banished from Epentar, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:1",
   "offset": 566,
   "jp": "その悲劇のさ中、一部の闇のヤソンは北へ逃げ、$n人間の目が届かないところに隠れ住んだというよ。",
-  "en": "",
+  "en": "They say that in the middle of that tragedy, some of the Dark Yason fled north and hid themselves away where no human would see them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:2",
   "offset": 658,
   "jp": "たまに人間に見つかって殺されたりもした$nようだけど、生きのびた者も多かったそうだ。",
-  "en": "",
+  "en": "Seems humans found some of them now and then and killed them, but I hear plenty of others survived.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:3",
   "offset": 740,
   "jp": "彼らの多くは静かな田舎で人間と同化して$n生活してるんじゃないかな？$n人目につかない田舎の方なら、ありえる話だ。",
-  "en": "",
+  "en": "I bet a lot of them have settled down in the quiet countryside and blended in with the humans. Out there, away from prying eyes, it's certainly possible.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:4",
   "offset": 850,
   "jp": "カンの嵐が神器に関わる現象だという仮説が、$n有力みたいですね。",
-  "en": "",
+  "en": "The leading theory seems to be that the Chi storms have something to do with a Sacred Relic.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:5",
   "offset": 912,
   "jp": "ある程度は、事実とされているようですよ。",
-  "en": "",
+  "en": "I hear it's been accepted as fact, up to a point.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:6",
   "offset": 952,
   "jp": "しかし、異常気象を起こすほどの神器だなんて…",
-  "en": "",
+  "en": "But a Sacred Relic that could cause such freak weather...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:7",
   "offset": 996,
   "jp": "そんな神器を武器として使ったら、$nすごい威力でしょうね。",
-  "en": "",
+  "en": "If someone used a Sacred Relic like that as a weapon, its power would be incredible.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:8",
   "offset": 1052,
   "jp": "クリスの奴！$nまた変な発明品を作ろうとしてるんだよ！",
-  "en": "",
+  "en": "That damn Chris! He's trying to build another one of his weird inventions!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:9",
   "offset": 1104,
   "jp": "大迷惑だよ、まったく。$n誰かあいつを止められる人間はいないのかね？",
-  "en": "",
+  "en": "He's a total nuisance, I swear. Isn't there anybody who can stop that guy?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:10",
   "offset": 1170,
   "jp": "迷惑かけずに、おとなしく故郷にでも$n帰ってくれたら、紅の旋風全員が$nクリスを好きになると思うがね。",
-  "en": "",
+  "en": "If he'd quit bothering people and just go home like a good boy, I bet everyone in the Tears of Blood would come to love Chris.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:11",
   "offset": 1268,
   "jp": "会って５分で相手を敵にするのも才能でしょうが、$nそばにいる人間としては疲れますね。",
-  "en": "",
+  "en": "I suppose it takes talent to make an enemy of someone five minutes after meeting them. It's exhausting being around him, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:12",
   "offset": 1350,
   "jp": "そういや、クリスの故郷ってマラカット$nだったっけ？　マラカットの人間って$nあんな性格じゃないはずなんだけどなぁ。",
-  "en": "",
+  "en": "Come to think of it, Chris is from Maracatte, isn't he? Funny, I didn't think people from Maracatte were like that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:13",
   "offset": 1462,
   "jp": "この前、ブロンクス先生にみて頂きましたよ。",
-  "en": "",
+  "en": "Dr. Bronx saw me the other day.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:14",
   "offset": 1504,
   "jp": "なんと言うか、とても徳のあるお方のようでした。$n会ってみれば、頼りになる先生だって$nわかると思います。",
-  "en": "",
+  "en": "How should I put it... He struck me as a man of great virtue. Once you meet him, I think you'll see that he's a doctor you can rely on.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:15",
   "offset": 1606,
   "jp": "あっという間に、治療は終わってしまったんですよ。",
-  "en": "",
+  "en": "The treatment was over before I knew it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:16",
   "offset": 1654,
   "jp": "ヤソンへの復讐が終わらない限り、$n私は絶対に戦いを止めません。",
-  "en": "",
+  "en": "Until I have had my revenge on the Yason, I will never stop fighting.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:17",
   "offset": 1716,
   "jp": "私の夫が殺されたんです。$nあの四天王…忘れられない名前…キャリアン！",
-  "en": "",
+  "en": "My husband was murdered. By one of those Four Warriors... a name I can never forget... Carian!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:18",
   "offset": 1784,
   "jp": "信じられないほど邪悪で残酷な女でした。",
-  "en": "",
+  "en": "She was an unbelievably wicked, cruel woman.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:19",
   "offset": 1822,
   "jp": "どうして連合軍は、$n私達、紅の旋風を嫌うんだろうね？",
-  "en": "",
+  "en": "Why does the Alliance hate us in the Tears of Blood so much, huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:20",
   "offset": 1874,
   "jp": "危険で大変で不可能な仕事は、ぜーんぶ私達に$n押しつけるくせに、裏ではカゲグチなんか叩いて。$nあー腹が立つ！",
-  "en": "",
+  "en": "They dump every last dangerous, difficult, impossible job on us, and then they go bad-mouthing us behind our backs. Argh, it makes me so mad!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:21",
   "offset": 1980,
   "jp": "連合軍がまともな援助をよこさないから、$nこんな捨てられた寺院を修理して$n住んでいるじゃないか？",
-  "en": "",
+  "en": "Why do you think we had to fix up this abandoned temple and live here? Because the Alliance won't give us any decent support!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:23",
   "offset": 2074,
   "jp": "雑貨屋",
-  "en": "",
+  "en": "General Store",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:24",
   "offset": 2080,
   "jp": "道具屋",
-  "en": "",
+  "en": "Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:25",
   "offset": 2086,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:26",
   "offset": 2104,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:27",
   "offset": 2128,
   "jp": "全品目２５％割引サービス中です。",
-  "en": "",
+  "en": "Everything is now on sale at 25 percent off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:28",
   "offset": 2160,
   "jp": "全品目１０％割引サービス中です。",
-  "en": "",
+  "en": "Everything is now on sale at 10 percent off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:29",
   "offset": 2192,
   "jp": "占い屋",
-  "en": "",
+  "en": "Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:30",
   "offset": 2198,
   "jp": "商人",
-  "en": "",
+  "en": "Merchant",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:31",
   "offset": 2202,
   "jp": "工房の主人",
-  "en": "",
+  "en": "Workshop Owner",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:32",
   "offset": 2212,
   "jp": "フェイセン火山に行った事ありますか？",
-  "en": "",
+  "en": "Have you ever been to Mt. Feissen?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:33",
   "offset": 2248,
   "jp": "行商の友達が行った事があるのですが、$nあの火山の中心部に何だか変わった$n部屋みたいな空間があるそうなんです。",
-  "en": "",
+  "en": "A peddler friend of mine has, and he says there's an odd space like a room, right in the heart of the volcano.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:34",
   "offset": 2356,
   "jp": "いまは活火山になって行けませんけど、$nあそこは人為的に作られた空間らしいですよ。",
-  "en": "",
+  "en": "The volcano is active now, so nobody can go there, but apparently that chamber was built deliberately.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:35",
   "offset": 2436,
   "jp": "フェイセン火山の位置ですか？",
-  "en": "",
+  "en": "Where is Mt. Feissen, you ask?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:36",
   "offset": 2464,
   "jp": "たしか、ヤソンロベン領土の$nアムロンドの森付近でしたっけ。",
-  "en": "",
+  "en": "If I remember right, it's near Amrond Woods, in Yason-Roven territory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:37",
   "offset": 2522,
   "jp": "えええっ、本当に行くんですか？$nあそこは危ないですよ。",
-  "en": "",
+  "en": "Whaaat, you're really going? It's dangerous there, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:38",
   "offset": 2576,
   "jp": "ノティアの火の英雄の生家に$n行った事はありますか？",
-  "en": "",
+  "en": "Have you ever been to the house in Notia where the Fire Hero was born?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:39",
   "offset": 2626,
   "jp": "前のあの家の管理人さんは、自分の家のように$n管理してたみたいだけど、いまはどこかの、$nのんべえさんが管理をしているそうです。",
-  "en": "",
+  "en": "The last caretaker looked after that house as if it were his own, but now I hear some drunkard is in charge of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5420:40",
   "offset": 2750,
   "jp": "管理がちゃんとできているのかが心配ですね。$n八英雄のお一方の生家だというのに。",
-  "en": "",
+  "en": "I do worry whether it's being looked after properly. It's the birthplace of one of the Eight Heroes, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

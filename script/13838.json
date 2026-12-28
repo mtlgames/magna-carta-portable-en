@@ -3,104 +3,104 @@
   "id": "13838:0",
   "offset": 164,
   "jp": "よくいらっしゃいました、陛下。",
-  "en": "",
+  "en": "How good of you to come, Your Majesty.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:1",
   "offset": 194,
   "jp": "アサド…闇のヤソンでもないのに、$nなぜアグレイアンの味方に？",
-  "en": "",
+  "en": "Azhadi... You're not even one of the Dark Yason. Why are you on Agreian's side?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:2",
   "offset": 254,
   "jp": "では、ヤソン達のために$n私達が奉仕すべきと思われるのですか？$nブラストワームをあざ笑った者達のために？",
-  "en": "",
+  "en": "Do you believe, then, that we ought to serve the Yason? The very people who laughed at the Blast Worms?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:3",
   "offset": 356,
   "jp": "ブラストワームの間にも、$nアミュート病が広まっているんでしょ。$nあなただけは大丈夫だと思っているの？",
-  "en": "",
+  "en": "Amyut Disease is spreading among the Blast Worms too, isn't it? Do you think you're the only one who'll be safe?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:4",
   "offset": 456,
   "jp": "光の樹なら、復活させますとも。$nヤソン達を我々の前にひれ伏させたあとで。$n$nそうでもしなければ、救ってもらった恩も忘れて、$n勝手な事をする輩ですから。",
-  "en": "",
+  "en": "Oh, we will revive the Tree of Light. Once we have made the Yason grovel at our feet.$n$nOtherwise, that rabble would only forget who saved them and do as they please.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:5",
   "offset": 606,
   "jp": "アグレイアンが…$n光の樹を復活させると思うのか？$n$nヤソンがゆっくりと死んでいく事を、$n密かに喜んでいるような奴だぞ。",
-  "en": "",
+  "en": "Do you really think that Agreian... will revive the Tree of Light?$n$nHe is a man who secretly rejoices to see the Yason slowly dying out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:6",
   "offset": 724,
   "jp": "紅の旋風、$nお前らもヤソンに恨みがあるんだろう？$n私達と気が合うと思うんだが。$nその戦力は、実に頼もしい。",
-  "en": "",
+  "en": "Tears of Blood, you hold a grudge against the Yason as well, don't you? I think we'd get along nicely. That fighting strength of yours would be most reassuring.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:7",
   "offset": 830,
   "jp": "ヤソンを征服した後、次の狙いは人間でしょう？$nそれを見過ごす訳にはいきません。",
-  "en": "",
+  "en": "After you've conquered the Yason, your next target will be the humans, won't it? We can't just stand by and let that happen.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:8",
   "offset": 908,
   "jp": "ふっ…まぁ、お前達と話し合ったって$nどうもならないとは思っていた。",
-  "en": "",
+  "en": "Heh... Well, I never thought talking to you people would get us anywhere.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:9",
   "offset": 974,
   "jp": "同感だ。",
-  "en": "",
+  "en": "I feel the same.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:10",
   "offset": 982,
   "jp": "カリンツ！$nこんな奴を相手にしたって時間の無駄だ。$nこいつは俺達にまかせて、先に行け。",
-  "en": "",
+  "en": "Calintz! Dealin' with a guy like this is a waste of time. Leave him to us and go on ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:11",
   "offset": 1068,
   "jp": "…ハレン、死ぬなよ。",
-  "en": "",
+  "en": "...Haren, don't die.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13838:12",
   "offset": 1088,
   "jp": "縁起でもないこと言ってんじゃねえよ。",
-  "en": "",
+  "en": "Don't go jinxin' me, dammit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

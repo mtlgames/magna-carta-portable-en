@@ -3,168 +3,168 @@
   "id": "11252:0",
   "offset": 260,
   "jp": "一体どこなんだ？　ここは？",
-  "en": "",
+  "en": "Where the hell is this place?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:1",
   "offset": 286,
   "jp": "そこにいるのは誰だ？$n女王の裏庭に入るとは、無礼者め。",
-  "en": "",
+  "en": "Who goes there? How dare you set foot in the queen's back garden, you insolent wretch!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:2",
   "offset": 340,
   "jp": "カ、カリンツ？$nどうしてヤソンロベンに？",
-  "en": "",
+  "en": "C-Calintz? What are you doing in Yason-Roven?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:3",
   "offset": 380,
   "jp": "高貴なお方のお出ましだな。",
-  "en": "",
+  "en": "Well, look who's here. Her Majesty herself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:4",
   "offset": 406,
   "jp": "やだ！$nどうしてあなたがここにいるの！？",
-  "en": "",
+  "en": "Oh, no! Why are you here!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:5",
   "offset": 446,
   "jp": "待って！$nわたしはあなたと戦いたくない！",
-  "en": "",
+  "en": "Wait! I don't want to fight you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:6",
   "offset": 486,
   "jp": "そんな話は、戦争を終えてからにするんだな。",
-  "en": "",
+  "en": "Save that talk for after the war is over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:7",
   "offset": 528,
   "jp": "ウウッ！！",
-  "en": "",
+  "en": "Nngh!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:8",
   "offset": 538,
   "jp": "お前を殺せば、戦争が終わる。$nお前が死ぬ事で、これ以上$n誰も苦しまずに済むんだ。",
-  "en": "",
+  "en": "If I kill you, the war ends. With your death, no one else has to suffer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:9",
   "offset": 618,
   "jp": "誰も苦しまずにすむ！？$nじゃあどうしていつもわたしだけが$n苦しめられるの！$nどうしてわたしだけ、$n息を殺して泣かないといけないの！$nどうしてわたしだけが悪人扱いなのよ？？",
-  "en": "",
+  "en": "No one has to suffer!? Then why am I always the one who has to suffer!? Why am I the only one who has to cry without making a sound!? Why am I always the one everyone treats like a villain!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:10",
   "offset": 788,
   "jp": "何を言っているんだ？",
-  "en": "",
+  "en": "What are you talking about?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:11",
   "offset": 808,
   "jp": "どうして？　わたしが何かした？$nわたしは幸せになってはいけないの？$nわたしは愛してもらえないの？$nどうして…$n一人で我慢しなきゃいけないの！？",
-  "en": "",
+  "en": "Why? Did I do something wrong? Am I not allowed to be happy? Can't anyone love me? Why... Why do I have to bear it all alone!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:12",
   "offset": 950,
   "jp": "わたしのどこが姉さんより劣っているの？$nどうして姉さんは尊敬されて、$nわたしはいつも陰に隠れなきゃいけないの？$n答えてよ！どうして姉さんの罪で$nわたしが死ななきゃならないの？$nお前のせいよ！　このバカ！！！",
-  "en": "",
+  "en": "What makes me any less than my sister? Why does she get all the respect while I always have to hide in the shadows? Answer me! Why do I have to die for my sister's crimes? It's all your fault! You idiot!!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:13",
   "offset": 1156,
   "jp": "わたしはいつも損な役回りばかり。$n好きでやったんじゃないのに$nいつもわたしが叱られる！$nわたしが何をしたって言うの！？",
-  "en": "",
+  "en": "I always get stuck with the thankless part. I never asked to do any of this, but I'm always the one who gets scolded! What did I ever do!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:14",
   "offset": 1274,
   "jp": "なんなんだ？$nヤソンの女王は、駄々っ子だったのか…？",
-  "en": "",
+  "en": "What is this? The queen of the Yason is a spoiled child...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:15",
   "offset": 1326,
   "jp": "どうしてわたしはあなたに愛してもらえないの？$nわたしは、姉さんの代わりにはならないの？$n$nう…うう…っ",
-  "en": "",
+  "en": "Why can't you love me? Can't I take my sister's place?$n$nSniff... Nn... Nngh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:16",
   "offset": 1428,
   "jp": "ウウッ！　ク…ッ！",
-  "en": "",
+  "en": "Nngh! Hic...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:17",
   "offset": 1446,
   "jp": "油断ならぬ奴め…$n混乱に乗じて女王陛下の暗殺を謀るとは。",
-  "en": "",
+  "en": "You are a sly one... Plotting to assassinate Her Majesty under cover of all this chaos.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:18",
   "offset": 1502,
   "jp": "陛下、ご安心ください。$n愚かな部族の私兵どもが騒動を起しましたが$nほぼ鎮圧いたしました。",
-  "en": "",
+  "en": "Be at ease, Your Majesty. The private troops of some foolish tribes caused a disturbance, but we have all but put it down.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:19",
   "offset": 1590,
   "jp": "貴様…$nこそこそと女王陛下を狙った事を認めるのか？$nそれとも、言い訳すらできないのか？",
-  "en": "",
+  "en": "You... Do you admit that you crept in here to take Her Majesty's life? Or can you not even come up with an excuse?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11252:20",
   "offset": 1676,
   "jp": "俺を責め立てるよりも、大事な女王様とやらを$nちゃんと見てやるべきじゃないか？",
-  "en": "",
+  "en": "Instead of accusing me, shouldn't you take a good look at that precious queen of yours?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,40 +3,40 @@
   "id": "2131:0",
   "offset": 68,
   "jp": "連合軍より救援の依頼を受け、参上しました$n紅の旋風隊長のカリンツと申します。$nご無事ですか？",
-  "en": "",
+  "en": "The Alliance sent us to your aid. I'm Calintz, captain of the Tears of Blood. Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2131:1",
   "offset": 160,
   "jp": "はい。$n助けて頂いて、感謝します。",
-  "en": "",
+  "en": "Yes. Thank you for coming to our aid.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2131:2",
   "offset": 194,
   "jp": "では、レスターまでご案内いたします。",
-  "en": "",
+  "en": "Then we'll escort you to Lester.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2131:5",
   "offset": 230,
   "jp": "カリンツ、巫者達が襲われているわ！",
-  "en": "",
+  "en": "Calintz, the Priests are under attack!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2131:6",
   "offset": 264,
   "jp": "全員、戦闘態勢をとれ。$n巫者達を救出するぞ！",
-  "en": "",
+  "en": "Everyone, battle positions. We're going to rescue the Priests!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,64 +3,64 @@
   "id": "2222:0",
   "offset": 104,
   "jp": "緊急の任務が入った。$n君達は、しばらくここで待っていてくれ。$nすぐに戻ってくる。",
-  "en": "",
+  "en": "An urgent mission came in. You two wait here for a while. We'll be right back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2222:1",
   "offset": 184,
   "jp": "大丈夫なの？　カリンツ…$nどんな任務なの？",
-  "en": "",
+  "en": "Will you be all right? Calintz... what kind of mission is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2222:2",
   "offset": 226,
   "jp": "…たいした事じゃない。$n心配しないで、待ってろ。",
-  "en": "",
+  "en": "...It's nothing much. Don't worry. Just wait here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2222:3",
   "offset": 274,
   "jp": "じゃあ教えてくれてもいいじゃない。$n…危ないことなんでしょう？",
-  "en": "",
+  "en": "Then you could tell me what it is, couldn't you? ...It's something dangerous, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2222:5",
   "offset": 336,
   "jp": "お前はそんな事を気にしなくていいんだ。$n一日でも早く記憶を取り戻す事だけを考えてくれ。",
-  "en": "",
+  "en": "You don't need to worry about that. Just think about getting your memory back as soon as you can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2222:6",
   "offset": 422,
   "jp": "カリンツ…",
-  "en": "",
+  "en": "Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2222:7",
   "offset": 432,
   "jp": "リースさん。$nきっと、たいした事じゃないんですよ。$nカリンツさんの言うとおり、ここで待ちましょう。",
-  "en": "",
+  "en": "Reith-san. I am sure it is nothing serious. Let us wait here, as Calintz-san says.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2222:8",
   "offset": 530,
   "jp": "カリンツ…$n何か隠してるわ。",
-  "en": "",
+  "en": "Calintz... You're hiding something.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

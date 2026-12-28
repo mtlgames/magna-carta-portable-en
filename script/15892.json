@@ -3,24 +3,24 @@
   "id": "15892:0",
   "offset": 44,
   "jp": "【堅き誓約の斬り込み隊】$n堅き誓約の斬り込み隊とは、人間とヤソンとの$n戦争の初期に勇猛を振るった部隊の名前である。$n彼らはみんな家族と住処を失った者であって、$nもう何も失う物を持たない者の集合であった。$n驚くべき事実は、彼らは元々人間とヤソンの間を$n行き来する交易商だったという事である。",
-  "en": "",
+  "en": "'The Vanguard of the Firm Oath'$nThe Vanguard of the Firm Oath was a unit famed for its valor in the early days of the war between humans and Yason. Every member had lost home and family. They had nothing left to lose. Astonishingly, they had once been merchants who traded between the two peoples.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15892:1",
   "offset": 332,
   "jp": "彼らは、短くて葉っぱ模様のある独特な$n短剣を使っていたが、幼い少年達までもが$nこの短剣を持ち歩くくらい勇猛な集団であった。$n平和な時代には経済的な利益を求めて$n大陸のあっちこっちを流浪する商人の姿を、$n戦に入ったらどの軍団よりも勇猛な戦士の姿を$n見せていたのである。",
-  "en": "",
+  "en": "They used distinctive short daggers with a leaf pattern, and were so valiant a band that even their young boys carried these daggers about. In times of peace they were merchants, roaming all over the continent in search of profit; once war broke out, they were warriors more valiant than any legion.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15892:2",
   "offset": 598,
   "jp": "また一度約束した事は決して破らぬ事で知られ、$n故に堅き誓約という二つ名が付いたのである。",
-  "en": "",
+  "en": "They were also known for never breaking a promise once made, and that is how they came by the name \"Firm Oath.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,48 +3,48 @@
   "id": "14371:0",
   "offset": 80,
   "jp": "お師匠様？",
-  "en": "",
+  "en": "Master?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14371:1",
   "offset": 90,
   "jp": "どうなってるんだ？",
-  "en": "",
+  "en": "What's going on?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14371:2",
   "offset": 108,
   "jp": "紅の旋風…よくも俺の故郷を…$nこの恨み、晴らさせてもらう！",
-  "en": "",
+  "en": "Tears of Blood... How dare you do that to my home...! I'll have my revenge!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14371:3",
   "offset": 166,
   "jp": "お前達こそ、俺の故郷を滅ぼした。$nお互い様じゃないか！",
-  "en": "",
+  "en": "You're the ones who destroyed my home. That makes us even!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14371:4",
   "offset": 220,
   "jp": "それが戦いを知らない者達にまで、$n剣を向ける理由になるとでも思っているのか？$n$nアミュート病に冒されたヤソンに、$nなんの罪があるっていうんだ？",
-  "en": "",
+  "en": "Do you think that gives you a reason to turn your swords even on people who know nothing of fighting?$n$nWhat crime did the Yason stricken with Amyut Disease ever commit?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14371:5",
   "offset": 362,
   "jp": "まぬけめ。それが戦いだ。$nお前達は、いちいち相手の事情を探って、$n筋の通った戦闘をしているのか？",
-  "en": "",
+  "en": "You fool. That's what war is. Do you people look into your enemy's circumstances every single time, to make sure your battles are just?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

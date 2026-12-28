@@ -3,56 +3,56 @@
   "id": "7152:0",
   "offset": 92,
   "jp": "あら、会議室が閉められているわ。$nレハス、どっかに行ったのかな…",
-  "en": "",
+  "en": "Oh, the meeting room is locked. I wonder if Lehas went off somewhere...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7152:1",
   "offset": 156,
   "jp": "四天王がレスターの森のあたりを$nうろついているようだけど…$n万が一ぶつかったりしたら…ひいっ…",
-  "en": "",
+  "en": "It seems the Four Warriors are prowling around Lester Woods... If we happened to run into them... Eek...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7152:2",
   "offset": 250,
   "jp": "やっとの思いで四天王から逃げられたのに、$nまた風月林に戻るの？",
-  "en": "",
+  "en": "We only just managed to get away from the Four Warriors. Are we going back to Fuget Woods again?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7152:3",
   "offset": 312,
   "jp": "四天王達が近くにいるんだ。$nいま紅の旋風本部から離れるのは危なくないかい？",
-  "en": "",
+  "en": "The Four Warriors are close by, hon. Isn't it dangerous to leave the Tears of Blood HQ right now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7152:4",
   "offset": 386,
   "jp": "いまは、寄り道している暇はないはずよ。",
-  "en": "",
+  "en": "We don't have time for detours right now, remember?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7152:5",
   "offset": 424,
   "jp": "とりあえず将軍からの通信を受けに行こう。$n出発するのはそれからだ。",
-  "en": "",
+  "en": "Let's hear what the general has to say first. We'll set out after that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7152:6",
   "offset": 490,
   "jp": "いまは会議室に行きましょう。",
-  "en": "",
+  "en": "Let's go to the meeting room now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

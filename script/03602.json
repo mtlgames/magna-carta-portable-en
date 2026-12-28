@@ -3,18 +3,18 @@
   "id": "3602@20",
   "offset": 20,
   "jp": "特に異状はありません。",
-  "en": "",
+  "en": "Nothing unusual to report.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "3602@9756",
   "offset": 9756,
   "jp": "特に異状はありません。",
-  "en": "",
+  "en": "Nothing unusual to report.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

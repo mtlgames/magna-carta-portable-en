@@ -3,8 +3,8 @@
   "id": "11749:0",
   "offset": 20,
   "jp": "俺達は人間にもヤソンにも追われている身だ。$n行き先は光の園エモンしかない。$n他の隊員達も無事なら多分あそこにいるはずだ。",
-  "en": "",
+  "en": "Both the humans and the Yason are after us. The only place we can go is Emon, Garden of Light. If the rest of the unit is safe, they're probably there, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

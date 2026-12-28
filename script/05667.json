@@ -3,32 +3,32 @@
   "id": "5667:0",
   "offset": 56,
   "jp": "スデイがしくじるとは…$n紅の旋風って奴は、噂どおり強いようだな。",
-  "en": "",
+  "en": "To think Sdei would fail... Looks like the Tears of Blood is as strong as they say.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5667:1",
   "offset": 120,
   "jp": "こうなったら、あの人に知らせた方がいいわね。$nあたし達はイフェリアで自由に動けないから、$n裏調査をしてもらわなくちゃ。",
-  "en": "",
+  "en": "Now that it's come to this, we had better let that person know. We can't move freely in Efferia, so we'll need some digging done behind the scenes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5667:2",
   "offset": 238,
   "jp": "それも手だが、蛇みたいな舌を持った奴の$n言いなりにはなりたくないぞ。",
-  "en": "",
+  "en": "That's one option, but I've no intention of taking orders from that fork-tongued snake.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5667:3",
   "offset": 306,
   "jp": "でも、彼は役に立つ存在よ？$nこれからも、ずっとね。",
-  "en": "",
+  "en": "But he's useful to us, isn't he? And he will be for a long time to come.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

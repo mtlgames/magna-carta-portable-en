@@ -3,208 +3,208 @@
   "id": "15210:0",
   "offset": 320,
   "jp": "アグレイアン将軍が我が紅の旋風の後ろ盾に$nなってくれて本当によかったよな。",
-  "en": "",
+  "en": "We in the Tears of Blood are lucky to have General Agreian backing us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:1",
   "offset": 394,
   "jp": "将軍の七光りがなかったら、紅の旋風は$nもうとっくにバラバラになってただろうよ。",
-  "en": "",
+  "en": "If we couldn't ride on the general's coattails, the Tears of Blood would've fallen to pieces long ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:2",
   "offset": 472,
   "jp": "七光りとはいえ認めるものは素直に認めるぜ。",
-  "en": "",
+  "en": "Coattails or not, I'll give credit where credit's due.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:3",
   "offset": 514,
   "jp": "正直に言って復讐なんてどうでもいいんだ。",
-  "en": "",
+  "en": "To be honest, I couldn't care less about revenge.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:4",
   "offset": 554,
   "jp": "ずるいと責められても構わないね。$nもう戦争はごめんなんだ。",
-  "en": "",
+  "en": "Call me selfish if you like. I don't care. I've had it with this war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:5",
   "offset": 612,
   "jp": "ヤソンとの戦争のせいで全てがメチャクチャだ！$nこのままでは文明の進歩はないんだよ！",
-  "en": "",
+  "en": "Everything's a mess because of the war with the Yason! At this rate, civilization will never move forward!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:6",
   "offset": 694,
   "jp": "本部は結界で守られているけど、$n俺の見たところ警戒をもっと強化すべき$nだと思うぜ。",
-  "en": "",
+  "en": "HQ's protected by a Barrier, but if ya ask me, we oughta tighten security a lot more.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:7",
   "offset": 776,
   "jp": "カリンツ隊長の部隊が紅の旋風の戦闘力の$nほとんどを占めているからな。",
-  "en": "",
+  "en": "Captain Calintz's unit makes up nearly all of the Tears of Blood's fighting strength, see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:8",
   "offset": 844,
   "jp": "戦力が一点に集まりすぎだというのが$n俺の素直な意見さ。",
-  "en": "",
+  "en": "If ya ask me, we've got too much of our fighting strength tied up in one unit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:9",
   "offset": 898,
   "jp": "マグナカルタは本当に究極の武器なのでしょうか？",
-  "en": "",
+  "en": "Is the Magna Carta really the ultimate weapon?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:10",
   "offset": 944,
   "jp": "これは予感なんですが、$n武器ではないかもしれないと思うのです。",
-  "en": "",
+  "en": "It's only a hunch, but I have a feeling it might not be a weapon at all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:11",
   "offset": 1006,
   "jp": "まあ根拠のない話だから忘れてちょうだい。",
-  "en": "",
+  "en": "Well, I've got nothing to back that up, so please forget I said it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:12",
   "offset": 1046,
   "jp": "記憶を無くしてさまよっているのは$nリースだけではないわ。",
-  "en": "",
+  "en": "Reith isn't the only one wandering around without her memories, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:13",
   "offset": 1102,
   "jp": "この不毛な戦争で、一体どれほど多くの人が$n故郷をなくし、記憶をなくしたんでしょう。",
-  "en": "",
+  "en": "In this fruitless war, I wonder just how many people have lost their homes, and lost their memories.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:14",
   "offset": 1184,
   "jp": "私達はなんのために戦っているんでしょうね。",
-  "en": "",
+  "en": "What are we even fighting for, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:15",
   "offset": 1226,
   "jp": "アミュート病がヤソン達にとって$n致命的な病気だという事は本当なんでしょうか。",
-  "en": "",
+  "en": "Is it really true that Amyut Disease is fatal to the Yason?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:16",
   "offset": 1302,
   "jp": "変じゃないですか？　$nヤソン達にとって致命的な病気だというのに、$nブラストワームには効かないなんて。",
-  "en": "",
+  "en": "Isn't it strange? It's supposed to be a fatal disease for the Yason, and yet it has no effect on the Blast Worms.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:17",
   "offset": 1402,
   "jp": "致命的な病気のせいで強くなれるなんて、$n初めて聞いたわ。",
-  "en": "",
+  "en": "A fatal disease that makes you stronger? That's the first I've ever heard of such a thing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:18",
   "offset": 1458,
   "jp": "スミス",
-  "en": "",
+  "en": "Smith",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:19",
   "offset": 1464,
   "jp": "強い装備が欲しいんだろ？$nいわなくてもわかってるぜ。",
-  "en": "",
+  "en": "You want some powerful equipment, right? Heh, ya don't have to tell me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:20",
   "offset": 1516,
   "jp": "常に最高のモノを取り揃えてるから、いつでも来な。",
-  "en": "",
+  "en": "I've always got the best of the best in stock, so come by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:21",
   "offset": 1564,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:22",
   "offset": 1592,
   "jp": "ドロシー",
-  "en": "",
+  "en": "Dorothy",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:23",
   "offset": 1600,
   "jp": "お父様の腕には及びませんが、$n頑張っていい武器を作りますわ。",
-  "en": "",
+  "en": "My skill is no match for my father's, but I shall do my best to make you a fine weapon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:24",
   "offset": 1660,
   "jp": "いつでもいらして下さい。$n次はもっと腕を上げてすごい武器を$n作ってみせますから。",
-  "en": "",
+  "en": "Do come by whenever you like. Next time I shall have improved even more, and I will make you a truly amazing weapon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15210:25",
   "offset": 1740,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

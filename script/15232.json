@@ -3,448 +3,448 @@
   "id": "15232:0",
   "offset": 680,
   "jp": "紅の旋風やエモンについて、悪いニュースが$n流れてますね。",
-  "en": "",
+  "en": "There's been some bad news going around about the Tears of Blood and Emon, hasn't there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:1",
   "offset": 736,
   "jp": "僕には何を言っているのか$n理解できませんでしたが。",
-  "en": "",
+  "en": "I couldn't make any sense of it, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:2",
   "offset": 786,
   "jp": "世の中は僕のような平凡な者には$n理解できないほど急変しているみたいです。",
-  "en": "",
+  "en": "It seems the world is changing too fast for ordinary people like me to understand.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:3",
   "offset": 858,
   "jp": "私が見たところ、アグレイアン将軍には$nヤソンを倒せるだけの力があります。",
-  "en": "",
+  "en": "From what I've seen, General Agreian has enough power to defeat the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:4",
   "offset": 930,
   "jp": "でも、その能力の全てを$n発揮してはいないらしいんです。",
-  "en": "",
+  "en": "But it seems he's holding back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:5",
   "offset": 984,
   "jp": "もしかしたら…$nエリュネド聖会がまだ将軍の作戦に$n反対しているんでしょうか？",
-  "en": "",
+  "en": "Could it be... that the Elyuned Order is still opposing the General's operations?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:6",
   "offset": 1060,
   "jp": "言い伝えではありますが、遠い昔には$n人間達にもアミュート病と似た症状の病気が$nあったというんです。",
-  "en": "",
+  "en": "It's only a legend, but they say that long, long ago humans, too, had a disease with symptoms like those of Amyut Disease.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:7",
   "offset": 1158,
   "jp": "アミュート病って、ヤソンがその病にかかると$n全身が木のように変わって死ぬというもの$nなんですよね？",
-  "en": "",
+  "en": "Amyut Disease is the one where a Yason's whole body turns into something like a tree, and then they die, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:8",
   "offset": 1256,
   "jp": "人間には、石化病というものが$nはやっていたらしいです。それで…人間は$nこの地に移住して来る事になったとか。",
-  "en": "",
+  "en": "Among humans, it was something called Petrification Disease that spread. And they say that's why... humans came to settle in this land.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:9",
   "offset": 1362,
   "jp": "もしマグナカルタが特別な力を持っている$n人だけが得られる能力ならば…",
-  "en": "",
+  "en": "If the Magna Carta is an ability that only people with a special power can gain...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:10",
   "offset": 1430,
   "jp": "その力を持っている人を$n探さなければならないんでしょうか？",
-  "en": "",
+  "en": "Does that mean we have to find a person who has that power?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:11",
   "offset": 1488,
   "jp": "もしヤソンのスパイに先手を打たれたら$nすごく困るんじゃないですか？",
-  "en": "",
+  "en": "Wouldn't we be in serious trouble if a Yason spy beat us to it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:12",
   "offset": 1554,
   "jp": "私は連合軍の力を信じています。 ",
-  "en": "",
+  "en": "I believe in the strength of the Alliance. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:13",
   "offset": 1585,
   "jp": "どんな問題に直面しても$n簡単には屈しないと思います。",
-  "en": "",
+  "en": "Whatever problems it may face, I don't think it will give in easily.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:14",
   "offset": 1637,
   "jp": "連合軍を信じなければ、$n一体誰を信じればいいと言うのでしょうか？",
-  "en": "",
+  "en": "If we can't trust the Alliance, then who on earth are we supposed to trust?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:15",
   "offset": 1701,
   "jp": "カンの流れがおかしいままだと、人間にも$nヤソンと似たような病気が$n出てくるのではないでしょうか？",
-  "en": "",
+  "en": "If the flow of Chi remains disturbed, won't humans start coming down with a disease like the Yason's, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:16",
   "offset": 1797,
   "jp": "ヤソンにだけ、そんな問題が生じるのは$nおかしいような気がします。",
-  "en": "",
+  "en": "It seems odd to me that only the Yason would have a problem like that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:17",
   "offset": 1861,
   "jp": "そんな事を考えると…ぞっとしますね。",
-  "en": "",
+  "en": "It gives me chills... just thinking about it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:18",
   "offset": 1897,
   "jp": "ワシはただの年寄りじゃ。",
-  "en": "",
+  "en": "I'm only an old man, I am.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:19",
   "offset": 1921,
   "jp": "ワシをこのままほっといてくれ。",
-  "en": "",
+  "en": "Just leave me be, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:20",
   "offset": 1951,
   "jp": "休みたいんだ…",
-  "en": "",
+  "en": "I want to rest...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:21",
   "offset": 1965,
   "jp": "以前、風月林が焼け落ちた理由が$n別にあったというウワサを聞いた事がある。",
-  "en": "",
+  "en": "I once heard a rumor that there was another reason why Fuget Woods burned down.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:22",
   "offset": 2037,
   "jp": "歳を取って、昔のような記憶力は$nなくなってしまったが…",
-  "en": "",
+  "en": "I'm getting on in years, and my memory isn't what it used to be, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:23",
   "offset": 2091,
   "jp": "でもそんなウワサがあったのは確かじゃ。$nそれだけははっきり覚えておる。",
-  "en": "",
+  "en": "There was a rumor like that, sure as can be. That much I remember clearly, I do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:24",
   "offset": 2161,
   "jp": "非公式の情報ではありますが…$nまぁ、私も信用はしてないんですが。",
-  "en": "",
+  "en": "This is unofficial information, mind you... Well, I don't put much faith in it myself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:25",
   "offset": 2225,
   "jp": "その情報によると、アミラ女王には$n妹がいると言います。",
-  "en": "",
+  "en": "According to this information, Queen Amila has a younger sister.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:26",
   "offset": 2279,
   "jp": "なんでいままで妹の存在が$n知られてなかったのでしょうか？",
-  "en": "",
+  "en": "So why hasn't anyone known about this sister until now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:27",
   "offset": 2335,
   "jp": "大巫女様のいないアマバトは$n想像できません。",
-  "en": "",
+  "en": "I cannot imagine Amabat without the Grand Priestess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:28",
   "offset": 2379,
   "jp": "あの方は単純に大巫女というだけでは$nありません。",
-  "en": "",
+  "en": "To us, she is more than just the Grand Priestess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:29",
   "offset": 2427,
   "jp": "まさにアマバトそのものと言えるのです。",
-  "en": "",
+  "en": "You could say that she is Amabat itself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:30",
   "offset": 2465,
   "jp": "ヤソンは本当に怖いんだ！",
-  "en": "",
+  "en": "The Yason are really scary!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:31",
   "offset": 2489,
   "jp": "ヤソンが僕達の村に攻めて$n来たりはしないよね？",
-  "en": "",
+  "en": "The Yason won't come and attack our village, will they?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:32",
   "offset": 2535,
   "jp": "そうだよね？",
-  "en": "",
+  "en": "They won't, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:33",
   "offset": 2547,
   "jp": "眠い…",
-  "en": "",
+  "en": "I'm sleepy...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:34",
   "offset": 2553,
   "jp": "おつかいに行かなきゃいけないのに…",
-  "en": "",
+  "en": "But I've gotta go run an errand...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:35",
   "offset": 2587,
   "jp": "僕はおつかいが一番嫌いなんだ。",
-  "en": "",
+  "en": "I hate running errands more than anything.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:36",
   "offset": 2617,
   "jp": "レミエの装備屋",
-  "en": "",
+  "en": "Remie Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:37",
   "offset": 2631,
   "jp": "いらっしゃいませ。$nレミエの装備屋でございます。",
-  "en": "",
+  "en": "Welcome. This is the equipment shop of Remie.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:38",
   "offset": 2679,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:39",
   "offset": 2705,
   "jp": "マラカットのレミエの$n装備屋",
-  "en": "",
+  "en": "Equipment Shop of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:40",
   "offset": 2733,
   "jp": "レミエの道具屋",
-  "en": "",
+  "en": "Remie Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:41",
   "offset": 2747,
   "jp": "レミエへようこそ！$nどんな道具をお探しですか？",
-  "en": "",
+  "en": "Welcome to Remie! What sort of items are you looking for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:42",
   "offset": 2793,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:43",
   "offset": 2853,
   "jp": "マラカットのレミエの$n道具屋",
-  "en": "",
+  "en": "Item Shop of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:44",
   "offset": 2881,
   "jp": "レミエの占い屋",
-  "en": "",
+  "en": "Remie Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:45",
   "offset": 2895,
   "jp": "私の占いはよく当たると評判ですよ。",
-  "en": "",
+  "en": "My fortunes are known for coming true, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:46",
   "offset": 2929,
   "jp": "神の御加護をお祈りいたします。",
-  "en": "",
+  "en": "I pray for the divine protection of the gods upon you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:47",
   "offset": 2959,
   "jp": "レミエの工房",
-  "en": "",
+  "en": "Remie Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:48",
   "offset": 2971,
   "jp": "ワシがレミエの工房の主人じゃ。$nどんな装備がほしいんだ？",
-  "en": "",
+  "en": "I'm the owner of the Remie workshop, I am. What kind of equipment are ya after, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:49",
   "offset": 3027,
   "jp": "強力な装備が必要なら、いつでも来な。",
-  "en": "",
+  "en": "If you need powerful equipment, come by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:50",
   "offset": 3063,
   "jp": "マラカットのレミエの$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:51",
   "offset": 3095,
   "jp": "グランジュ宝石商でございます。",
-  "en": "",
+  "en": "This is Grange Jewelers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:52",
   "offset": 3125,
   "jp": "当店ではおもに宝石を扱っております。",
-  "en": "",
+  "en": "Our shop deals mainly in jewels.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:53",
   "offset": 3161,
   "jp": "どうぞ、ごゆっくりなさって下さい。",
-  "en": "",
+  "en": "Please, take your time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:54",
   "offset": 3195,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15232:55",
   "offset": 3213,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

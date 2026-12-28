@@ -3,40 +3,40 @@
   "id": "6829:0",
   "offset": 68,
   "jp": "カリンツ！",
-  "en": "",
+  "en": "Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6829:1",
   "offset": 78,
   "jp": "四天王！！",
-  "en": "",
+  "en": "The Four Warriors!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6829:2",
   "offset": 88,
   "jp": "ナイトのお出ましか。$n思ったより早かったな。",
-  "en": "",
+  "en": "So the knight makes his entrance. Sooner than I expected.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6829:3",
   "offset": 132,
   "jp": "下がれ！",
-  "en": "",
+  "en": "Get back!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6829:4",
   "offset": 140,
   "jp": "相変わらず、威勢だけはいいんだな。",
-  "en": "",
+  "en": "You're all bluster, same as ever.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

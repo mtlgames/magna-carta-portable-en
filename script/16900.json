@@ -3,18 +3,18 @@
   "id": "16900@20",
   "offset": 20,
   "jp": "呪符の組み合わせは、基本的に属性の$n相関関係によります。$n$n相応する属性同士で組み合わせると、$n同様のものか、より良い呪符を得られますが、$n反対に相反を組み合わせると失敗します。$nでも、必ずこの法則に従うものではありません。",
-  "en": "",
+  "en": "Combining Talismans basically depends on how their elements relate to each other.$n$nCombine compatible elements, and you will get a Talisman of the same kind or a better one. Combine opposing elements, on the other hand, and you will fail. Still, this rule does not always hold.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16900@9756",
   "offset": 9756,
   "jp": "呪符の組み合わせは、基本的に属性の$n相関関係によります。$n$n相応する属性同士で組み合わせると、$n同様のものか、より良い呪符を得られますが、$n反対に相反を組み合わせると失敗します。$nでも、必ずこの法則に従うものではありません。",
-  "en": "",
+  "en": "Combining Talismans basically depends on how their elements relate to each other.$n$nCombine compatible elements, and you will get a Talisman of the same kind or a better one. Combine opposing elements, on the other hand, and you will fail. Still, this rule does not always hold.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

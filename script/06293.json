@@ -3,32 +3,32 @@
   "id": "6293:0",
   "offset": 56,
   "jp": "こっちは遠回りね。他の道の方がいいわ。",
-  "en": "",
+  "en": "This way's a detour. We'd be better off taking another road.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6293:1",
   "offset": 94,
   "jp": "（風月林…思い出したくない記憶がある場所。$nいま行っても悪い記憶を思い出すだけだな）",
-  "en": "",
+  "en": "(Fuget Woods... A place with memories I don't want to recall. If I went now, all I'd do is remember the bad ones.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6293:2",
   "offset": 178,
   "jp": "今はこっちに行く必要はない。$n早くレハスに会いに行こう。",
-  "en": "",
+  "en": "There's no need to go this way now. Let's hurry and see Lehas.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6293:3",
   "offset": 234,
   "jp": "いま、レスターの森の方へ行くと、$n風月林から離れる事になります。$nできれば戻るのだけは避けたいのですが…",
-  "en": "",
+  "en": "If we head toward Lester Woods now, we'll be getting farther away from Fuget Woods. I'd like to avoid turning back, if at all possible...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

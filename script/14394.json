@@ -3,40 +3,40 @@
   "id": "14394:0",
   "offset": 68,
   "jp": "うう…ラドリンヌ様が、$n危機にさらされているというのか？　$nお前らの話など…信じられるものか。",
-  "en": "",
+  "en": "Ugh... You say that Ladrinne-sama is in danger? As if I could believe... anything you people say.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14394:1",
   "offset": 162,
   "jp": "ラドリンヌ様は…どこにいらっしゃるんだ？",
-  "en": "",
+  "en": "Where... is Ladrinne-sama?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14394:2",
   "offset": 202,
   "jp": "…一昨日から、寺院を空けている。$nだが、一握りの者しか知らない…$n極秘情報だ。影まで立てたのに…",
-  "en": "",
+  "en": "...She has been away from the temple since the day before yesterday. But that is top secret... Only a handful of people know of it. We even set up a double in her place...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14394:3",
   "offset": 298,
   "jp": "闇のヤソンなら、そんな偽者には$nだまされないだろう。",
-  "en": "",
+  "en": "The Dark Yason wouldn't be fooled by a fake like that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14394:4",
   "offset": 350,
   "jp": "（ラドリンヌ様が、極秘で寺院を$n空けるとは…大祈願祭に匹敵するような、$n重大な事が行なわれるのか？$nそんな秘密まで調べだすなんて、$n一体どんな奴がもぐりこんでるんだ？）",
-  "en": "",
+  "en": "(For Ladrinne-sama to leave the temple in such secrecy... Is something as important as the Great Prayer Festival about to happen? Who could have slipped in here and uncovered a secret like that?)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

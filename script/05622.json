@@ -3,40 +3,40 @@
   "id": "5622:0",
   "offset": 68,
   "jp": "父さん…$nなんだかちょっと調子がおかしいみたいだけど？",
-  "en": "",
+  "en": "Dad... Doesn't she seem to be acting up a little?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5622:1",
   "offset": 122,
   "jp": "風が強すぎてこれ以上は無理だ。$nいったんここで着陸するしかない。",
-  "en": "",
+  "en": "The wind's too strong. She can't take any more of this. We've got no choice but to set down here for now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5622:2",
   "offset": 186,
   "jp": "どうやら、ここまでだ。$nすまんな。",
-  "en": "",
+  "en": "Looks like this is as far as we go. Sorry about that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5622:3",
   "offset": 220,
   "jp": "いえ、十分すぎるぐらいです。$nあとは、なんとかして行きます。",
-  "en": "",
+  "en": "No, you've done more than enough for us. We'll manage the rest of the way somehow.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5622:4",
   "offset": 280,
   "jp": "そうか。それじゃワシはここで待っているよ。$n用が済んだら、早く戻ってくるんだぞ。",
-  "en": "",
+  "en": "That so? Then I'll be waiting right here. Once you're done, you hurry on back, you hear?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

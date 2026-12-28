@@ -3,16 +3,16 @@
   "id": "13592:0",
   "offset": 32,
   "jp": "ここは、ラドリンヌ様の部屋ですね。",
-  "en": "",
+  "en": "This is Ladrinne-sama's room, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13592:1",
   "offset": 66,
   "jp": "隙をみて、ここを出よう。",
-  "en": "",
+  "en": "Let's watch for an opening and get out of here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

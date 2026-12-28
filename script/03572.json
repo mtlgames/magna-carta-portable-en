@@ -3,65 +3,65 @@
   "id": "3572:0",
   "offset": 680,
   "jp": "アミラがマグナカルタを起こして、$n大魔法を防いだの？",
-  "en": "",
+  "en": "Amila awakened the Magna Carta and blocked the great magic?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:1",
   "offset": 732,
   "jp": "その影響のせいなのかなぁ。$n変な兆しが出始めているみたいだよ。",
-  "en": "",
+  "en": "Maybe that's what's behind it. They say strange signs have started to appear.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:2",
   "offset": 794,
   "jp": "そうそう僕もこの前、$n変な兆候をはっきり見たんだ。",
-  "en": "",
+  "en": "Yeah, that's right! I saw a strange sign myself the other day, clear as anything.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:3",
   "offset": 844,
   "jp": "これは、私の知り合いから$n聞いた話なんだが…その人、$nカンや魔法にちょっと詳しいんだ。",
-  "en": "",
+  "en": "This is something I heard from an acquaintance of mine... He knows a bit about Chi and magic, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:4",
   "offset": 930,
   "jp": "その人の話では、このところ$nカンが激しく流れているんだそうだ。$nまるで、暴風雨の中にいるみたいな激しさだって。",
-  "en": "",
+  "en": "He says the Chi's been surging violently lately. It's like being caught in the middle of a raging storm, he says.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:5",
   "offset": 1040,
   "jp": "ヤソンのアミラが、連合軍の$n大魔法攻撃を防いでから$nそうなったと言うが…$nこれがあの、伝説に語られる$nマグナなんたらって$nやつの証拠ではないだろうか？",
-  "en": "",
+  "en": "They say it's been that way ever since the Yason's Amila blocked the Alliance's great magic attack... Couldn't this be proof of that Magna-something they talk about in the legends?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:6",
   "offset": 1190,
   "jp": "人間の中にはマグナカルタに$n対抗できる力を持った者はいない。",
-  "en": "",
+  "en": "There isn't a human alive with the power to stand against the Magna Carta.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:7",
   "offset": 1250,
   "jp": "一体我らの運命はどうなるのか？　$n想像するのも怖いや。",
-  "en": "",
+  "en": "What in the world is going to become of us? I'm scared to even imagine it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:8",
@@ -76,257 +76,257 @@
   "id": "3572:9",
   "offset": 1305,
   "jp": "こんな世の中に、光の園エモンがあるって事を$nどう思いますか？",
-  "en": "",
+  "en": "What do you make of the fact that a place like Emon, Garden of Light, exists in a world like this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:10",
   "offset": 1365,
   "jp": "えっ？　エモンを知らないのですか？$n人間とヤソンが一緒に暮らしている村です。",
-  "en": "",
+  "en": "Huh? You don't know Emon? It's a village where humans and Yason live together.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:11",
   "offset": 1441,
   "jp": "本当にエモンでは、人間とヤソンが$n仲よく暮らしているのでしょうか？",
-  "en": "",
+  "en": "Do humans and Yason really live together happily in Emon?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:12",
   "offset": 1507,
   "jp": "八英雄にまつわる言い伝えは、$nたくさんありますね。",
-  "en": "",
+  "en": "There are so many legends about the Eight Heroes, aren't there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:13",
   "offset": 1557,
   "jp": "でも八英雄のうち、何人かは$nまだ生きているんですって。$n老いも死にもしない身になったというんです。",
-  "en": "",
+  "en": "But they say some of the Eight Heroes are still alive. Apparently, they no longer age or die.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:14",
   "offset": 1655,
   "jp": "八英雄の顔を知る人が、$nこの世にいるわけないから…もしかして、$nこの村の誰かかもしれないわよ？　…なんてね。",
-  "en": "",
+  "en": "There can't be anyone left in this world who knows the Eight Heroes' faces, so... who knows, one of them might be somebody in this very village! ...Just kidding.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:15",
   "offset": 1763,
   "jp": "ご無礼、申し訳ございません。$nこいつは、あの戦闘で家族を亡くしたのです。$nどうか、お許しください。",
-  "en": "",
+  "en": "I am terribly sorry for his rudeness. He lost his family in that battle. Please, forgive him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:16",
   "offset": 1861,
   "jp": "…家族を…返してくれ…",
-  "en": "",
+  "en": "...Give me back... my family...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:17",
   "offset": 1883,
   "jp": "アミラがマグナカルタを起こしたんですか？",
-  "en": "",
+  "en": "Did Amila awaken the Magna Carta?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:18",
   "offset": 1923,
   "jp": "もしそれが本当なら私達に希望はありませんね。",
-  "en": "",
+  "en": "If that's really true, then there's no hope for us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:19",
   "offset": 1967,
   "jp": "人間でマグナカルタを起こす事のできる人は$nいるんでしょうか？　",
-  "en": "",
+  "en": "Is there any human who can awaken the Magna Carta, I wonder? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:20",
   "offset": 2029,
   "jp": "若い頃わしゃあのぅ、$nヤソンとの戦場におったんじゃあ～。",
-  "en": "",
+  "en": "Why, back when I was a young'un, I was out there fightin' the Yason, y'know...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:21",
   "offset": 2085,
   "jp": "生きて帰れるとは思いもしなかったんじゃ。",
-  "en": "",
+  "en": "Never dreamed I'd make it home alive, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:22",
   "offset": 2125,
   "jp": "わしはいまでも、あの時の夢を見る事があるんじゃ。",
-  "en": "",
+  "en": "Even now, I still have dreams about those days, I do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:23",
   "offset": 2173,
   "jp": "ヤソンと妥協する事はできまい。",
-  "en": "",
+  "en": "There can be no compromise with the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:24",
   "offset": 2203,
   "jp": "うむ、当たり前じゃて。",
-  "en": "",
+  "en": "Aye, that goes without saying, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:25",
   "offset": 2225,
   "jp": "休戦は絶対ありえん！",
-  "en": "",
+  "en": "A truce is absolutely out of the question!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:26",
   "offset": 2245,
   "jp": "グチだけどね…我ら連合軍は…$n見かけはヤソン相手に力を合わせて$n戦ってるように見えるだろう？",
-  "en": "",
+  "en": "I know I'm griping, but... we in the Alliance... From the outside, it looks like we've all joined forces to fight the Yason, doesn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:27",
   "offset": 2337,
   "jp": "出身地ごとにまとまっちゃって、$n意味のないプライドだけ張り合ってるのが、$nいまの連合軍の内情さ。",
-  "en": "",
+  "en": "Everyone sticks with their own countrymen, and each bunch has to prove it's better than the rest. That's what the Alliance is really like these days.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:28",
   "offset": 2433,
   "jp": "人間同士で力を合わせても、$nヤソンにかなわないっていうのに、$nみんな自分の利益ばっかりさ。$nあっ、またグチっちゃった…",
-  "en": "",
+  "en": "Even with all of humanity working together we're no match for the Yason, and still everyone's only out for themselves. Ah, there I go griping again...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:29",
   "offset": 2551,
   "jp": "紅の旋風は任務遂行のためなら、$n味方の犠牲もいとわないってウワサだね。",
-  "en": "",
+  "en": "Rumor has it the Tears of Blood will even sacrifice its own allies to carry out a mission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:30",
   "offset": 2621,
   "jp": "では、頼むよ。",
-  "en": "",
+  "en": "Well then, I'm counting on you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:31",
   "offset": 2635,
   "jp": "お疲れさん。",
-  "en": "",
+  "en": "Good work today.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:32",
   "offset": 2647,
   "jp": "どんな危険な任務でも、$n報酬と引きかえに引き受けるのが、$n傭兵集団、紅の旋風なんだよ。",
-  "en": "",
+  "en": "Any mission, no matter how dangerous, they'll take it on as long as they're paid. That's the mercenary band called the Tears of Blood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:33",
   "offset": 2733,
   "jp": "いまはそっちへ行く必要はない。",
-  "en": "",
+  "en": "There's no need to go that way now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:34",
   "offset": 2763,
   "jp": "はやく宿に行きましょう。$n街の東のあそこですよね？",
-  "en": "",
+  "en": "Let's hurry to the inn. It's that place on the east side of town, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:35",
   "offset": 2813,
   "jp": "奴らのアジトはここから東に出て道沿いに進んで…$n確かセーブポイントの横の道を通るんだったかな？$n$nわかりにくいところに住んでいるのは、$n恨みを持った奴らに攻め込まれないためだろうな。",
-  "en": "",
+  "en": "To get to their hideout, head east from here and follow the road... Then you take the path beside the save point, I think.$n$nThey probably picked such a hard place to find so nobody with a grudge could come after them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:36",
   "offset": 2995,
   "jp": "パパに会いたいなあ。",
-  "en": "",
+  "en": "I miss my papa.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:37",
   "offset": 3015,
   "jp": "ワタシが大きくなったら帰ってくるっていったのに！",
-  "en": "",
+  "en": "But he said he'd come home when I got big!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:38",
   "offset": 3063,
   "jp": "ママはパパのことを聞くと泣いちゃうし、$nパパ、はやく帰ってこないかなぁ。",
-  "en": "",
+  "en": "Mama cries when I ask about Papa. I wish Papa would hurry up and come home.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:39",
   "offset": 3135,
   "jp": "へんなおじさんをみたの。",
-  "en": "",
+  "en": "I saw a weird man.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:40",
   "offset": 3159,
   "jp": "「南からきたぞー」っていいながら、$nあたしをおどしたのよ。",
-  "en": "",
+  "en": "He went \"I came from the soooouth!\" and tried to scare me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:41",
@@ -341,112 +341,112 @@
   "id": "3572:42",
   "offset": 3218,
   "jp": "いらっしゃいませ。何をお探しでしょうか。",
-  "en": "",
+  "en": "Welcome. What can I help you find today?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:43",
   "offset": 3258,
   "jp": "ありがとうございました。$nぜひまたお越し下さい。",
-  "en": "",
+  "en": "Thank you very much. Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:44",
   "offset": 3306,
   "jp": "レスターの道具屋",
-  "en": "",
+  "en": "Lester Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:45",
   "offset": 3322,
   "jp": "ガルート南部の最大の都市$nレスターの道具屋",
-  "en": "",
+  "en": "Item Shop of Lester, the largest city in southern Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:46",
   "offset": 3364,
   "jp": "最高の商品を最低の値段で販売しております。",
-  "en": "",
+  "en": "We sell the finest goods at the lowest prices.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:47",
   "offset": 3406,
   "jp": "当店は値段と品質が自慢です。$nいつでもどうぞ。",
-  "en": "",
+  "en": "We pride ourselves on our prices and our quality. Stop by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:48",
   "offset": 3452,
   "jp": "レスターの装備屋",
-  "en": "",
+  "en": "Lester Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:49",
   "offset": 3468,
   "jp": "全品目２０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 20 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:50",
   "offset": 3496,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:51",
   "offset": 3514,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:52",
   "offset": 3538,
   "jp": "ガルート南部でこれより良質の装備は$nお目にかかれないと思います。",
-  "en": "",
+  "en": "I do not believe you will find better equipment than ours in southern Garute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:53",
   "offset": 3602,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:54",
   "offset": 3628,
   "jp": "レスターの装備屋",
-  "en": "",
+  "en": "Lester Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3572:55",
   "offset": 3644,
   "jp": "ガルート南部の最大の都市$nレスターの装備屋",
-  "en": "",
+  "en": "Equipment Shop of Lester, the largest city in southern Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

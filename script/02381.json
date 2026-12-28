@@ -3,54 +3,54 @@
   "id": "2381@12",
   "offset": 12,
   "jp": "マラカットのエントレス砂漠には、プノセン図書館がある。",
-  "en": "",
+  "en": "Pnosen Library is in the Entress Desert in Maracatte.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2381@272",
   "offset": 272,
   "jp": "初耳だけど？",
-  "en": "",
+  "en": "First I've heard of it.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2381@532",
   "offset": 532,
   "jp": "アグレイアン",
-  "en": "",
+  "en": "Agreian",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2381@792",
   "offset": 792,
   "jp": "マヤ",
-  "en": "",
+  "en": "Maya",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2381@1052",
   "offset": 1052,
   "jp": "へ移動しますか？",
-  "en": "",
+  "en": ": Travel here?",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2381@1312",
   "offset": 1312,
   "jp": "行き先がありません。",
-  "en": "",
+  "en": "There is nowhere to go.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  }
 ]

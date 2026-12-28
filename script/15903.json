@@ -3,32 +3,32 @@
   "id": "15903:0",
   "offset": 56,
   "jp": "【大移住時代の歴史】$n…そうやって人間は故郷を離れ、$n移民船団を頼りに海へ出た。$nまともな海図と測量器具のない移民船は$nほとんどが命懸けの航海だった。$n多くの移民船が暴風と飢餓、疾病で消えていった。$n結局大半の移民船は船先を戻し、",
-  "en": "",
+  "en": "'A History of the Age of the Great Migration'$n...And so humans left their homeland and put their trust in a fleet of migrant ships. With no proper charts or surveying instruments, nearly everyone aboard risked death on the voyage. Many ships were lost to storms, starvation and disease. In the end, most of the fleet turned back",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15903:1",
   "offset": 286,
   "jp": "異常気候と数百年の間続く戦乱、$n全身が石のように固まってくる石化病で病み続ける$n自分達の故郷へと帰っていった。$n彼らは先の見えない未来のために$n暴風雨の中へ突っ込むよりは、絶望で満ちる、$n現実という名の地で安住することを選択したのだ。$nだがすべての移民船が",
-  "en": "",
+  "en": "and went back to their homeland, a place ailing from abnormal weather, wars that had dragged on for hundreds of years, and Petrification Disease, in which the whole body hardens like stone. Rather than plunge into a raging storm for the sake of a future they could not see, they chose to live out their days in a land called reality, filled with despair. But not all of the migrant ships",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15903:2",
   "offset": 542,
   "jp": "大移住を諦めたわけではなかった。$n少なくない数の移民船は$n陽も当たらない状況で暴風雨を突破する事を試みた。$n遺憾なことに、偉大な自然を相手にしたこの博打は、$n勝率がかなり低かった。$n暴風雨を突破することに成功した$n移民船は１２０隻のうち、たったの４隻だった。",
-  "en": "",
+  "en": "had given up on the Great Migration. No small number of them attempted to break through the storm, in conditions where not even sunlight reached them. Regrettably, this gamble against mighty nature had quite poor odds. Of 120 migrant ships, a mere four succeeded in breaking through the storm.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15903:3",
   "offset": 800,
   "jp": "４隻は傷だらけの姿で、ある大陸に到着した。$nその大陸こそが、$n今現在我ら人間の住むイフェリア大陸だ。$nそして大自然を相手にした博打から勝ち残り、$nイフェリアに辿り着いた移民船の名前は、$nガルート、マラカット、アマバト、$nそしてバイエルだった。",
-  "en": "",
+  "en": "The four ships, covered in scars, arrived at a certain continent. That continent is none other than Efferia, where we humans live today. And the names of the migrant ships that won their gamble against nature and reached Efferia were Garute, Maracatte, Amabat, and Bayer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

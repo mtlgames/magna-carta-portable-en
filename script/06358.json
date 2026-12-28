@@ -3,104 +3,104 @@
   "id": "6358:0",
   "offset": 164,
   "jp": "いらっしゃい。$n今日はどんな武器を強化するんだ？",
-  "en": "",
+  "en": "Welcome. What sort of weapon are we strengthening today?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:1",
   "offset": 212,
   "jp": "いいえ、スミスさん。今日は武器はいいんです。$nあの、この前話して下さったフェイセン火山の$n事をもっと詳しく話してくれませんか？",
-  "en": "",
+  "en": "No, Smith-san, we don't need any weapons today. Um, could you please tell us more about Mt. Feissen, the volcano you told us about the other day?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:2",
   "offset": 338,
   "jp": "あ～、ヤソンの地にあるフェイセン火山の$n事かい？　あれは大陸中を回って商売を$nしている知人から聞いた話さ。",
-  "en": "",
+  "en": "Ahh, you mean Mt. Feissen, over in Yason lands? I heard about that from an acquaintance of mine who travels all over the continent doing business.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:3",
   "offset": 444,
   "jp": "あの山はもともと休火山だったんだが、$n何年か前からいきなり活火山になったそうだ。$n$nそのおかげでいまは暑すぎて$n近付く事すら危険だそうだ。",
-  "en": "",
+  "en": "That mountain used to be a dormant volcano, but I hear that a few years ago it suddenly turned active.$n$nThanks to that, it's now so hot there that it's dangerous even to go near it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:4",
   "offset": 582,
   "jp": "ところで、いきなりあの山の事をどうして？",
-  "en": "",
+  "en": "By the way, why the sudden interest in that mountain?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:5",
   "offset": 622,
   "jp": "え、えっと、最近暑くなったのが、$nあの山のせいじゃないか～なんて思いまして…$nぶ、武器は後からお願いしますね。",
-  "en": "",
+  "en": "Er, um, I was just thinking that maybe that mountain is the reason it's gotten so hot lately... W-we'll ask you about the weapons later, all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:6",
   "offset": 732,
   "jp": "やっぱり予想通りだったのか。$nんじゃ、そのフェイセン火山に…",
-  "en": "",
+  "en": "So it was just as we thought. Well then, off to this Mt. Feissen...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:7",
   "offset": 792,
   "jp": "おい、声が大きいぞ。$nとにかく誰にも聞かれない場所に行って$n話の続きをしようぜ。",
-  "en": "",
+  "en": "Hey, keep it down, dammit. Let's go someplace where nobody's gonna hear us and talk about the rest there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:8",
   "offset": 872,
   "jp": "では、俺の執務室に行こうか。",
-  "en": "",
+  "en": "Then let's go to my office.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:9",
   "offset": 900,
   "jp": "カリンツ、お前の執務室は…$n２階の右側にある部屋だったか？",
-  "en": "",
+  "en": "Calintz, your office is... that room on the right side of the second floor, ain't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:10",
   "offset": 958,
   "jp": "君キミ、まだそんな事も覚えてないのかぁ？$n当たり前の事だぞぉ。紅の旋風の隊員であれば、$nみーんな知ってるよ。",
-  "en": "",
+  "en": "My, my! You still haven't figured that out? Why, that's common knowledge! Every last member of the Tears of Blood knows that!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:11",
   "offset": 1066,
   "jp": "あの…クリスさん、隊長の執務室は$n２階の左の一番奥にある部屋ですよ？$n$n右側の部屋は…男性専用の寝室ですけれども…",
-  "en": "",
+  "en": "Um... Chris-san, the captain's office is the room at the far left end of the second floor, you know?$n$nThe room on the right side is... the men's bedroom, though...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6358:12",
   "offset": 1180,
   "jp": "あ…そ、そうだったのか。$nじゃ、じゃあ早く２階に上がって、左奥にある$nカリンツの執務室に行こうぜ。",
-  "en": "",
+  "en": "Ah... I-is that so? W-well then, let's hurry on up to the second floor, and go to Calintz's office at the far left end.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

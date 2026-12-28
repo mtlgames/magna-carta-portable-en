@@ -3,88 +3,88 @@
   "id": "11833:0",
   "offset": 140,
   "jp": "ラウルには大口を叩いて来たけど、$nこれからどうすればいいんだ？",
-  "en": "",
+  "en": "I talked big to Raul, but what do we do now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:1",
   "offset": 202,
   "jp": "仕方ねえ。$nアマバト大寺院まで行って、$nアグレイアンと勝負をつけるしかないさ。",
-  "en": "",
+  "en": "Ain't got a choice. All we can do is go to the Great Temple of Amabat and settle things with Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:2",
   "offset": 280,
   "jp": "この状況で真正面から突入したら、$n大勢の巫者に囲まれてしまいますよ！",
-  "en": "",
+  "en": "If we charge in through the front with things as they are, we'll be surrounded by a whole crowd of Priests!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:3",
   "offset": 348,
   "jp": "大寺院に入るもう一つの方法を知っています。",
-  "en": "",
+  "en": "I know of another way to enter the Great Temple.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:4",
   "offset": 390,
   "jp": "さすが巫女様は違うな。$nで、どうすりゃいいんだ？",
-  "en": "",
+  "en": "Now that's our Priestess-sama for you. So, what do we need to do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:5",
   "offset": 438,
   "jp": "以前、アレックスさんから聞いたお話ですが、$nセルトン山脈にあるテュルボのアジトを調べたら$n転移の扉が見つかったらしいです。$nその転移の扉はアマバト大寺院へ繋がる$n地下水路まで転移できるという事でした。",
-  "en": "",
+  "en": "Alex-san once told me that a search of the Turvo hideout on Mt. Selton turned up a transfer gate. Apparently, it leads to an underground waterway that connects to the Great Temple of Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:6",
   "offset": 638,
   "jp": "じゃあ、次の目的地はセルトン山脈、かな？",
-  "en": "",
+  "en": "So our next destination is Mt. Selton, huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:7",
   "offset": 678,
   "jp": "結構遠いな。",
-  "en": "",
+  "en": "That's pretty far.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:8",
   "offset": 690,
   "jp": "そんなこと言うなって。$nひょっとしたら行く途中のレミエ辺りで$nかわいいお姉さんに出会うかも知れないだろう？",
-  "en": "",
+  "en": "Oh, don't be like that. Who knows, we might just meet a lovely young lady on the way, somewhere around Remie, no?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:9",
   "offset": 796,
   "jp": "…お前ってヤツは。",
-  "en": "",
+  "en": "...You're unbelievable, ya know that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11833:10",
   "offset": 814,
   "jp": "さ、セルトン山脈へ急ごう。$nアグレイアンに俺たちの力を見せないと、な。",
-  "en": "",
+  "en": "Come on, let's hurry to Mt. Selton. We need to show Agreian what we can do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

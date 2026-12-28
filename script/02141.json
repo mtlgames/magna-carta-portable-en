@@ -3,40 +3,40 @@
   "id": "2141:0",
   "offset": 68,
   "jp": "あのお方から、命令を受けたの。$n…あの女を、連れてこいと。$nそれも無傷で…",
-  "en": "",
+  "en": "The order came from someone very important... I'm to bring that woman back. Without a scratch, at that...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2141:1",
   "offset": 142,
   "jp": "なぜ、人間の女なんかを…？",
-  "en": "",
+  "en": "Why would anyone want some human woman...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2141:2",
   "offset": 168,
   "jp": "私にもわからない。…ハッ！$n奴らが戻って来たわ！",
-  "en": "",
+  "en": "I don't know either. ...Ah! They've come back!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2141:3",
   "offset": 216,
   "jp": "たいした機動力だ。$nどうしても俺達を捕まえたいらしいな。",
-  "en": "",
+  "en": "They move fast, I'll give them that. They must really want to catch us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2141:4",
   "offset": 272,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

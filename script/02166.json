@@ -3,88 +3,88 @@
   "id": "2166:0",
   "offset": 140,
   "jp": "やあどうも、いいお天気ですね。$nアマバトまで続くこの美しい街道、もとは$nガルート街道って名前だったんですけどね。$nなにしろアマバトに向かう人が多いんで$nアマバト街道って呼ばれるようになったそうですよ。 ",
-  "en": "",
+  "en": "Well, hello there. Lovely weather, isn't it? This beautiful road that runs all the way to Amabat was originally named the Garute Road, you know. But so many people take it to get to Amabat that folks came to call it the Road to Amabat, or so they say. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:1",
   "offset": 341,
   "jp": "そんな事を知らないバカもいるのか？ ",
-  "en": "",
+  "en": "What kind of idiot doesn't know that? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:2",
   "offset": 376,
   "jp": "はは、いらっしゃいますとも。$n人というものは、常に十分な情報や装備を持っている$nわけではありませんからね。$n急に雨が降った日に傘がよく売れるように、$n街道で店を出していれば、$n結構お買い上げ頂けるんですよ。$n旅は備えが肝心。モンスターのいるところでは、$n武器や防具がどうしても必要になりますしねえ。",
-  "en": "",
+  "en": "Ha ha, there certainly is. People don't always have all the information and gear they need, you see. Just as umbrellas sell well on a day of sudden rain, set up shop along the road and you'll find quite a few buyers. Preparation is everything on a journey. And where there are monsters about, you simply can't do without weapons and armor, now can you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:3",
   "offset": 674,
   "jp": "削除予定",
-  "en": "",
+  "en": "To be deleted",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:4",
   "offset": 682,
   "jp": "削除予定",
-  "en": "",
+  "en": "To be deleted",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:5",
   "offset": 690,
   "jp": "わかったから、ちょっと品を見せてくれ。 ",
-  "en": "",
+  "en": "All right, I get it. Just show me your goods. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:6",
   "offset": 729,
   "jp": "こりゃ失礼しました。私はそんじょそこらの$n武器屋とはわけが違いますよ。$n貴重なミルナ産の鉄で作った武器もありますし、$n中には値段がつけられないほど$n高価なものもあります。$n装飾だけでも何十万Sidもする品も… ",
-  "en": "",
+  "en": "Oh, do pardon me. I'm no ordinary weapons dealer, you know. I have weapons forged from precious Mirna iron, and some pieces so valuable you couldn't put a price on them. Why, on some of them the ornaments alone cost hundreds of thousands of Sid... ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:7",
   "offset": 935,
   "jp": "おしゃべりはいいから、とっとと見せろ！ ",
-  "en": "",
+  "en": "Enough with the yappin'! Hurry up and show us! ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:8",
   "offset": 974,
   "jp": "ア、アハハ、そうだ、お見せするところでしたよね。$nさぁさぁ、納得がいくまでじっくりごらんください。$nふ～む…$nダンナ、傭兵でしょ？$nそれも、かなりのスゴ腕とお見受けしました。$n今回は、どんな任務で、どちらへ行かれるんで？ ",
-  "en": "",
+  "en": "A-ah ha ha, right, I was about to show you, wasn't I? Come, come, take your time and look until you're satisfied. Hmmm... You're a mercenary, aren't you, sir? And a mighty skilled one, by the look of you. What sort of mission are you on this time, and where might you be headed? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:9",
   "offset": 1195,
   "jp": "てめえにゃ関係ねえだろ。$n他の客にでも言いふらすつもりか？",
-  "en": "",
+  "en": "That's none of your damn business. Ya plannin' to go blab it to your other customers?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2166:10",
   "offset": 1253,
   "jp": "ハハハ、そう怒らないでくださいよぉ。$nささ、どうぞご覧ください。 ",
-  "en": "",
+  "en": "Ha ha ha, now don't be so angry with me, sir. Come, come, please have a look. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

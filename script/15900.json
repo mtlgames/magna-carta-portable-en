@@ -3,24 +3,24 @@
   "id": "15900:0",
   "offset": 44,
   "jp": "【知られざる真実についての話　第八章】$n人間が移住してくる前のイフェリア大陸には、$n『世界の柱』と呼ばれる石造の大柱があったと$n伝えられている。$nこれはヤソンの光の樹のように、$n我ら人間にカンを供給してくれた存在らしい…",
-  "en": "",
+  "en": "'Tales of Unknown Truths, Chapter 8'$nLegend tells of a great stone pillar that stood on the continent of Efferia before humans arrived. It was called the 'Pillar of the World.' Much as the Tree of Light supplies the Yason with Chi, this pillar is said to have supplied us humans with Chi...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15900:1",
   "offset": 264,
   "jp": "だが、これはあくまでも伝説であり$n実存したという証拠や記録は残っていない。$n自然に光の樹の下に集まって$n一緒に生きていくヤソンとは違い、$n人間は世界の柱を独占しようとして$n人間同士で戦争を繰り返した。",
-  "en": "",
+  "en": "However, this is only a legend, and no evidence or record remains to show that it really existed. Unlike the Yason, who naturally gathered beneath the Tree of Light and lived together, humans tried to monopolize the Pillar of the World and waged war after war among themselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15900:2",
   "offset": 464,
   "jp": "地形や気候にも影響を与えるくらいの$n威力あふれる魔法が幾度となく使われた結果、$n世界の柱は破壊されてしまう。$n$nその後、人間は滅亡の危機にさらされていく…",
-  "en": "",
+  "en": "Magic powerful enough to alter the very landscape and climate was unleashed time and again, until the Pillar of the World was destroyed.$n$nHumanity would soon face extinction...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

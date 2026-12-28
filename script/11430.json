@@ -3,176 +3,176 @@
   "id": "11430:0",
   "offset": 272,
   "jp": "レハスの日記$n××月××日$n傭兵になってもう４年目。$nシベン隊長と共にすごしたこの歳月…$n彼が私を受け入れてくれなかったら、$n私はとっくに道端で飢えに苦しみながら$n死んでいただろう。",
-  "en": "",
+  "en": "Lehas's Diary$nXX/XX$nI'm in my fourth year as a mercenary now. All these years I've spent with Captain Shiben... If he hadn't taken me in, I'd have starved to death by the roadside long ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:1",
   "offset": 454,
   "jp": "××月××日$n決戦は、ついに明日に迫った。$nヤソンに奪われた土地を取り戻すために、$nみんなが一丸となり、血を流す覚悟をし、$n仲間が死んでも決して振り向かないという$n悲壮な誓いをたてた。",
-  "en": "",
+  "en": "XX/XX$nTomorrow at last we fight the decisive battle. We're united in our resolve to shed blood to reclaim the land the Yason took from us. We've made a grim vow. Even if our comrades fall, we will never look back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:2",
   "offset": 638,
   "jp": "今夜は眠れそうにない。$nいつもは落ち着いている隊長まで、$n眠れないまま夜を明かしそうだ。$n誰よりも重い責任を背負っている彼の心は$nおしつぶされそうなのではないか。$n…彼のことが心配だ。",
-  "en": "",
+  "en": "I doubt I'll sleep tonight. Even the captain, usually so calm, looks as though he'll be awake until dawn. He bears a heavier burden than any of us. I wonder if the weight of it is crushing him... I'm worried about him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:3",
   "offset": 822,
   "jp": "××月××日$n久しぶりの日記だ。今まで右手が使えなかった。$nこのまま剣を握れなくなったら、と思うと$n目の前が真っ暗になった。$nそれよりも私を苦しめたのは、あの日のこと…$nハーゴン戦での凄惨な敗北…$nそして、シベン隊長の残酷な最期だった。",
-  "en": "",
+  "en": "XX/XX$nIt's been a long time since I last wrote. I couldn't use my right hand until now. The thought that I might never hold a sword again filled me with despair. But what tormented me even more was the memory of that day... Our horrific defeat at the Battle of Hargon... and Captain Shiben's brutal death.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:4",
   "offset": 1058,
   "jp": "あの日の光景が、$nまるで両目に剣で刻まれたかのように、$n焼けつくような痛みと共に残っている。$n目を閉じると、血に染まった戦場がよみがえり、$n泣き叫ぶ仲間たちの声が耳を刺すようだ。",
-  "en": "",
+  "en": "The sight of that day remains with a searing pain, as if it had been carved into both my eyes with a sword. When I close them, the blood-soaked battlefield comes back to life, and the voices of my screaming comrades seem to pierce my ears.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:5",
   "offset": 1236,
   "jp": "なぜ、私ひとりだけが、$nみじめに生き残ってしまったのだろうか。$nいっそあの時、無残に転がる屍のひとつに$nなっていたらよかった。$nそうしたら、こんな後悔と苦痛を$n味わう事もなかったのに。",
-  "en": "",
+  "en": "Why was I the only one left alive to suffer like this? I wish I'd been just another body lying on that battlefield. Then I'd have been spared this regret and pain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:6",
   "offset": 1420,
   "jp": "××月××日$n今日から、エッセンドの病院で働く事になった。$n病人の世話をするのは生まれて初めての事なので$n落ち着かない。$nけれど、おかげで戦えない者のみじめさを、$n身にしみて感じることができた。",
-  "en": "",
+  "en": "XX/XX$nI started working at the hospital in Essend today. I've never cared for the sick before, and I'm nervous. But the work has taught me firsthand how miserable it is to be unable to fight.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:7",
   "offset": 1614,
   "jp": "一緒に働いているフェリシアは、$n呆れるほど純粋で優しい巫女だ。$n恋人がこわもての、それも「紅の旋風」の$n傭兵だというから、驚きだ。$n紅の旋風は、ヤソンと戦っている傭兵隊だ。$n活気に満ちた彼らの姿を見て、ふと昔の事を$n思い出した。シベン隊長と仲間達を…",
-  "en": "",
+  "en": "Felicia, who works with me, is a Priestess so pure and kind that it leaves me speechless. I was surprised to hear that her lover is a scary-looking mercenary, and from the Tears of Blood, no less. The Tears of Blood is a mercenary unit that fights the Yason. Seeing them so full of life, I suddenly remembered the old days. Captain Shiben and my comrades...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:8",
   "offset": 1864,
   "jp": "××月××日$nフェリシアの紹介で、紅の旋風の隊員と会った。$n冷静沈着な隊長のカリンツ。$n物腰が柔らかく親切な魔法師エオニス。$nカリンツを慕っていて、人なつっこいアゼル。$n女好きで軽薄でちょっと好きになれないクリス。$nそして、血の気が多く皮肉屋のハレン。",
-  "en": "",
+  "en": "XX/XX$nFelicia introduced me to the members of the Tears of Blood. Calintz, the cool and collected captain. Eonis, a kind Mage with a gentle manner. Azel, who looks up to Calintz and makes friends easily. Chris, a frivolous womanizer I don't particularly care for. And Haren, hotheaded and sarcastic.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:9",
   "offset": 2116,
   "jp": "天使のようなフェリシアに、$nハレンみたいな恋人がいるなんて信じられない。$n他の巫女や巫者達も、二人の事を、$n美女と野獣だといってからかっている。$nでも、一緒にいる二人は、いつも幸せそうだ。$nあのハレンも、フェリシアと一緒にいる時は、$nとても愉快な人になる。",
-  "en": "",
+  "en": "I can't believe an angel like Felicia is in love with someone like Haren. The other Priestesses and Priests tease them about it, too, calling them Beauty and the Beast. But they always look so happy together. Even Haren is wonderful company when he's with Felicia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:10",
   "offset": 2372,
   "jp": "××月××日$n紅の旋風で働くことになった。$nフェリシアの紹介もあって、$n本部を管理する仕事を任された。$nひとりでガルートに来ることになったので、$nちょっと寂しい。でも、手紙もあるし$nエッセンドまではそう遠くもない。",
-  "en": "",
+  "en": "XX/XX$nI'm going to work for the Tears of Blood. Thanks in part to Felicia's recommendation, I've been put in charge of running HQ. I'm a little lonely here in Garute on my own. But we can always write to each other, and Essend isn't far away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:11",
   "offset": 2586,
   "jp": "カリンツは冷静で寡黙なので、$n近寄りがたい感じがする。$n私も口数が少ないから、他の隊員も私に$n近づきがたいと感じているようだ。$nエオニスが、ちょっと表情を和らげてみては？$nとアドバイスしてくれた。",
-  "en": "",
+  "en": "Calintz is so calm and so quiet that he feels hard to approach. I am a person of few words myself, so the other members seem to find me hard to approach, too. Eonis gave me some advice: why not try softening your expression a little?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:12",
   "offset": 2782,
   "jp": "思えばハーゴン戦以来、心から笑った事がない。$nもしかしたら、$nもう笑えなくなってしまったのかもしれない…",
-  "en": "",
+  "en": "Come to think of it, I have not laughed from the heart since the Battle of Hargon. Maybe I have lost the ability to laugh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:13",
   "offset": 2886,
   "jp": "××月××日$nガルートに寄ったついでに、エレスティンに行った。$nエレスティンにはハーゴンの戦闘で死んだ$n仲間達の墓がある。誰も入りこまない森の奥に、$n野の花が咲いているところがある。$n墓には見えないのどかな場所で、$nみんなは静かに眠っている。",
-  "en": "",
+  "en": "XX/XX$nWhile I was in Garute, I paid a visit to Erestine. That's where my comrades who died in the Battle of Hargon are buried. Deep in the forest, where no one ever goes, there's a spot where wildflowers grow. It's so peaceful you'd never think it was a burial ground. They're all resting quietly there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:14",
   "offset": 3128,
   "jp": "墓石の代わりに、一本の長剣が$n深々と突き立てられているだけだ。$nその剣は私がシベン隊長から初めて貰ったものだ。$n錆付いた剣に絡まるツタは、$nあれから 長い時間が過ぎた事を教えてくれる。$n右手も、だいぶ良くなった…",
-  "en": "",
+  "en": "In place of a gravestone, there is only a single longsword, driven deep into the ground. That sword was the first one Captain Shiben ever gave me. The ivy twined around the rusted blade tells me how much time has passed since then. My right hand has gotten much better, too...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:15",
   "offset": 3339,
   "jp": "××月××日$n私の仕事の進め方に、不満が多いようだ。$n私は、紅の旋風がより安全な任務に就く事を$n望んでいるが、彼らはヤソンと戦う事を望んでいる。$nハレンから、安全な場所で楽に過ごしているくせに$n口出しするなと言われた。$n「自分の命をかけているんだ、好きにやらせろ」と。",
-  "en": "",
+  "en": "XX/XX$nThere have been a lot of complaints about how I do my job. I want the Tears of Blood to take safer missions, but they want to fight the Yason. Haren told me I had no business interfering when I had it so easy here in safety. \"It's our lives we're riskin',\" he said. \"Let us do it our way.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:16",
   "offset": 3607,
   "jp": "彼は戦いを知らない女は困る、とも言った。$n私が傭兵だった事は、フェリシアにも話していない。$n悲しい思い出が多すぎて、$n話す勇気が出なかったのだ。",
-  "en": "",
+  "en": "He also said that women who know nothing about battle are a nuisance. I have not told even Felicia that I used to be a mercenary. There are too many sad memories, and I could not find the courage to speak of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:17",
   "offset": 3751,
   "jp": "昨日は、久しぶりにフェリシアと会って、$nうさ晴らしに酒を飲んだ。$nハレンなんかにフェリシアはもったいない。$n豚に真珠という言葉がぴったりだ。$nあいつと結婚するのかと尋ねたら、$nフェリシアは頬を紅く染めていた。",
-  "en": "",
+  "en": "XX/XX$nYesterday I saw Felicia for the first time in a while. We had a few drinks to blow off steam. She's far too good for the likes of Haren. \"Pearls before swine\" sums it up perfectly. When I asked if she was going to marry him, she blushed bright red.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:18",
   "offset": 3959,
   "jp": "なぜか、シベン隊長を思い出した。$n私の気持ちを少しでも伝えれば良かったな。$n私は、最後まで、一言も伝えられなかった…",
-  "en": "",
+  "en": "For some reason, I remembered Captain Shiben. I wish I had told him how I felt, even just a little. I never managed to say a single word of it, right to the very end...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:19",
   "offset": 4075,
   "jp": "××月××日$nエッセンドをブラストワームが襲撃し、$nフェリシアが命を落とした。$n苦痛と悲しみに立ち向かうために、$n私は生き残ったのか？　この先、どれだけ$nこんな思いをしなくてはならないのだろう…$n時が経てば、忘れる事が出来るだろうか…？",
-  "en": "",
+  "en": "XX/XX$nThe Blast Worms attacked Essend. Felicia is dead. Did I survive only to face more pain and sorrow? How many more times will I have to go through this...? Will I ever be able to forget...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:20",
   "offset": 4311,
   "jp": "紅の旋風達と共にエッセンドに行くと、$nそこにはハーゴンの戦闘と同じ光景が広がっていた。$n苦痛に顔をゆがめた屍が$nあちこちに無造作に散らばっていた。$nその中で嗚咽するハレンに、$n誰もかける言葉がなかった。",
-  "en": "",
+  "en": "When I went to Essend with the Tears of Blood, it was like seeing the Battle of Hargon all over again. Bodies lay strewn everywhere, their faces twisted in agony. Haren was sobbing among them. None of us knew what to say to him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11430:21",
   "offset": 4513,
   "jp": "ハレンが贈った指輪をはめた、$nよく陽に焼けた腕があった。$n残酷にかみちぎられた腕。$nせめて、フェリシアの顔を見たいという望みさえ$n叶えられなかった。$nあまりのあっけなさに涙もでなかった。$nただ、両目は焼けつくように痛かった…",
-  "en": "",
+  "en": "I saw a deeply tanned arm. On one finger was the ring Haren had given her. The arm had been bitten clean off. I just wanted to see Felicia's face one last time. Even that was denied me. It was all over so suddenly that I couldn't even cry. My eyes just burned...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

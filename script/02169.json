@@ -3,16 +3,16 @@
   "id": "2169:0",
   "offset": 32,
   "jp": "あの…カリンツは？",
-  "en": "",
+  "en": "Um... where's Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2169:1",
   "offset": 50,
   "jp": "あ、紅の旋風ですか？彼らはもう発ちました。$n新しい任務が与えられたようです。",
-  "en": "",
+  "en": "Ah, the Tears of Blood, miss? They have already left. It seems they were given a new mission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,88 +3,88 @@
   "id": "5373:0",
   "offset": 140,
   "jp": "救援の光に…そんな秘密があったなんて。",
-  "en": "",
+  "en": "To think that the Light of Salvation... held such a secret.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:1",
   "offset": 178,
   "jp": "驚くのも無理はない。$nできれば、貴官らブラストワームには、$nこのような重荷を負わせたくはなかった。 ",
-  "en": "",
+  "en": "Your surprise is understandable. If I had any choice in the matter, I would have spared the Blast Worms this burden. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:2",
   "offset": 277,
   "jp": "だが、私がこのような体になってしまった以上、$n以前のように戦場へおもむく事もままならない。$n救援の光の探索もまたしかり。",
-  "en": "",
+  "en": "But in my present condition, I can no longer take to the battlefield as I once did. Nor can I personally search for the Light of Salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:3",
   "offset": 397,
   "jp": "現状では、四天王に救援の光の探索を任せるのが、$n最善の選択だ。族長達も同意している。",
-  "en": "",
+  "en": "As matters stand, the best choice is to entrust the search for the Light of Salvation to the Four Warriors. The tribe chiefs have agreed to this as well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:4",
   "offset": 481,
   "jp": "陛下、救援の光を取り戻せば、$nアミュート病は消えるのですか？",
-  "en": "",
+  "en": "Your Majesty, if we recover the Light of Salvation, will Amyut Disease disappear?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:5",
   "offset": 541,
   "jp": "そうだ。 ",
-  "en": "",
+  "en": "It will. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:6",
   "offset": 550,
   "jp": "おそれながら陛下、アミュート病が治れば$nヤソン達は再び勢力を取り戻そうとするでしょう。$n$n我らブラストワームは、$nまた、昔のように弾圧を受けるかもしれません。",
-  "en": "",
+  "en": "With all due respect, Your Majesty, once Amyut Disease is cured, the Yason will surely try to regain their former power.$n$nWe of the Blast Worms may be oppressed again, as we were in the past.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:7",
   "offset": 708,
   "jp": "いまは、そんな事を気にしている場合ではない。",
-  "en": "",
+  "en": "This is not the time to concern yourselves with such things.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:8",
   "offset": 752,
   "jp": "光の樹が復活した暁には、その功績は$nブラストワームのものだ。何があっても、$nブラストワームが迫害されぬようにはからおう。",
-  "en": "",
+  "en": "When the day comes that the Tree of Light is restored, the credit for it will belong to the Blast Worms. Whatever happens, I shall see to it that the Blast Worms are not persecuted.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:9",
   "offset": 872,
   "jp": "貴官らの心は、誰よりもわかっているつもりだ。$n私がなぜ、ブラストワームの軍を結成したのか、$n知っていよう。心配は無用だ。",
-  "en": "",
+  "en": "I believe I understand your hearts better than anyone. You must know why I formed the army of the Blast Worms. You have no need to worry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5373:10",
   "offset": 992,
   "jp": "陛下…ありがたき幸せにございます。",
-  "en": "",
+  "en": "Your Majesty... we are deeply grateful for your kindness.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

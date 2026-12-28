@@ -3,56 +3,56 @@
   "id": "5673:0",
   "offset": 92,
   "jp": "くそっ…$nめちゃくちゃ強いじゃん。",
-  "en": "",
+  "en": "Dammit... This thing's strong as hell.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5673:1",
   "offset": 126,
   "jp": "やむを得んか…",
-  "en": "",
+  "en": "It seems I have no choice...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5673:2",
   "offset": 140,
   "jp": "貴様は…！",
-  "en": "",
+  "en": "You...! It's you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5673:3",
   "offset": 150,
   "jp": "ラウルさん…？",
-  "en": "",
+  "en": "Raul-san...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5673:4",
   "offset": 164,
   "jp": "スチール・ハートを倒すなんて…$nどうやって…",
-  "en": "",
+  "en": "He took down a Steel Heart... How in the world...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5673:5",
   "offset": 208,
   "jp": "こら、見てばかりいないで働け。$nまだ戦いは、終わったわけじゃないぞっ。",
-  "en": "",
+  "en": "Hey now, don't just stand there gawking. Get to work. This fight's not over yet!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5673:6",
   "offset": 278,
   "jp": "あ…はい！",
-  "en": "",
+  "en": "Ah... Right!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,40 +3,40 @@
   "id": "13362:0",
   "offset": 68,
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's wrong?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13362:1",
   "offset": 80,
   "jp": "これは、あいつに渡した…$nいや、色が違う。",
-  "en": "",
+  "en": "This is the one I gave to him... No, the color's different.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13362:2",
   "offset": 122,
   "jp": "どういう事なんだ…ヒューゴ？",
-  "en": "",
+  "en": "What does this mean... Hugo?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13362:3",
   "offset": 150,
   "jp": "カリンツ、どうしたの？",
-  "en": "",
+  "en": "Calintz, what's wrong?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13362:4",
   "offset": 172,
   "jp": "いや、なんでもない。$nアスティネ湖へ急ごう。",
-  "en": "",
+  "en": "No, it's nothing. Let's hurry to Lake Astine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

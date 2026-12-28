@@ -3,72 +3,72 @@
   "id": "11094:0",
   "offset": 116,
   "jp": "雑貨屋",
-  "en": "",
+  "en": "General Store",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11094:1",
   "offset": 122,
   "jp": "道具屋",
-  "en": "",
+  "en": "Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11094:2",
   "offset": 128,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11094:3",
   "offset": 146,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11094:4",
   "offset": 170,
   "jp": "全品目２５％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 25 percent off everything!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11094:5",
   "offset": 198,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11094:6",
   "offset": 226,
   "jp": "占い屋",
-  "en": "",
+  "en": "Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11094:7",
   "offset": 232,
   "jp": "商人",
-  "en": "",
+  "en": "Merchant",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11094:8",
   "offset": 236,
   "jp": "工房の主人",
-  "en": "",
+  "en": "Workshop Owner",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,136 +3,136 @@
   "id": "5680:0",
   "offset": 212,
   "jp": "少しは落ち着いたようだな。",
-  "en": "",
+  "en": "You seem to have calmed down a little.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:1",
   "offset": 238,
   "jp": "あぁ。簡単だが、レハスの葬式もできたし…$nいまから、水の欠片を探しに行くつもりだ。",
-  "en": "",
+  "en": "Yeah. It was a simple one, but we managed to give Lehas a funeral... I'm about to go look for the Water Fragment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:2",
   "offset": 320,
   "jp": "ここに、リースが来ている事は知っているな？",
-  "en": "",
+  "en": "You are aware that Reith is here, aren't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:3",
   "offset": 362,
   "jp": "…ああ。",
-  "en": "",
+  "en": "...Yeah.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:4",
   "offset": 370,
   "jp": "ヤソンの攻撃で、ケガをした事もか？",
-  "en": "",
+  "en": "And that she was injured in a Yason attack?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:5",
   "offset": 404,
   "jp": "なんだって？",
-  "en": "",
+  "en": "What did you say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:6",
   "offset": 416,
   "jp": "心配はいらない。$n母上の治療を受けて、$nもうずいぶんよくなったよ。",
-  "en": "",
+  "en": "There is no need to worry. My mother has been treating her, and she is already much better.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:7",
   "offset": 482,
   "jp": "またリースを狙ってきたのか。$nでも、奴らは無傷で$n手に入れたがっていたはずだ。",
-  "en": "",
+  "en": "So they came after Reith again. But I thought they wanted to take her alive and unharmed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:8",
   "offset": 560,
   "jp": "何か状況が変わったのだろう。$nあるいは、まったく別の勢力の$n仕業かもしれない。",
-  "en": "",
+  "en": "Something must have changed on their side. Or it may be the work of another group entirely.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:9",
   "offset": 638,
   "jp": "……リースはどうしている？",
-  "en": "",
+  "en": "...How is Reith doing?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:10",
   "offset": 664,
   "jp": "自分で追い出しておきながら、$n気になるようだな。",
-  "en": "",
+  "en": "You drove her out yourself, and yet you seem rather concerned.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:11",
   "offset": 712,
   "jp": "記憶を取り戻すまでは、$n責任をとると言ったからな。",
-  "en": "",
+  "en": "I told her I'd take responsibility until she got her memory back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:12",
   "offset": 762,
   "jp": "彼女は大丈夫だ。記憶を取り戻すために、$nイフェリアを転々としているようだ。",
-  "en": "",
+  "en": "She is all right. It seems she has been traveling all over Efferia to recover her memory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:13",
   "offset": 836,
   "jp": "そうか…無事ならそれで十分だ。$n浮遊城に出発する。",
-  "en": "",
+  "en": "I see... If she's safe, that's enough. I'm leaving for the Floating Castle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:15",
   "offset": 886,
   "jp": "では、アジャ・ウィングを紅の旋風のアジトに$n向かわせるので、それに乗って行くといい。",
-  "en": "",
+  "en": "Then I'll have an Aja Wing airship sent to the Tears of Blood's base. You can take that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:16",
   "offset": 970,
   "jp": "ありがとう、ヒューゴ。",
-  "en": "",
+  "en": "Thank you, Hugo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5680:17",
   "offset": 992,
   "jp": "ふふ、どういたしまして。",
-  "en": "",
+  "en": "Heh. You're quite welcome.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

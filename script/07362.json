@@ -3,48 +3,48 @@
   "id": "7362:0",
   "offset": 80,
   "jp": "（うーん…確かにはじめて見る文字だったけど…$n読めそうだった…）",
-  "en": "",
+  "en": "(Hmm... I'm sure I'd never seen that writing before... but I felt like I could read it...)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7362:1",
   "offset": 144,
   "jp": "（いまはそんな事を考えている場合じゃない。$n早くわたしの失った記憶を取り戻さなくちゃ。$nとりあえずバイエルに行こう！）",
-  "en": "",
+  "en": "(This isn't the time to be thinking about that. I have to hurry and get back the memories I lost. For now, let's go to Bayer!)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7362:2",
   "offset": 262,
   "jp": "（やはりバイエルに行くには、$nロステインさんのロスティ２８号に$nお願いするしかないわ）",
-  "en": "",
+  "en": "(If we want to get to Bayer, we'll just have to ask Rostein-san to take us in his Rosti 28.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7362:3",
   "offset": 348,
   "jp": "（まずはエフォートに向かおう）",
-  "en": "",
+  "en": "(First, let's head for Efor.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7362:4",
   "offset": 378,
   "jp": "じゃあエフォートのロステインさんに$n会いに行ってみようか？",
-  "en": "",
+  "en": "Then shall we go see Rostein-san in Efor?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7362:5",
   "offset": 436,
   "jp": "いいよ、早く行こう～。",
-  "en": "",
+  "en": "Okay, let's hurry and gooo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

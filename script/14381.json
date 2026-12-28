@@ -3,120 +3,120 @@
   "id": "14381:0",
   "offset": 188,
   "jp": "無事だったんですね！",
-  "en": "",
+  "en": "You're all safe!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:1",
   "offset": 208,
   "jp": "お前達も無事だったか？$nいやあ、よかった、よかった。",
-  "en": "",
+  "en": "You guys made it, too? Oh, thank goodness! What a relief.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:2",
   "offset": 260,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:3",
   "offset": 264,
   "jp": "心配かけてごめんよ、ただいま。",
-  "en": "",
+  "en": "Sorry we made you worry. We're back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:4",
   "offset": 294,
   "jp": "これでやっと、みんなそろった訳ですね。",
-  "en": "",
+  "en": "So now we're finally all together again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:5",
   "offset": 332,
   "jp": "まず、俺の話から聞いてくれないか？$n師匠に会って色々な事があったんだ。",
-  "en": "",
+  "en": "Will you hear me out first? I met my master, and a lot happened.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:6",
   "offset": 402,
   "jp": "ある意味お前は…化け物になったんだな。",
-  "en": "",
+  "en": "So in a way, you've... turned into a monster.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:7",
   "offset": 440,
   "jp": "そうとも言える。",
-  "en": "",
+  "en": "You could say that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:8",
   "offset": 456,
   "jp": "これからどうするんですか？$nアグレイアンと戦うつもり？",
-  "en": "",
+  "en": "What will you do now? Do you intend to fight Agreian?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:9",
   "offset": 510,
   "jp": "ヒューゴは必ず止める。このままでは、$nあいつは破壊の闇に支配されてしまう。$nそうなれば、もっと大変な事になるんだ。",
-  "en": "",
+  "en": "I will stop Hugo. If this goes on, he'll be taken over by the Darkness of Destruction. And if that happens, things will get a lot worse.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:10",
   "offset": 624,
   "jp": "じゃあ、今度が最後の戦いになるのね。",
-  "en": "",
+  "en": "Then this will be the last battle, won't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:11",
   "offset": 660,
   "jp": "ああ、最後にするつもりだ。$nみんな、もう一度だけ力を貸してくれ。",
-  "en": "",
+  "en": "Yeah, I mean to make it the last. Everyone, lend me your strength one more time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:12",
   "offset": 724,
   "jp": "もちろんです、隊長。",
-  "en": "",
+  "en": "Of course, Captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:13",
   "offset": 744,
   "jp": "私も。$nただ、ラドリンヌ様の事が気がかりだわ。",
-  "en": "",
+  "en": "You have mine as well. I am only worried about Ladrinne-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14381:14",
   "offset": 790,
   "jp": "父さんに連絡しておくよ。$n指名手配されてるのは俺達だけだ。$n$nラドリンヌ様をかくまうくらい、$nどうって事ないさ。",
-  "en": "",
+  "en": "I'll get in touch with my father. We're the only ones on the wanted list.$n$nHiding Ladrinne-sama will be no trouble at all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

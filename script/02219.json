@@ -3,144 +3,144 @@
   "id": "2219:0",
   "offset": 224,
   "jp": "リース？",
-  "en": "",
+  "en": "Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:1",
   "offset": 232,
   "jp": "あ、カリンツ。",
-  "en": "",
+  "en": "Oh, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:2",
   "offset": 246,
   "jp": "何してるんだ？",
-  "en": "",
+  "en": "What are you doing?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:3",
   "offset": 260,
   "jp": "何も…$nすることもないし。",
-  "en": "",
+  "en": "Nothing... I don't have anything to do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:4",
   "offset": 286,
   "jp": "何か、ひっかかる事でもあったんじゃないのか？",
-  "en": "",
+  "en": "Isn't there something bothering you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:5",
   "offset": 330,
   "jp": "ううん。ただ、ここに来れば$n記憶を取り戻せるって期待してたから…",
-  "en": "",
+  "en": "No. It's just that I was hoping I'd get my memory back if I came here...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:6",
   "offset": 394,
   "jp": "実はね、もうこれ以上お荷物でいたく$nなかったの。アゼルやエオニスみたいに$nわたしもカリンツの力になりたい…$n記憶を取り戻せば、きっと…$nって思ってたんだけど。",
-  "en": "",
+  "en": "The truth is... I didn't want to be a burden anymore. I want to help you, Calintz, just like Azel and Eonis do... I thought that if I got my memory back, I'd finally be able to...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:7",
   "offset": 552,
   "jp": "マメがつぶれるまで素振りするなんて。$n無茶したからといって、上達するものじゃないのよ。",
-  "en": "",
+  "en": "Practicing your swings until your blisters burst... You don't get better just by pushing yourself too hard, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:8",
   "offset": 638,
   "jp": "だって…僕もヒューゴみたいになりたいんです。$nいつまでも後ろで見ているだけなんて、嫌です。",
-  "en": "",
+  "en": "But... I want to be like Hugo, too. I don't want to spend my whole life standing back and watching!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:9",
   "offset": 728,
   "jp": "マノ…",
-  "en": "",
+  "en": "Mano...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:10",
   "offset": 734,
   "jp": "焦っても、何もうまくいかない。$nたまには落ち込んだ気分を味わうのもいいさ。$n$nそうすれば、お前がいつか一人で$n生きていけるようになった時、希望をなくした$n人達に、手を差し伸べることもできるだろ。",
-  "en": "",
+  "en": "Nothing goes right when you rush it. It's not so bad to feel down once in a while.$n$nThat way, when the day comes that you can live on your own, you'll be able to reach out a hand to people who have lost hope.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:11",
   "offset": 928,
   "jp": "カリンツ…$nそうね、そんな考え方もあるのね。",
-  "en": "",
+  "en": "Calintz... You're right. You can think of it like that, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:12",
   "offset": 972,
   "jp": "いや、これは…$n俺の師匠の受け売りで…",
-  "en": "",
+  "en": "No, that's... I'm only repeating what my master told me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:13",
   "offset": 1010,
   "jp": "カリンツのお師匠様は、$nとっても素敵な方なのね。",
-  "en": "",
+  "en": "Your master must be a really wonderful person, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:14",
   "offset": 1058,
   "jp": "これってどう考えても…アレですよね？",
-  "en": "",
+  "en": "This is... what I think it is, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:15",
   "offset": 1094,
   "jp": "ええ。本当によかったわ。$nカリンツには一生縁がないんじゃないかって$n心配してたのよ…",
-  "en": "",
+  "en": "Yes. I'm so relieved. I was beginning to worry it would never happen for Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:37",
   "offset": 1178,
   "jp": "リース。$n今日はもう旅館に戻って休もう。",
-  "en": "",
+  "en": "Reith. Let's go back to the inn and rest for today.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2219:38",
   "offset": 1218,
   "jp": "うん、カリンツ。",
-  "en": "",
+  "en": "Okay, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

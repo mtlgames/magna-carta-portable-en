@@ -3,64 +3,64 @@
   "id": "14379:0",
   "offset": 104,
   "jp": "隊長！",
-  "en": "",
+  "en": "Captain!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14379:1",
   "offset": 110,
   "jp": "アゼル、みんな無事だったのか。",
-  "en": "",
+  "en": "Azel. So everyone's safe?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14379:2",
   "offset": 140,
   "jp": "はい。僕達は無事でした。$n大巫女様も。でも…",
-  "en": "",
+  "en": "Yes. We made it out safely. So did the Grand Priestess. But...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14379:3",
   "offset": 184,
   "jp": "クリスさん、ハレンさん、リアンナさんが、$n捕らえられました。",
-  "en": "",
+  "en": "Chris-san, Haren-san and Rianna-san have been captured.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14379:4",
   "offset": 244,
   "jp": "捕まった？",
-  "en": "",
+  "en": "They were caught?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14379:5",
   "offset": 254,
   "jp": "ウワサでは、レスターで公開処刑されるとか…$nでも、詳しいことは分からないわ。",
-  "en": "",
+  "en": "Rumor has it they're to be executed in public at Lester... But we don't know the details.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14379:6",
   "offset": 330,
   "jp": "助けに行かなければ。$nジャスティーナ、ラドリンヌ様を頼む。",
-  "en": "",
+  "en": "We have to go and save them. Justina, take care of Ladrinne-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14379:7",
   "offset": 388,
   "jp": "分かりました。くれぐれも、気をつけてください。$n連合軍の警備が厳重になっています。$n$nあなたが出てくるのを$n待っているんでしょうね。",
-  "en": "",
+  "en": "Understood. Please, do be careful. The Alliance has tightened its security.$n$nI expect they are waiting for you to show yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

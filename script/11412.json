@@ -3,48 +3,48 @@
   "id": "11412:0",
   "offset": 80,
   "jp": "そうだったんですね…",
-  "en": "",
+  "en": "So that is what happened...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11412:1",
   "offset": 100,
   "jp": "うん。紅の旋風には、$n本当にいっぱいお世話になったから。",
-  "en": "",
+  "en": "Yes. The Tears of Blood really did so much for me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11412:2",
   "offset": 156,
   "jp": "黄色い小鳥は大きくなって、$n巣を離れるって事か…悪くないな。 ",
-  "en": "",
+  "en": "So the little yellow bird's all grown up and leaving the nest, huh... Not bad. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11412:3",
   "offset": 217,
   "jp": "でも私達が出ていくなんて、$n何かこっちが悪くて責任を取るみたいじゃない。$nリースが悪かった訳でもないのにさ。",
-  "en": "",
+  "en": "But if we're the ones to leave, doesn't it look like we did something wrong and we're taking the blame? When it's not like Reith did anything bad.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11412:4",
   "offset": 325,
   "jp": "ごめん…リアンナ、私のせいで…",
-  "en": "",
+  "en": "I'm sorry, Rianna... It's because of me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11412:5",
   "offset": 355,
   "jp": "いや、あんたのせいじゃなくてさ…$n…とりあえず、当分の間は$nアマバトで過ごしてみようか。$n紅の旋風にもいつでも訪ねられるから…$n時々遊びにでも行こうよ。",
-  "en": "",
+  "en": "No, hon, I'm not saying it's your fault... Anyway, why don't we stay in Amabat for a while? We can always go see everyone in the Tears of Blood... Let's visit them now and then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

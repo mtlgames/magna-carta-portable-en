@@ -3,176 +3,176 @@
   "id": "13349:0",
   "offset": 272,
   "jp": "我は拍周道場で最高師範の『大地脈動流』を$n修得するため、精進中である。$nお主も一緒に修行するか？",
-  "en": "",
+  "en": "Here at the Hakushu Dojo, I am devoting myself to mastering our head instructor's 'Daichi Myakudo.' Will you train along with me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:1",
   "offset": 368,
   "jp": "修行します。",
-  "en": "",
+  "en": "I'll train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:2",
   "offset": 380,
   "jp": "修行しません。",
-  "en": "",
+  "en": "I won't train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:3",
   "offset": 394,
   "jp": "なら、付いて来るが良い。",
-  "en": "",
+  "en": "Then you may follow me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:4",
   "offset": 418,
   "jp": "なんだ、もう帰るというのか？",
-  "en": "",
+  "en": "What, you mean to go home already?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:5",
   "offset": 446,
   "jp": "帰ります。",
-  "en": "",
+  "en": "I'm going home.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:6",
   "offset": 456,
   "jp": "まだ帰りません。",
-  "en": "",
+  "en": "I'm not going home yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:7",
   "offset": 472,
   "jp": "我は拍周道場の師範代だ。",
-  "en": "",
+  "en": "I am the assistant instructor of the Hakushu Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:8",
   "offset": 496,
   "jp": "構えろ！　いくぞ！！",
-  "en": "",
+  "en": "On your guard! Here I come!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:9",
   "offset": 516,
   "jp": "なかなかよい攻めの技術をもっているな。$nよし！　初伝を認定しよう。",
-  "en": "",
+  "en": "You have a fine command of offensive techniques. Very well! I grant you the rank of Beginner.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:10",
   "offset": 582,
   "jp": "まだまだだな。修行が足りんぞ。",
-  "en": "",
+  "en": "You have a long way to go. You need more training!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:11",
   "offset": 612,
   "jp": "では、また会おう。",
-  "en": "",
+  "en": "Then we shall meet again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:12",
   "offset": 630,
   "jp": "我は拍周道場の初級師範である。",
-  "en": "",
+  "en": "I am the junior instructor of the Hakushu Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:13",
   "offset": 660,
   "jp": "なかなか素晴らしい技術をもっているな。$nうむ、中伝を認定しよう。",
-  "en": "",
+  "en": "Your technique is outstanding. Very good. I grant you the rank of Intermediate.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:14",
   "offset": 724,
   "jp": "我は拍周道場の中級師範である。",
-  "en": "",
+  "en": "I am the intermediate instructor of the Hakushu Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:15",
   "offset": 754,
   "jp": "見事な体術だ。我の及ぶところではない。$n奥伝を認定しよう。",
-  "en": "",
+  "en": "Your skill in unarmed combat is magnificent. Even I cannot match you. I grant you the rank of Advanced.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:16",
   "offset": 812,
   "jp": "我は拍周道場の上級師範である。",
-  "en": "",
+  "en": "I am the senior instructor of the Hakushu Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:17",
   "offset": 842,
   "jp": "お主の腕前しかと見せてもらった。$n皆伝を認定しよう！　おめでとう。$nこれで流派継承の試練を受けられるぞ。",
-  "en": "",
+  "en": "I have seen your skill for myself. I grant you the rank of Expert! Congratulations. You may now take the Master trial.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:18",
   "offset": 946,
   "jp": "我は拍周道場の最高師範である。",
-  "en": "",
+  "en": "I am the head instructor of the Hakushu Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:19",
   "offset": 976,
   "jp": "流派継承の試練に挑む勇気ある挑戦者を歓迎する。$n我はこの道場の最高師範である。$n$n本当、久々に挑戦する者が出た。$nしかし悪い話だが、並の攻撃では$n岩を打ち砕くことはできないぞ。$nさあ、始めなさい。",
-  "en": "",
+  "en": "Welcome, brave challenger! You have come to take the Master trial. I am the head instructor of this dojo.$n$nIt has been a long time indeed since anyone dared to challenge me. I must warn you, though. No ordinary blow can shatter a boulder. Now, begin!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:20",
   "offset": 1172,
   "jp": "見事な拳術だな。そなたには$n我が流派を継承する資格があると認め、$n大地脈動流を伝授する。悪用するでないぞ。",
-  "en": "",
+  "en": "Splendid work with your fists! I deem you worthy of becoming a Master of our style. I shall teach you Daichi Myakudo. See that you do not misuse it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13349:21",
   "offset": 1278,
   "jp": "一緒に修行したくなったら、また来るがよい。",
-  "en": "",
+  "en": "If you wish to train with us, you may come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,104 +3,104 @@
   "id": "6542:0",
   "offset": 164,
   "jp": "くうッ…ちくしょう。",
-  "en": "",
+  "en": "Ngh... Dammit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:1",
   "offset": 184,
   "jp": "ウフフフ、その程度だと思った。$nあんた達がいくらもがいてみたって$n所詮これが限界でしょうよ。",
-  "en": "",
+  "en": "Hee hee hee, I thought that was about all you had. Struggle as you like, this is as far as the likes of you will ever get.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:2",
   "offset": 276,
   "jp": "教えて…$nなぜ…わたしを追っているの？",
-  "en": "",
+  "en": "Tell me... Why... are you after me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:3",
   "offset": 314,
   "jp": "言ったはずよ。$n私は、命令を受けただけ。",
-  "en": "",
+  "en": "I told you. I'm just following orders.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:4",
   "offset": 354,
   "jp": "誰の？",
-  "en": "",
+  "en": "Whose order?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:5",
   "offset": 360,
   "jp": "私の命令だ。",
-  "en": "",
+  "en": "Mine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:6",
   "offset": 372,
   "jp": "キャリアン将軍、貴官はなぜここに？",
-  "en": "",
+  "en": "General Carian, what are you doing here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:7",
   "offset": 406,
   "jp": "あぁら～$nロッシィちゃんが手こずってるようだったから、$n助けてあげようとしただけよ？",
-  "en": "",
+  "en": "Oh myyy... Little Roxy-chan seemed to be having such a hard time. I only thought I'd lend her a hand.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:8",
   "offset": 490,
   "jp": "あいつも四天王じゃないか！$nなんで３人も出てくるんだよ！？",
-  "en": "",
+  "en": "He's one of the Four Warriors, too! Why do we get three of them at once!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:9",
   "offset": 548,
   "jp": "リース、ダメモトで投げちゃいな。",
-  "en": "",
+  "en": "Reith, it's a long shot, but go on and throw it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:10",
   "offset": 580,
   "jp": "うん。",
-  "en": "",
+  "en": "Okay.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:11",
   "offset": 586,
   "jp": "ふん、助けを求めるつもりか？",
-  "en": "",
+  "en": "Hmph. So you mean to call for help?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6542:12",
   "offset": 614,
   "jp": "ちゃんと質問に答えて！　あなた達は$nどうしてわたしを追っているの？",
-  "en": "",
+  "en": "Please answer my question! Why are you people after me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,88 +3,88 @@
   "id": "4671:0",
   "offset": 140,
   "jp": "うわー、ここがプノセン図書館かぁ。$nすごいなぁ。",
-  "en": "",
+  "en": "Wow, so this is Pnosen Library. It's incredible.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:1",
   "offset": 188,
   "jp": "客人かね？",
-  "en": "",
+  "en": "Visitors, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:2",
   "offset": 198,
   "jp": "よく来たのう。$nワシはこの図書館の館長、アモンじゃ。",
-  "en": "",
+  "en": "Well now, good of you to come. I'm Amon, the director of this library, y'see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:3",
   "offset": 250,
   "jp": "はじめまして。$n傭兵隊、紅の旋風のカリンツです。",
-  "en": "",
+  "en": "Pleased to meet you. I'm Calintz, of the mercenary unit Tears of Blood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:4",
   "offset": 298,
   "jp": "あ～あ～、傭兵ならさぞかし強いんじゃろうな。$nおヌシらなら屍になることはないじゃろ。",
-  "en": "",
+  "en": "Ahh, yes, yes, mercenaries. You must be mighty strong, then, eh? The likes of you shouldn't end up as corpses, I'd say.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:5",
   "offset": 382,
   "jp": "しかばねぇ？$n限りなく不吉で怪しげな香りが漂いますねぇ。",
-  "en": "",
+  "en": "Corpses? I detect a whiff of something infinitely ominous and fishy in the air.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:6",
   "offset": 438,
   "jp": "ここにある本には$nすべて防御魔法がかかっておる。$n$n本を開いた途端、ゴーストやらモンスターやらが$n飛び出すんじゃ。きゃつらを倒さない事には$n１ページもめくることができんぞ。",
-  "en": "",
+  "en": "Every last book in here has a defensive spell on it, y'see.$n$nThe moment you open one, out pops a ghost or a monster or some such. Until you beat the little beast, you won't turn a single page.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:7",
   "offset": 610,
   "jp": "うわー、ウワサは本当だったんですね。",
-  "en": "",
+  "en": "Wow, so the rumors were true.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:8",
   "offset": 646,
   "jp": "近頃は静かじゃが、何年か前までは、$nトレジャーハンターやら何やらわけのわからぬ$nザコ達がやってきての。$n館内の掃除が大変じゃったわ。$nこの老いぼれに仕事ばかり増やしよって$nけしからん奴らめ。",
-  "en": "",
+  "en": "It's been quiet of late, but up till a few years back, we had treasure hunters and all manner of no-account small fry turning up here, y'see. What a chore it was, cleaning up the halls after them.$nPiling more and more work on these old bones... The scoundrels!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:9",
   "offset": 836,
   "jp": "あ…はは…$n僕達はそんな事はないと思いますから$n心配しないでください。",
-  "en": "",
+  "en": "Ah... haha... I don't think that will happen with us, so please don't worry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4671:10",
   "offset": 906,
   "jp": "ふん。死のうが死ぬまいが$nワシの知ったこっちゃない。$nちょっと歩いただけでも体中がきしむんじゃ。",
-  "en": "",
+  "en": "Hmph. Live or die, it's no concern of mine, eh? My whole body creaks if I so much as take a little walk.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

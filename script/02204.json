@@ -3,24 +3,24 @@
   "id": "2204:0",
   "offset": 44,
   "jp": "わたしが大巫女候補だなんて…$n何がなんだかわからない。 ",
-  "en": "",
+  "en": "Me, a Grand Priestess Candidate...? I don't understand what's going on at all. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2204:1",
   "offset": 99,
   "jp": "とにかく、治療のために$nマラカットのレミエにお連れします。$n明日、出発しましょう。",
-  "en": "",
+  "en": "In any case, I shall take you to Remie, in Maracatte, for your treatment. Let us depart tomorrow.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2204:2",
   "offset": 181,
   "jp": "じゃあ、レハスに連絡しておいた方がいいな。",
-  "en": "",
+  "en": "Then I'd better get in touch with Lehas.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

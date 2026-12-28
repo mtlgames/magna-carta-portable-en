@@ -3,8 +3,8 @@
   "id": "15872:0",
   "offset": 20,
   "jp": "おいおい、いまは１階に降りてる場合$nじゃないだろ？　アグレイアン将軍が$nどうなったのか、早く確認しに行くぞ！",
-  "en": "",
+  "en": "Hey, hey, this ain't the time to be goin' down to the 1st floor! We gotta hurry and find out what happened to General Agreian!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

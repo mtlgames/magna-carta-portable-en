@@ -3,104 +3,104 @@
   "id": "5390:0",
   "offset": 164,
   "jp": "救援の光の事…あんたは知ってたの？",
-  "en": "",
+  "en": "The Light of Salvation... Did you know about it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:1",
   "offset": 198,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:2",
   "offset": 202,
   "jp": "そういうあんたは、どうやって知ったんだ？",
-  "en": "",
+  "en": "And how did you find out about it, hm?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:3",
   "offset": 242,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:4",
   "offset": 246,
   "jp": "救援の光を取り戻して光の樹が復活したら、$nヤソン達はおとなしくしてないでしょうね。$n$nブラストワームをさげすんでいた奴らが、$nまた力を握ることになるんだわ。",
-  "en": "",
+  "en": "If we reclaim the Light of Salvation and the Tree of Light revives, the Yason won't sit idly by, will they?$n$nThose who looked down on the Blast Worms will be back in power.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:5",
   "offset": 402,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:6",
   "offset": 406,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:7",
   "offset": 410,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:8",
   "offset": 414,
   "jp": "どうせ救援の光なんて、$n私達のファミリアぐらいの兵器でしょうに。$nそんなもの、取り返す必要ないわ。 ",
-  "en": "",
+  "en": "I doubt the Light of Salvation is any more powerful a weapon than our Familiars. Why bother taking it back? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:9",
   "offset": 513,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:10",
   "offset": 517,
   "jp": "人間も救援の光を狙ってる？　連合軍の奴らが？$nバカねえ、使い方も知らないくせに。",
-  "en": "",
+  "en": "The humans are after the Light of Salvation too? Those fools in the Alliance? How amusing. They don't even know how to use it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:11",
   "offset": 597,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5390:12",
   "offset": 601,
   "jp": "あんなもの、アミラの手にさえ渡らなければ、$nどうでもいいのよ。 ",
-  "en": "",
+  "en": "So long as that thing never falls into Amila's hands, I couldn't care less. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

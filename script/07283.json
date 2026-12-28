@@ -3,18 +3,18 @@
   "id": "7283@20",
   "offset": 20,
   "jp": "また、何か記憶を取り戻したようだな。",
-  "en": "",
+  "en": "Sounds like you've gotten another memory back.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7283@9756",
   "offset": 9756,
   "jp": "また、何か記憶を取り戻したようだな。",
-  "en": "",
+  "en": "Sounds like you've gotten another memory back.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

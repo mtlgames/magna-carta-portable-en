@@ -3,136 +3,136 @@
   "id": "7355:0",
   "offset": 212,
   "jp": "これからが、本番か…",
-  "en": "",
+  "en": "So now comes the real test...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:1",
   "offset": 232,
   "jp": "た～かくて険しい上に、$nモンスターがうじゃうじゃいるってぇ？　$nなんだかいや～な予感がするぅ。",
-  "en": "",
+  "en": "It's sooo high, it's steep, and on top of that it's crawling with monsters? I've got a reeeally bad feeling about this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:2",
   "offset": 326,
   "jp": "嫌なら帰れよ。",
-  "en": "",
+  "en": "Then go home, if ya don't like it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:3",
   "offset": 340,
   "jp": "イバラの道を前にして、おじけづいたのか？",
-  "en": "",
+  "en": "Getting cold feet now that the thorny path's right in front of you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:4",
   "offset": 380,
   "jp": "期待していろ。$nあの道に入れば、苦労という言葉の意味が$n分かってくるだろう。",
-  "en": "",
+  "en": "Oh, you've got plenty to look forward to. Once you set foot on that trail, you'll start to learn what the word \"hardship\" means.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:5",
   "offset": 456,
   "jp": "しょっぱなから、そんなに脅かさなくてもいいだろ？",
-  "en": "",
+  "en": "Do you have to scare us like that right from the start?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:6",
   "offset": 504,
   "jp": "ふっ、脅かす？$n俺は本当の事を言ってるんだ。",
-  "en": "",
+  "en": "Heh. Scare you? I'm only telling you the truth.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:7",
   "offset": 548,
   "jp": "リース。$n…本当に、あそこを乗り越える覚悟は$nできてるのかな？",
-  "en": "",
+  "en": "Reith. ...Are you really prepared to cross over that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:8",
   "offset": 610,
   "jp": "行きます。$nカリンツが待ってるから。",
-  "en": "",
+  "en": "I'm going. Because Calintz is waiting.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:9",
   "offset": 646,
   "jp": "そういえばグレイトン山脈を登る前に、$nみんなに言っておく事がある。",
-  "en": "",
+  "en": "That reminds me, there's something I've got to tell you all before we climb Mt. Grayton.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:10",
   "offset": 712,
   "jp": "なんだ？　オヤツの話じゃねえだろうな？",
-  "en": "",
+  "en": "What? This better not be about snacks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:11",
   "offset": 750,
   "jp": "…お前さん、俺をなんだと思ってるんだ？$nまあいい、それよりもこの山脈には$nウッド・ゴーレムという化け物がいやがる。$nこいつは５０年前、俺達が死ぬほど苦戦した$n相手だ。絶対に戦闘は避けた方がいい。",
-  "en": "",
+  "en": "...Buddy, just what do you take me for? Well, never mind that. There's a monster called a Wood Golem in these mountains. Fifty years ago, it gave us a fight that nearly killed us. You'd best avoid battle with it at all costs.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:12",
   "offset": 944,
   "jp": "どんな相手なんです？",
-  "en": "",
+  "en": "What kind of opponent is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:13",
   "offset": 964,
   "jp": "でかい図体をした青白い肌の化け物だ。$n殴っても効かない上に、その一撃は強力だ。",
-  "en": "",
+  "en": "A great big hulking monster with pale blue skin. Hitting it does nothing, and its own blows are devastating.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:14",
   "offset": 1042,
   "jp": "な、なるほど…$nそれは避けた方がいいみたいですね。",
-  "en": "",
+  "en": "I-I see... It does sound like something we should avoid.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:15",
   "offset": 1092,
   "jp": "へっ、そんな奴、俺が粉々にしてやるぜ！",
-  "en": "",
+  "en": "Hah, I'll smash that thing to bits!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7355:16",
   "offset": 1130,
   "jp": "粉々にされるハレンか…$n不謹慎だが少し見てみたい気もするな…",
-  "en": "",
+  "en": "Haren, smashed to bits... I know it's wrong to say so, but part of me would like to see that...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

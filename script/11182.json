@@ -3,18 +3,18 @@
   "id": "11182@40",
   "offset": 40,
   "jp": "グレイトン山脈を越えて、カリンツを救出するぞ。",
-  "en": "",
+  "en": "We're crossing Mt. Grayton and rescuing Calintz.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11182@588",
   "offset": 588,
   "jp": "リースがいなくなったわ！　$nリースを探さなくちゃ！",
-  "en": "",
+  "en": "Reith is gone! We have to find her!",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

@@ -3,18 +3,18 @@
   "id": "13207@12",
   "offset": 12,
   "jp": "黒雲道場・流派継承",
-  "en": "",
+  "en": "Kokuun Dojo: Master",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13207@316",
   "offset": 316,
   "jp": "流派継承の試験をクリアする$nためには、道場の最高師範に$n勝たなければなりません。$n大地強破流は赤術ですので、$n赤術の使える$nキャラクターのみ選べます。",
-  "en": "",
+  "en": "To pass the Master trial and inherit the style, you must defeat the dojo's head instructor. Daichi Gouha is a Red Magic style, so only characters who can use Red Magic can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

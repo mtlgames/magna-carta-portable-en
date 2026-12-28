@@ -3,120 +3,120 @@
   "id": "2146:0",
   "offset": 188,
   "jp": "くだらん騒ぎは終わった。$n出てもいいぞ。",
-  "en": "",
+  "en": "That stupid fuss is over. You can come out now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:1",
   "offset": 228,
   "jp": "暗いところは苦手なようだな。$n…すまなかった。",
-  "en": "",
+  "en": "You don't seem to do well in the dark. ...I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:2",
   "offset": 274,
   "jp": "あのヤソン達は？",
-  "en": "",
+  "en": "What happened to those Yason?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:3",
   "offset": 290,
   "jp": "まだ、ヤソンなんかを気にかけているのか？",
-  "en": "",
+  "en": "You're still worrying about the Yason, of all things?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:4",
   "offset": 330,
   "jp": "…もう逃がしてはやれないぞ。$n激しく抵抗したんでな…始末した。",
-  "en": "",
+  "en": "...You can't set them free anymore. They put up a hard fight... so I finished them off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:5",
   "offset": 392,
   "jp": "どうしてそんな事を…",
-  "en": "",
+  "en": "Why would you do that...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:6",
   "offset": 412,
   "jp": "敵だからだ。お前が泣いたところで$n奴らが俺達の味方になるわけじゃない。$n人質にまでされたのに、よくそんな事が言えるな？",
-  "en": "",
+  "en": "Because they're the enemy. All your crying won't put them on our side. They even took you hostage. How can you still talk like that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:7",
   "offset": 530,
   "jp": "ごめんなさい。$nでも、わたしは…",
-  "en": "",
+  "en": "I'm sorry. But I...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:8",
   "offset": 562,
   "jp": "謝るくらいなら、この世の中がどう動いているのか、$n自分の目で確かめてみろ。記憶をなくしたからって$n泣き落としは通じないからな。",
-  "en": "",
+  "en": "Save your apologies. Go see for yourself how the world works. You may have lost your memory, but tears won't work on me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:9",
   "offset": 688,
   "jp": "カリンツは、$nヤソンはみんな死ぬべきだと思っているの？",
-  "en": "",
+  "en": "Calintz... do you think all the Yason should die?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:10",
   "offset": 742,
   "jp": "当たり前だ。",
-  "en": "",
+  "en": "Of course.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:11",
   "offset": 754,
   "jp": "子供でも？",
-  "en": "",
+  "en": "Even the children?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:12",
   "offset": 764,
   "jp": "その子供が大きくなれば、$n必ず人間に剣を向ける。",
-  "en": "",
+  "en": "When those children grow up, they'll turn their swords on humans. Every one of them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:13",
   "offset": 812,
   "jp": "どうして決めつけるの？$n敵になるとは限らないのにっ！",
-  "en": "",
+  "en": "How can you be so sure? They might never become our enemies!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2146:14",
   "offset": 864,
   "jp": "綺麗事はよしてくれ。$nお前はヤソンに奪われたものがないから$nそんなふうに言えるんだろうな。",
-  "en": "",
+  "en": "Spare me the pretty words. The Yason never took anything from you. That must be why you can talk like that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

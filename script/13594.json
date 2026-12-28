@@ -3,104 +3,104 @@
   "id": "13594:0",
   "offset": 164,
   "jp": "やはり…オルハに何かあったのよ。$n帰ってこないじゃない。",
-  "en": "",
+  "en": "I knew it... Something's happened to Orha. He hasn't come back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:1",
   "offset": 220,
   "jp": "あいつは最初から君のために$n犠牲になるつもりだった。$n気づかなかったのか？",
-  "en": "",
+  "en": "He meant to sacrifice himself for you from the start. You didn't notice?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:2",
   "offset": 294,
   "jp": "なんで…なんで、気づいてたのに$n言わなかったのよ！",
-  "en": "",
+  "en": "Why... Why didn't you say anything if you knew!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:3",
   "offset": 344,
   "jp": "奴の事を気にかけるほど、$n俺達に余裕があったと思ってるのか？",
-  "en": "",
+  "en": "You think we were in any position to worry about him?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:4",
   "offset": 404,
   "jp": "何よ、その言い方！$nあなたには敵かも知れないけど、$nわたしには命の恩人なの！",
-  "en": "",
+  "en": "How can you say that!? He may be your enemy, but I owe him my life!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:5",
   "offset": 480,
   "jp": "それで？$n実はヤソンの奴らはいい連中でした、$nとでも言いたいのか？",
-  "en": "",
+  "en": "So? What are you trying to say? That the Yason were good people all along?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:6",
   "offset": 546,
   "jp": "あなた…姉さんの事を愛してたのよね。$n姉さんがヤソンだと知って、憎むようになった？",
-  "en": "",
+  "en": "You... You loved my sister, didn't you? And when you found out she was a Yason, you started to hate her?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:7",
   "offset": 628,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:8",
   "offset": 632,
   "jp": "いつも姉さんの事だけを見てたよね。$nわたしを姉さんと間違えて…$nいつもそうだったわね。あなたは。",
-  "en": "",
+  "en": "My sister was all you ever looked at. You kept mistaking me for her... You were always like that, weren't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:9",
   "offset": 728,
   "jp": "リースの話は、もうやめろ。",
-  "en": "",
+  "en": "That's enough talk about Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:10",
   "offset": 754,
   "jp": "逃げるの？",
-  "en": "",
+  "en": "Are you running away?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:11",
   "offset": 764,
   "jp": "もう、これ以上$nそんな話で時間を無駄にする暇はない。$n仲間達を探す。ついて来い。",
-  "en": "",
+  "en": "I don't have any more time to waste on this. We're going to find the others. Come with me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13594:12",
   "offset": 844,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

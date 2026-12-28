@@ -3,320 +3,320 @@
   "id": "14905:0",
   "offset": 488,
   "jp": "あぁ、ロステインさん？$nあの人、昔は有名な発明家だったそうだぜ。",
-  "en": "",
+  "en": "Oh, Rostein-san? They say he used to be a famous inventor, way back when.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:1",
   "offset": 552,
   "jp": "でも息子のエステインが、$n飛行艇の墜落事故で亡くなったせいで、$nあの人は酒におぼれてしまったんだ。",
-  "en": "",
+  "en": "But his son Estein died in an airship crash, and after that the man drowned himself in drink.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:2",
   "offset": 650,
   "jp": "だがな、あいかわらず女グセの悪さは健在だ。$nまぁ、ちょっとおかしな人だよ。",
-  "en": "",
+  "en": "Mind you, he's as bad with the ladies as he ever was. Well, he's a bit of an odd one.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:3",
   "offset": 724,
   "jp": "あんたら、ここの人間じゃないね？",
-  "en": "",
+  "en": "You folks ain't from around here, are ya?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:4",
   "offset": 756,
   "jp": "もしかして、ヤソンのスパイじゃないよな？$nよそ者は信じられねぇからな。",
-  "en": "",
+  "en": "You ain't Yason spies, are ya? Can't trust outsiders, see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:5",
   "offset": 826,
   "jp": "俺が疑り深いのはしょうがねぇことなんだ。$nここエフォートは、国境の村だからな。",
-  "en": "",
+  "en": "Can't help bein' suspicious. Efor here's a border village, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:6",
   "offset": 904,
   "jp": "マラカット解放戦線のせいで、$nここの状況はあまりいいとは言えません。",
-  "en": "",
+  "en": "Because of the Maracatte Liberation Front, things aren't very good here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:7",
   "offset": 972,
   "jp": "ヤソンに国を奪われた彼らの気持ちはわかるけど…$nヤソンへの憎悪が度をすぎていて、関係のない$n人達までヤソンのスパイだと疑いがちです。",
-  "en": "",
+  "en": "I understand how they feel, having their country taken by the Yason... But their hatred of the Yason goes too far, and they tend to suspect even innocent people of being Yason spies.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:8",
   "offset": 1104,
   "jp": "僕の知り合いも、マラカット解放戦線に$nスパイ扱いされた事がありましたよ。",
-  "en": "",
+  "en": "Someone I know was once treated as a spy by the Maracatte Liberation Front, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:9",
   "offset": 1176,
   "jp": "ここは、本当に生活が苦しいんですよ。$n知り合いがまた、家族をつれて光の園エモンに$n行ってしまいました。",
-  "en": "",
+  "en": "Life is truly hard here. Another person I know has taken their family and gone off to Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:10",
   "offset": 1278,
   "jp": "マラカットの領土がヤソンに占領されたせいで、$nマラカットは、ばらばらになってしまったんです。",
-  "en": "",
+  "en": "Maracatte's territory was occupied by the Yason, and that left Maracatte torn to pieces.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:11",
   "offset": 1370,
   "jp": "おかげで生活は余計に厳しくなってます。$nそのせいか、たくさんの人々が光の園エモンに$n移っているんです。",
-  "en": "",
+  "en": "Thanks to that, life has gotten even harder. Maybe that's why so many people are moving to Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:12",
   "offset": 1472,
   "jp": "ちょっと、聞いたかい？$nそれがさ、療養中だったアミラ女王が$n復帰したんですってよ…",
-  "en": "",
+  "en": "Say, have you heard? Queen Amila was recovering from her injuries, but now they say she's back...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:13",
   "offset": 1554,
   "jp": "だから、またブラストワームが$n北に侵攻を始めたそうですよ。",
-  "en": "",
+  "en": "And so the Blast Worms have started invading the north again, I hear.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:14",
   "offset": 1612,
   "jp": "うちの息子も戦線に出てるけど、$nわたしゃあの子の身になんかありゃしないかって、$n心配でたまらないわ。",
-  "en": "",
+  "en": "My boy's out on the front lines too, dearie, and I'm worried sick that something might happen to him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:33",
   "offset": 1712,
   "jp": "え！？$nプノセン図書館を探してるんですか？",
-  "en": "",
+  "en": "What!? You're looking for Pnosen Library?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:34",
   "offset": 1754,
   "jp": "この村でも、その図書館に行った人がいたけど、$n誰ひとり帰ってはこなかったわ。",
-  "en": "",
+  "en": "There were people from this village who went to that library, too, but not one of them ever came back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:35",
   "offset": 1830,
   "jp": "聞いた話によれば、あそこは図書館じゃなくて$n博物館なんですって。ワナと呪いの博物館。$n$nこの世に存在する、すべてのワナと呪いの魔法を$n経験できるっていうけど…",
-  "en": "",
+  "en": "From what I've heard, it isn't a library, it's a museum. A museum of traps and curses.$n$nThey say you can experience every trap and curse that exists in this world there, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:15",
   "offset": 1988,
   "jp": "ロステインの事はほうっておいてやれ。",
-  "en": "",
+  "en": "Leave Rostein be.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:16",
   "offset": 2024,
   "jp": "事故で息子を亡くしたからな。",
-  "en": "",
+  "en": "He lost his son in an accident, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:17",
   "offset": 2052,
   "jp": "ワシにはその痛みがわかるんだよ。$nワシだってそうだったからな。",
-  "en": "",
+  "en": "I know that pain. I went through the same thing myself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:18",
   "offset": 2114,
   "jp": "オーマレブの羽根は飛行艇を作り出すために$nすっごく大事らしいのう。",
-  "en": "",
+  "en": "They say Omareb feathers are mighty important for building airships, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:19",
   "offset": 2180,
   "jp": "まあ、ワシはロステインのような$n技術者じゃないからよくわからんのじゃが。",
-  "en": "",
+  "en": "Well, I'm no engineer like Rostein, so I don't rightly know, m'boy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:20",
   "offset": 2252,
   "jp": "時折バイエルから探しに来る者がおるほどじゃ。",
-  "en": "",
+  "en": "Why, there are even folk who come all the way from Bayer to look for 'em from time to time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:21",
   "offset": 2296,
   "jp": "マラカット解放戦線の事は本当に頭が$n痛いんですよ。",
-  "en": "",
+  "en": "The Maracatte Liberation Front is a real headache for us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:22",
   "offset": 2346,
   "jp": "あいつらは復讐にすべてをかけてますからね。",
-  "en": "",
+  "en": "They've staked everything on revenge, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:23",
   "offset": 2388,
   "jp": "復讐心だけで行動した末に台無しになった作戦が$n一体どれほどなのか数え切れませんよ。",
-  "en": "",
+  "en": "I've lost count of how many operations have been ruined because they acted on nothing but their thirst for revenge.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:24",
   "offset": 2470,
   "jp": "エフォートまでヤソンの手に落ちると、$n我々は飛行艇を作る方法をなくしてしまうんです。",
-  "en": "",
+  "en": "If Efor falls to the Yason too, we'll lose our only means of building airships.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:25",
   "offset": 2554,
   "jp": "戦略的に大きな問題になりますよ。",
-  "en": "",
+  "en": "Strategically, that would be a serious problem.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:26",
   "offset": 2586,
   "jp": "エフォートは連合軍にとって本当に$n大事なところなのです。問題は将軍の方々が$nそれをわかっていない事ですね。",
-  "en": "",
+  "en": "Efor is a truly important place for the Alliance. The trouble is that the generals don't understand that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:27",
   "offset": 2692,
   "jp": "わたしのお兄ちゃんも大きくなったら、$n飛行艇をつくるんだって！",
-  "en": "",
+  "en": "My big brother says he's gonna build airships when he grows up, too!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:28",
   "offset": 2754,
   "jp": "わたしはお兄ちゃんが作った飛行艇に乗って$n空を飛ぶの。いいでしょ～？",
-  "en": "",
+  "en": "I'm going to ride in the airship my brother makes and fly through the sky. Isn't that neat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:29",
   "offset": 2822,
   "jp": "早く大人になりたいな～。",
-  "en": "",
+  "en": "I wanna hurry and grow uuup.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:30",
   "offset": 2846,
   "jp": "マラカットかいほーせんせんのおじさんたちって$nホントにコワいのよ！",
-  "en": "",
+  "en": "Those men from the Maracatte Liberation Front are reeeally scary!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:31",
   "offset": 2912,
   "jp": "だいだいだ～いきらいっ！！",
-  "en": "",
+  "en": "I hate, hate, haaate them!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:36",
   "offset": 2938,
   "jp": "エフォートの占い屋",
-  "en": "",
+  "en": "Efor Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:37",
   "offset": 2956,
   "jp": "あなた方の未来について占って$n差し上げましょうか。",
-  "en": "",
+  "en": "Shall I tell you what your future holds?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:38",
   "offset": 3006,
   "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
-  "en": "",
+  "en": "I pray that good fortune will be with you on the journey ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:39",
   "offset": 3068,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14905:40",
   "offset": 3086,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

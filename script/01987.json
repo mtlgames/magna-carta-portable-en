@@ -3,49 +3,49 @@
   "id": "1987:19",
   "offset": 140,
   "jp": "私も行くわ。$nあなた達だけじゃ心配だもの。 ",
-  "en": "",
+  "en": "I'm coming too. I'd worry if it were only you boys, you know. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1987:20",
   "offset": 183,
   "jp": "しかし、ミルナは？",
-  "en": "",
+  "en": "But what about Mirna?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1987:21",
   "offset": 201,
   "jp": "あら、少しは気にしてたようね？",
-  "en": "",
+  "en": "Oh? So it was on your mind a little after all?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1987:22",
   "offset": 231,
   "jp": "実は、レハスに背中を押されて$n来たようなものなの。$n彼女、ミルナの件は心配しなくていいって…$n押し付けてきた形になっちゃったけど。 ",
-  "en": "",
+  "en": "Actually, it was Lehas who gave me the push to come. She told me not to worry about Mirna... Though it does feel as if I've dumped it all on her. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1987:23",
   "offset": 362,
   "jp": "気にするな。$nミルナよりも、ラエデ山のほうが緊急事態だ。$nヤソンが現れたんだからな。 ",
-  "en": "",
+  "en": "Don't worry about it. Mt. Rhyde is a bigger emergency than Mirna. The Yason have shown up there. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1987:24",
   "offset": 447,
   "jp": "それじゃ、愛しいマヤたんと一緒に、$nお姫様を助けに参りますか。",
-  "en": "",
+  "en": "Well then, shall we be off with our beloved Maya-tan to rescue the princess?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1987:26",

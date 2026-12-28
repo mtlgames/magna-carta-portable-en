@@ -3,88 +3,88 @@
   "id": "8214:0",
   "offset": 140,
   "jp": "…リース！？",
-  "en": "",
+  "en": "...Reith!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:1",
   "offset": 152,
   "jp": "私は間違っていた…$n人間は私達ヤソンの敵なのに、$nどうしてそれをすっかり忘れて、$nあなたに出会ってしまったのだろう。",
-  "en": "",
+  "en": "I was wrong... Humans are the enemies of the Yason. How could I have forgotten that so completely? Why did I ever have to meet you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:2",
   "offset": 268,
   "jp": "…すまない。守ってやれなくて。",
-  "en": "",
+  "en": "...I'm sorry. I couldn't protect you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:3",
   "offset": 298,
   "jp": "そう。あなたは守ってくれなかった。",
-  "en": "",
+  "en": "No. You did not protect me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:4",
   "offset": 332,
   "jp": "あなたのせいよ。$n私は永遠に民に後ろ指を指される事になった。$n$nたかが人間なんかを愛して、$n国を捨てた女だと、誰もが非難するだろう。",
-  "en": "",
+  "en": "It is your fault. My people will curse my name forever.$n$nEvery one of them will condemn me as the woman who loved a mere human and abandoned her country.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:5",
   "offset": 464,
   "jp": "どうしてあなたのような人間のために、$n命を捨てたのかしら。$n$n私の大切なヤソンロベンを$n滅ぼそうとした敵なのに…$n$nいいえ、それは私のした事ではない。$nリースという不完全な自分の過ちだわ。",
-  "en": "",
+  "en": "Why did I throw away my life for a human like you, I wonder?$n$nYou tried to destroy my beloved Yason-Roven...$n$nNo, that was not my doing. That was Reith's mistake. She was only a part of who I am.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:6",
   "offset": 652,
   "jp": "でなければ、こんなクズのために、$n自分を犠牲にするはずがない。",
-  "en": "",
+  "en": "Otherwise, I would never have sacrificed myself for scum like this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:7",
   "offset": 714,
   "jp": "君には…本当に合わせる顔がない。$n俺はどうしたらいい？$nなんでもいい、言ってくれ。",
-  "en": "",
+  "en": "I'm so ashamed... I can hardly face you. What should I do? Anything at all. Just tell me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:8",
   "offset": 796,
   "jp": "なんでも？$nそれでは…あなた自身が、$n私のために血を流してくれる？",
-  "en": "",
+  "en": "Anything? Then... will you shed your own blood for me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:9",
   "offset": 862,
   "jp": "ああ…",
-  "en": "",
+  "en": "Yeah...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8214:10",
   "offset": 868,
   "jp": "ふふ。$nやっぱりあなたは、私が愛したカリンツだわ。",
-  "en": "",
+  "en": "Hehe. You are the Calintz I loved after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

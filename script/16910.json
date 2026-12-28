@@ -3,18 +3,18 @@
   "id": "16910@20",
   "offset": 20,
   "jp": "「風・傷は消える」と「火・火の激情」を$n合成すると「火・苦しみの結末」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Wind: Fading Scars\" with \"Fire: Passion\" makes \"Fire: End of Pain\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16910@9756",
   "offset": 9756,
   "jp": "「雷・満ちる心」と「雷・おきざりの時間」を$n合成すると「火・我らの願うままに」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Lightning: Fullness\" with \"Lightning: Stasis\" makes \"Fire: As We Wish\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

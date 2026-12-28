@@ -3,160 +3,160 @@
   "id": "14259:0",
   "offset": 248,
   "jp": "う…ううっ…",
-  "en": "",
+  "en": "Ugh... Nngh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:1",
   "offset": 260,
   "jp": "ヒューゴ…",
-  "en": "",
+  "en": "Hugo...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:2",
   "offset": 270,
   "jp": "もう…終わったんだ。",
-  "en": "",
+  "en": "It's... over now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:3",
   "offset": 290,
   "jp": "は…はは…結局はお前に…やられるのか…$n情けないな…ヤソンをあれほど憎んでいたお前が…$nヤソンの救援者になるとは…",
-  "en": "",
+  "en": "Ha... haha... So in the end... it's you who beats me... How pathetic... You, who hated the Yason so much... end up as their savior...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:4",
   "offset": 404,
   "jp": "俺がヤソンを憎む理由など、$n本当はなかったんだ。",
-  "en": "",
+  "en": "The truth is, I never had any reason to hate the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:5",
   "offset": 452,
   "jp": "だが、お前はすでに…$n数え切れないほどのヤソンを倒し…$n愛する者さえ死に…追い込んだじゃないか…$n…一生…苦痛と…後悔…のなかで…$n生きるがいい…",
-  "en": "",
+  "en": "But you've already... cut down countless Yason... You even drove the one you loved... to her death... May you spend the rest of your life... in pain... and regret...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:6",
   "offset": 598,
   "jp": "いつかお前にも、目を覚ます時が来るだろう。",
-  "en": "",
+  "en": "Someday the time will come when you open your eyes, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:7",
   "offset": 640,
   "jp": "カリンツ…",
-  "en": "",
+  "en": "Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:8",
   "offset": 650,
   "jp": "なにもかも終わったよ、セリナ。",
-  "en": "",
+  "en": "It's all over, Serina.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:9",
   "offset": 680,
   "jp": "…カリンツ…あなたのそばへ行きたいのに…$n私、もう…",
-  "en": "",
+  "en": "...Calintz... I want to be there beside you... but I can't... anymore...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:10",
   "offset": 732,
   "jp": "セリナ…",
-  "en": "",
+  "en": "Serina...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:11",
   "offset": 740,
   "jp": "わたし…本当は、あなたにまた会えて嬉しかった。$n小さい頃、カリンツがわたしを姉さんだと$n勘違いした事があったでしょう。$nだから、わたしは怒ってたのよ。$n覚えてる？",
-  "en": "",
+  "en": "I... The truth is, I was happy to see you again. When we were little, Calintz, you once mistook me for my sister, didn't you? That's why I was angry with you. Do you remember?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:12",
   "offset": 902,
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:13",
   "offset": 908,
   "jp": "ごめん。",
-  "en": "",
+  "en": "I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:14",
   "offset": 916,
   "jp": "セリナ…",
-  "en": "",
+  "en": "Serina...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:15",
   "offset": 924,
   "jp": "姉さんより前から、カリンツを見てたのよ。$n最後だから…これだけは伝えたかった。$nわたし、ずっと…カリンツの事…",
-  "en": "",
+  "en": "I noticed you long before my sister did, Calintz. This is my last chance... and I wanted you to know that. All this time, Calintz, I've...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:16",
   "offset": 1034,
   "jp": "セリナ！",
-  "en": "",
+  "en": "Serina!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:17",
   "offset": 1042,
   "jp": "やだ…もう…口まで…",
-  "en": "",
+  "en": "No... Now I can barely... move my lips...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:18",
   "offset": 1062,
   "jp": "セリナ！！",
-  "en": "",
+  "en": "Serina!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14259:19",
   "offset": 1072,
   "jp": "わたしはずっと、カリンツの事が…好きだっ…",
-  "en": "",
+  "en": "Calintz... I've always... loved...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

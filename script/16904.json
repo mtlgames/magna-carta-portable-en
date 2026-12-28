@@ -3,18 +3,18 @@
   "id": "16904@20",
   "offset": 20,
   "jp": "組み合わせや宝箱を通じて得た呪符は、$n実際に有用なものが多いです。$n$nこの様な呪符は道具屋では扱っておりませんので、$n結局自らゲットするしかありません。",
-  "en": "",
+  "en": "Many of the Talismans you get by combining, or from treasure chests, are truly useful.$n$nItem shops do not carry Talismans like these, so in the end, the only way is to get them yourself.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16904@9756",
   "offset": 9756,
   "jp": "組み合わせや宝箱を通じて得た呪符は、$n実際に有用なものが多いです。$n$nこの様な呪符は道具屋では扱っておりませんので、$n結局自らゲットするしかありません。",
-  "en": "",
+  "en": "Many of the Talismans you get by combining, or from treasure chests, are truly useful.$n$nItem shops do not carry Talismans like these, so in the end, the only way is to get them yourself.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

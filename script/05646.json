@@ -3,48 +3,48 @@
   "id": "5646:0",
   "offset": 80,
   "jp": "カ…カリンツか？",
-  "en": "",
+  "en": "Ca... Calintz, is that you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5646:1",
   "offset": 96,
   "jp": "どうしたんですか！？",
-  "en": "",
+  "en": "What's wrong!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5646:2",
   "offset": 116,
   "jp": "は、早く…早く来てくれ。$nアジトが…襲われたんだ…ヤソンに！",
-  "en": "",
+  "en": "H-hurry... Come quick. The hideout's... been attacked... By the Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5646:3",
   "offset": 176,
   "jp": "そんなバカな！$n本部の周りには、結界が張られているはずだ。",
-  "en": "",
+  "en": "That's impossible! There should be a Barrier around HQ.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5646:4",
   "offset": 234,
   "jp": "それが見破られたらしい…$nいま…レハスが苦戦している…負傷者も多い…$n急いでくれ、このままでは…！",
-  "en": "",
+  "en": "Looks like they saw through it... Lehas is... having a hard time holding them off... We've got a lot of wounded... Hurry, at this rate we'll...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5646:5",
   "offset": 332,
   "jp": "すぐに戻ります！",
-  "en": "",
+  "en": "We're heading back right away!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

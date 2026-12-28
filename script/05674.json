@@ -3,88 +3,88 @@
   "id": "5674:0",
   "offset": 140,
   "jp": "あなた…何者？",
-  "en": "",
+  "en": "Just... who are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:1",
   "offset": 154,
   "jp": "フッ、ちょっと剣が使える、ただの浪人さ。",
-  "en": "",
+  "en": "Heh. Just a drifter who knows a thing or two about swordplay.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:2",
   "offset": 194,
   "jp": "ただの、ねえ？",
-  "en": "",
+  "en": "\"Just\" a drifter, huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:3",
   "offset": 208,
   "jp": "お嬢さん、何が知りたいんだ？",
-  "en": "",
+  "en": "What is it you want to know, young lady?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:4",
   "offset": 236,
   "jp": "あなたの正体。",
-  "en": "",
+  "en": "Who you really are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:5",
   "offset": 250,
   "jp": "ただの浪人だって。",
-  "en": "",
+  "en": "I told you, I'm just a drifter.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:6",
   "offset": 268,
   "jp": "だが…特別な剣術を習った事はある。$nただ、俺の手におえない剣術なもんで、$n使うたびに体に負担がかかる。$nだから本当にピンチの時にしか$n使わないのさ。",
-  "en": "",
+  "en": "Although... I did once learn a special kind of swordsmanship. The trouble is, it's more than I can handle, and it takes a toll on my body every time. That's why I only use it when we're really in a pinch.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:7",
   "offset": 416,
   "jp": "守ってやったのに疑うのか？",
-  "en": "",
+  "en": "I just saved your necks, and you still don't trust me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:8",
   "offset": 442,
   "jp": "そんなっ！　そんな事ないです。",
-  "en": "",
+  "en": "Oh, no! That's not it at all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:9",
   "offset": 472,
   "jp": "俺は、なぜファミリアが俺達に攻撃しなかったか、$nその方が不思議だけどな。",
-  "en": "",
+  "en": "If you ask me, the bigger mystery is why that Familiar didn't attack us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5674:10",
   "offset": 544,
   "jp": "あ、それもそうですね。",
-  "en": "",
+  "en": "Oh, now that you mention it, you're right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

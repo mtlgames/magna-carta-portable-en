@@ -3,16 +3,16 @@
   "id": "2135:0",
   "offset": 32,
   "jp": "ああっ！！",
-  "en": "",
+  "en": "Aaah!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2135:1",
   "offset": 42,
   "jp": "くっ、ううっ…",
-  "en": "",
+  "en": "Ngh... Ugh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,24 +3,24 @@
   "id": "6351:0",
   "offset": 44,
   "jp": "商人",
-  "en": "",
+  "en": "Merchant",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6351:1",
   "offset": 48,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6351:2",
   "offset": 66,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

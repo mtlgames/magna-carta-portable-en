@@ -3,40 +3,40 @@
   "id": "4999:0",
   "offset": 68,
   "jp": "俺達にくれたっていいじゃないか。$nどうせ父さんが使う事なんてないだろ？",
-  "en": "",
+  "en": "Why not just let us have it? It's not as if you'll ever use it, Father.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4999:1",
   "offset": 138,
   "jp": "何を言うか！　このロスティ２８号こそが、$nアジャ・ウィングに対抗できる、$nただひとつの存在となるんだ。",
-  "en": "",
+  "en": "What are you talking about! This Rosti 28 will be the one and only ship that can stand up to Aja Wing!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4999:2",
   "offset": 240,
   "jp": "はぁ…つまり…$nやっと働く気になったってわけ？",
-  "en": "",
+  "en": "Hah... So, in other words... you finally feel like working again?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4999:3",
   "offset": 286,
   "jp": "当たり前だ。$nこれからはみんな、アジャ・ウィングの代わりに$nワシのロスティに殺到するぞ。",
-  "en": "",
+  "en": "Of course I do. From now on, folks will all come flocking to my Rosti instead of Aja Wing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4999:4",
   "offset": 374,
   "jp": "おいおい…$nひとりで２８号を作ったみたいな言い方だな。",
-  "en": "",
+  "en": "Hey, hey... You make it sound as if you built the 28 all by yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,80 +3,80 @@
   "id": "2144:0",
   "offset": 128,
   "jp": "ちっくしょう…",
-  "en": "",
+  "en": "Dammit all...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144:1",
   "offset": 142,
   "jp": "アゼル！　アゼル…しっかりして！",
-  "en": "",
+  "en": "Azel! Azel... stay with us!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144:2",
   "offset": 174,
   "jp": "…隊長は…？　みんな、無事ですか？",
-  "en": "",
+  "en": "...Is the captain...? Is everyone all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144:3",
   "offset": 208,
   "jp": "…ああ。",
-  "en": "",
+  "en": "...Yeah.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144:4",
   "offset": 216,
   "jp": "よかったぁ…$n僕も、少しは役に立つようになったでしょう？",
-  "en": "",
+  "en": "Oh, good... I'm starting to be of some help, aren't I?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144:5",
   "offset": 272,
   "jp": "お前は、いつも役に立っているよ。",
-  "en": "",
+  "en": "You've always been a help.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144:6",
   "offset": 304,
   "jp": "レスターに戻って、きちんと治療を受ければ$nすぐによくなるわ。",
-  "en": "",
+  "en": "We'll go back to Lester and have you properly treated. You'll be better in no time, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144:7",
   "offset": 364,
   "jp": "はい…",
-  "en": "",
+  "en": "Okay...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144:8",
   "offset": 370,
   "jp": "ヤソンどもめ！",
-  "en": "",
+  "en": "Those goddamn Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2144:9",
   "offset": 384,
   "jp": "戻ろう。",
-  "en": "",
+  "en": "Let's go back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

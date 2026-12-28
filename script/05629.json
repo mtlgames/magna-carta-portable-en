@@ -3,248 +3,248 @@
   "id": "5629:0",
   "offset": 380,
   "jp": "気がついたみたいだな。",
-  "en": "",
+  "en": "Looks like somebody's noticed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:1",
   "offset": 402,
   "jp": "うーん。",
-  "en": "",
+  "en": "Hmmm.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:2",
   "offset": 410,
   "jp": "誰かいますわね。",
-  "en": "",
+  "en": "Someone is there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:3",
   "offset": 426,
   "jp": "おい！　そこに隠れてる奴！$n姿を見せろっ！！",
-  "en": "",
+  "en": "Hey! You, hiding over there! Show yourself!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:4",
   "offset": 470,
   "jp": "どちらさま？",
-  "en": "",
+  "en": "Who might you be?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:5",
   "offset": 482,
   "jp": "さっきからコソコソ後をつけてたんだ。",
-  "en": "",
+  "en": "He's been sneaking around after us for a while now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:6",
   "offset": 518,
   "jp": "この野郎、女所帯だからって、軽く見たようだな。$nたっぷり後悔させて…$nうんっ！？",
-  "en": "",
+  "en": "You jerk, you figured we'd be easy pickings 'cause we're all women, huh? I'm gonna make you good and sorry... Huh!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:7",
   "offset": 598,
   "jp": "ぷっはぁ、生き返ったぁ。ホント助かったぁ。$n一時はどうなる事かと思ったよ。",
-  "en": "",
+  "en": "Ahhh, now I feel alive again! You really saved me back there. For a while, I thought I was done for!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:8",
   "offset": 672,
   "jp": "お腹が減っているのなら$nそう言ってくれればよかったのに。",
-  "en": "",
+  "en": "If you were hungry, you could have just told us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:9",
   "offset": 728,
   "jp": "こんな物騒な世の中だ。$nさっきみたいに変質者扱いされるかもしれないし…$n$n物乞いをするのもどうかと$n迷っていたところだったんだ。",
-  "en": "",
+  "en": "Well, it's a dangerous world out there. I could've been taken for some kind of pervert, like just now...$n$nI wasn't too sure about begging for food, either, so I was stuck trying to make up my mind.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:10",
   "offset": 856,
   "jp": "一体どうして、こんな有り様になったのです？",
-  "en": "",
+  "en": "How in the world did you end up in such a state?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:11",
   "offset": 898,
   "jp": "どうやら、スリにやられたらしい。$n有り金全部スられちまって、２日間飲まず食わず。$nもう死ぬかと思ったよ。",
-  "en": "",
+  "en": "Seems a pickpocket got me. Lifted every last coin I had, and I went two whole days with nothing to eat or drink. I thought I was gonna die, buddy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:12",
   "offset": 1002,
   "jp": "あんた、$n同情誘っといて あたしらから$nだまし取ろうってんじゃないだろうな？",
-  "en": "",
+  "en": "Say, you. You're not trying to get our sympathy so you can swindle us, are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:13",
   "offset": 1077,
   "jp": "ん～！　何をおっしゃる。$n俺は命の恩人には、しっかり恩返しをする男だぜ？",
-  "en": "",
+  "en": "Mmm! Perish the thought! I'm a man who always pays back the folks who saved his life, y'know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:14",
   "offset": 1149,
   "jp": "無一文で、どうやって？",
-  "en": "",
+  "en": "And how will you do that without a coin to your name?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:15",
   "offset": 1171,
   "jp": "そりゃあもう、この立派な体で。",
-  "en": "",
+  "en": "Why, with this fine body of mine, of course.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:16",
   "offset": 1201,
   "jp": "体でって…$nあんた、なに口走ってんだよ！",
-  "en": "",
+  "en": "With your body...? What the hell are you suggesting!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:17",
   "offset": 1241,
   "jp": "大巫女様の御前でなんて事を。$n無礼ですよ。",
-  "en": "",
+  "en": "How dare you say such a thing in the presence of the Grand Priestess? That is most disrespectful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:18",
   "offset": 1283,
   "jp": "おいおい、早とちりするなって。$nこう見えても、剣の腕はなかなかのもんだぜ！$n$n助けてくれたお礼にちょいとばかし護衛してやるよ。$nあっ、三食昼寝つきだとウレシイなぁ。",
-  "en": "",
+  "en": "Whoa, whoa, don't jump to conclusions. I may not look it, but I'm pretty handy with a sword!$n$nTo thank you for helping me, I'll be your bodyguard for a little while. Oh, and I'd be real happy if it came with three meals and a nap.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:19",
   "offset": 1447,
   "jp": "はぁ？$nお前を信じろって言うのか！？",
-  "en": "",
+  "en": "Huh? You expect us to trust you!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:20",
   "offset": 1483,
   "jp": "うんっ、そうしましょう！",
-  "en": "",
+  "en": "Yes, let's do that!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:21",
   "offset": 1507,
   "jp": "リース！",
-  "en": "",
+  "en": "Reith!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:22",
   "offset": 1515,
   "jp": "だって…カリンツは、どこの誰ともわからない$nわたしを受け入れてくれたのよ。$nわたしも誰かに返したいの。$nそれに、剣の腕が立つって、頼もしいじゃない。",
-  "en": "",
+  "en": "But... Calintz took me in, when he didn't know who I was or where I came from. I want to do the same for somebody, too. And if he's good with a sword, that's reassuring, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:23",
   "offset": 1663,
   "jp": "おおっ！$nそりゃありがたい。",
-  "en": "",
+  "en": "Ohh! Now that's mighty kind of you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:24",
   "offset": 1691,
   "jp": "そうね、紅の旋風に入ればよさそうね。",
-  "en": "",
+  "en": "I see. It would be good if he joined the Tears of Blood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:25",
   "offset": 1727,
   "jp": "しかしラドリンヌ様、$n素性も知れぬ者を…",
-  "en": "",
+  "en": "But Ladrinne-sama, we know nothing about this man...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:26",
   "offset": 1767,
   "jp": "ジャスティーナ、$nあなたはアマバトの巫女ですよ。$n誰よりもあなたが彼を信じて差し上げないと。",
-  "en": "",
+  "en": "Justina, you are a priestess of Amabat. You, more than anyone, ought to have faith in him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:27",
   "offset": 1859,
   "jp": "そうでしょうか。いまは作戦中です。$nどこの馬の骨かもわからぬ者を引き込む事が、$n正しいと言えるでしょうか？",
-  "en": "",
+  "en": "Is that so? We are in the middle of an operation. Can it truly be right to bring in some stray from who knows where?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:28",
   "offset": 1965,
   "jp": "ジャスティーナ！",
-  "en": "",
+  "en": "Justina!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:31",
   "offset": 1981,
   "jp": "この人、ラウルさんっていうんだって。",
-  "en": "",
+  "en": "Everyone, this is Raul-san!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5629:30",
   "offset": 2017,
   "jp": "はぁ～、どうなっちゃうんだこりゃ。",
-  "en": "",
+  "en": "Haaah, what's gonna become of us now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

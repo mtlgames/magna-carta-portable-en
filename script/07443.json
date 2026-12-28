@@ -3,24 +3,24 @@
   "id": "7443:0",
   "offset": 44,
   "jp": "お前が、ネイカンだったとは…$nふ、俺達はとんだ道化だな。",
-  "en": "",
+  "en": "So you were Neikan all along... Heh, what a bunch of clowns we've been.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7443:1",
   "offset": 100,
   "jp": "目的はなんだ？$n復讐なら、八英雄に手を下せば十分だろう。",
-  "en": "",
+  "en": "What are you after? If all you wanted was revenge, killing the Eight Heroes should've been enough.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7443:2",
   "offset": 156,
   "jp": "う、うぅ…知らせなければ…$n奴の正体を…カリンツに…っ！",
-  "en": "",
+  "en": "Ngh, nngh... Have to let him know... Have to tell Calintz... who he really is...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

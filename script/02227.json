@@ -3,64 +3,64 @@
   "id": "2227:0",
   "offset": 104,
   "jp": "そこまでだ！",
-  "en": "",
+  "en": "That's far enough!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2227:1",
   "offset": 116,
   "jp": "紅の旋風！？",
-  "en": "",
+  "en": "The Tears of Blood!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2227:2",
   "offset": 128,
   "jp": "ほぉ、俺達を知ってるのか？",
-  "en": "",
+  "en": "Oh? So ya know who we are?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2227:3",
   "offset": 154,
   "jp": "ま、待って下さい！$n私達は、ヤソンじゃないんです！",
-  "en": "",
+  "en": "W-wait, please! We're not Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2227:4",
   "offset": 204,
   "jp": "おい、どうせウソをつくなら、$nもっとましなのを聞かせてくれよ。",
-  "en": "",
+  "en": "Hey, if you're gonna lie anyway, at least come up with a better one.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2227:5",
   "offset": 266,
   "jp": "本当なんです！！",
-  "en": "",
+  "en": "It's the truth!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2227:6",
   "offset": 282,
   "jp": "やめろ！　話したって、$n彼らにはわかってもらえないだろう。$n第一、これは秘密任務だぞ。",
-  "en": "",
+  "en": "Stop! They will not understand, even if we tell them. Besides, this is a secret mission!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2227:7",
   "offset": 368,
   "jp": "おしゃべりはそこまでだ！",
-  "en": "",
+  "en": "That's enough chitchat!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

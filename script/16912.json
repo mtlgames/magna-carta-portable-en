@@ -3,18 +3,18 @@
   "id": "16912@20",
   "offset": 20,
   "jp": "「火・動き出す心臓」と「雷・雷鳴のとどろき」を$n合成すると「雷・満ちる心」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Fire: Beating Heart\" with \"Lightning: Thunder\" makes \"Lightning: Fullness\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16912@9756",
   "offset": 9756,
   "jp": "「天・まばゆい陽光」と「火・我らの願うままに」を$n合成すると「江・柔らかな肌」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Celestial: Radiance\" with \"Fire: As We Wish\" makes \"Ice: Soft Skin\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

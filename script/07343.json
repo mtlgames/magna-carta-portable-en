@@ -3,27 +3,27 @@
   "id": "7343@20",
   "offset": 20,
   "jp": "ふむ…厳しい状況に追い込まれたようだな。$nここへ来てはどうかね？",
-  "en": "",
+  "en": "Hmm... It seems you've been driven into a tight corner. Why not come here to me?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7343@532",
   "offset": 532,
   "jp": "ありがとう。$nでも、ご迷惑をかけるわけにはいきません。$n何か方法を探してみます。",
-  "en": "",
+  "en": "Thank you. But I can't let myself be a burden on you. I'll try to find some other way.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7343@9756",
   "offset": 9756,
   "jp": "何かあったら、いつでもここにおいで。",
-  "en": "",
+  "en": "If anything happens, you're always welcome here.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

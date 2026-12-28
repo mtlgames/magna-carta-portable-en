@@ -3,40 +3,40 @@
   "id": "6815:0",
   "offset": 68,
   "jp": "いますぐにでも、ヤソンに攻めて行きたいのは$nわかるが、もうちょっと我慢しなくちゃな！",
-  "en": "",
+  "en": "I know you're itching to go after the Yason right this minute, buddy, but we'll have to hold off a little longer!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6815:1",
   "offset": 152,
   "jp": "ロステインさんに頼んで$n北氷原まで乗せて頂きましょう、隊長。",
-  "en": "",
+  "en": "Let's ask Rostein-san to take us to the North Icefield, Captain.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6815:2",
   "offset": 212,
   "jp": "アスティネ沼に行くのではないでしょ？$n北氷原に行くのが先よ、カリンツ。",
-  "en": "",
+  "en": "We're not going to Astine Marsh, are we? The North Icefield comes first, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6815:3",
   "offset": 282,
   "jp": "あたし達が行こうとしているのは$nこっちじゃないわよ。",
-  "en": "",
+  "en": "This isn't the way we're trying to go, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6815:4",
   "offset": 334,
   "jp": "とりあえずロステインさんの所に行きましょう。$nいまはアスティネ湖の方に行っても$n意味がありません。",
-  "en": "",
+  "en": "Let's go to Rostein-san's place first. There's no point in going toward Lake Astine right now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,40 +3,40 @@
   "id": "11420:0",
   "offset": 68,
   "jp": "いったいどういう事なんだ？",
-  "en": "",
+  "en": "What on earth is going on?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11420:1",
   "offset": 94,
   "jp": "第３の男…$nネイカンという人物は本当に存在するのか？$nテュルボという闇のヤソンを操る人物…",
-  "en": "",
+  "en": "A third man... Does this Neikan really exist? The one who controls the Dark Yason of Turvo...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11420:2",
   "offset": 184,
   "jp": "いったい、何が目的なんだ？　$n…わからない。ヒューゴなら、$nこんな時にどう行動するだろうか…",
-  "en": "",
+  "en": "What is he after? ...I don't know. What would Hugo do at a time like this...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11420:3",
   "offset": 276,
   "jp": "とにかく、リース達を連れてくるのが先だ。",
-  "en": "",
+  "en": "Anyway, bringing back Reith and the others comes first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11420:4",
   "offset": 316,
   "jp": "…何も迷う事はない。振り返るな。$nただひたすら前に進むんだ。",
-  "en": "",
+  "en": "...There's nothing to hesitate about. Don't look back. Just keep moving forward.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,217 +3,217 @@
   "id": "13224:0",
   "offset": 344,
   "jp": "どうして私を生かしておくの？",
-  "en": "",
+  "en": "Why are you keeping me alive?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:1",
   "offset": 372,
   "jp": "あなたは私の妹よ？$nどんな事を企んだとしても$nこの世の中でたった一人の妹だわ。",
-  "en": "",
+  "en": "You are my sister, are you not? Whatever you may have plotted, you are the only sister I have in this world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:2",
   "offset": 450,
   "jp": "そんな事に、何の意味があるの？$n王位のために一人しかいない肉親まで$n幽閉するのが、王家の習いでしょ。",
-  "en": "",
+  "en": "What does that matter? Locking up even your one and only blood relative for the sake of the throne... Isn't that how the royal family does things?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:3",
   "offset": 550,
   "jp": "セリナ。あなたを幽閉したのは事実よ。$nでもそれは、反対派があなたを傀儡として$n利用しようとしたから、仕方がなかったの。",
-  "en": "",
+  "en": "Serina. It is true that I confined you. But I had no choice, because my opponents tried to use you as their puppet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:4",
   "offset": 668,
   "jp": "そう？　$n妹思いの優しいお姉さんってわけ？",
-  "en": "",
+  "en": "Is that so? You mean you were just a kind big sister, looking out for me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:5",
   "offset": 710,
   "jp": "あの頃は、生き残るためには$n何でもしなければならなかった。$nむしろ、私はお前を守っていたのよ。",
-  "en": "",
+  "en": "In those days, I had to do whatever it took to survive. If anything, I was protecting you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:6",
   "offset": 804,
   "jp": "よくもそんな図々しい事が言えたものね。$nイフェリアでの旅は楽しかった？$nカリンツが姉さんの名前も覚えててくれて、$nよかったわね？",
-  "en": "",
+  "en": "How dare you say something so shameless? Did you enjoy your trip through Efferia? Calintz even remembered your name. Isn't that nice for you, Sister?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:7",
   "offset": 932,
   "jp": "そうよ。カリンツはもう私だけのもの。$n嫉妬してもムダよ。",
-  "en": "",
+  "en": "Indeed it is. Calintz belongs to me alone now. It is no use being jealous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:8",
   "offset": 988,
   "jp": "なんですって？",
-  "en": "",
+  "en": "What did you say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:9",
   "offset": 1002,
   "jp": "あなたが思っているとおり$nすべて私の思いのままだわ。$n王位に目がくらんであなたを幽閉し、$n皆を処刑したのも、私。$nイフェリア大陸全土を支配するために戦争を起こし、$n人間達を殺しているのも、私。",
-  "en": "",
+  "en": "It is just as you think. Everything goes exactly as I wish. I am the one who was blinded by the throne, who confined you, and who had everyone executed. I am the one who started a war to rule the whole continent of Efferia, and who is killing the humans.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:10",
   "offset": 1194,
   "jp": "ヤソンロベンを治める鉄血の女王$nアミラ・リース・リエイン・ジェス。$nそれが私なんだものね？",
-  "en": "",
+  "en": "Amila Reith Riein Zes, the queen of blood and iron who rules Yason-Roven. That is who I am, after all, is it not?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:11",
   "offset": 1284,
   "jp": "やめて…もうわかってるから…$n無理に演技しなくていいよ。",
-  "en": "",
+  "en": "Stop it... I understand already... You don't have to force yourself to put on an act.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:12",
   "offset": 1340,
   "jp": "ごめんね。これから私がする事は、$nきっとみんなに非難されるでしょう。$nでも、それがヤソンのためなのよ。",
-  "en": "",
+  "en": "I am sorry. Everyone will surely condemn me for what I am about to do. But it is for the sake of the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:13",
   "offset": 1442,
   "jp": "いったい何をするつもり？",
-  "en": "",
+  "en": "What in the world are you going to do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:14",
   "offset": 1466,
   "jp": "ヤソンは生き残るわ。このアミュート病も$n結局は新しいヤソンに進化するための、$n痛みに過ぎない。",
-  "en": "",
+  "en": "The Yason will survive. Even this Amyut Disease is, in the end, no more than the pain of evolving into a new kind of Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:15",
   "offset": 1560,
   "jp": "私の病気が治るって言うの？",
-  "en": "",
+  "en": "Are you saying that my illness will be cured?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:16",
   "offset": 1586,
   "jp": "それは、あなた次第よ。",
-  "en": "",
+  "en": "That depends on you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:17",
   "offset": 1608,
   "jp": "…何よそれ。ブラストワームも$nアミュート病にかかり始めてるのよ。$nもうヤソンはおしまいだわ。",
-  "en": "",
+  "en": "...What is that supposed to mean? Even the Blast Worms are starting to come down with the Amyut Disease. It's already over for the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:18",
   "offset": 1700,
   "jp": "私がやろうとしている事が、$n本当に救いになるのか、破滅を呼ぶのか$nわからない。$nでも、私がイフェリアで見た全てが$n証明している。ヤソンは必ず蘇るはずよ。",
-  "en": "",
+  "en": "I do not know whether what I am about to do will truly be our salvation, or whether it will bring ruin. But everything I saw in Efferia is proof. The Yason will rise again. I am sure of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:19",
   "offset": 1852,
   "jp": "セリナ…たしかに私は姉として失格だった。$nでも、これだけは約束する。$n$nあなたが明るい日差しの中で$n自由に走り回れるように…$n笑顔でいられるようにするわ。",
-  "en": "",
+  "en": "Serina... I have failed you as a sister. But I promise you this.$n$nI will see to it that you can run free in the bright sunlight... that you can smile again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:20",
   "offset": 2006,
   "jp": "それが姉としての、$n最初で最後のプレゼントよ。",
-  "en": "",
+  "en": "That is my first and last gift to you as your sister.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:21",
   "offset": 2052,
   "jp": "なにそれ？　$nそんな約束して、守れるの？",
-  "en": "",
+  "en": "What are you saying? Can you really keep a promise like that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:22",
   "offset": 2092,
   "jp": "もちろん。$nその代わり私もあなたに頼みがある。",
-  "en": "",
+  "en": "Of course. In return, I have something to ask of you as well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:23",
   "offset": 2138,
   "jp": "王位をあきらめろってこと？$nどうせ私には何の力もないんだもの。$n心配するまでもないわよ。",
-  "en": "",
+  "en": "You want me to give up the throne? I don't have any power anyway. You don't need to worry about that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:24",
   "offset": 2226,
   "jp": "そんな事じゃない。",
-  "en": "",
+  "en": "It is nothing like that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:25",
   "offset": 2244,
   "jp": "どうしてそんな事いうの？$nねえ、これから何をしようとしてるの！？",
-  "en": "",
+  "en": "Why are you saying these things? Tell me, what are you about to do!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:27",
   "offset": 2308,
   "jp": "約束よ。",
-  "en": "",
+  "en": "It is a promise.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13224:28",

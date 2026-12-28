@@ -3,56 +3,56 @@
   "id": "14113:0",
   "offset": 92,
   "jp": "左腕に黒い蝶のようなビンディがある$nヤソンを知らないか？",
-  "en": "",
+  "en": "Do you know a Yason with a Vindhi like a black butterfly on his left arm?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14113:1",
   "offset": 148,
   "jp": "何を言ってるんだ？",
-  "en": "",
+  "en": "What are you talking about?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14113:2",
   "offset": 166,
   "jp": "利用して悪かった。$nあんたの好意は忘れない。",
-  "en": "",
+  "en": "I'm sorry I used you. I won't forget your kindness.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14113:3",
   "offset": 210,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14113:4",
   "offset": 214,
   "jp": "好意？$nハッ、人質になってくれてありがとうってか？",
-  "en": "",
+  "en": "Kindness? Hah! Is that supposed to mean 'thanks for being my hostage'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14113:5",
   "offset": 264,
   "jp": "逃げよう、エクラン。",
-  "en": "",
+  "en": "Let's run, Eckran.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14113:6",
   "offset": 284,
   "jp": "そうだな、行こうか。",
-  "en": "",
+  "en": "Yeah. Let's go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

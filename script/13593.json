@@ -3,24 +3,24 @@
   "id": "13593:0",
   "offset": 44,
   "jp": "行こうぜ。$nこんなとこでじっとしてたって、$nらちがあかねえ。",
-  "en": "",
+  "en": "Let's go. Sittin' around in a place like this ain't gettin' us nowhere.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13593:1",
   "offset": 104,
   "jp": "きっと来ると思ってたのにな$n…カリンツの奴。",
-  "en": "",
+  "en": "And here I was so sure Calintz would show up...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13593:2",
   "offset": 148,
   "jp": "僕達が隊長を探し出せばいいんですよ。$nさあ、早く行きましょう。",
-  "en": "",
+  "en": "Then we just have to go and find the captain ourselves. Come on, let's hurry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

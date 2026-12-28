@@ -3,8 +3,8 @@
   "id": "6464:0",
   "offset": 20,
   "jp": "いまヤソンのところへ行ったら、$n生きては帰れんぞ。",
-  "en": "",
+  "en": "Go to the Yason now, and you won't be coming back alive.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

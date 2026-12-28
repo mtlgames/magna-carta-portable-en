@@ -3,57 +3,57 @@
   "id": "2137:0",
   "offset": 116,
   "jp": "はーい、いらっしゃいませ。$nほほ～う見るからに勇ましい…連合軍の方ですね？$n$nもしや、黄金の獅子と名高い、$nタヅマ将軍の部隊で？",
-  "en": "",
+  "en": "Yeees, welcome, welcome! Ohoho, what a gallant-looking gentleman... You must be with the Alliance, yes?$n$nMight you serve in the unit of General Tazma, the famed Golden Lion?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2137:1",
   "offset": 244,
   "jp": "この俺が、あのガンコじじいの部下に見えるか？",
-  "en": "",
+  "en": "Do I look like one of that stubborn old goat's men?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2137:2",
   "offset": 288,
   "jp": "これはこれは、とんだ見当違いで…$nご機嫌を損ねられたのでしたら、お詫びいたします。$nという事は…なるほどなるほど。$nわかりましたよ。あなた様は…$n紅の旋風隊長のカリンツ様でいらっしゃいますね？$n$nタヅマ将軍とは、そのぉ…$nあまり仲がよくないとか…$n$n確かに、$n血気盛んな若武者と昔かたぎのガンコじいさんじゃ$nうまくやっていけるはずがない。ははははは…！",
-  "en": "",
+  "en": "My, my, how terribly wide of the mark I was... If I have offended you, do accept my apologies. Which would mean... I see, I see. Now I have it. You, good sir... must be Calintz-sama, captain of the Tears of Blood, yes?$n$nThey say that you and General Tazma are, well... not on the best of terms...$n$nBut of course! A hot-blooded young warrior and a stubborn old man of the old school? How could those two ever get along? Ha ha ha ha ha...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2137:3",
   "offset": 640,
   "jp": "連合軍より活躍されては、$n素直に認めにくいでしょう。$n$n紅の旋風のみなさんは、$nアグレイアン将軍じきじきに$n特殊任務も受けていらっしゃると聞きますし…$nあっ！　もしかして、これからお出かけで？",
-  "en": "",
+  "en": "It must be hard for him to give you your due when you outshine the Alliance itself.$n$nAnd I hear the good people of the Tears of Blood even take on special missions from General Agreian himself... Oh! Might you be heading out on one right now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2137:4",
   "offset": 832,
   "jp": "なぜ、俺達の任務に興味を持つ？$n余計な事に首をつっこむと、後悔する事になるぞ。",
-  "en": "",
+  "en": "Why so interested in our missions? Stick your nose where it doesn't belong and you'll regret it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2137:5",
   "offset": 910,
   "jp": "あはは、よわりましたな。$nべつに深い意味なんて、ないんですよ。$n$nあたしらのように、武器を売って商いしている者は、$n戦場を探して行くしかないんでさぁ。$nですから、兵隊さんの情報だけが頼りなんですよ。",
-  "en": "",
+  "en": "Ah ha ha, now you've got me in a spot. I didn't mean a thing by it, honest.$n$nFolks like me, who sell weapons for a living, have no choice but to go looking for the battlefields. So whatever you soldiers let slip is all we have to go on, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2137:6",
   "offset": 1108,
   "jp": "ささ、怒らないでくださいよぉ。$n安くしますから、ちょっと見ていってくださいな。",
-  "en": "",
+  "en": "Come, come, don't be angry with me, sir. I'll give you a good price, so do have a little look before you go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2137:7",

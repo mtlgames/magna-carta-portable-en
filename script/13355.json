@@ -3,224 +3,224 @@
   "id": "13355:0",
   "offset": 344,
   "jp": "我は太坤道場で『泰山激層流』を修練中の$n身である。お主も修練するか？",
-  "en": "",
+  "en": "I am in the midst of training in 'Taizan Gekiso' here at the Takon Dojo. Will you train as well?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:1",
   "offset": 412,
   "jp": "修練します。",
-  "en": "",
+  "en": "I'll train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:2",
   "offset": 424,
   "jp": "修練しません。",
-  "en": "",
+  "en": "I won't train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:3",
   "offset": 438,
   "jp": "なら、一緒に来るが良い。",
-  "en": "",
+  "en": "Then you may come along with me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:4",
   "offset": 462,
   "jp": "なんだ、もう帰るというのか？",
-  "en": "",
+  "en": "What, you mean to go home already?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:5",
   "offset": 490,
   "jp": "帰ります。",
-  "en": "",
+  "en": "I'm going home.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:6",
   "offset": 500,
   "jp": "まだ帰りません。",
-  "en": "",
+  "en": "I'm not going home yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:7",
   "offset": 516,
   "jp": "我は太坤道場の師範代である。",
-  "en": "",
+  "en": "I am the assistant instructor of the Takon Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:8",
   "offset": 544,
   "jp": "始めるぞ、構えろ！$nこれから７回行動する機会をあたえる。",
-  "en": "",
+  "en": "We begin! On your guard! I now give you the chance to act 7 times.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:9",
   "offset": 600,
   "jp": "いい根性をしているな。$nうむ、初伝を認定しよう。",
-  "en": "",
+  "en": "You have real grit. Very good. I grant you the rank of Beginner.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:10",
   "offset": 648,
   "jp": "まだまだだな。お主は根性が足りぬぞ。",
-  "en": "",
+  "en": "You have a long way to go. You are lacking in grit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:11",
   "offset": 684,
   "jp": "では、また会おう。",
-  "en": "",
+  "en": "Then we shall meet again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:12",
   "offset": 702,
   "jp": "我は太坤道場の初級師範である。",
-  "en": "",
+  "en": "I am the junior instructor of the Takon Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:13",
   "offset": 732,
   "jp": "根性に加え十分な知性を持っているようだな。$n中伝を認定しよう。",
-  "en": "",
+  "en": "You have the wits to match your grit. I grant you the rank of Intermediate.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:14",
   "offset": 794,
   "jp": "我は太坤道場の中級師範である。",
-  "en": "",
+  "en": "I am the intermediate instructor of the Takon Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:15",
   "offset": 824,
   "jp": "よし、何事にも揺れぬ心を持っているようだな。$n奥伝を認定しよう。",
-  "en": "",
+  "en": "Good. Your spirit is unshakable. I grant you the rank of Advanced.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:16",
   "offset": 888,
   "jp": "我は太坤道場の上級師範である。",
-  "en": "",
+  "en": "I am the senior instructor of the Takon Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:17",
   "offset": 918,
   "jp": "流派継承の試練を受けるだけの$n能力はあるようだな。皆伝を認定しよう。",
-  "en": "",
+  "en": "It seems you have what it takes to face the Master trial. I grant you the rank of Expert.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:18",
   "offset": 986,
   "jp": "我は太坤道場の最高師範である。",
-  "en": "",
+  "en": "I am the head instructor of the Takon Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:19",
   "offset": 1016,
   "jp": "流派継承の試練に挑む者よ。心より歓迎するぞ。$n我はこの道場の最高師範である。$n$n巨大な泰山の前で人間はチリのような$n存在でしかない。だが心の持ち方によって$n泰山よりも大きな存在になりかわるもの。$n万物の理知を悟れば、そのような存在に$nなりえるのだ。泰山激層流はその理知を悟り、$n泰山より大きな存在になるための一歩なのだ。$n万物の理知を悟りたければ、$n我に挑戦しなされ。受けて立つぞ。",
-  "en": "",
+  "en": "To you who would take the Master trial, I extend my warmest welcome. I am the head instructor of this dojo.$n$nBefore mighty Taizan, we are mere specks of dust. Yet with the right frame of mind, we may grow greater than the mountain itself. To do so, we must grasp the principles that govern all things. Taizan Gekiso is a step toward that understanding, a step toward surpassing Taizan itself. If you seek such wisdom, challenge me. I shall take you on!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:20",
   "offset": 1398,
   "jp": "よくぞ我を破った。そなたからは我が流派を$n継承しようとする強い意志を感じる。$nそなたに泰山激層流の全てを伝授しよう。",
-  "en": "",
+  "en": "Well done in defeating me. I sense in you a strong will to inherit our style. I shall teach you all there is to Taizan Gekiso.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:21",
   "offset": 1514,
   "jp": "我が道場は誰にでも門戸を開いておる。$nまた来るがよい。",
-  "en": "",
+  "en": "The gates of our dojo are open to all. You may come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:22",
   "offset": 1568,
   "jp": "あと６回も行動の機会が残っている。$n強力な攻撃を駆使してみろ。",
-  "en": "",
+  "en": "You still have 6 chances to act. Show me your most powerful attacks!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:23",
   "offset": 1630,
   "jp": "５回の行動を行う事ができるぞ。$n俺を倒せるような素晴らしい攻撃を見せてみろ。",
-  "en": "",
+  "en": "You have 5 chances to act. Show me a blow powerful enough to bring me down!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:24",
   "offset": 1706,
   "jp": "お前には４回行動する機会がある。$nベストを尽くしてかかって来い。",
-  "en": "",
+  "en": "You have 4 chances to act. Do your best and come at me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:25",
   "offset": 1770,
   "jp": "まだ３回行動する機会がある。$nそのうちに俺を倒さなければならないのは、$nわかっているのだろう？",
-  "en": "",
+  "en": "You still have 3 chances to act. You know you have to take me down before they're gone, don't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:26",
   "offset": 1864,
   "jp": "もう機会は２回しか残ってない。$nそろそろ強力な技を見せてくれないか？",
-  "en": "",
+  "en": "You've got only 2 chances left. Isn't it about time you showed me a powerful technique?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13355:27",
   "offset": 1932,
   "jp": "最後だ。$n今回の行動で俺を倒せなかったら、$nもう帰っていいぞ。",
-  "en": "",
+  "en": "This is the last one. If you can't take me down with this action, you can go on home.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

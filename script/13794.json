@@ -3,56 +3,56 @@
   "id": "13794:0",
   "offset": 92,
   "jp": "もう行くの？",
-  "en": "",
+  "en": "Are you going already?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13794:1",
   "offset": 104,
   "jp": "ああ。",
-  "en": "",
+  "en": "Yeah.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13794:2",
   "offset": 110,
   "jp": "行ってらっしゃい。お土産忘れないでね。",
-  "en": "",
+  "en": "Have a safe trip. Don't forget my souvenir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13794:3",
   "offset": 148,
   "jp": "…遊びに行くんじゃないんだぞ？",
-  "en": "",
+  "en": "...I'm not going there to have fun, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13794:4",
   "offset": 178,
   "jp": "冗談よ。本気にしたの？",
-  "en": "",
+  "en": "I'm only joking. Did you take it seriously?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13794:5",
   "offset": 200,
   "jp": "……まぁいい。行ってくるよ。",
-  "en": "",
+  "en": "...Never mind. I'm off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13794:6",
   "offset": 228,
   "jp": "気をつけて…",
-  "en": "",
+  "en": "Be careful...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

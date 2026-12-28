@@ -3,18 +3,18 @@
   "id": "13288@12",
   "offset": 12,
   "jp": "阿羅道場・皆伝",
-  "en": "",
+  "en": "Ara Dojo: Expert",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13288@316",
   "offset": 316,
   "jp": "阿羅道場、皆伝のクリア条件は$n道場の上級師範に勝つ事です。$n方旋周還流は剣術ですので、$n剣術を使うキャラクターだけ$n選択可能になります。$n方旋周還流の師範は$n優れた防御力を持っています。$nご注意下さい。",
-  "en": "",
+  "en": "To clear the Expert rank of the Ara Dojo, you must defeat the dojo's senior instructor. Housen Shukan is a sword style, so only characters who use swords can be selected. Please note that its instructors have excellent defense.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

@@ -3,176 +3,176 @@
   "id": "15230:0",
   "offset": 272,
   "jp": "もう紅の旋風もおしまいか？",
-  "en": "",
+  "en": "So is this the end of the Tears of Blood, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:1",
   "offset": 298,
   "jp": "連合軍に捨てられるのと、連合軍の$n敵になるのとは違う。",
-  "en": "",
+  "en": "Being cast aside by the Alliance is one thing. Becoming its enemy is another.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:2",
   "offset": 352,
   "jp": "紅の旋風に未来は無い。",
-  "en": "",
+  "en": "The Tears of Blood has no future.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:3",
   "offset": 374,
   "jp": "俺達は何のために戦ってきたんだ？",
-  "en": "",
+  "en": "What the hell have we been fighting for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:4",
   "offset": 406,
   "jp": "連合軍の将軍の野心のために？$nそれとも連中の言う事をちゃんと聞く$n猟犬になるため？",
-  "en": "",
+  "en": "For some Alliance general's ambition? Or to be good little hunting dogs that do whatever they say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:5",
   "offset": 488,
   "jp": "ちくしょう！！　納得いかねぇ！",
-  "en": "",
+  "en": "Damn it!! I ain't gonna stand for this!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:6",
   "offset": 518,
   "jp": "連合軍なんて、最初から俺と何の$n関係もなかったんだよ！",
-  "en": "",
+  "en": "The Alliance never had a damn thing to do with me in the first place!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:7",
   "offset": 572,
   "jp": "俺はただヤソンと戦えるのならば$nそれで十分なんだ！",
-  "en": "",
+  "en": "Long as I get to fight the Yason, that's plenty for me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:8",
   "offset": 622,
   "jp": "俺は死ぬ瞬間までヤソンと戦ってやるぜ！",
-  "en": "",
+  "en": "I'm gonna fight the Yason till the moment I die!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:9",
   "offset": 660,
   "jp": "どうなったんですか？$nちゃんと説明して下さいよ！",
-  "en": "",
+  "en": "What's going on? Please, give us a proper explanation!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:10",
   "offset": 708,
   "jp": "私はここが一番安全だと思っていたんですよ！",
-  "en": "",
+  "en": "I thought this was the safest place to be!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:11",
   "offset": 750,
   "jp": "結界が壊れた上に連合軍まで敵に回すなんて！$n説明して下さい！",
-  "en": "",
+  "en": "First the Barrier gets broken, and now you've made an enemy of the Alliance, too! Explain yourselves!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:12",
   "offset": 810,
   "jp": "ヤソン達の反撃が始まったと聞きました。",
-  "en": "",
+  "en": "I hear the Yason have begun a counterattack.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:13",
   "offset": 848,
   "jp": "大魔法作戦以後、そんなに$n積極的じゃなかったヤソン達がどうして？",
-  "en": "",
+  "en": "The Yason haven't been all that aggressive since the great magic operation. So why now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:14",
   "offset": 912,
   "jp": "なんでいきなり戦線を$n拡張させたのでしょうか？",
-  "en": "",
+  "en": "Why would they suddenly expand the front?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:15",
   "offset": 958,
   "jp": "私はもう、疲れました。",
-  "en": "",
+  "en": "I'm just tired now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:16",
   "offset": 980,
   "jp": "ヤソンとの戦いなんて関係ないし、$n復讐ももういいんです。",
-  "en": "",
+  "en": "I don't care about fighting the Yason, and I've had enough of revenge, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:17",
   "offset": 1036,
   "jp": "ただ平和な時が来るといいな…と思うだけです。",
-  "en": "",
+  "en": "I only wish that a time of peace would come... That's all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:18",
   "offset": 1080,
   "jp": "紅の旋風の行商人",
-  "en": "",
+  "en": "Tears of Blood Peddler",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:19",
   "offset": 1096,
   "jp": "いらっしゃいませ。$n何がご入用ですか？",
-  "en": "",
+  "en": "Welcome. What do you require?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:20",
   "offset": 1134,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15230:21",
   "offset": 1194,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

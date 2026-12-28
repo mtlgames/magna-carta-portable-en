@@ -3,96 +3,96 @@
   "id": "5649:0",
   "offset": 152,
   "jp": "レハス、大丈夫か？　しっかりしろ！",
-  "en": "",
+  "en": "Lehas, are you all right? Hang in there!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:1",
   "offset": 186,
   "jp": "カリンツ…ごめんなさい…$n本部を…守れなくて…",
-  "en": "",
+  "en": "Calintz... I'm sorry... I couldn't... protect HQ...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:2",
   "offset": 232,
   "jp": "くっそぉ…",
-  "en": "",
+  "en": "Dammit...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:3",
   "offset": 242,
   "jp": "何言ってるんだ。よく守ってくれたな。",
-  "en": "",
+  "en": "What are you talking about? You did a good job protecting us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:4",
   "offset": 278,
   "jp": "クレイ…バスターを…",
-  "en": "",
+  "en": "Take... Claybuster...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:5",
   "offset": 298,
   "jp": "クレイバスター？",
-  "en": "",
+  "en": "Claybuster?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:6",
   "offset": 314,
   "jp": "仲間達の…墓へ…",
-  "en": "",
+  "en": "To my comrades'... grave...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:7",
   "offset": 330,
   "jp": "わかった。約束する。",
-  "en": "",
+  "en": "All right. I promise.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:8",
   "offset": 350,
   "jp": "ありがとう…$n最後にあなた達に会えて…$n…よかった…",
-  "en": "",
+  "en": "Thank you... I'm glad... I got to see you all... at the end...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:9",
   "offset": 402,
   "jp": "最後だなんて…$nしっかりしてください、レハスさん！",
-  "en": "",
+  "en": "Don't say it's the end... Please hold on, Lehas-san!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:10",
   "offset": 452,
   "jp": "遅く…なっちゃったけど…$n誕生日…おめでとう……",
-  "en": "",
+  "en": "It's... a little late, but... happy... birthday...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5649:11",
   "offset": 500,
   "jp": "レハス…",
-  "en": "",
+  "en": "Lehas...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

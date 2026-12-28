@@ -3,16 +3,16 @@
   "id": "2120:0",
   "offset": 32,
   "jp": "ほらな！$nこの辺りを逃げてる人間どもがいただろう？",
-  "en": "",
+  "en": "See, what'd I tell ya! There were humans runnin' around here, weren't there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2120:1",
   "offset": 82,
   "jp": "当たりだな！　おとなしく降伏するかぁ？$nそれとも…首だけ置いてってくれたら、$n見逃してやらん事もないぜ！　へっへっへへ…",
-  "en": "",
+  "en": "Jackpot! So, ya gonna give up nice and quiet? Or... just leave your heads behind, and maybe we'll let ya go! Heh heh heh heh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,18 +3,18 @@
   "id": "13351@12",
   "offset": 12,
   "jp": "拍周道場・中伝",
-  "en": "",
+  "en": "Hakushu Dojo: Intermediate",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13351@316",
   "offset": 316,
   "jp": "拍周道場の中伝をクリア$nするためには、１回の攻撃で$n前より大きい丸太を撃破$nしなければなりません。$n大地脈動流は拳術ですので、$n拳術の使える$nキャラクターのみ選べます。",
-  "en": "",
+  "en": "To clear the Intermediate rank of the Hakushu Dojo, you must destroy a log larger than the last with a single attack. Daichi Myakudo is a fist style, so only characters who can use fist arts can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

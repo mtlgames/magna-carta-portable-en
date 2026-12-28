@@ -3,64 +3,64 @@
   "id": "9975:0",
   "offset": 104,
   "jp": "俺達はいま、将軍を暗殺しようとした奴を$n捕まえに行ってるんだろう？$n$nヤソンロベンの方に行かなけりゃならないんだ。$n早く南の方に行こうぜ。",
-  "en": "",
+  "en": "We're on our way to catch the one who tried to assassinate the general, aren't we?$n$nWe have to go toward Yason-Roven. Let's hurry south.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9975:1",
   "offset": 242,
   "jp": "まさか、いまの俺達の任務を$n忘れたんじゃねえだろうな？　$n$n早く将軍を暗殺しようとした奴を捕まえに行くぞ。$n南に逃げやがったらしいからな。",
-  "en": "",
+  "en": "Don't tell me you went and forgot what our mission is right now?$n$nLet's hurry up and catch the bastard who tried to assassinate the general. Sounds like he ran off south.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9975:2",
   "offset": 380,
   "jp": "ランスに行く事にしたじゃん。$nそっちじゃランスの方に行けないよ。$n北だよ、北！",
-  "en": "",
+  "en": "We decided to go to Rance, remember? You can't get to Rance that way. It's north, north!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9975:3",
   "offset": 458,
   "jp": "レミエはアマバトと近いため、$n巫者、巫女達がけっこういます。$nいま行くと捕まってしまうかも知れませんわよ。",
-  "en": "",
+  "en": "Remie is close to Amabat, so there are a good many priests and priestesses there. If we go now, we may be caught.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9975:4",
   "offset": 564,
   "jp": "こっちに行くとランスよ。リアンナが住んでいた$nとは聞いているけど、まさかリース達が危険を$n冒してまで向かったとは思えないわ。$n早く光の園エモンに行きましょう。",
-  "en": "",
+  "en": "This way leads to Rance. I heard Rianna used to live there, but I can't imagine Reith and the others would risk going there. Let's hurry to Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9975:5",
   "offset": 722,
   "jp": "隊長、レミエ方面には$nあまり行く必要がないと思います。$n早くリースさんに会いに行きましょう。",
-  "en": "",
+  "en": "Captain, I don't think there's much need to go toward Remie. Let's hurry and go see Reith-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9975:6",
   "offset": 814,
   "jp": "ふむ…こっちに行くのは後にしよう。$nいま行くのはちょっと…$nそれに、アスティネ湖の方が先だよね。",
-  "en": "",
+  "en": "Hmm... Let's go this way later. Right now it's a bit... Besides, Lake Astine comes first, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9975:7",
   "offset": 910,
   "jp": "リースさん…いまは急いでアスティネ湖に$n行かなければなりません。$nそんなに遠くまで行く時間はありませんよ。$nリアンナの約束を守ってあげないと。",
-  "en": "",
+  "en": "Reith-san... We must hurry to Lake Astine. We have no time to go so far out of our way. We must help Rianna keep her promise.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

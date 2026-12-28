@@ -3,200 +3,200 @@
   "id": "1930:1",
   "offset": 308,
   "jp": "カンの嵐が、激しくなったようです。",
-  "en": "",
+  "en": "The Chi storms seem to have grown fiercer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:2",
   "offset": 342,
   "jp": "何かが、カンのバランスを崩しているって事$nでしょうか？",
-  "en": "",
+  "en": "Does that mean something is throwing the Chi off balance?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:3",
   "offset": 396,
   "jp": "強力な神器に近づくと、こういう事が起こる事も$nあるみたいですが…",
-  "en": "",
+  "en": "It seems this sort of thing can also happen when you get close to a powerful Sacred Relic, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:4",
   "offset": 460,
   "jp": "タヅマ将軍と、一緒に戦ったんですって？",
-  "en": "",
+  "en": "I hear you fought alongside General Tazma?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:5",
   "offset": 498,
   "jp": "あの人、若い頃から勇猛な武将だったらしいですね。$nガルート盟主に絶対的な忠誠を誓ってるし。",
-  "en": "",
+  "en": "They say he's been a fearless commander since he was young. And he's sworn absolute loyalty to the leader of Garute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:6",
   "offset": 588,
   "jp": "ただ、かなりガンコな人なんで、$n部下達からあまり好かれてはいないようです。",
-  "en": "",
+  "en": "But he's awfully stubborn, so it seems his men aren't too fond of him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:7",
   "offset": 662,
   "jp": "四天王については、いろんなウワサを耳にしました。",
-  "en": "",
+  "en": "I've heard all sorts of rumors about the Four Warriors.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:8",
   "offset": 710,
   "jp": "オルハとかいう奴が四天王のリーダーなんですが、$n事実上、ヤソン軍の総指揮官らしいです。$n忠義心に厚い奴だと聞きました。",
-  "en": "",
+  "en": "Some fellow named Orha leads the Four Warriors, but apparently he's the one who actually commands the entire Yason army. I hear he's fiercely loyal.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:9",
   "offset": 828,
   "jp": "彼が召喚するファミリアは大きなカラスの$nような鳥です。あの死を運ぶ黒鳥に$n何人の兵士が犠牲になった事か…",
-  "en": "",
+  "en": "The Familiar he summons is a bird like a giant crow. Who knows how many soldiers have fallen to that black bird of death...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:10",
   "offset": 932,
   "jp": "ここが安全なのは、確かでしょうか？",
-  "en": "",
+  "en": "Are we really sure it's safe here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:11",
   "offset": 966,
   "jp": "「結界」とかで、保護されているんですよね？",
-  "en": "",
+  "en": "We're protected by some kind of \"Barrier\", aren't we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:12",
   "offset": 1008,
   "jp": "ここは紅の旋風の本部だから$n安全だとは思いますけど、でも怖いですっ！！",
-  "en": "",
+  "en": "This is the Tears of Blood headquarters, so I think we're safe, but I'm still scared!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:13",
   "offset": 1078,
   "jp": "昔、タヅマ将軍を見た事あるんですが、$n見ているだけで緊張しました。",
-  "en": "",
+  "en": "I saw General Tazma once, a long time ago. Just looking at him made me nervous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:14",
   "offset": 1144,
   "jp": "他人に威圧感を与えるのも、才能のひとつですね。",
-  "en": "",
+  "en": "Making other people feel intimidated is a kind of talent, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:15",
   "offset": 1190,
   "jp": "ガルートのために戦っている人とはいえ…$nでも、嫌なのは嫌なんです。",
-  "en": "",
+  "en": "I know he's a man who fights for Garute... But I can't stand him, and that's that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:16",
   "offset": 1256,
   "jp": "多くの人々はこの戦争ですべてを失ったけど、$nそれでも戦争は終わろうとしない。",
-  "en": "",
+  "en": "So many people have lost everything in this war, and still it shows no sign of ending.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:17",
   "offset": 1332,
   "jp": "私には、人間もヤソンも最初の目的を忘れて$nしまっているように見えるの。",
-  "en": "",
+  "en": "To me, it looks like both the humans and the Yason have forgotten what they were fighting for in the first place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:18",
   "offset": 1402,
   "jp": "この暴走を止めるには、$n強力な何かが必要なのかもしれないわね。",
-  "en": "",
+  "en": "Maybe it'll take something truly powerful to stop this madness, you know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:20",
   "offset": 1464,
   "jp": "工房の主人",
-  "en": "",
+  "en": "Workshop Owner",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:21",
   "offset": 1474,
   "jp": "いらっしゃい、カリンツさん。$n武器を修理に来たのかい？　$n新しい武器もあるから、見てってくださいよ。",
-  "en": "",
+  "en": "Welcome, Calintz-san. Here to get a weapon repaired? I've got new ones in too, so have a look around.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:22",
   "offset": 1574,
   "jp": "武器がご入用の時は、$nいつでもお立ちより下さい。",
-  "en": "",
+  "en": "Please stop by whenever you need a weapon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:23",
   "offset": 1622,
   "jp": "全品目２５％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 25 percent off everything!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:24",
   "offset": 1650,
   "jp": "…レハス？　レハスならいつもの会議室にいるぜ。$n本部に入ってすぐ左の扉だろ。忘れたのか？",
-  "en": "",
+  "en": "...Lehas? Lehas is in the meeting room, same as always. Come into HQ and it's the first door on the left, right? You forget or somethin'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:25",
   "offset": 1738,
   "jp": "しっかしレハスは、クールで事務的な女だよな。$n彼女のとなりにいるだけで、凍りつきそうだぜ。",
-  "en": "",
+  "en": "Man, that Lehas is one cool, all-business lady, ain't she? Just standin' next to her, I feel like I'm gonna freeze.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1930:26",
   "offset": 1828,
   "jp": "この間なんて、会議室がカチンコチンに凍ってたんだぜ？$n…あ、この話はナイショにしてくれよ。",
-  "en": "",
+  "en": "Why, the other day the whole meeting room was frozen solid, I tell ya! ...Uh, keep that one between us, okay?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

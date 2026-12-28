@@ -3,264 +3,264 @@
   "id": "11217:0",
   "offset": 404,
   "jp": "セイトン族長が暗殺されるなんて…$nやっぱり知りすぎてたんじゃないかな？",
-  "en": "",
+  "en": "I can't believe Chief Seiton was assassinated... Maybe he really did know too much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:1",
   "offset": 474,
   "jp": "平和会談は難しくなってしまったわ。 $n人間とヤソンの仲立ちをしてくれる人物が$nいなくなった以上、休戦なんて考えられない。$n…もうおしまいね。",
-  "en": "",
+  "en": "Peace talks have become difficult. Now that we have lost the one person who could mediate between humans and the Yason, a truce is unthinkable. ...It is all over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:2",
   "offset": 613,
   "jp": "いまと変わりゃしないってだけだろ。",
-  "en": "",
+  "en": "It just means things stay the way they are now, that's all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:3",
   "offset": 647,
   "jp": "いいえ。$n連合軍に、救援の光を追っている人達がいる$nという内部情報を得たの。",
-  "en": "",
+  "en": "No. I have received inside information that there are people in the Alliance pursuing the Light of Salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:4",
   "offset": 723,
   "jp": "もしかして、それであたし達をつけてたのかな？",
-  "en": "",
+  "en": "You think maybe that's why they were tailing us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:5",
   "offset": 767,
   "jp": "それは私の担当ではないわ。$nただ、紅の旋風が関係しているような気がする。$n彼らはみんな、ヤソンに対する恨みが強いから…",
-  "en": "",
+  "en": "That is not my responsibility. However, I have a feeling the Tears of Blood is involved. They all bear a deep grudge against the Yason...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:6",
   "offset": 885,
   "jp": "だから、救援の光を探しているのか？$n人間達は、そんな事のために、また？",
-  "en": "",
+  "en": "So that's why they're after the Light of Salvation? Are humans really going to do it all over again... just for that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:7",
   "offset": 955,
   "jp": "なんだい、その言い方は？",
-  "en": "",
+  "en": "What's that supposed to mean?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:8",
   "offset": 979,
   "jp": "何か知っている事でも？",
-  "en": "",
+  "en": "Do you know something about it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:9",
   "offset": 1001,
   "jp": "俺が知っている事は、ただひとつ。$nあれを下手に使おうとしたら、$nヤソンはもちろん、人間まで全滅するって事だ。",
-  "en": "",
+  "en": "I only know one thing. If somebody tries to use that thing carelessly, it'll wipe out the Yason, sure, but the humans right along with them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:10",
   "offset": 1109,
   "jp": "いきなり怖いこと言わないでよ。$nあんた、何の根拠があってそんな事いうわけ？",
-  "en": "",
+  "en": "Don't go saying scary things out of the blue. What makes you so sure, anyway?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:11",
   "offset": 1183,
   "jp": "旅の剣士にしては、知りすぎているわね。$n前からおかしいと思ってたのよ。$n$nそれに、あの時の剣さばきは、$nただの剣士とは思えなかった。",
-  "en": "",
+  "en": "You know far too much for a traveling swordsman. I have suspected for some time that there was more to you than met the eye.$n$nAnd judging by the way you handled your sword back then, you are certainly no ordinary swordsman.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:12",
   "offset": 1315,
   "jp": "だから、申し訳ないけど調べさせてもらったわ。$nラウルさん、アマバトの調査結果が正しければ、$nあなたは既に、６０歳を越えているはずですね？",
-  "en": "",
+  "en": "So I am sorry, but I had you investigated. Raul-san, if Amabat's findings are correct, you should already be over sixty years old, should you not?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:13",
   "offset": 1451,
   "jp": "なぁに言ってんのよ、$nいくらおっさんでも、それはかわいそうでしょ。",
-  "en": "",
+  "en": "What are you talking about? He may be an old guy, but that's just mean, hon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:14",
   "offset": 1517,
   "jp": "本当の年齢よりも若いまま、年をとらない…$nそれがどういう事か、わかるでしょう？$nイレイン様とも、何かしら関係がありますね？",
-  "en": "",
+  "en": "Staying younger than your true age, never growing older... You know what that means, don't you? You have some connection to Elaine-sama as well, am I right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:15",
   "offset": 1639,
   "jp": "ああ。ランソニー・アベル。$nこれが俺の本名だ。",
-  "en": "",
+  "en": "Yeah. Lansony Abel. That's my real name.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:16",
   "offset": 1685,
   "jp": "それじゃあ…八英雄なの？",
-  "en": "",
+  "en": "Then... you're one of the Eight Heroes?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:17",
   "offset": 1709,
   "jp": "そうだ、隠していてすまなかった。$n天の英雄とも呼ばれているが、カタいのはナシだぜ。$n敬語なんか使われるのはまっぴらごめんだよ。",
-  "en": "",
+  "en": "That's right. Sorry for keeping it from you. They call me the Hero of the Sky, too, but let's not get stiff about it. The last thing I want is people talking all polite to me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:18",
   "offset": 1835,
   "jp": "し、信じられない。",
-  "en": "",
+  "en": "I-I can't believe it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:19",
   "offset": 1853,
   "jp": "５０年前に俺たちが犯した過ちを、$nもう一度繰り返そうとしている連中がいるとはな…",
-  "en": "",
+  "en": "To think there are people trying to repeat the same mistake we made fifty years ago...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:20",
   "offset": 1933,
   "jp": "どうして？$n救援の光があれば、戦争を早く$n終わらせる事が出来るかもしれないんだろ？",
-  "en": "",
+  "en": "Why? With the Light of Salvation, we might be able to end the war sooner, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:21",
   "offset": 2015,
   "jp": "？",
-  "en": "",
+  "en": "?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:22",
   "offset": 2017,
   "jp": "救援の光を甘くみるなよ。あれを持っていると、$n世の中の法則などは自分とは無関係に感じられる。$n体の時間が止まり、やがて心まで壊されちまうんだ。",
-  "en": "",
+  "en": "Don't underestimate the Light of Salvation. Once you've got it, you start to feel like the laws of this world don't apply to you. Your body stops aging, and before long, the Light breaks your mind, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:23",
   "offset": 2159,
   "jp": "正気を失った仲間もいた。$n救援の光を持つ者が判断力を失えば、$n恐ろしい災難を引き起こす場合もあるって事だ。",
-  "en": "",
+  "en": "Some of our friends lost their sanity. And if someone who holds the Light of Salvation loses their judgment, it can bring on a terrible disaster.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:24",
   "offset": 2265,
   "jp": "なのにそれを集めるって？$n俺達がなんのために、$nバラバラに隠したと思ってるんだ？$nあれをひとつに集めるのが、$nあまりにも恐ろしかったからだ。",
-  "en": "",
+  "en": "And now they're gathering it again? Why do you think we split it up and hid the pieces? We were terrified of what might happen if they ever came together again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:25",
   "offset": 2405,
   "jp": "そんな理由があったんですね、$n八英雄達が歴史の中で姿を消したのには…$n救援の光の行方がわからなくなったのも… ",
-  "en": "",
+  "en": "So that was the reason... Why the Eight Heroes vanished from history... And why no one knows where the Light of Salvation went... ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:26",
   "offset": 2514,
   "jp": "問題は、あのクソッタレが持ち主を探し求めて$nいるって事だ。例えこの世の果てに封印したとしても$n能力のある人間を求めて、這い出してくる。",
-  "en": "",
+  "en": "The trouble is, that damn thing goes looking for an owner. Even if you seal it away at the ends of the earth, it'll come crawling out in search of a human capable of wielding it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:27",
   "offset": 2648,
   "jp": "俺達の努力は、ムダに終わった失敗さ…$n八英雄は負け犬なんだよ。",
-  "en": "",
+  "en": "Everything we did was for nothing. We failed... That's what we Eight Heroes are. A pack of beaten dogs.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:28",
   "offset": 2710,
   "jp": "人間達が、戦争に勝ちたいという欲望に走って$nあれを手に入れたなら…$n世界は破滅を迎えるだけだ。",
-  "en": "",
+  "en": "If the humans get carried away with wanting to win the war and lay their hands on that thing... then the world's headed for ruin. That's all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:29",
   "offset": 2804,
   "jp": "救援の光は…$n絶対に使ってはならない力だったんですね。",
-  "en": "",
+  "en": "So the Light of Salvation is... a power that must never be used.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:30",
   "offset": 2858,
   "jp": "よく覚えておけ。あの力に憧れるんじゃない。$nあの能力を喜んではいけない。",
-  "en": "",
+  "en": "Remember this well. Don't you ever long for that power. Don't take joy in what it can do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:31",
   "offset": 2930,
   "jp": "そう感じた瞬間、お前達の人生は終わるんだ。",
-  "en": "",
+  "en": "The moment you feel that way, your lives are over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11217:32",
   "offset": 2972,
   "jp": "そして、我を失った者が救援の光をすべて集めれば$n…世界は終わりだ。",
-  "en": "",
+  "en": "And if someone who's lost themselves gathers all of the Light of Salvation... the world is finished.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

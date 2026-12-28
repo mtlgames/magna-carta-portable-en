@@ -3,24 +3,24 @@
   "id": "13711:0",
   "offset": 44,
   "jp": "リース……",
-  "en": "",
+  "en": "Reith...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13711:1",
   "offset": 54,
   "jp": "お前がヤソンだろうと…$nなんだろうと…構わないのに…$n俺は…必ず…お前を守ると……",
-  "en": "",
+  "en": "Yason or not... I don't care what you are... I swore... that no matter what... I'd protect you...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13711:2",
   "offset": 136,
   "jp": "うあ…ああッ…うあああぁーーーーっ！！！",
-  "en": "",
+  "en": "Uah... Aah... Uaaaaaaaaaagh!!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

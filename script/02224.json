@@ -3,160 +3,160 @@
   "id": "2224:0",
   "offset": 248,
   "jp": "信じてください…$n本当に違うんです、私達は…",
-  "en": "",
+  "en": "Please believe us... We're really not Yason. We...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:1",
   "offset": 292,
   "jp": "この剣は貴様の首を狙っているぞ。$nそれでも同じ事が言えるか？",
-  "en": "",
+  "en": "My blade's at your throat. Still sticking to that story?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:2",
   "offset": 352,
   "jp": "やめて、カリンツ！",
-  "en": "",
+  "en": "Stop it, Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:3",
   "offset": 370,
   "jp": "リース！？　なぜここに？",
-  "en": "",
+  "en": "Reith!? What are you doing here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:4",
   "offset": 394,
   "jp": "それは、ただ…カリンツが気になって。",
-  "en": "",
+  "en": "I just... I was worried about you, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:5",
   "offset": 430,
   "jp": "そこをどけ。",
-  "en": "",
+  "en": "Get out of the way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:6",
   "offset": 442,
   "jp": "どうして？　どうして、罪のない人達とまで$n戦おうとするの？",
-  "en": "",
+  "en": "Why? Why would you fight even people who haven't done anything wrong?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:7",
   "offset": 500,
   "jp": "お前には関係ない。$n俺達はこのヤソンを始末しろという$n命令を受けているんだ。",
-  "en": "",
+  "en": "This has nothing to do with you. We're under orders to dispose of these Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:8",
   "offset": 576,
   "jp": "この人達はヤソンじゃないわ。$nよく見てよ、カリンツ。一体どうしちゃったの？",
-  "en": "",
+  "en": "These people aren't Yason. Look at them, Calintz. What's happened to you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:9",
   "offset": 650,
   "jp": "お前こそ…それが人間だなんて、$n正気で言ってるのか？",
-  "en": "",
+  "en": "What's happened to you...? You're calling those things human. Are you in your right mind?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:10",
   "offset": 702,
   "jp": "どけ。",
-  "en": "",
+  "en": "Move.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:11",
   "offset": 708,
   "jp": "だめ…",
-  "en": "",
+  "en": "No...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:12",
   "offset": 714,
   "jp": "どけといっているのが、わからないのか！",
-  "en": "",
+  "en": "I'm telling you to move! Don't you understand!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:13",
   "offset": 752,
   "jp": "いやっ！",
-  "en": "",
+  "en": "No!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:14",
   "offset": 760,
   "jp": "リースさん、これは将軍の命令なんです。$n逆らったら隊長がその責任を$n負わなきゃいけないんです。$nお願いだから、そこをどいてください。",
-  "en": "",
+  "en": "Reith-san, these are the general's orders. If we disobey them, the captain is the one who has to take responsibility. So please, I beg you, move out of the way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:15",
   "offset": 892,
   "jp": "みんなわからないの？$nこの人たちはヤソンじゃない。$n人間よ！　人間なのよ！？",
-  "en": "",
+  "en": "Can't any of you see it? These people aren't Yason. They're human! Don't you understand!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:16",
   "offset": 968,
   "jp": "俺は、仕事に私情ははさまない。$nどうしてもどかないのならば、お前も…",
-  "en": "",
+  "en": "I keep my feelings out of the job. If you insist on standing in my way, I'll have to cut you down, too...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:17",
   "offset": 1036,
   "jp": "カリンツ…",
-  "en": "",
+  "en": "Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:18",
   "offset": 1046,
   "jp": "カリンツ！",
-  "en": "",
+  "en": "Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2224:19",
   "offset": 1056,
   "jp": "本当に、斬るつもりだったの？",
-  "en": "",
+  "en": "Were you really going to cut me down?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

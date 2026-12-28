@@ -3,352 +3,352 @@
   "id": "15235:0",
   "offset": 536,
   "jp": "ウワサによると、ヤソンのスパイが$n入り込んでいたそうだな？",
-  "en": "",
+  "en": "Rumor has it that some Yason spies had gotten in among us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:1",
   "offset": 594,
   "jp": "そいつらは、全員見つけ出したのか？",
-  "en": "",
+  "en": "Did they find every last one of them?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:2",
   "offset": 628,
   "jp": "まさか、まだ残ってるとか？",
-  "en": "",
+  "en": "Don't tell me there are still some left?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:3",
   "offset": 654,
   "jp": "女王アミラが死んだと聞いたが本当かな？",
-  "en": "",
+  "en": "I heard Queen Amila is dead. Do you think it's true?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:4",
   "offset": 692,
   "jp": "だって、人間の中で女王を見た者は$nいないんだろう？",
-  "en": "",
+  "en": "I mean, no human has ever actually seen the queen, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:5",
   "offset": 742,
   "jp": "本当に死んだとしても、ヤソンは$n変わりそうもないけどな。",
-  "en": "",
+  "en": "Even if she really is dead, I can't see the Yason changing much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:6",
   "offset": 798,
   "jp": "北の氷原には、本物の賢者がいるそうだ。",
-  "en": "",
+  "en": "They say there's a real live sage up in the North Icefield.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:7",
   "offset": 836,
   "jp": "しかし聞いた話によると、$n剣で山を真っ二つにできるらしいぜ。",
-  "en": "",
+  "en": "But from what I heard, he can split a mountain clean in two with his sword.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:8",
   "offset": 896,
   "jp": "それじゃ、賢者というよりはモンスターに$n近くねえか？",
-  "en": "",
+  "en": "Sounds more like a monster than a sage, don't ya think?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:9",
   "offset": 948,
   "jp": "バイエルが本格的に参戦しない理由は$nなんでしょう？",
-  "en": "",
+  "en": "Why do you suppose Bayer isn't joining the war in earnest?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:10",
   "offset": 998,
   "jp": "アグレイアン将軍は、その理由を$n知ろうともしないんですって。",
-  "en": "",
+  "en": "They say General Agreian doesn't even try to find out the reason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:11",
   "offset": 1058,
   "jp": "まさか自分が大巫者で大魔法師だとでも$n思ってるのかしら？　自分の力を過信してるのよ。",
-  "en": "",
+  "en": "Does he think he's the Grand Priest and a great Mage all in one? He has far too much faith in his own power.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:12",
   "offset": 1142,
   "jp": "私、アグレイアン将軍を信じるわ。",
-  "en": "",
+  "en": "I believe in General Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:13",
   "offset": 1174,
   "jp": "直接見た事はないけど、$n高潔な方ですってよ。",
-  "en": "",
+  "en": "I've never seen him in person, but they say he's a man of noble character.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:14",
   "offset": 1218,
   "jp": "何よ？　私の言う事がおかしいの？",
-  "en": "",
+  "en": "What? Is there something strange about what I said?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:15",
   "offset": 1250,
   "jp": "うちのおじいちゃんから聞いた話なんですけど…",
-  "en": "",
+  "en": "This is something I heard from my grandpa, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:16",
   "offset": 1294,
   "jp": "人間がイフェリアに来た理由は、$nマグナカルタにあるんですって。",
-  "en": "",
+  "en": "He says the reason humans came to Efferia lies in the Magna Carta.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:17",
   "offset": 1356,
   "jp": "前の大陸はマグナカルタで$n滅んだって話なの。本当でしょうか？",
-  "en": "",
+  "en": "The story goes that the last continent was destroyed by the Magna Carta. Do you suppose that's true?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:18",
   "offset": 1416,
   "jp": "マグナカルタの話を良く耳にするのう。",
-  "en": "",
+  "en": "There's been a great deal of talk about the Magna Carta lately.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:19",
   "offset": 1452,
   "jp": "なにやら危険なものだと聞いておるが、$n大爆発でも起きるかのう？",
-  "en": "",
+  "en": "They tell me it's something dangerous. Will there be a great explosion or some such, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:20",
   "offset": 1514,
   "jp": "それでイフェリア大陸が沈んだりしたら、$nどうするのじゃ？",
-  "en": "",
+  "en": "And if the continent of Efferia sinks because of it, what'll we do then, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:21",
   "offset": 1570,
   "jp": "誰かがこの戦争を終わらせれば、$n間違いなく英雄と称えられるのであろう。",
-  "en": "",
+  "en": "If someone were to end this war, they'd be hailed as a hero, no doubt about it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:22",
   "offset": 1640,
   "jp": "歴史上、誰もが得られなかった名声を$n得られるのじゃろうな。",
-  "en": "",
+  "en": "They'd win fame such as no one in all of history has ever had, I expect.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:23",
   "offset": 1698,
   "jp": "マグナカルタを引き起こさぬ限り$n無理じゃろうがな。",
-  "en": "",
+  "en": "Not that anyone could do it without invoking the Magna Carta, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:24",
   "offset": 1748,
   "jp": "アグレイアン将軍の作戦は、$nまったく理解できん。",
-  "en": "",
+  "en": "I can't make any sense of General Agreian's operations.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:25",
   "offset": 1796,
   "jp": "こちらが有利な状況でも撤退させたり$nするからな。",
-  "en": "",
+  "en": "He'll order a retreat even when we've got the upper hand.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:26",
   "offset": 1844,
   "jp": "確かに勝ち続けてるが、なんか薄気味悪いぜ。",
-  "en": "",
+  "en": "We do keep on winning, sure, but something about it gives me the creeps.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:27",
   "offset": 1886,
   "jp": "アグレイアン将軍の作戦を非難する人も$nいますけど…",
-  "en": "",
+  "en": "Some people do criticize General Agreian's operations, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:28",
   "offset": 1936,
   "jp": "将軍の作戦のお陰で、味方の犠牲が$nかなり減りました。",
-  "en": "",
+  "en": "Thanks to those operations, our side's losses have dropped considerably.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:29",
   "offset": 1988,
   "jp": "単に勝つためではなくて、$n味方の犠牲も考えていらっしゃるんです。",
-  "en": "",
+  "en": "He isn't thinking only of winning. He is thinking of the lives of our own soldiers, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:30",
   "offset": 2052,
   "jp": "ママ、どこ行ったの？",
-  "en": "",
+  "en": "Where'd my mommy go?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:31",
   "offset": 2072,
   "jp": "ママを探してちょーだい。",
-  "en": "",
+  "en": "Pleeease find my mommy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:32",
   "offset": 2096,
   "jp": "ママー！　どこなのママー！",
-  "en": "",
+  "en": "Mommyyy! Where are you, Mommyyy!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:33",
   "offset": 2122,
   "jp": "最近の男の子って、生意気だわ。",
-  "en": "",
+  "en": "Boys these days are so impertinent.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:34",
   "offset": 2152,
   "jp": "ワタクシのようなレディー相手に$n無礼な態度を取るのよね。",
-  "en": "",
+  "en": "They're terribly rude, even to a lady like myself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:35",
   "offset": 2208,
   "jp": "殿方ってどうしてレディーの気持ちが$nわからないのかしら？",
-  "en": "",
+  "en": "Why is it that gentlemen never understand how a lady feels, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:36",
   "offset": 2264,
   "jp": "ノティアの道具屋",
-  "en": "",
+  "en": "Notia Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:37",
   "offset": 2280,
   "jp": "ガルートの首都ノティアの道具屋です。$n何をお求めになりますか？",
-  "en": "",
+  "en": "This is the item shop of Notia, the capital of Garute. What would you like?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:38",
   "offset": 2342,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:39",
   "offset": 2402,
   "jp": "ガルートの首都$nノティアの道具屋",
-  "en": "",
+  "en": "Item Shop of Notia, the capital of Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:40",
   "offset": 2434,
   "jp": "ノティアの装備屋",
-  "en": "",
+  "en": "Notia Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:41",
   "offset": 2450,
   "jp": "ガルートの首都ノティアの装備屋です。$n何でも取り揃えております。",
-  "en": "",
+  "en": "This is the equipment shop of Notia, the capital of Garute. We stock everything you could want.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:42",
   "offset": 2514,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15235:43",
   "offset": 2574,
   "jp": "ガルートの首都$nノティアの装備屋",
-  "en": "",
+  "en": "Equipment Shop of Notia, the capital of Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

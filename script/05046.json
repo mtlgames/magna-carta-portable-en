@@ -3,24 +3,24 @@
   "id": "5046:0",
   "offset": 44,
   "jp": "この先にいるのは、もっと強い敵じゃ。$n修業が足りないようじゃな。出直してきなされ。$nほっほっほっ。",
-  "en": "",
+  "en": "The enemies up ahead are tougher still. Seems you're short on training, eh? Go on back and try again. Ho ho ho!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5046:1",
   "offset": 142,
   "jp": "知りたい情報は、すべて手に入ったのかな？$nまだまだのようじゃが…",
-  "en": "",
+  "en": "Did you get all the information you were after, eh? Doesn't look like it to me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5046:2",
   "offset": 206,
   "jp": "ドアに鍵がかけられている。",
-  "en": "",
+  "en": "The door is locked.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

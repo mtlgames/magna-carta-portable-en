@@ -3,40 +3,40 @@
   "id": "7039:0",
   "offset": 68,
   "jp": "うう…マジで寒すぎるんだな。$n早く片付けて来いよ！！$n……し、死にそう。",
-  "en": "",
+  "en": "Brrr... It's freezing out here! Hurry up and get back here when you're done!! ...I-I'm gonna freeze to death.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7039:1",
   "offset": 140,
   "jp": "いやーこんな極寒の地によく来てくれましたね。$nさて…何か必要な物でもありますか？",
-  "en": "",
+  "en": "My, my, thank you for coming all the way out to this frozen land. Now then... is there anything you need?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7039:2",
   "offset": 220,
   "jp": "ありがとうございました。$nまたのご利用をお待ちしております。",
-  "en": "",
+  "en": "Thank you very much. We look forward to serving you again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7039:3",
   "offset": 280,
   "jp": "北氷原の行商人",
-  "en": "",
+  "en": "North Icefield Peddler",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7039:4",
   "offset": 294,
   "jp": "全品目１０％引き中",
-  "en": "",
+  "en": "10% Off All Items",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

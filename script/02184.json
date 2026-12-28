@@ -3,24 +3,24 @@
   "id": "2184:0",
   "offset": 44,
   "jp": "ここにいたんですね。",
-  "en": "",
+  "en": "So this is where you were.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2184:1",
   "offset": 64,
   "jp": "何かあったんですか？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2184:2",
   "offset": 84,
   "jp": "お仲間の手当ては終わりました。$n病室へ行ってみてください。 ",
-  "en": "",
+  "en": "Your companion's treatment is finished. Please go and see her in the sickroom. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

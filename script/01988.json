@@ -3,24 +3,24 @@
   "id": "1988:4",
   "offset": 44,
   "jp": "死んでいる…",
-  "en": "",
+  "en": "He's dead...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1988:5",
   "offset": 56,
   "jp": "手遅れでなければいいけど…",
-  "en": "",
+  "en": "I only hope we're not too late...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1988:6",
   "offset": 82,
   "jp": "追われて、ラエデ山に逃げ込んだんだろう。",
-  "en": "",
+  "en": "Must've fled up Mt. Rhyde to shake off the pursuit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

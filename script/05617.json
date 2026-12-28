@@ -3,200 +3,200 @@
   "id": "5617:0",
   "offset": 308,
   "jp": "大魔法失敗による被害が大きかったため、$n大祈願祭が行われる事になったわ。$n民をなだめるのにアマバトがひと肌脱ぐつもりね。",
-  "en": "",
+  "en": "The damage from the failure of the great magic was severe, so the Great Prayer Festival is to be held. Amabat evidently means to do its part to calm the people.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:1",
   "offset": 428,
   "jp": "こんな時に大祈願祭なんて、危険じゃないかしら？$n護衛に兵力を割く余裕はないはずよ。",
-  "en": "",
+  "en": "Holding the Great Prayer Festival at a time like this? Isn't that dangerous? They can't have any troops to spare for guards.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:2",
   "offset": 510,
   "jp": "そこで、偽の大巫女を何人か送り出すそうよ。$n大祈願祭が行われる場所を特定させないよう、$nおとりを使って、敵をかく乱する計画だわ。",
-  "en": "",
+  "en": "That's why they are sending out several fake Grand Priestesses. The plan is to use decoys to confuse the enemy, so that they can't pin down where the Great Prayer Festival will be held.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:3",
   "offset": 638,
   "jp": "ウワサでは、$n本物の大巫女様はレスターに行かれるそうよ。",
-  "en": "",
+  "en": "Rumor has it that the real Grand Priestess is going to Lester.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:4",
   "offset": 694,
   "jp": "ラドリンヌ様…$nついにご決断を下されたのですね…",
-  "en": "",
+  "en": "Ladrinne-sama... So you have made your decision at last...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:5",
   "offset": 742,
   "jp": "レスターの大巫女も本物ではないだろう。$n本物がどこにいるのか、明らかにするはずがない。",
-  "en": "",
+  "en": "The Grand Priestess in Lester won't be the real one, either. They'd never reveal where the real one is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:6",
   "offset": 828,
   "jp": "じゃあ、偽者の中に$n本物が隠れてるかもしれないんですね？",
-  "en": "",
+  "en": "Then the real one might be hidden among the fakes?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:7",
   "offset": 884,
   "jp": "任務は？",
-  "en": "",
+  "en": "What's our mission?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:8",
   "offset": 892,
   "jp": "偽の大巫女の一人を$nエレスティンから風月林まで護衛する事。",
-  "en": "",
+  "en": "To escort one of the fake Grand Priestesses from Erestine to Fuget Woods.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:9",
   "offset": 950,
   "jp": "そうか…",
-  "en": "",
+  "en": "I see...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:10",
   "offset": 958,
   "jp": "連合軍からの命令だから、$n急いで出発した方がいいわ。",
-  "en": "",
+  "en": "The order comes from the Alliance, so you had better leave quickly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:11",
   "offset": 1010,
   "jp": "あの、それが…",
-  "en": "",
+  "en": "Um, well, about that...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:12",
   "offset": 1024,
   "jp": "知ってるわ。$nアグレイアン将軍から連絡があったんでしょう？$n他に重要な任務があるってね。一体何なの？",
-  "en": "",
+  "en": "I know. General Agreian contacted you, didn't he? He says you have another important mission. Just what is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:13",
   "offset": 1124,
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:14",
   "offset": 1128,
   "jp": "あ、それがまた奥深くて複雑な問題なんだけど、$nとにかくその秘密任務の方が緊急なんだ。",
-  "en": "",
+  "en": "Ah, well, now that's a long and complicated story. Anyway, our secret mission's the more urgent of the two.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:15",
   "offset": 1212,
   "jp": "麗しきレハスの頼みを断るなんて、$n俺も胸が痛くて凍りついちまいそうに……あわわ。",
-  "en": "",
+  "en": "It breaks my heart to turn down a request from the lovely Lehas! Why, I can feel my poor heart freezing solid... B-b-brrr!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:16",
   "offset": 1292,
   "jp": "ほんと、あなた達って何をしてるのか$nさっぱりだわ。 秘密任務はともかく、$n今回の依頼は誰が果たすの？",
-  "en": "",
+  "en": "Honestly, I have no idea what you people are up to. Secret mission aside, who is going to carry out this request?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:17",
   "offset": 1391,
   "jp": "アグレイアン将軍が話をつけるって言ってるんだ、$nどうでもいいじゃないか。$n大体、紅の旋風は俺達だけじゃないだろう？",
-  "en": "",
+  "en": "General Agreian says he'll square it with 'em, so who the hell cares? Anyway, we ain't the only ones in the Tears of Blood, are we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:18",
   "offset": 1505,
   "jp": "あら、私達の事かしら？",
-  "en": "",
+  "en": "Oh? Would you be referring to us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:19",
   "offset": 1527,
   "jp": "お前達にも、たまには稼いでもらわないとな？",
-  "en": "",
+  "en": "You lot gotta bring in some money once in a while too, don't ya?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:20",
   "offset": 1569,
   "jp": "そう！　そうよね。わたし達も役に立たなくちゃ。$nわたしだって紅の旋風の仲間だもの。",
-  "en": "",
+  "en": "Yes! That's right! We have to do our part, too. I'm a member of the Tears of Blood, after all!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:21",
   "offset": 1651,
   "jp": "どうせ偽の大巫女の護衛だ、それほど難しいものでもないだろう。それに、必ずしも襲われるって訳でもないしな。軽い気持ちで行ってこようぜ。",
-  "en": "",
+  "en": "We're only guardin' a fake Grand Priestess. Can't be all that hard. And it ain't like we're bound to get attacked, either. Let's just take it easy and get goin'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:22",
   "offset": 1783,
   "jp": "まぁ、大丈夫だよな？",
-  "en": "",
+  "en": "Well, it should be all right, shouldn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:23",
   "offset": 1803,
   "jp": "…じゃあ、ジャスティーナ達にまかせるよ。$nくれぐれも気をつけて。",
-  "en": "",
+  "en": "...All right, I'll leave it to Justina and the others. Be very careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5617:24",
   "offset": 1867,
   "jp": "ええ、私が責任を持ってあの二人の$nお守りをいたしますわ。",
-  "en": "",
+  "en": "Yes. I shall take full responsibility for babysitting those two.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

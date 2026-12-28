@@ -3,137 +3,137 @@
   "id": "15215:0",
   "offset": 524,
   "jp": "ヤソンのスパイがいるってウワサを聞いたぜ。",
-  "en": "",
+  "en": "I heard a rumor that there's Yason spies around.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:1",
   "offset": 566,
   "jp": "なにやら外見は人間とまったく同じだそうだ。$nでもな、スパイを見わける方法があるんだよ。$nスパイを見わけるためにはな……",
-  "en": "",
+  "en": "Seems they look just like humans. But listen, there's a way to spot a spy. All ya gotta do is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:2",
   "offset": 684,
   "jp": "えーと…見わけるには…？　$nたしか…ああっ！　思い出せねえ！！",
-  "en": "",
+  "en": "Uh... To spot one, ya...? I think it was... Aaagh! I can't remember, dammit!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:3",
   "offset": 746,
   "jp": "前からずっと気になってた事なんだけど…",
-  "en": "",
+  "en": "There's something that's been bothering me for a long time...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:4",
   "offset": 784,
   "jp": "巫者の神力、バイエルの魔法、ヤソンの能力、$n全部おかしいと思わないか？",
-  "en": "",
+  "en": "The divine power of the Priests, the magic of Bayer, the abilities of the Yason... Don't you think it's all strange?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:5",
   "offset": 854,
   "jp": "そういった力って一体どこから湧いてくるんだ？$n彼等はどうしてそういう力を使えるのさ？$n誰にもわかんないんだぜ。",
-  "en": "",
+  "en": "Where in the world does power like that spring from? How come they're able to use it? Nobody has a clue, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:6",
   "offset": 964,
   "jp": "テュルボのこと、知ってるか？$nまあ、君達なら奴らを見た事があるかも知れんが。",
-  "en": "",
+  "en": "Do you know about Turvo? Well, you people may well have seen them before.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:7",
   "offset": 1040,
   "jp": "なんと、あのテュルボが人間とつるんでるって情報があるんだ。",
-  "en": "",
+  "en": "Believe it or not, there's information that Turvo is in league with humans.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:8",
   "offset": 1098,
   "jp": "一体、なぜテュルボが人間の肩を持つのだ？$n理由がわからんよ。",
-  "en": "",
+  "en": "Why on earth would Turvo side with humans? I can't make sense of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:9",
   "offset": 1158,
   "jp": "ウワサによれば、$n北氷原にとても強い人が隠居してるそうよ。",
-  "en": "",
+  "en": "Rumor has it that someone very strong is living in seclusion on the North Icefield, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:10",
   "offset": 1216,
   "jp": "一撃でヤソンの一部隊を全滅させられるくらいの、$nすごい実力を持つ方なんですって。",
-  "en": "",
+  "en": "They say this person is so incredibly skilled, they could wipe out a whole Yason unit with a single blow.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:11",
   "offset": 1296,
   "jp": "でもどうしてその方は$n人間のために戦ってくれないのかしら？",
-  "en": "",
+  "en": "But why won't someone like that fight for humanity, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:12",
   "offset": 1354,
   "jp": "バイエルに行った事がありますか？$nぜひ行ってみてください。",
-  "en": "",
+  "en": "Have you ever been to Bayer? You really should go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:13",
   "offset": 1412,
   "jp": "あそこにはまだ水の英雄が生きてると$n信じてる者がたくさんいます。",
-  "en": "",
+  "en": "There are many people there who believe the Water Hero is still alive.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:14",
   "offset": 1476,
   "jp": "ここ、レスターにも八英雄の中の誰かが$n住んでらっしゃらないかしら？$n自分の正体を隠してね。",
-  "en": "",
+  "en": "I wonder if one of the Eight Heroes might be living here in Lester, too? Hiding their true identity, of course.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:15",
   "offset": 1566,
   "jp": "いつもヤソンの事を気にしなきゃいけないなんて、$nこんな生活、もううんざりするわ！",
-  "en": "",
+  "en": "Having to worry about the Yason all the time... I'm so sick of living like this!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:16",
   "offset": 1646,
   "jp": "ヤソンが勝とうが、人間が勝とうが、$nとにかくこの戦争を終わらせて欲しいわよ！",
-  "en": "",
+  "en": "I don't care whether the Yason win or the humans win, I just want them to end this war!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:17",
@@ -148,105 +148,105 @@
   "id": "15215:18",
   "offset": 1723,
   "jp": "近頃、なぜか風月林の事をよく思い出すんじゃ。$n昔、その近くで住んでたせいかのう。",
-  "en": "",
+  "en": "For some reason, I've been thinking of Fuget Woods quite often of late. Maybe it's because I used to live near there, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:19",
   "offset": 1803,
   "jp": "ある少年がヤソンの罠に引っかかり、$n風月林は滅亡したんじゃ。",
-  "en": "",
+  "en": "A certain boy got caught in a Yason trap, and Fuget Woods was destroyed, it was.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:20",
   "offset": 1863,
   "jp": "あの少年は、いま頃どこで何をしてるのやら。",
-  "en": "",
+  "en": "I wonder where that boy is now, and what he's doing with himself, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:21",
   "offset": 1905,
   "jp": "八英雄は確かに、英雄として称えられておる。",
-  "en": "",
+  "en": "The Eight Heroes are praised as heroes, sure enough.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:22",
   "offset": 1947,
   "jp": "しかし、彼らもまた不幸な者ばかり。",
-  "en": "",
+  "en": "But every one of them was an unhappy soul, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:23",
   "offset": 1981,
   "jp": "誰もが愛を知らずに、自分を犠牲にしたからじゃよ。",
-  "en": "",
+  "en": "That's because they all sacrificed themselves without ever knowing love, y'see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:24",
   "offset": 2029,
   "jp": "アグレイアン将軍を中心に、$n何か大規模な作戦が動いてるって話だ。",
-  "en": "",
+  "en": "They say there's some huge operation in the works, with General Agreian at the center of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:25",
   "offset": 2093,
   "jp": "そろそろ、俺達の反撃が行われるって事さ。",
-  "en": "",
+  "en": "That means we're about to launch our counterattack.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:26",
   "offset": 2133,
   "jp": "目指すのはヤソンの本拠地、エペンタード！　$n始まったら、俺は先陣を切って突っ込むぞ！",
-  "en": "",
+  "en": "We're heading for Epentar, the home base of the Yason! Once it starts, I'll be the first one charging in!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:27",
   "offset": 2217,
   "jp": "バカな話かも知れないけど、$nアグレイアン将軍と大巫女様って$n本当に親子なのかな？",
-  "en": "",
+  "en": "This might sound dumb, but are General Agreian and the Grand Priestess really mother and son?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:28",
   "offset": 2297,
   "jp": "なんか、違うって気がしねえか？",
-  "en": "",
+  "en": "Don't ya get the feeling that somethin' ain't right there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:29",
   "offset": 2327,
   "jp": "いや！　ただの独り言だ。気にするなよ。",
-  "en": "",
+  "en": "Nah! Just talkin' to myself. Forget about it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:30",
   "offset": 2365,
   "jp": "もぐもぐ……",
-  "en": "",
+  "en": "Munch, munch...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:31",
@@ -270,80 +270,80 @@
   "id": "15215:33",
   "offset": 2379,
   "jp": "ふえーん、ママに怒られちゃったよ。",
-  "en": "",
+  "en": "Waaah, Mommy got mad at me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:34",
   "offset": 2413,
   "jp": "もうレンゴウグンのヘイシになれるって$n言っただけなのに。",
-  "en": "",
+  "en": "All I said was I'm big enough to be a real Alliance soldier now!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:35",
   "offset": 2469,
   "jp": "ボクはもう子供じゃないんだよ！",
-  "en": "",
+  "en": "I'm not a little kid anymore!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:44",
   "offset": 2499,
   "jp": "あなたの未来をお教えいたしますよ。$nどうです？　占ってみませんか。",
-  "en": "",
+  "en": "I shall tell you your future. How about it? Won't you have your fortune told?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:45",
   "offset": 2565,
   "jp": "神の御加護をお祈りいたします。",
-  "en": "",
+  "en": "I pray for the divine protection of the gods upon you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:46",
   "offset": 2595,
   "jp": "レスターの占い屋",
-  "en": "",
+  "en": "Lester Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:47",
   "offset": 2611,
   "jp": "ガルート南部の最大の工房。$nワシがそこの主人だ。",
-  "en": "",
+  "en": "The biggest workshop in southern Garute. And I'm the master here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:48",
   "offset": 2659,
   "jp": "強力な装備が必要ならいつでも来な！",
-  "en": "",
+  "en": "If you need powerful equipment, come by anytime!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:49",
   "offset": 2693,
   "jp": "レスターの工房",
-  "en": "",
+  "en": "Lester Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15215:50",
   "offset": 2707,
   "jp": "ガルート南部の最大の都市$nレスターの工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Lester, the largest city in southern Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

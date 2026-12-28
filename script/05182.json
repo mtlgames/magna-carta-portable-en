@@ -3,264 +3,264 @@
   "id": "5182:0",
   "offset": 404,
   "jp": "戦争が長引いたせいで、人間とヤソンのハーフが$n増えたって事は知っているよね？",
-  "en": "",
+  "en": "You know how the war's dragged on so long that there are more half-human, half-Yason around now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:1",
   "offset": 480,
   "jp": "この前さ、偶然見ちゃったんだけど、$n人間とかわりなかったよ。$n見かけでは区別できないね。",
-  "en": "",
+  "en": "The other day I happened to see one, and he was no different from a human. You can't tell them apart by looks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:2",
   "offset": 568,
   "jp": "そのハーフヤソンをよーく見てみると、$n刺青みたいなビンディが見えたよ。",
-  "en": "",
+  "en": "But when I took a really good look at that half-Yason, I could see a Vindhi, like a tattoo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:3",
   "offset": 638,
   "jp": "これは、私の知り合いから$n聞いた話なんだが…その人、$nカンや魔法にちょっと詳しいんだ。",
-  "en": "",
+  "en": "This is something I heard from an acquaintance of mine... He knows a bit about Chi and magic, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:4",
   "offset": 724,
   "jp": "その人の話では、このところ$nカンが激しく流れているんだそうだ。$nまるで、暴風雨の中にいるみたいな激しさだって。",
-  "en": "",
+  "en": "According to him, the Chi has been flowing violently lately. As fierce as being in the middle of a storm, he says.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:5",
   "offset": 834,
   "jp": "ヤソンのアミラが、連合軍の$n大魔法攻撃を防いでから$nそうなったと言うが…$nこれがあの、伝説に語られる$nマグナなんたらって$nやつの証拠ではないだろうか？",
-  "en": "",
+  "en": "They say it's been that way ever since the Yason's Amila blocked the Alliance's great magic attack... Couldn't this be proof of that Magna-something they talk about in the legends?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:6",
   "offset": 984,
   "jp": "こんな世の中に、光の園エモンがあるって事を$nどう思いますか？",
-  "en": "",
+  "en": "What do you think about a place like Emon, Garden of Light existing in a world like this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:7",
   "offset": 1044,
   "jp": "えっ？　エモンを知らないのですか？$n人間とヤソンが一緒に暮らしている村です。",
-  "en": "",
+  "en": "Huh? You don't know Emon? It's a village where humans and Yason live together.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:8",
   "offset": 1120,
   "jp": "本当にエモンでは、人間とヤソンが$n仲よく暮らしているのでしょうか？",
-  "en": "",
+  "en": "Do humans and Yason really live together happily in Emon?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:9",
   "offset": 1186,
   "jp": "八英雄にまつわる言い伝えは、$nたくさんありますね。",
-  "en": "",
+  "en": "There are so many legends about the Eight Heroes, aren't there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:10",
   "offset": 1236,
   "jp": "でも八英雄のうち、何人かは$nまだ生きているんですって。$n老いも死にもしない身になったというんです。",
-  "en": "",
+  "en": "But they say some of the Eight Heroes are still alive. That they've become beings who neither age nor die.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:11",
   "offset": 1334,
   "jp": "八英雄の顔を知る人が、$nこの世にいるわけないから…もしかして、$nこの村の誰かかもしれないね。ははは。",
-  "en": "",
+  "en": "There can't be anyone left in this world who knows the Eight Heroes' faces, so... who knows, one of them might be somebody in this very village. Hahaha.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:12",
   "offset": 1434,
   "jp": "グチだけどね…我ら連合軍は…$n見かけはヤソン相手に力を合わせて$n戦ってるように見えるだろう？",
-  "en": "",
+  "en": "I know I'm griping, but... we in the Alliance... From the outside, it looks like we've all joined forces to fight the Yason, doesn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:13",
   "offset": 1526,
   "jp": "出身地ごとにまとまっちゃって、$n意味のないプライドだけ張り合ってるのが、$nいまの連合軍の内情さ。",
-  "en": "",
+  "en": "But everyone sticks with people from their own homeland and competes over meaningless pride. That's what the Alliance is really like inside these days.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:14",
   "offset": 1622,
   "jp": "人間同士で力を合わせても、$nヤソンにかなわないっていうのに、$nみんな自分の利益ばっかりさ。$nあっ、またグチっちゃった…",
-  "en": "",
+  "en": "Even with all of humanity working together we're no match for the Yason, and still everyone's only out for themselves. Ah, there I go griping again...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:15",
   "offset": 1740,
   "jp": "紅の旋風ったら、$nまったく、扱いにくい面倒な奴らだな。",
-  "en": "",
+  "en": "That Tears of Blood bunch... What a pain they are to deal with.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:16",
   "offset": 1794,
   "jp": "紅の旋風は任務遂行のためなら、$n味方の犠牲もいとわないってウワサだね。",
-  "en": "",
+  "en": "Rumor has it the Tears of Blood will even sacrifice their own allies to carry out a mission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:17",
   "offset": 1864,
   "jp": "どんな危険な任務でも、$n報酬と引きかえに引き受けるのが、$n傭兵集団、紅の旋風なんだよ",
-  "en": "",
+  "en": "Any mission, no matter how dangerous, they'll take it on as long as they're paid. That's the mercenary band called the Tears of Blood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:19",
   "offset": 1948,
   "jp": "雑貨屋",
-  "en": "",
+  "en": "General Store",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:20",
   "offset": 1954,
   "jp": "道具屋",
-  "en": "",
+  "en": "Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:21",
   "offset": 1960,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:22",
   "offset": 1978,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:23",
   "offset": 2002,
   "jp": "全品目２５％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 25 percent off everything!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:24",
   "offset": 2030,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:25",
   "offset": 2058,
   "jp": "占い屋",
-  "en": "",
+  "en": "Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:26",
   "offset": 2064,
   "jp": "商人",
-  "en": "",
+  "en": "Merchant",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:27",
   "offset": 2068,
   "jp": "工房の主人",
-  "en": "",
+  "en": "Workshop Owner",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:28",
   "offset": 2078,
   "jp": "ここ数年のうちに、$nいきなり暑くなったと思いませんか？",
-  "en": "",
+  "en": "Don't you think it's gotten awfully hot all of a sudden, these past few years?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:29",
   "offset": 2132,
   "jp": "行商人から聞いた話なんですけど$nヤソンの領土では、いきなり火山地帯が$nできたそうです。",
-  "en": "",
+  "en": "I heard this from a peddler, but they say a volcanic area suddenly appeared in Yason territory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:30",
   "offset": 2218,
   "jp": "変ですよね。わずか数年で、$n火山地帯ができてしまうなんて。",
-  "en": "",
+  "en": "Strange, isn't it? A whole volcanic area, forming in just a few years.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:31",
   "offset": 2276,
   "jp": "ミルナ街道を、知ってるのか？",
-  "en": "",
+  "en": "Do you know Mirna Road?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:32",
   "offset": 2304,
   "jp": "昔はノティアとレスターの間にある、$n小さな村だったが、交流が盛んになって$nいまでは街道になったそうだ。",
-  "en": "",
+  "en": "They say it used to be a little village between Notia and Lester, but trade picked up, and now it's become a main road.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5182:33",
   "offset": 2406,
   "jp": "レスター村から北に進むとミルナ街道に行けるさ。",
-  "en": "",
+  "en": "Head north from Lester village and you'll get to Mirna Road.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

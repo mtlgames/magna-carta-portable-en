@@ -3,18 +3,18 @@
   "id": "7336@20",
   "offset": 20,
   "jp": "この前、光の園エモンから来たというヤソンの$n手当てをしたよ。光の園エモンでは、$n人間とヤソンが一緒に暮らしているから、$nよそでも同じだと思いこんで、$n連合軍にも近づいたらしい。$nそれで、攻撃を受けてしまったそうだ。",
-  "en": "",
+  "en": "The other day I treated a Yason who said he came from Emon, Garden of Light. Humans and Yason live side by side there, so he took it for granted that it was the same everywhere else, and he even walked right up to the Alliance. That's how he got attacked, they say.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7336@9756",
   "offset": 9756,
   "jp": "人間とヤソンの共存…可能だと思うか？",
-  "en": "",
+  "en": "Humans and Yason living together... Do you think it's possible?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

@@ -3,56 +3,56 @@
   "id": "16751:0",
   "offset": 92,
   "jp": "御怪我はありませんか？",
-  "en": "",
+  "en": "Are you hurt?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16751:1",
   "offset": 114,
   "jp": "…うん…ありがとう。",
-  "en": "",
+  "en": "...No... Thank you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16751:2",
   "offset": 134,
   "jp": "あれだけ戦ったら、$nさぞかし疲れているでしょうねぇ？",
-  "en": "",
+  "en": "After all that fighting, you must be simply exhausted, hmm?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16751:3",
   "offset": 186,
   "jp": "キャリアン、この裏切り者！",
-  "en": "",
+  "en": "Carian, you traitor!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16751:4",
   "offset": 212,
   "jp": "偽者のくせに何を言ってるの？$nもうこれ以上、女王のふりをしなくてもいいのよ。",
-  "en": "",
+  "en": "Look who's talking, you little fake. You needn't pretend to be the queen any longer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16751:5",
   "offset": 288,
   "jp": "見て…いたのか？",
-  "en": "",
+  "en": "You were... watching?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16751:6",
   "offset": 304,
   "jp": "あぁ～らぁ、あたり前でしょ。$n元気いっぱいのオルハと対決するほど、$nおバカさんじゃなくってよ。",
-  "en": "",
+  "en": "Oh, myyy, but of course I was. I'm not silly enough to take on Orha while he's still so full of energy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

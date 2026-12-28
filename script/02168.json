@@ -3,40 +3,40 @@
   "id": "2168:0",
   "offset": 68,
   "jp": "ヤソンが、こんなとこで何をしていやがるんだ？ ",
-  "en": "",
+  "en": "What the hell's a Yason doin' in a place like this? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2168:1",
   "offset": 113,
   "jp": "答えるとでも、思ってるのか？",
-  "en": "",
+  "en": "Do you really think I'd answer that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2168:2",
   "offset": 141,
   "jp": "人間の女を探しているようだな。$n何を企んでいる？",
-  "en": "",
+  "en": "You seem to be looking for a human woman. What are you plotting?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2168:3",
   "offset": 189,
   "jp": "聞かれたか…くそっ！$nお前らには関係のない事だ。 ",
-  "en": "",
+  "en": "So you heard... Damn it! It has nothing to do with you. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2168:4",
   "offset": 238,
   "jp": "それじゃあ…$n痛い目にでもあえば、話してくれるかな？",
-  "en": "",
+  "en": "Well then... maybe you'll talk once we've roughed ya up a little?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,108 +3,108 @@
   "id": "16765@28",
   "offset": 28,
   "jp": "一体なんで、あんな真似なんかしやがったんだ？$n今度しやがったら、ただではすまさねえぞ。",
-  "en": "",
+  "en": "Why the hell did ya go and pull a stunt like that? Do it again and I ain't lettin' ya off easy.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@560",
   "offset": 560,
   "jp": "すまない。あの状況では止むを得なかった。",
-  "en": "",
+  "en": "Sorry. In that situation, I had no choice.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@1092",
   "offset": 1092,
   "jp": "…お前…もう少し自分のために生きても$nいいんじゃないか？",
-  "en": "",
+  "en": "...Look... wouldn't it be all right if ya lived for yourself a little more?",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@1624",
   "offset": 1624,
   "jp": "紅の旋風のために生きる事は、$n俺自身のために生きる事と同じなんだ。",
-  "en": "",
+  "en": "Living for the Tears of Blood is the same as living for myself.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@2156",
   "offset": 2156,
   "jp": "復讐なんてよ、ごく利己的な感情だろう。$n…俺はたまに、フェリシアが俺のこんな生き方を$n望んでいるのか…なんて思ったりもする。",
-  "en": "",
+  "en": "Revenge is a damn selfish feelin', ain't it? ...Sometimes I even get to wonderin' if this is how Felicia would want me to live.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@2688",
   "offset": 2688,
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@3220",
   "offset": 3220,
   "jp": "では他に、誰を犠牲にすればよかったんだ？",
-  "en": "",
+  "en": "Then who else should I have sacrificed?",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@3752",
   "offset": 3752,
   "jp": "そんな意味じゃねえ！",
-  "en": "",
+  "en": "That ain't what I mean!",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@4284",
   "offset": 4284,
   "jp": "全員が無駄死にしたよりはマシだろう。$nじゃあ…お前が犠牲になるつもりだったのか？",
-  "en": "",
+  "en": "It's better than all of us dying for nothing. Or... were you planning to be the sacrifice?",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@4816",
   "offset": 4816,
   "jp": "やめて、カリンツ。$nハレンがなんでこんな事を言ってるのか、$nわかってるんでしょう。",
-  "en": "",
+  "en": "Stop it, Calintz. You know why Haren is saying these things, don't you?",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@5348",
   "offset": 5348,
   "jp": "すまない。俺が言いすぎた。今度の作戦の失敗で、$nちょっと神経質になっていたみたいだ。",
-  "en": "",
+  "en": "Sorry. I went too far. Guess I've been kinda on edge since the operation failed.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16765@5880",
   "offset": 5880,
   "jp": "隊長…僕達はみんな、隊長に感謝しています。$nでも、もしかしたら隊長に二度と会えない$nのではないかと、恐れていたのも事実です。",
-  "en": "",
+  "en": "Captain... We're all grateful to you. But it's also true that we were afraid we might never see you again.",
   "box": "conversation",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

@@ -3,32 +3,32 @@
   "id": "14392:0",
   "offset": 56,
   "jp": "貴様達は…反逆者の、紅の旋風…！",
-  "en": "",
+  "en": "You're... the traitors, the Tears of Blood...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14392:1",
   "offset": 88,
   "jp": "お前達の相手をしている余裕などない。",
-  "en": "",
+  "en": "I don't have time to deal with you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14392:3",
   "offset": 124,
   "jp": "大巫女様は、どこにいらっしゃる？",
-  "en": "",
+  "en": "Where is the Grand Priestess?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14392:4",
   "offset": 156,
   "jp": "知らん。",
-  "en": "",
+  "en": "I wouldn't know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

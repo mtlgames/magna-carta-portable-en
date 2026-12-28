@@ -3,64 +3,64 @@
   "id": "5691:0",
   "offset": 104,
   "jp": "マノ…",
-  "en": "",
+  "en": "Mano...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5691:1",
   "offset": 110,
   "jp": "ん？　何か言ったか？",
-  "en": "",
+  "en": "Hm? Did you say something?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5691:2",
   "offset": 130,
   "jp": "ううん、なんでもないの。",
-  "en": "",
+  "en": "No, it's nothing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5691:3",
   "offset": 154,
   "jp": "本当に大丈夫か？$nさっきからぼんやりしてるぞ。",
-  "en": "",
+  "en": "Are you sure you're all right? You've been in a daze for a while now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5691:4",
   "offset": 200,
   "jp": "あ、うん、大丈夫。$n記憶が戻るときは、$nいろんな事が頭に浮かぶから。$nちょっと変に見えるかもしれないけど、$n大丈夫よ。",
-  "en": "",
+  "en": "Oh, um, I'm okay. When my memories come back, all sorts of things pop into my head. I might look a little strange, but I'm okay.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5691:5",
   "offset": 318,
   "jp": "それで、何が見えたんだ？",
-  "en": "",
+  "en": "So what did you see?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5691:6",
   "offset": 342,
   "jp": "あ…すごく小さかった頃の事みたい。$nたいした事じゃなかったわ。$nただの…遠い昔の思い出、かな。",
-  "en": "",
+  "en": "Oh... I think it was from when I was really little. It wasn't anything important. Just... a memory from long, long ago, I guess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5691:7",
   "offset": 436,
   "jp": "そんな事よりも、早く戻らないと。$n急にいなくなったから、$nみんなが心配してるかも。",
-  "en": "",
+  "en": "Never mind that, we should hurry back. We left all of a sudden, so everyone might be worried.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,27 +3,27 @@
   "id": "11177@40",
   "offset": 40,
   "jp": "リアンナを守るための最善の方法は、$n光の園エモンに行く事だ。",
-  "en": "",
+  "en": "The best way to protect Rianna is to go to Emon, Garden of Light.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11177@588",
   "offset": 588,
   "jp": "ごめんね、リース。$nでもあたし…エモンに行く前にランスにある、$nあたしの家に寄りたいんだ。$nドレン遺跡からランスの森へ抜けるルートを$n通って行くわよ。",
-  "en": "",
+  "en": "Sorry, Reith, hon. Before we go to Emon, I want to stop by my house in Rance. We'll take the route from the Dren Ruins through Rance Woods.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11177@1136",
   "offset": 1136,
   "jp": "さあて、エモンに向けて出発するぞ。$nここからだとアスティネ沼を通るしかないか。$nエフォート、マブレスを抜ければエモンだ。",
-  "en": "",
+  "en": "All right, we're setting out for Emon. From here, I guess Astine Marsh is the only way. Once we're through Efor and Mabres, it's Emon.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

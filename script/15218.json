@@ -3,17 +3,17 @@
   "id": "15218:0",
   "offset": 272,
   "jp": "紅の旋風の本部すら安全でなければ、$n一体どこへ行けばいいんだ？",
-  "en": "",
+  "en": "If even the Tears of Blood HQ isn't safe, then where the hell are we supposed to go?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:1",
   "offset": 334,
   "jp": "ああ、誰か教えてくれよ！！",
-  "en": "",
+  "en": "Oh, somebody tell me!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:2",
@@ -28,41 +28,41 @@
   "id": "15218:3",
   "offset": 361,
   "jp": "まあ、俺達としてはカリンツ隊長を信じるまでさ。",
-  "en": "",
+  "en": "Well, as far as we're concerned, all we can do is trust Captain Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:4",
   "offset": 407,
   "jp": "それがいやなら、紅の旋風から離れるしかないだろ？",
-  "en": "",
+  "en": "If you don't like that, then your only choice is to leave the Tears of Blood, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:5",
   "offset": 455,
   "jp": "キツイ言い方かも知れないが、そういう事さ。",
-  "en": "",
+  "en": "That might sound harsh, but that's how it is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:6",
   "offset": 497,
   "jp": "何もかも嫌だ！",
-  "en": "",
+  "en": "I hate it! I hate everything!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:7",
   "offset": 511,
   "jp": "もう、ほっといてくれ！",
-  "en": "",
+  "en": "Just leave me alone already!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:8",
@@ -77,104 +77,104 @@
   "id": "15218:9",
   "offset": 534,
   "jp": "辛い時は、いつも自分にこう言い聞かせます。",
-  "en": "",
+  "en": "When times are hard, I always tell myself this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:10",
   "offset": 576,
   "jp": "辛いって事は、生きてるって証拠なのよって。",
-  "en": "",
+  "en": "'If it hurts, that's proof you're alive.'",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:11",
   "offset": 618,
   "jp": "そうすると、少し元気が出ます。$nあなたも辛い時に言ってみて。",
-  "en": "",
+  "en": "It cheers me up a little when I do. Try saying it yourself when you're having a hard time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:12",
   "offset": 678,
   "jp": "カリンツ隊長とアグレイアン将軍って、$nどんな関係でしょうね？",
-  "en": "",
+  "en": "I wonder what sort of relationship Captain Calintz and General Agreian have.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:13",
   "offset": 738,
   "jp": "私が見たところ、単なる傭兵隊の隊長と$n連合軍の将軍には見えなかったわよ。",
-  "en": "",
+  "en": "From what I saw, there's more between them than you'd expect from a mercenary captain and an Alliance general.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:14",
   "offset": 810,
   "jp": "あれは絶対、昔からの知り合いって$n感じなのよね。",
-  "en": "",
+  "en": "It definitely felt like they've known each other for a long time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:15",
   "offset": 858,
   "jp": "四天王のファミリアは高い能力を持っていて危険よ。",
-  "en": "",
+  "en": "The Four Warriors' Familiars are powerful and very dangerous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:16",
   "offset": 906,
   "jp": "でもファミリアって、$n指示を出す主人がいるから強いんでしょう？",
-  "en": "",
+  "en": "But Familiars are only strong because they have a master giving them orders, aren't they?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:17",
   "offset": 968,
   "jp": "もしファミリアを無視して、$n主人である四天王だけ攻撃したらどうなるかな？",
-  "en": "",
+  "en": "What do you suppose would happen if we ignored the Familiars and attacked only their masters, the Four Warriors?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:18",
   "offset": 1040,
   "jp": "いらっしゃいませ。$n何がご入用ですか？",
-  "en": "",
+  "en": "Welcome. What do you require?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:19",
   "offset": 1078,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:20",
   "offset": 1138,
   "jp": "紅の旋風の行商人",
-  "en": "",
+  "en": "Tears of Blood Peddler",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15218:21",
   "offset": 1154,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

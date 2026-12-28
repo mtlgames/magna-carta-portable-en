@@ -3,40 +3,40 @@
   "id": "2176:0",
   "offset": 68,
   "jp": "これは？",
-  "en": "",
+  "en": "What's this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2176:1",
   "offset": 76,
   "jp": "リースは？",
-  "en": "",
+  "en": "How's Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2176:2",
   "offset": 86,
   "jp": "すごい熱…",
-  "en": "",
+  "en": "She has a terrible fever...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2176:3",
   "offset": 96,
   "jp": "アマバトに連れて行こう。$n急げば間に合うかもしれない。",
-  "en": "",
+  "en": "Let's take her to Amabat. If we hurry, we might make it in time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2176:6",
   "offset": 150,
   "jp": "＊＊このイベントは３Dが入るイベントですが、リソースの準備などの問題で制作が終わってないため、２D会話ウィンドウに臨時代替しておきました。",
-  "en": "",
+  "en": "**This event is meant to include 3D, but production is not finished due to resource preparation and other issues, so it has been temporarily replaced with 2D conversation windows.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

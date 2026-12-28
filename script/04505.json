@@ -3,56 +3,56 @@
   "id": "4505:0",
   "offset": 92,
   "jp": "まったく…$n次から次へとめんどくさいったらありゃしねぇ。$n今度は何だ？",
-  "en": "",
+  "en": "Sheesh... It's one damn nuisance after another. What is it now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4505:1",
   "offset": 162,
   "jp": "火の英雄について調べているのですが。",
-  "en": "",
+  "en": "We're looking into the Fire Hero, sir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4505:2",
   "offset": 198,
   "jp": "だからなんだぁ？　いまは俺の家だぁ。$n観光名所だと思ったら大間違いだぞぉ？$nどいつもこいつも、うるせぇっつーの！ ",
-  "en": "",
+  "en": "Yeah, so whaaat? It's my house now! If ya think this is some kinda tourist attraction, you've got another think comin'! Quit makin' such a damn racket, the whole lotta ya! ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4505:3",
   "offset": 311,
   "jp": "ははは、素敵なお宅はいけ～ん！てね。$nすぐ出て行くから、そう怒らないでくださいよ。$nあ、これは、ちょっとしたお礼の気持ちです。",
-  "en": "",
+  "en": "Ha ha ha! \"Welcome to another tour of Looovely Homes!\" Just kidding. We'll be out of your hair in no time, so please don't be so cross. Oh, and here's a little something to show our thanks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4505:4",
   "offset": 437,
   "jp": "しょうがねぇな。$nこれでガマンしてやらぁ。",
-  "en": "",
+  "en": "Tch, fine. Guess I'll put up with ya for this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4505:5",
   "offset": 479,
   "jp": "こんな奴には、$n金よりも、拳の一発でもくれてやりゃいいんだ。",
-  "en": "",
+  "en": "A guy like that don't need money. What he needs is a fist in the face.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4505:6",
   "offset": 539,
   "jp": "まあまあ。八英雄の伝説も風化していい頃なのに、$nまだこうやってくるんだぜ？$nどれだけわずらわしいか、俺にはよくわかるよ。",
-  "en": "",
+  "en": "Now, now. You'd think the legend of the Eight Heroes would've faded away by now, but folks still keep turning up like this, right? I know all too well what a pain that is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

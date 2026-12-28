@@ -3,40 +3,40 @@
   "id": "13587:0",
   "offset": 68,
   "jp": "天の欠片は、マラカットのセクレイト山に隠した。$nだが、まだそこにあるかは保証できないな。 ",
-  "en": "",
+  "en": "I hid the Celestial Fragment on Mt. Secreit, in Maracatte. I can't guarantee it's still there, though. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13587:1",
   "offset": 157,
   "jp": "どういう意味ですか？",
-  "en": "",
+  "en": "What do you mean by that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13587:2",
   "offset": 177,
   "jp": "前に言っただろ？　精神を操るって。$n救援の光は、光の樹に戻りたがるんだ。$n$nジョシュアもビリュウも、支配された後は$nヤソンロベンに向かおうとしていた。 ",
-  "en": "",
+  "en": "I told you before, didn't I? That it controls minds. The Light of Salvation wants to go back to the Tree of Light.$n$nJoshua and Biryu both tried to head for Yason-Roven once it had taken hold of them. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13587:3",
   "offset": 328,
   "jp": "そんなスゴイ力を持っている$n石ころがあるなんて…信じられない。",
-  "en": "",
+  "en": "To think there's a chunk of rock with that kind of amazing power... I can't believe it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13587:4",
   "offset": 390,
   "jp": "だからヤソンという種族を牛耳れるのさ。$nさ、おしゃべりはここまでだ。$n時間がない、出発するぞ。",
-  "en": "",
+  "en": "That's how it can lead the whole Yason race around by the nose. Well, that's enough chatter. We're short on time. Let's head out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

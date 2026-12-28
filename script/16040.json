@@ -3,8 +3,8 @@
   "id": "16040:0",
   "offset": 20,
   "jp": "いまはあのヤソンを捜し出すのが先だ。$n早く捕まえてアグレイアン将軍の所へ連れて行こう。$nリースを助けないと。",
-  "en": "",
+  "en": "Finding that Yason comes first right now. Let's hurry up, catch him, and take him to General Agreian. We have to save Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

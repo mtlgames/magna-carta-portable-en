@@ -3,18 +3,18 @@
   "id": "7246@20",
   "offset": 20,
   "jp": "戦争のせいで、どこもぶっそうですよ。$n女性だけで行動するのは危険です。",
-  "en": "",
+  "en": "Everywhere's dangerous these days, what with the war. Women shouldn't be traveling on their own.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7246@9756",
   "offset": 9756,
   "jp": "戦争のせいで、どこもぶっそうですよ。$n女性だけで行動するのは危険です。",
-  "en": "",
+  "en": "Everywhere's dangerous these days, what with the war. Women shouldn't be traveling on their own.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

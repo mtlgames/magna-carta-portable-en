@@ -3,24 +3,24 @@
   "id": "11165:0",
   "offset": 44,
   "jp": "隊長、向こうに人だかりがありますよ。",
-  "en": "",
+  "en": "Captain, there's a crowd of people over there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11165:1",
   "offset": 80,
   "jp": "殺気だってやがるな。$nすぐにでもおっぱじめそうだぜ。",
-  "en": "",
+  "en": "They're out for blood, all right. Looks like they're gonna start swingin' any second.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11165:2",
   "offset": 132,
   "jp": "あの黄色い服は…？　リース？",
-  "en": "",
+  "en": "Those yellow clothes...? Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

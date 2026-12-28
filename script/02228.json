@@ -3,64 +3,64 @@
   "id": "2228:0",
   "offset": 104,
   "jp": "彼らは、ラドリンヌ様がヤソンロベンに$n送った密偵なのです。$n$nこちら側にだって、四天王が送り込んできた$nスパイが潜んでいるらしいって事、$n知っているでしょう？",
-  "en": "",
+  "en": "They are secret agents whom Ladrinne-sama sent to Yason-Roven.$n$nYou are aware that spies sent by the Four Warriors seem to be lurking on our side as well, are you not?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2228:1",
   "offset": 262,
   "jp": "公にはしていませんが、アマバトは$n彼らのような密偵を何度も送りこんでいます。$n$nこの戦争では、正しいか間違ってるかなんて、$n問題にはなりませんから。",
-  "en": "",
+  "en": "Amabat has sent out spies like them many times, though we do not make that public.$n$nIn this war, questions of right and wrong simply do not enter into it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2228:2",
   "offset": 410,
   "jp": "この事は、アグレイアン将軍にも$n伝わっていなかったのか？ ",
-  "en": "",
+  "en": "And General Agreian wasn't told about this, either? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2228:3",
   "offset": 467,
   "jp": "そうです。ラドリンヌ様のご子息とはいえ、$nアマバトの人間ではなく、連合軍の将軍ですから。$nでも、まさか、こんな事になるなんて…",
-  "en": "",
+  "en": "That is correct. He may be Ladrinne-sama's son, but he is a general of the Alliance, not one of Amabat's own. Still, I never imagined it would come to this...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2228:4",
   "offset": 593,
   "jp": "お嬢さんには悪い事しちゃったな。$n…でもさ、俺達の目には、$nヤソンにしか見えなかったよな。",
-  "en": "",
+  "en": "We did wrong by the young lady, didn't we? ...But you know, to our eyes, they looked like nothing but Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2228:5",
   "offset": 683,
   "jp": "リースさんの神力は、普通ではないようです。$n先ほど、巫者達の変装術を解いたのも、$n彼女の力です。 ",
-  "en": "",
+  "en": "Reith-san's divine power appears to be out of the ordinary. It was also her power that undid the priests' disguise spell a moment ago. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2228:6",
   "offset": 780,
   "jp": "リースさんがいなかったら$n取り返しのつかない事になっていたでしょう。$n$nラドリンヌ様には私が報告しますので、$nあなた方も今回の件について、$nアグレイアン将軍によろしくお伝えください。 ",
-  "en": "",
+  "en": "Had it not been for Reith-san, something irreparable would have happened.$n$nI shall report to Ladrinne-sama, so please be so good as to inform General Agreian of this incident yourselves. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2228:7",
   "offset": 963,
   "jp": "あなた方の過ちでも、将軍の過ちでも$nありませんから。",
-  "en": "",
+  "en": "Neither you nor the general is at fault.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

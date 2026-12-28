@@ -3,56 +3,56 @@
   "id": "5656:0",
   "offset": 92,
   "jp": "これ！　この絵よ。",
-  "en": "",
+  "en": "This! It's this picture.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5656:1",
   "offset": 110,
   "jp": "これは、バイエルにあるインビュルク浮遊城よ。",
-  "en": "",
+  "en": "This is the Inburg Floating Castle, in Bayer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5656:2",
   "offset": 154,
   "jp": "バイエルでは村が空に浮かんでるなんて、$nおとぎ話かと思ってたけど…本当だったんだ。",
-  "en": "",
+  "en": "I thought all those stories about villages floating in the sky over Bayer were just fairy tales... but they're true.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5656:3",
   "offset": 236,
   "jp": "インビュルク城といえば…",
-  "en": "",
+  "en": "Speaking of Inburg Castle...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5656:4",
   "offset": 260,
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's wrong?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5656:5",
   "offset": 272,
   "jp": "あ、いえ…$nリースさん、確かにここなんですか？",
-  "en": "",
+  "en": "Oh, no... Reith-san, are you certain this is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5656:6",
   "offset": 318,
   "jp": "うん、間違いない。",
-  "en": "",
+  "en": "Yes, I'm sure of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

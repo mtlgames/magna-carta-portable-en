@@ -3,18 +3,18 @@
   "id": "7258@20",
   "offset": 20,
   "jp": "戦争はいつ終わるんだろうな…$nこのままずっと続くんだろうか…",
-  "en": "",
+  "en": "I wonder when the war will end... Or will it just go on like this forever...?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7258@9756",
   "offset": 9756,
   "jp": "戦争はいつ終わるんだろうな…$nこのままずっと続くんだろうか…",
-  "en": "",
+  "en": "I wonder when the war will end... Or will it just go on like this forever...?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

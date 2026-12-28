@@ -3,232 +3,232 @@
   "id": "13361:0",
   "offset": 356,
   "jp": "私は晴陰道場の者です。$n最高師範より『水連流』を学んでおります。$nあなたもご一緒に学んでみませんか？",
-  "en": "",
+  "en": "I am from the Seiin Dojo. I am studying 'Suiren' under our head instructor. Won't you come and study with us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:1",
   "offset": 456,
   "jp": "修練します。",
-  "en": "",
+  "en": "I'll train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:2",
   "offset": 468,
   "jp": "修練しません。",
-  "en": "",
+  "en": "I won't train.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:3",
   "offset": 482,
   "jp": "では、私についてきてください。",
-  "en": "",
+  "en": "Then please follow me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:4",
   "offset": 512,
   "jp": "道場から出ますか？",
-  "en": "",
+  "en": "Will you be leaving the dojo?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:5",
   "offset": 530,
   "jp": "出ます。",
-  "en": "",
+  "en": "I'm leaving.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:6",
   "offset": 538,
   "jp": "まだ出ません。",
-  "en": "",
+  "en": "I'm not leaving yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:7",
   "offset": 552,
   "jp": "私は晴陰道場の師範代です。",
-  "en": "",
+  "en": "I am the assistant instructor of the Seiin Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:8",
   "offset": 578,
   "jp": "では、始めましょう。$n私の３回の攻撃に耐えて下さい。",
-  "en": "",
+  "en": "Then let us begin. Please withstand 3 of my attacks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:9",
   "offset": 630,
   "jp": "良い腕をお持ちのようですわね。$nあなたは初伝の修行を終えましたわ。",
-  "en": "",
+  "en": "My, you are quite skilled! You have completed your Beginner training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:10",
   "offset": 696,
   "jp": "まだ未熟ですね。$nもっとカンの扱い方を学ぶべきですね。",
-  "en": "",
+  "en": "You are still inexperienced. You ought to learn more about how to handle Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:11",
   "offset": 750,
   "jp": "では、また。",
-  "en": "",
+  "en": "Until next time, then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:12",
   "offset": 762,
   "jp": "私は晴陰道場の初級師範です。",
-  "en": "",
+  "en": "I am the junior instructor of the Seiin Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:13",
   "offset": 790,
   "jp": "カンの流れはつかんでいるようね。$nあなたは中伝の修行を終えましたわ。",
-  "en": "",
+  "en": "You seem to have a grasp of the flow of Chi. You have finished the Intermediate training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:14",
   "offset": 858,
   "jp": "私は晴陰道場の中級師範です。",
-  "en": "",
+  "en": "I am the intermediate instructor of the Seiin Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:15",
   "offset": 886,
   "jp": "強い意志をお持ちのようね。$nよろしい。奥伝の修行を終えましたわ。",
-  "en": "",
+  "en": "You seem to have a strong will. Very good. You have finished the Advanced training.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:16",
   "offset": 950,
   "jp": "私は晴陰道場の上級師範です。",
-  "en": "",
+  "en": "I am the senior instructor of the Seiin Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:17",
   "offset": 978,
   "jp": "私を負かすとは参りましたわ。$nあなたは皆伝の修行を達成しました。$nこれで流派継承の試練を受けられます。",
-  "en": "",
+  "en": "My, you have bested me! I concede. You have completed your Expert training. You may now take the Master trial.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:18",
   "offset": 1080,
   "jp": "わたくしは晴陰道場の最高師範です。",
-  "en": "",
+  "en": "I am the head instructor of the Seiin Dojo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:19",
   "offset": 1114,
   "jp": "流派継承の試練を受ける者よ、歓迎しますわ。$nわたくしは、この道場の最高師範です。$n$n水のように和らげに、水のように過激で、$n水のようにゆとり溢れる意思を持つ。$nそれが水連流の理念です。$n水の力を制御できる力と意思を持っているかを$n試すのが、我が道場の流派継承の試練となります。$nでは、始めましょう。",
-  "en": "",
+  "en": "Welcome, challenger. You have come to take the Master trial. I am the head instructor of this dojo.$n$nCultivate a will as gentle as water, as fierce as water, and as serene as water. That is the philosophy of Suiren. Our Master trial will determine whether you possess the strength and resolve to command the power of water. Now, let us begin.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:20",
   "offset": 1412,
   "jp": "まれにみる才能のようね。$nその才能に努力を重ねれば、もっとカンの$n流れがわかるようになるわ。$nわたくしの『水連流』を伝授致しましょう。$nこれからも努力を続けるように。",
-  "en": "",
+  "en": "You seem to have a rare talent. If you add hard work to that talent, you will come to understand the flow of Chi even better. I shall teach you my 'Suiren.' Do keep up your efforts.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:21",
   "offset": 1578,
   "jp": "学びたくなりましたら、$nどうぞいらして下さい。",
-  "en": "",
+  "en": "If you should wish to learn, please do come and see us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:22",
   "offset": 1624,
   "jp": "では、始めましょう。$n私の７回の攻撃に耐えて下さい。",
-  "en": "",
+  "en": "Then let us begin. Please withstand 7 of my attacks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:23",
   "offset": 1676,
   "jp": "私の６回の攻撃、$nベストを尽くして耐えて下さい。",
-  "en": "",
+  "en": "Please do your best to withstand my next 6 attacks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:24",
   "offset": 1724,
   "jp": "５回の攻撃に耐えて下さい。$nじゃあ、攻撃しますね。",
-  "en": "",
+  "en": "Please withstand 5 attacks. Now then, here I come.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:25",
   "offset": 1774,
   "jp": "４回の攻撃に耐えて下さい。$n油断はしないで下さいね。$n大ケガしますよ。",
-  "en": "",
+  "en": "Please withstand 4 attacks. Do not let your guard down, or you could be badly hurt.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:26",
   "offset": 1844,
   "jp": "水連流の攻撃、そんなに甘くないですよ。$n必死に耐えて下さい。",
-  "en": "",
+  "en": "Suiren's attacks are not so gentle, you know. Please hold out with all your might!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:27",
   "offset": 1904,
   "jp": "あと２回の攻撃が残ってます。$nさあ、いきますよ。",
-  "en": "",
+  "en": "There are 2 attacks left. Now, here I come.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13361:28",
   "offset": 1952,
   "jp": "この最後の攻撃に耐えさえすれば、$nあなたは修練をパスする事になります。$n気力を振り絞って耐えて下さい。",
-  "en": "",
+  "en": "If you can only withstand this last attack, you will pass the training. Please summon up all your strength and endure it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

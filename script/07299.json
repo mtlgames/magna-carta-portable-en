@@ -3,18 +3,18 @@
   "id": "7299@20",
   "offset": 20,
   "jp": "バイエルは北の地だから寒いぞ。$n体には気をつけてな。",
-  "en": "",
+  "en": "Bayer's up in the north, so it's cold there. Take care of yourself.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7299@9756",
   "offset": 9756,
   "jp": "バイエルは北の地だから寒いぞ。$n体には気をつけてな。",
-  "en": "",
+  "en": "Bayer's up in the north, so it's cold there. Take care of yourself.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

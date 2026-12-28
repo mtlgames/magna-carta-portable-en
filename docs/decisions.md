@@ -16,3 +16,13 @@ D1-D8 are the owner's standing answers from the harness prompt (one-shot run, 20
 | D6 | 2026-12-28 | Specs and plans | need approval, pre-approved | Pre-approved; every checkpoint too. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip. |
 | D7 | 2026-12-28 | Existing saves or savestates | - | None provided; build the debug tool. |
 | D8 | 2026-12-28 | Review agent (no subagents) | claude, codex, opencode, antigravity | codex, through the skill's `scripts/review_agent.py`. |
+| D9 | 2026-12-28 | Review agent, phase 6 | claude, codex | codex: the harness prompt names it and wins over other settings. `tools/review.py` runs it on batches and chapters. |
+| D10 | 2026-12-28 | Line wrap | live with 24 characters, patch | Patch the seven native limits (24 -> 96) in the EBOOT and wrap in pixels at build time (`tools/fit.py`). The same dialogue took twice the pages at 24 characters. |
+| D11 | 2026-12-28 | Labels that cannot fit | widen the menu, abbreviate | Last resort, camp screen only: stat labels P.Atk, P.Def, M.Atk, M.Def, HP, Cha. (32 to 43 px), Wpn., Arm., Acc. in the slot list, Equip, E/W Yason-Roven on the map exits. Descriptions and help text use the full words. |
+| D12 | 2026-12-28 | Battle modes | transliterate, translate | 修羅 Standard, 羅刹 Combo, 夜叉 Counter: the official PS2 words. |
+| D13 | 2026-12-28 | Ruin guardians | Guardian of the Mountain, Mountain Guardian | X Guardian: fits the 105 px name plate; one form everywhere. |
+| D14 | 2026-12-28 | Dojo certificates and Priestess outfits (item names) | wider list, shorter name | "Ryusei Certificate I", "Seeker's Outfit": the item lists end at 140 px. Their descriptions name the dojo and the full title. |
+| D15 | 2026-12-28 | Talisman names | full, compact | Compact (Element: Name, up to 106 px), the same in the item list, the talisman book and the recipes. |
+| D16 | 2026-12-28 | Long style names in the battle HUD | shorten, move the clip | Keep the names. Gekisho Shinzan, Yakumo Dengeki and Ranka Shoretsu need 93 px, the HUD clips at 87: move the clip in phase 7. |
+| D17 | 2026-12-28 | Element and status badges (textures) | words, codes | Codes where the badge holds one kanji: CEL ICE FIR LTN WND WTR MTN ERT; ATK DEF SPD RATE ART BODY STATE ELEM. |
+| D18 | 2026-12-28 | Movies | leave Japanese subtitles, subtitle | Burned-in Japanese subtitles are replaced by English ones; the opening song's lyrics stay unsubtitled, as in the original. |

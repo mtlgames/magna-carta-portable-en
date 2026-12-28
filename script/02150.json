@@ -3,96 +3,96 @@
   "id": "2150:0",
   "offset": 152,
   "jp": "準備はいかがですか？",
-  "en": "",
+  "en": "Are your preparations complete?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:1",
   "offset": 172,
   "jp": "わたしのこの姿を見たら、みな驚くだろうな。",
-  "en": "",
+  "en": "Everyone will be shocked to see me like this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:2",
   "offset": 214,
   "jp": "いやはや、やはり…よくお似合いで。",
-  "en": "",
+  "en": "Dear me, but of course... It suits you well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:3",
   "offset": 248,
   "jp": "皮肉か？$n確かにこんな身体だから、無理もないが…",
-  "en": "",
+  "en": "Is that sarcasm? With a body like this, I can hardly blame you...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:4",
   "offset": 296,
   "jp": "めっそうもありません、女王陛下。$nさぁ、こちらへ。皆が待っております。",
-  "en": "",
+  "en": "Perish the thought, Your Majesty. Now, this way, please. Everyone is waiting.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:5",
   "offset": 366,
   "jp": "不安か？",
-  "en": "",
+  "en": "Are you anxious?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:6",
   "offset": 374,
   "jp": "…いいえ。",
-  "en": "",
+  "en": "...No.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:7",
   "offset": 384,
   "jp": "いつまでも隠し通せはしないのだ。$n他に方法はあるまい。$n$n大魔法を防いだ事で、$n女王陛下を賞賛する民衆は、$n以前にも増している。",
-  "en": "",
+  "en": "It cannot be hidden forever. There is no other way.$n$nNow that Her Majesty has stopped the great magic, more of the people sing her praises than ever before.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:8",
   "offset": 512,
   "jp": "エペンタードの民を守るために、$n陛下が御身を犠牲にされたと伝えれば…$nヤソンの民はさらに忠誠を誓うようになるだろう。",
-  "en": "",
+  "en": "If we tell them that Her Majesty sacrificed her own body to protect the people of Epentar... the Yason people will swear even greater loyalty to her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:9",
   "offset": 628,
   "jp": "しかし、陛下の身体の事が知られれば、$n反対派が陰謀を企てるかもしれません。",
-  "en": "",
+  "en": "But if the state of Her Majesty's body becomes known, those who oppose her may start plotting.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:10",
   "offset": 702,
   "jp": "ほとんどの者は、アミュート病に気をとられている。$nブラストワームが我らの手中にある以上、$n心配は無用だ。 ",
-  "en": "",
+  "en": "Most of them have their minds on the Amyut Disease. As long as the Blast Worms are in our hands, there is nothing to worry about. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2150:11",
   "offset": 807,
   "jp": "それにこうなった以上、四天王である貴官にも$n 打ち明けなくてはならない秘密がある。$n$n近々陛下も交えて話す事になると思うがな。",
-  "en": "",
+  "en": "And now that it has come to this, there is a secret I must share with you as well, as one of the Four Warriors.$n$nWe will be speaking of it before long, with Her Majesty present.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

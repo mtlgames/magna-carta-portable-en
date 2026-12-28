@@ -3,168 +3,168 @@
   "id": "11630:0",
   "offset": 260,
   "jp": "一体何を騒いでいるんだ？",
-  "en": "",
+  "en": "What is all this commotion?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:1",
   "offset": 284,
   "jp": "は、反逆者だ！！",
-  "en": "",
+  "en": "T-traitor!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:2",
   "offset": 300,
   "jp": "なんだと？",
-  "en": "",
+  "en": "What did you say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:3",
   "offset": 310,
   "jp": "いたぞ！　反逆者のオルハだ！",
-  "en": "",
+  "en": "There he is! It's the traitor, Orha!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:4",
   "offset": 338,
   "jp": "陛下がお亡くなりになったというのに、$n何の真似だ？",
-  "en": "",
+  "en": "Her Majesty has passed away, and this is how you behave?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:5",
   "offset": 388,
   "jp": "う、裏切り者がよくも！",
-  "en": "",
+  "en": "H-how dare you, you turncoat!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:6",
   "offset": 410,
   "jp": "裏切り者？　俺が…？$nどういうことだっ！",
-  "en": "",
+  "en": "Turncoat? Me...? What is the meaning of this!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:7",
   "offset": 450,
   "jp": "人間どもと組んで、陛下を罠にはめたんだろ！",
-  "en": "",
+  "en": "You teamed up with the humans and lured Her Majesty into a trap!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:8",
   "offset": 492,
   "jp": "陛下の死ぬ姿を見て笑ったそうじゃないか！$nあの方が苦しまれるのが、そんなに楽しかったのか？",
-  "en": "",
+  "en": "We heard you laughed as you watched Her Majesty die! Was it that much fun to see her suffer?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:9",
   "offset": 582,
   "jp": "逮捕するまでもない！　この場で始末しよう！",
-  "en": "",
+  "en": "No need to arrest him! Let's finish him right here!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:10",
   "offset": 624,
   "jp": "いったい誰がそんなことを…？",
-  "en": "",
+  "en": "Who in the world told you that...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:11",
   "offset": 652,
   "jp": "ノコノコやってくるとは、厚かましい野郎だぁっ！",
-  "en": "",
+  "en": "Strolling right back in here... You've got some nerve, you bastard!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:12",
   "offset": 698,
   "jp": "これ以上俺を侮辱するな。$n本気で怒らせたいのか？",
-  "en": "",
+  "en": "Do not insult me any further. Do you truly want to make me angry?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:13",
   "offset": 746,
   "jp": "他の四天王達はどこだっ！？$nこんな騒ぎも鎮めずに何をしている？$nセリナ様は、誰がお守りしているのだっ！？",
-  "en": "",
+  "en": "Where are the rest of the Four Warriors!? What are they doing, letting this uproar go on? Who is protecting Serina-sama!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:14",
   "offset": 850,
   "jp": "はっ！　セリナ様だってよ！$nやっぱり、あの裏切り者の小娘を、$n連れ出しに戻ってきたんだな。",
-  "en": "",
+  "en": "Hah! \"Serina-sama,\" he says! So you did come back to sneak that little traitor out of here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:15",
   "offset": 940,
   "jp": "セリナ様が裏切りものだと…？",
-  "en": "",
+  "en": "Serina-sama, a traitor...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:16",
   "offset": 968,
   "jp": "人間どもと通じて王位を狙っていたあの小娘は、$nキャリアン様、御自ら始末されるそうだ。",
-  "en": "",
+  "en": "That little wench was plotting with the humans to steal the throne. We hear Carian-sama is going to dispose of her personally.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:17",
   "offset": 1052,
   "jp": "キャリアンは牢屋にいるはずだぞ！$nそうか…謀反を起こしたのは…",
-  "en": "",
+  "en": "Carian should be in a cell! I see... So the one behind this rebellion is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:18",
   "offset": 1114,
   "jp": "キャリアン様は次期女王になる方だからな、$nとっくに偽者を始末されただろうよ。",
-  "en": "",
+  "en": "Carian-sama is going to be our next queen. She must have disposed of that fake long ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:19",
   "offset": 1190,
   "jp": "そして、もう一人の裏切り者は…$nここで死ぬ運命だ。",
-  "en": "",
+  "en": "And as for the other traitor... he's fated to die right here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11630:20",
   "offset": 1240,
   "jp": "族長達とキャリアンが手を組んだか。$n愚か者どもめ…",
-  "en": "",
+  "en": "So the tribal chiefs have joined forces with Carian. Those fools...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

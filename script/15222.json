@@ -3,17 +3,17 @@
   "id": "15222:0",
   "offset": 500,
   "jp": "四天王みたいに強い奴が、$nヤソンに４人しかいないって事は幸いだな。",
-  "en": "",
+  "en": "We're lucky the Yason have only four fighters as strong as the Four Warriors.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:1",
   "offset": 566,
   "jp": "あんな強い奴が１００人もいたら、$nとうの昔に我ら人間は滅んでるはずさ。",
-  "en": "",
+  "en": "If they had a hundred that strong, we humans would've been wiped out ages ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:2",
@@ -28,225 +28,225 @@
   "id": "15222:3",
   "offset": 637,
   "jp": "アグレイアン将軍は、なぜエリュネド聖会を$n放っておくのだろう？",
-  "en": "",
+  "en": "Why does General Agreian just let the Elyuned Order do as it likes?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:4",
   "offset": 699,
   "jp": "俺だったら皆殺しにしてやるんだけどな。",
-  "en": "",
+  "en": "If it were me, I'd slaughter the lot of them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:5",
   "offset": 737,
   "jp": "やはり人格の差というもんなのか？　$nアグレイアン将軍と俺のさ。",
-  "en": "",
+  "en": "I guess that's the difference in character, huh? Between General Agreian and me, I mean.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:6",
   "offset": 799,
   "jp": "堂々とこんな話は出来ないけど…",
-  "en": "",
+  "en": "This isn't something I can say out loud, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:7",
   "offset": 829,
   "jp": "スパイ探しに熱心なエリュネド聖会の内部に、$nスパイがいないとは限らんよ。",
-  "en": "",
+  "en": "The Elyuned Order is so keen on hunting spies, but who's to say there aren't any spies inside the Order itself?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:8",
   "offset": 901,
   "jp": "でも誰もエリュネド聖会に向かって$nこんな事いえっこないのさ。",
-  "en": "",
+  "en": "Not that anyone would ever dare say such a thing to the Elyuned Order.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:9",
   "offset": 961,
   "jp": "ヤソンが総攻撃をしかけて来るわ。",
-  "en": "",
+  "en": "The Yason are going to launch an all-out attack.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:10",
   "offset": 993,
   "jp": "私達はもう終わりなのよ。後がないわ。",
-  "en": "",
+  "en": "It's over for us. We have nowhere left to run.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:11",
   "offset": 1029,
   "jp": "こんな先の見えない世の中で、$n懸命に生きる必要ってあるのかしら？",
-  "en": "",
+  "en": "In a world with no future in sight, is there really any point in trying so hard to live, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:12",
   "offset": 1093,
   "jp": "あなた達に課せられた使命の重さを、$n自覚して下さい。",
-  "en": "",
+  "en": "Please remember how much rests on the mission you've been given.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:13",
   "offset": 1145,
   "jp": "運命の歯車は、すでに動き出しているわ。",
-  "en": "",
+  "en": "The wheels of fate have already begun to turn.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:14",
   "offset": 1183,
   "jp": "時が、生と死の糸で$n運命という生地を編み上げています。",
-  "en": "",
+  "en": "With the threads of life and death, time is weaving the cloth we call fate.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:15",
   "offset": 1237,
   "jp": "希望とは、ゼロに近い可能性でも$n実現できるという事を意味します。",
-  "en": "",
+  "en": "Hope means that something can come true, even when the chance of it is close to zero.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:16",
   "offset": 1301,
   "jp": "あきらめたら、希望もなくなります。",
-  "en": "",
+  "en": "If you give up, hope disappears as well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:17",
   "offset": 1335,
   "jp": "不可能と思える事でも希望さえ持っていれば、$n実現への道は閉ざされません。",
-  "en": "",
+  "en": "Even when a thing seems impossible, the path to it is never closed, so long as you have hope.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:18",
   "offset": 1407,
   "jp": "カンの乱れが感じられるぞ。",
-  "en": "",
+  "en": "I can sense a disturbance in the Chi, I can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:19",
   "offset": 1433,
   "jp": "わしゃ、魔法は使えんけどわかるのじゃ。",
-  "en": "",
+  "en": "I can't use magic, no, but I can tell these things, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:20",
   "offset": 1471,
   "jp": "ま、年寄りの言う事は素直に信じるもんじゃ。",
-  "en": "",
+  "en": "Well, you ought to take an old man at his word.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:21",
   "offset": 1513,
   "jp": "アミュート病については聞いた事がある。",
-  "en": "",
+  "en": "I've heard tell of this Amyut Disease.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:22",
   "offset": 1551,
   "jp": "お前さんは知っておるか？　人間の歴史の中にも$nそういう記録が残ってるという事を。",
-  "en": "",
+  "en": "Did you know, m'boy? There are records of such a thing in human history, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:23",
   "offset": 1631,
   "jp": "大昔のご先祖達も、それに似た石化する病で$n悩んでいたそうだ。本当かどうかはわからんが。",
-  "en": "",
+  "en": "They say our ancient ancestors suffered from a similar disease that turned them to stone. Whether it's true or not, I couldn't tell you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:24",
   "offset": 1717,
   "jp": "なぜか、手配中の者に関する情報が$n混乱しているんだ！",
-  "en": "",
+  "en": "For some reason, the information on the wanted fugitives is all mixed up!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:25",
   "offset": 1769,
   "jp": "赤い髪に、金色の目というのは一体誰の事だ？",
-  "en": "",
+  "en": "Red hair and golden eyes? Who in the world is that supposed to be?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:26",
   "offset": 1811,
   "jp": "何者かが、手配中の者に関する情報を$n操作してるのか？",
-  "en": "",
+  "en": "Is someone tampering with the information on the fugitives?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:27",
   "offset": 1863,
   "jp": "俺は手配の者を追うのをやめたよ。",
-  "en": "",
+  "en": "I quit chasing those wanted fugitives.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:28",
   "offset": 1895,
   "jp": "っていうか、紛らわしい情報ばかりだからよ。",
-  "en": "",
+  "en": "I mean, all you get is misleading information, see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:29",
   "offset": 1937,
   "jp": "５才ぐらいの魔法師の少年が$n犯人だと言われたんだぜ。信じられるか？",
-  "en": "",
+  "en": "They told me the culprit was a little boy, a Mage no more than five years old. Can you believe that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:30",
   "offset": 2003,
   "jp": "えへへ…",
-  "en": "",
+  "en": "Hee hee...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:31",
@@ -270,17 +270,17 @@
   "id": "15222:33",
   "offset": 2013,
   "jp": "あたしの友達が病気なの。",
-  "en": "",
+  "en": "My friend is sick.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:34",
   "offset": 2037,
   "jp": "マグナカルタでしか治せないんだって…",
-  "en": "",
+  "en": "They say only the Magna Carta can cure it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:35",
@@ -295,40 +295,40 @@
   "id": "15222:36",
   "offset": 2074,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:37",
   "offset": 2092,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:38",
   "offset": 2116,
   "jp": "ああ、面倒くせえ～！　$n次から次へと、もううんざりだから$n帰ってくれたまえ！$nここは俺んちだからよ～。",
-  "en": "",
+  "en": "Aaagh, what a pain in the neck! One after another, I'm sick and tired of it, so kindly go home! This is my place, y'know!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:39",
   "offset": 2218,
   "jp": "まったくよう！　親父もこんな面倒くさい仕事を$nよくも俺に譲ってくれたもんだ！",
-  "en": "",
+  "en": "Sheesh! Pops had some nerve, dumpin' a pain-in-the-neck job like this on me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15222:40",
   "offset": 2294,
   "jp": "見物するならさっさと見て帰っちまえ！$n俺ぁ酒飲んで寝るんだからよ。",
-  "en": "",
+  "en": "If ya just wanna look, then look and get lost! I'm gonna have a drink and go to bed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

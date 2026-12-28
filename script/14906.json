@@ -3,384 +3,384 @@
   "id": "14906:0",
   "offset": 584,
   "jp": "マラカット解放戦線の連中に会ったら、$n気をつけなよ。",
-  "en": "",
+  "en": "If you run into that Maracatte Liberation Front bunch, watch yourselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:1",
   "offset": 636,
   "jp": "光の園エモンが自分達にスパイを$n送ったとかいって、ピリピリしているからな。",
-  "en": "",
+  "en": "They're on edge, claiming Emon, Garden of Light sent a spy to them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:2",
   "offset": 710,
   "jp": "ヘタすりゃ、あんた達もヤソンのスパイだとか、$n光の園エモンの日和見主義者とかって、$nうるさく言われるぜ。",
-  "en": "",
+  "en": "One wrong move, and they'll be hounding you too, calling you Yason spies, or fence-sitters from Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:3",
   "offset": 814,
   "jp": "ヤソンの動向が、気になります。",
-  "en": "",
+  "en": "I'm concerned about what the Yason are up to.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:4",
   "offset": 844,
   "jp": "いつの間にか、どんどん侵入してきてるらしい…",
-  "en": "",
+  "en": "They say they've been pushing further and further in, before anyone even noticed...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:5",
   "offset": 888,
   "jp": "このままだと、ガルートやアマバトまで$n戦場になるんじゃないでしょうか？",
-  "en": "",
+  "en": "At this rate, won't even Garute and Amabat turn into battlefields?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:6",
   "offset": 958,
   "jp": "モンスターにヤソン、$nそして復讐に燃えるマラカット解放戦線…$nエフォートは呪われた村だよ。",
-  "en": "",
+  "en": "Monsters, the Yason, and the Maracatte Liberation Front, burning for revenge... Efor is a cursed village, I tell you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:7",
   "offset": 1048,
   "jp": "いまじゃ連合軍だって、信じられない状況だし。",
-  "en": "",
+  "en": "The way things are now, you can't even trust the Alliance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:8",
   "offset": 1092,
   "jp": "生きてるうちは人間同士の戦いなんて見たくもない。$nヤソンとの戦争だけで十分だ…",
-  "en": "",
+  "en": "I never want to see humans fighting each other, not as long as I live. The war with the Yason is more than enough...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:9",
   "offset": 1170,
   "jp": "ヤソンとモンスターの襲撃がなければ、$nエフォートは世界で一番進んだ飛行艇製作技術を$n持っていたでしょう。",
-  "en": "",
+  "en": "If it weren't for the attacks by the Yason and the monsters, Efor would have had the most advanced airship-building technology in the world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:10",
   "offset": 1274,
   "jp": "エフォートの問題は、その才能がたかが$nモンスターと、無能な味方のせいで$n日の目を見れないってこと。",
-  "en": "",
+  "en": "Efor's problem is that all that talent never sees the light of day, thanks to some lousy monsters and our own incompetent allies.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:11",
   "offset": 1372,
   "jp": "無能でヤソンを怖れる者達が、$n優れた者達のお荷物になってるのが現実よ。",
-  "en": "",
+  "en": "The fact is, the incompetents who fear the Yason are nothing but dead weight to the people with real ability.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:12",
   "offset": 1442,
   "jp": "ある行商人から話を聞いたんだけど、$n夢のような伝説があるそうよ。",
-  "en": "",
+  "en": "A peddler told me about the most wonderful legend. It sounds like something out of a dream.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:13",
   "offset": 1506,
   "jp": "歴史のかなたに消えた八英雄が残した遺産を$n集めれば、この世の支配者になれるそうよ。",
-  "en": "",
+  "en": "The Eight Heroes vanished into the mists of history, but they say that if you gather the legacies they left behind, you can become the ruler of the world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:14",
   "offset": 1588,
   "jp": "その八つの遺産を集めれば、『マグナカルタ』を$n起こすことができるから、それを怖れて$n世界のあちこちに散らばっているらしいわよ。",
-  "en": "",
+  "en": "They say gathering all eight legacies will awaken the 'Magna Carta'. That's why the legacies were scattered across the world, for fear of what might happen.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:15",
   "offset": 1714,
   "jp": "ヤソンの四天王って、本当にそんなに怖い存在なの？",
-  "en": "",
+  "en": "Are the Yason's Four Warriors really that terrifying?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:16",
   "offset": 1762,
   "jp": "矢でも剣でも死なないだけじゃなくて、$n人間をつかまえて喰らう怪物だって聞いたわ。",
-  "en": "",
+  "en": "I heard they're monsters. Not only can't arrows or swords kill them, they catch humans and eat them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:17",
   "offset": 1842,
   "jp": "そんな奴らと、どうやって戦おうというのかしら。",
-  "en": "",
+  "en": "How do they expect to fight things like that, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:18",
   "offset": 1888,
   "jp": "ヤソンの四天王さえおらなんだら$n連合軍はこんなに苦労しなかったはずじゃ。",
-  "en": "",
+  "en": "If it weren't for those Four Warriors of the Yason, the Alliance would never have had it so rough, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:19",
   "offset": 1960,
   "jp": "ワシの息子は四天王のオルハの手にかかって$n命を落としたそうじゃ。",
-  "en": "",
+  "en": "They tell me my son lost his life at the hands of Orha, one of the Four Warriors.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:20",
   "offset": 2024,
   "jp": "四天王の中でも一番邪悪な存在じゃ！　$n人間の魂を喰らうと聞いておる。",
-  "en": "",
+  "en": "He's the wickedest of all the Four Warriors, he is! I hear he devours human souls.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:21",
   "offset": 2092,
   "jp": "プノセン図書館は確かにあるんじゃ。",
-  "en": "",
+  "en": "Pnosen Library is real, I tell you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:22",
   "offset": 2126,
   "jp": "若い頃、砂漠で迷った時に確かに見たんじゃ。",
-  "en": "",
+  "en": "I saw it, plain as day, when I got lost in the desert as a young man.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:23",
   "offset": 2168,
   "jp": "誰にも信じてもらえなかったんじゃが本当じゃ。",
-  "en": "",
+  "en": "Nobody would ever believe me, but it's the truth, it is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:24",
   "offset": 2212,
   "jp": "僕は連合軍の兵士だけど、$n人間とヤソンが共存する世界を$n作りだすべきだと信じてます。",
-  "en": "",
+  "en": "I may be an Alliance soldier, but I believe we should create a world where humans and Yason live side by side.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:25",
   "offset": 2296,
   "jp": "そう、光の園エモンがそのいい例でしょう！",
-  "en": "",
+  "en": "Yes, just look at Emon, Garden of Light!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:26",
   "offset": 2336,
   "jp": "光の園エモンでは、人間とヤソンが$n共存してるじゃないですか？　私達だって$nヤソンと共存できないはずはありません。",
-  "en": "",
+  "en": "Humans and Yason live side by side in Emon, Garden of Light, don't they? There's no reason we can't live side by side with the Yason, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:27",
   "offset": 2448,
   "jp": "飛行艇でもっとも重要なのは、$nコアという部品なんだ。",
-  "en": "",
+  "en": "The most important thing on an airship is a part called the core.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:28",
   "offset": 2500,
   "jp": "そのコアをなんで作るかによって、$n性質がいろいろ変わるんだ。",
-  "en": "",
+  "en": "Its properties change in all sorts of ways, depending on what you make that core from.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:29",
   "offset": 2560,
   "jp": "同じ性質を持つコアなんて、この世に存在しない。$n同じコアは絶対に作れないんだ。",
-  "en": "",
+  "en": "No two cores in this world have the same properties. You can never make the same core twice.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:30",
   "offset": 2638,
   "jp": "ボクさ、ヤソンのことよく知ってるんだぜ！",
-  "en": "",
+  "en": "I know allll about the Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:31",
   "offset": 2678,
   "jp": "ヤソンは頭に角があって、翼とシッポが$nついてるんだ。",
-  "en": "",
+  "en": "The Yason have horns on their heads, and wings and tails too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:32",
   "offset": 2730,
   "jp": "あとね、ヤソンは地の底から出てきて$n人を食べちゃう悪いヤツなんだよ。",
-  "en": "",
+  "en": "And, and, the Yason are bad guys who come out from deep under the ground and eat people up.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:33",
   "offset": 2798,
   "jp": "ヤソンなんかちっとも怖くないや。",
-  "en": "",
+  "en": "I'm not one bit scared of the Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:34",
   "offset": 2830,
   "jp": "この村がヤソンに襲われたらボクも戦うんだ。",
-  "en": "",
+  "en": "If the Yason attack this village, I'm gonna fight too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:35",
   "offset": 2872,
   "jp": "それで毎日体をきたえてるんだ！",
-  "en": "",
+  "en": "That's why I practice fighting every single day!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:36",
   "offset": 2902,
   "jp": "エフォートの装備屋",
-  "en": "",
+  "en": "Efor Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:37",
   "offset": 2920,
   "jp": "いらっしゃいませ。$nどのような装備をお求めでしょうか？",
-  "en": "",
+  "en": "Welcome. What sort of equipment are you looking for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:38",
   "offset": 2974,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:39",
   "offset": 3034,
   "jp": "マラカットのエフォートの$n装備屋",
-  "en": "",
+  "en": "Equipment Shop of Efor in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:40",
   "offset": 3066,
   "jp": "エフォートの道具屋",
-  "en": "",
+  "en": "Efor Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:41",
   "offset": 3084,
   "jp": "いらっしゃいませ。$nうちは品揃えには自信がありますよ。",
-  "en": "",
+  "en": "Welcome. We're proud of our wide selection here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:42",
   "offset": 3138,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:43",
   "offset": 3164,
   "jp": "マラカットのエフォートの$n道具屋",
-  "en": "",
+  "en": "Item Shop of Efor in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:44",
   "offset": 3196,
   "jp": "エフォートの工房",
-  "en": "",
+  "en": "Efor Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:45",
   "offset": 3212,
   "jp": "ワシがエフォートの工房の主人だ。$nアップグレードならワシに任せろ！",
-  "en": "",
+  "en": "I'm the owner of the Efor workshop. If it's upgrades you want, leave it to me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:46",
   "offset": 3278,
   "jp": "強力な装備が必要なら、いつでも来な。",
-  "en": "",
+  "en": "If you need powerful equipment, come by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14906:47",
   "offset": 3314,
   "jp": "マラカットのエフォートの$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Efor in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

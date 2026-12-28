@@ -3,72 +3,72 @@
   "id": "1955:0",
   "offset": 116,
   "jp": "…紅の旋風か。",
-  "en": "",
+  "en": "...The Tears of Blood, is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1955:1",
   "offset": 130,
   "jp": "タヅマ将軍、お久しぶりです。",
-  "en": "",
+  "en": "General Tazma. It has been a while.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1955:2",
   "offset": 158,
   "jp": "…貴様の挨拶を受ける気分ではない。$n先日の醜態は一体なんだ？$n$nソボン攻略の勝利を祝う席で、我が連合軍の小隊を$nあのような目にあわせるとは…$nしかも、盟主様の御前で…けしからん。",
-  "en": "",
+  "en": "...I am in no mood for greetings from the likes of you. What was the meaning of that disgraceful scene the other day!?$n$nAt a banquet to celebrate our victory at Sobon, you do that to an entire platoon of our own Alliance soldiers... And right in front of our Leader, no less! Outrageous!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1955:3",
   "offset": 336,
   "jp": "上官に対する礼儀がなっておりませんでしたので、$n身を持って教えたまでです。",
-  "en": "",
+  "en": "They didn't know how to show respect to a superior officer, so I gave them a hands-on lesson. That's all, sir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1955:4",
   "offset": 410,
   "jp": "フン、上官に対する礼儀だと？$n命令に背いたくせに、よくもぬけぬけと。$n許可なく隊を離脱したそうではないか。",
-  "en": "",
+  "en": "Hmph! Respect to a superior officer, you say? You have some nerve, after disobeying orders yourself! I am told you left your unit without permission!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1955:5",
   "offset": 516,
   "jp": "…盟主様からは、$n「おかげで短時間でソボンを攻略できた」と、$nお褒めの言葉を頂きましたが？",
-  "en": "",
+  "en": "...Our Leader was kind enough to praise me, sir. \"Thanks to you, we took Sobon in no time,\" I believe it was.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1955:6",
   "offset": 606,
   "jp": "き、貴様！$nわしを愚弄しておるのか？",
-  "en": "",
+  "en": "Y-you insolent...! Are you making a fool of me!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1955:7",
   "offset": 642,
   "jp": "いいえ、将軍。$nお気にさわったのでしたら、お詫び申し上げます。$nでは任務がありますので、失礼いたします。",
-  "en": "",
+  "en": "Not at all, General. If I have offended you, I apologize. Now, I have a mission to attend to, so please excuse me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1955:8",
   "offset": 746,
   "jp": "フン…青二才めが。",
-  "en": "",
+  "en": "Hmph... Wet-behind-the-ears whelp.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,18 +3,18 @@
   "id": "5214@20",
   "offset": 20,
   "jp": "現在のところ、ヤソンの侵入は報告されて$nおりませんが、数名のヤソンを国境地帯で目撃した$nという情報が入っています。",
-  "en": "",
+  "en": "At present there are no reports of a Yason incursion. However, we do have information that several Yason were sighted near the border.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5214@9756",
   "offset": 9756,
   "jp": "現在のところ、ヤソンの侵入は報告されて$nおりませんが、数名のヤソンを国境地帯で目撃した$nという情報が入っています。",
-  "en": "",
+  "en": "At present there are no reports of a Yason incursion. However, we do have information that several Yason were sighted near the border.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

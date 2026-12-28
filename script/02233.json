@@ -3,88 +3,88 @@
   "id": "2233:0",
   "offset": 140,
   "jp": "ラドリンヌ様、どうかなさいましたか？",
-  "en": "",
+  "en": "Ladrinne-sama, is something the matter?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:1",
   "offset": 176,
   "jp": "その付近で、ヤソンが現れたという$n知らせはありませんか？",
-  "en": "",
+  "en": "Has there been any word of Yason appearing in your area?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:2",
   "offset": 232,
   "jp": "え？　まさかここまで$nヤソンがやってくるはずが…",
-  "en": "",
+  "en": "Pardon? Surely the Yason would never come all the way out here...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:3",
   "offset": 280,
   "jp": "実は…ヤソンロベンへとスパイを$n送り出しました。",
-  "en": "",
+  "en": "The truth is... I have sent out spies to Yason-Roven.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:4",
   "offset": 328,
   "jp": "あ…$nでは、そのヤソン達は、巫者なのですね。",
-  "en": "",
+  "en": "Ah... Then those Yason are in fact priests.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:5",
   "offset": 372,
   "jp": "ええ。ですが、連合軍には本物のヤソンと$n区別がつかないでしょう。無用の争いが$n引き起こされはしないかと、心配だわ。そこで…",
-  "en": "",
+  "en": "Yes. But the Alliance will not be able to tell them apart from real Yason. I am worried that it may lead to needless fighting. And so...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:6",
   "offset": 494,
   "jp": "まさか…",
-  "en": "",
+  "en": "Oh, no...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:7",
   "offset": 502,
   "jp": "どうかしましたか？",
-  "en": "",
+  "en": "Is something wrong?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:8",
   "offset": 520,
   "jp": "先ほど、紅の旋風が$n緊急任務を受けて出発したのです。$nもしかしたら、その事かしら…",
-  "en": "",
+  "en": "The Tears of Blood received an urgent mission and set out just a short while ago. Could that be what it was about...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:9",
   "offset": 602,
   "jp": "…そうですか。$n私自身が選んだ巫者に、彼らがヤソンに$n見えるよう、変装術をかけました。$n彼らには、術を解く事ができないのです。",
-  "en": "",
+  "en": "...I see. I cast a disguise spell on priests I chose myself, so that they would look like Yason. They have no way to undo the spell.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2233:10",
   "offset": 728,
   "jp": "それでは、いくら説明しても、連合軍には$n信じてもらえないでしょうね。$nわかりました。すぐに、紅の旋風を追いかけます。",
-  "en": "",
+  "en": "Then no matter how they explain themselves, the Alliance will not believe them. I understand. I shall go after the Tears of Blood at once.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

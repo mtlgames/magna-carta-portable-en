@@ -3,128 +3,128 @@
   "id": "7555:0",
   "offset": 200,
   "jp": "くっ…まだ生きていたのか。$n奴らも、ここまでは来れなかったようだな。",
-  "en": "",
+  "en": "Ngh... So you are still alive. It seems they did not make it this far.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:1",
   "offset": 268,
   "jp": "ひどい傷だな。$n仲間達に憎まれているのか？",
-  "en": "",
+  "en": "That's a nasty wound. Do your own comrades hate you that much?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:2",
   "offset": 310,
   "jp": "冗談を言っている暇はない。$nじっとしてろ。",
-  "en": "",
+  "en": "There is no time for jokes. Hold still.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:3",
   "offset": 352,
   "jp": "…なんのつもりだ？",
-  "en": "",
+  "en": "...What are you trying to do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:4",
   "offset": 370,
   "jp": "黙って逃げろ！　早く！$nヤソンロベンから脱出するまで、$n見えるものすべてがお前の敵だ。",
-  "en": "",
+  "en": "Shut up and run! Quickly! Until you are out of Yason-Roven, everything you see is your enemy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:5",
   "offset": 456,
   "jp": "どうして俺を逃がすんだ？$nあの騒ぎは、一体なんだ？",
-  "en": "",
+  "en": "Why are you letting me go? What's all that commotion?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:6",
   "offset": 506,
   "jp": "恥ずかしい事だが…一部のヤソン達が$n反乱を起こした。そして…この騒ぎにまぎれて、$nお前を殺しに向かっている者がいる。",
-  "en": "",
+  "en": "I am ashamed to say it, but... some of the Yason have started a revolt. And... someone is on the way here to kill you under cover of the commotion.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:7",
   "offset": 622,
   "jp": "そのケガは…俺を助けようとして？",
-  "en": "",
+  "en": "That injury... Did you get it trying to save me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:8",
   "offset": 654,
   "jp": "人間ごときを助けるなんて考えは、毛頭ない！",
-  "en": "",
+  "en": "I haven't the slightest intention of saving a mere human!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:9",
   "offset": 696,
   "jp": "ただ…同じヤソンとして、$n一部の腐り切った奴らの愚行を阻止したいだけだ。$nクソ…たまらんな！",
-  "en": "",
+  "en": "It's just... as a fellow Yason, I can't stand by while a few rotten ones do something so foolish. Damn it... I can't take this!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:10",
   "offset": 788,
   "jp": "その体で…どうしようっていうんだ？",
-  "en": "",
+  "en": "In that condition... what do you think you can do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:11",
   "offset": 822,
   "jp": "くそったれが！　早く消えろ！$n俺の体のことは…俺が知っている！$n$n長くはもたない…$nそんな事もわからんと思っているのか？",
-  "en": "",
+  "en": "Damn you! Get out of here! I know my own body better than anyone!$n$nI won't last long... You think I don't know that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:12",
   "offset": 942,
   "jp": "うぁっ！",
-  "en": "",
+  "en": "Ugh!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:13",
   "offset": 950,
   "jp": "よかった！　まだここにいるぞ！",
-  "en": "",
+  "en": "Good! He's still here!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:14",
   "offset": 980,
   "jp": "しっかり、始末しろとの命令だ！",
-  "en": "",
+  "en": "Our orders are to make sure we finish him off!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7555:15",
   "offset": 1010,
   "jp": "やれるものなら…やってみろ。",
-  "en": "",
+  "en": "If you think you can... then come and try.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

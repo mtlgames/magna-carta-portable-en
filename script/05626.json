@@ -3,16 +3,16 @@
   "id": "5626:0",
   "offset": 32,
   "jp": "なんとか、無事に終わりましたね。",
-  "en": "",
+  "en": "We managed to finish without anyone getting hurt, didn't we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5626:1",
   "offset": 64,
   "jp": "早くここから出ようぜぇ。寒くて死にそうだ。$nもうここにはいたくないよぉ。",
-  "en": "",
+  "en": "Let's get out of here already! I'm freezing to death. I don't want to be here a minute looonger!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

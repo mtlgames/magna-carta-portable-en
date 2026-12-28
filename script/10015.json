@@ -3,72 +3,72 @@
   "id": "10015@40",
   "offset": 40,
   "jp": "アジャ・ウィングの本部は…$n確かノティアの東部のどっかにあるんだよな。$n探してみよう。",
-  "en": "",
+  "en": "The Aja Wing's headquarters... It's somewhere in the east part of Notia, if I remember right. Let's look for it.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "10015@588",
   "offset": 588,
   "jp": "さっき小耳にはさんだんだが、あのパイロット$n「空中エラ」を探してるらしいぜ。",
-  "en": "",
+  "en": "I just overheard somethin'. Sounds like that pilot's lookin' for an \"Air Gill.\"",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "10015@1136",
   "offset": 1136,
   "jp": "変なエラを子供が持っているのを見たことあるわ。",
-  "en": "",
+  "en": "I've seen a child with a strange-looking gill, you know.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "10015@1684",
   "offset": 1684,
   "jp": "もう「空中エラ」とかいうのも手に入れた事だし、$nあのパイロットのところに行ってみようか？$nほんとに乗せてくれるのかなぁ～。",
-  "en": "",
+  "en": "Well, we've got our hands on that \"Air Gill\" thingy, so shall we go see that pilot? I wonder if he'll really give us a riiide...",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "10015@2232",
   "offset": 2232,
   "jp": "俺ぁ暑いのだけはガマンならねえんだ。$nとっとと抜け出そうぜ。",
-  "en": "",
+  "en": "Heat's the one thing I can't stand, dammit. Let's get the hell outta here.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "10015@2780",
   "offset": 2780,
   "jp": "エフォートのとある家に行ってみようか。$nそこに行けば、多分プノセン図書館に$n行けるんじゃないかな。",
-  "en": "",
+  "en": "Why don't we pay a visit to a certain house in Efor? If we go there, we can probably find a way to Pnosen Library.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "10015@3328",
   "offset": 3328,
   "jp": "オーマレブの羽根は、砂漠にいるオーマレブを$n捕まえると手に入れられるんだよ。",
-  "en": "",
+  "en": "You can get Omareb feathers by catching the Omareb that live in the desert.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "10015@3876",
   "offset": 3876,
   "jp": "オーマレブの羽根も全部集まった事だし、$n親父のところに戻るか。$n$n今度はちゃんとした物を作ってくれるかなぁ…",
-  "en": "",
+  "en": "Well, we've gathered all the Omareb feathers, so shall we head back to my old man?$n$nI wonder if he'll build us something decent this time...",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

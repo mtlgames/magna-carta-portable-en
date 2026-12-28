@@ -3,24 +3,24 @@
   "id": "5302:0",
   "offset": 44,
   "jp": "すぐにでも紅の旋風本部に戻りたいけど、$nいまはダメだろう？",
-  "en": "",
+  "en": "I'd love to head back to the Tears of Blood HQ this very minute, but we can't right now, can we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5302:1",
   "offset": 102,
   "jp": "まだ、アレックスさんからの$n治療も受けてないのに、どこへ行く気？",
-  "en": "",
+  "en": "Where do you think you're going? Alex-san hasn't even treated you yet!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5302:2",
   "offset": 166,
   "jp": "いまはマラカットに行く必要はないでしょう？",
-  "en": "",
+  "en": "There's no need to go to Maracatte right now, is there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

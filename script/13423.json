@@ -3,24 +3,24 @@
   "id": "13423:4",
   "offset": 44,
   "jp": "よく食い下がったものだ。$nだが、とっくに限界だろう？",
-  "en": "",
+  "en": "You've hung on well. But you passed your limit long ago, didn't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13423:5",
   "offset": 96,
   "jp": "ふふ…イレイン…",
-  "en": "",
+  "en": "Heh heh... Elaine...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13423:6",
   "offset": 112,
   "jp": "最後の悪あがきか…せいぜい頑張りたまえ。$nもう一度会う時まで、その命預けてやるよ。",
-  "en": "",
+  "en": "One last desperate struggle...? Do try your best. I'll spare your life until we meet again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

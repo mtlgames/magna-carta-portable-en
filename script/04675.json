@@ -3,32 +3,32 @@
   "id": "4675:0",
   "offset": 56,
   "jp": "はぁ…高いとは聞いていたけど、$nあんなにかかるなんて。",
-  "en": "",
+  "en": "Hah... I'd heard it was expensive, but I never thought it would cost that much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4675:1",
   "offset": 110,
   "jp": "くそっ！$nこれなら、お前のグレートなんとかにでも$n乗ったほうがまだマシだ。",
-  "en": "",
+  "en": "Dammit! At that price, we'd be better off ridin' in your Great Whatever-it-is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4675:2",
   "offset": 184,
   "jp": "ほほ～ぅ、$nやっと、俺の才能を認めたね。",
-  "en": "",
+  "en": "Oh-hooo, so you've finally recognized my talent.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4675:3",
   "offset": 224,
   "jp": "なんとかして、$nアジャ・ウィングを使う方法はないか…",
-  "en": "",
+  "en": "There must be some way for us to use Aja Wing...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

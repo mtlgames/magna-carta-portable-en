@@ -3,18 +3,18 @@
   "id": "7275@20",
   "offset": 20,
   "jp": "そこそこ元気だぞ。$n家に閉じこもってばかりだからな。",
-  "en": "",
+  "en": "Well enough, I guess. All I do is stay shut up at home, after all.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7275@9756",
   "offset": 9756,
   "jp": "そこそこ元気だぞ。$n家に閉じこもってばかりだからな。",
-  "en": "",
+  "en": "Well enough, I guess. All I do is stay shut up at home, after all.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

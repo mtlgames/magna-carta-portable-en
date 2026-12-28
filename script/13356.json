@@ -3,18 +3,18 @@
   "id": "13356@12",
   "offset": 12,
   "jp": "太坤道場・初伝",
-  "en": "",
+  "en": "Takon Dojo: Beginner",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13356@316",
   "offset": 316,
   "jp": "太坤道場の初伝をクリア$nするためには、道場の師範代に$n勝たなければなりません。$n泰山激層流は拳術ですので、$n拳術の使えるキャラクターのみ$n選べます。$nただし、７回の行動で相手を$n倒さねばなりません。$nご注意下さい。",
-  "en": "",
+  "en": "To clear the Beginner rank of the Takon Dojo, you must defeat the dojo's assistant instructor. Taizan Gekiso is a fist style, so only characters who can use fist arts can be selected. Note that you must defeat your opponent within 7 actions.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

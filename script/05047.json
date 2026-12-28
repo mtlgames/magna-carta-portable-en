@@ -3,48 +3,48 @@
   "id": "5047:2",
   "offset": 80,
   "jp": "【宝石の魔術師グランジュ】$nマラカットで最高の宝石細工師と呼ばれる$nグランジュ。グランジュ家の作品は、$n高価であるにも関わらず女性たちに愛され続け、$n結婚指輪などに主に使われる。",
-  "en": "",
+  "en": "Grange, the Magician of Jewels$n$nGrange is renowned as the finest jeweler in Maracatte. Despite their high prices, the Grange family's creations have long been favorites among women, particularly as wedding rings.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5047:6",
   "offset": 258,
   "jp": "現在５代目によって受け継がれているが、$n特にこの５代目グランジュの時代には$n虹色の光を持つ「オーロラストーン」が発見され、$nこの宝石で数々の宝飾品が作られている。$n「オーロラストーン」は「輝かしい愛」を$n象徴するといわれ、恋人達の間では、$n結婚を申し込む時の贈り物として流行した。",
-  "en": "",
+  "en": "The craft is now carried on by the fifth generation. It was in the time of this fifth Grange that the \"Aurora Stone,\" with its rainbow-colored light, was discovered, and many pieces of jewelry have been made with this gem.$nThe \"Aurora Stone\" is said to symbolize \"radiant love,\" and it came into fashion among sweethearts as a gift for proposing marriage.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5047:5",
   "offset": 538,
   "jp": "グランジュの作品はどれも紋章が刻まれ、$nこの紋章はグランジュが作ったと言う$n証拠でもあるが、装飾的な価値も高い。$nこれがグランジュの作品の美しさに$n拍車をかけているのである。",
-  "en": "",
+  "en": "Every work by Grange is engraved with a crest. This crest is proof that it was made by Grange, but it is also highly prized as decoration, and makes the beauty of Grange's works all the greater.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5047:4",
   "offset": 712,
   "jp": "グランジュの店は、今もレミエにあり、$n昔とかわらぬ素朴な店構えである。$n看板にグランジュの紋章が刻まれているので、$n一目でわかるだろう。",
-  "en": "",
+  "en": "The Grange shop still stands in Remie today, with the same simple storefront as in the old days. The Grange crest is carved on its sign, so you will know it at a glance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5047:1",
   "offset": 848,
   "jp": "（この紋章は、腕輪にあった…）",
-  "en": "",
+  "en": "(This crest... It was on the bracelet...)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5047:0",
   "offset": 878,
   "jp": "（レミエか…あとで立ち寄ってみよう。）",
-  "en": "",
+  "en": "(Remie, huh... I'll stop by there later.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,18 +3,18 @@
   "id": "13296@12",
   "offset": 12,
   "jp": "天道道場・中伝",
-  "en": "",
+  "en": "Tendo Dojo: Intermediate",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13296@316",
   "offset": 316,
   "jp": "天道道場の中伝をクリア$nするためには、道場の初級師範に$n勝たなければなりません。$n天命継心流は剣術ですので、$n剣術の使える$nキャラクターのみ選べます。$n天命継心流の師範達は$n相当高いカリスマを$n持っています。ご注意下さい。",
-  "en": "",
+  "en": "To clear the Intermediate rank of the Tendo Dojo, you must defeat the dojo's junior instructor. Tenmei Keishin is a sword style, so only characters who use swords can be selected. Please note that its instructors have quite high Charisma.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

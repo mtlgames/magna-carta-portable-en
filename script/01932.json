@@ -3,496 +3,496 @@
   "id": "1932:78",
   "offset": 752,
   "jp": "アジャ・ウィングは速いし便利だとは聞くけど、$nワシみたいな人間はどうせ乗る事も$nないだろうから確認しようがないね…",
-  "en": "",
+  "en": "They say Aja Wing's airships are fast and convenient, but an old fellow like me will probably never get to ride one. How would I know, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:79",
   "offset": 866,
   "jp": "実は料金が高すぎるもんだから、$n近くで見た事さえなかったんだ。",
-  "en": "",
+  "en": "Truth is, the fares are so high I've never even seen one up close.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:80",
   "offset": 928,
   "jp": "ワシらみたいな庶民で、$nアジャ・ウィングに乗ったやつぁ、いないだろうな。",
-  "en": "",
+  "en": "I doubt a single one of us common folk has ever flown with Aja Wing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:81",
   "offset": 1000,
   "jp": "アジャ・ウィングの奴ら、態度がデカイんだよ。",
-  "en": "",
+  "en": "Those Aja Wing people sure are full of themselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:82",
   "offset": 1044,
   "jp": "金がない人には横柄で、$n聞く耳持たないって態度なんだから。",
-  "en": "",
+  "en": "If you've got no money, they look down their noses at you and won't hear a word you say.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:83",
   "offset": 1102,
   "jp": "傭兵の仕事を探してんなら、$n「赤い月の傭兵隊」を探してみたら？",
-  "en": "",
+  "en": "If you're after mercenary work, why not look for the \"Red Moon mercenaries\"?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:84",
   "offset": 1164,
   "jp": "でも、性悪な人ばかりだから、$n後悔しないようにね。",
-  "en": "",
+  "en": "They're a nasty bunch, though, so don't come crying to me later.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:85",
   "offset": 1214,
   "jp": "人間がどこまで悪くなれるかは、$nあいつらを見ればわかるよ。",
-  "en": "",
+  "en": "If you want to know how rotten people can get, just look at them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:86",
   "offset": 1272,
   "jp": "マグナカルタ？　さあ…$nまぁ伝説とか物語とかなら$n「赤い月のカリース」って物語がありますよ。",
-  "en": "",
+  "en": "The Magna Carta? Hmm... Well, if it's legends or stories you want, there's a tale called \"Kalis of the Red Moon\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:87",
   "offset": 1364,
   "jp": "「赤い月の傭兵隊」の隊長カリースは、$n昔はたくさんの手下を従えていたんだけど、$nヤソンとの戦いですべてを失なっちまったんだ。",
-  "en": "",
+  "en": "Kalis, captain of the \"Red Moon mercenaries\", once had a great many men under his command, but he lost everything fighting the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:88",
   "offset": 1488,
   "jp": "それで風の剣術を修得したのち、$n彼はまたヤソンとの戦争に参加したそうだ。",
-  "en": "",
+  "en": "After that he mastered the sword art of the wind, and they say he went back to the war against the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:89",
   "offset": 1560,
   "jp": "その戦闘で、彼は持っていた神器と$n自分自身を犠牲にして、ヤソンの連中を$nレスターの谷から追い出したそうだよ。",
-  "en": "",
+  "en": "In that battle, he sacrificed the Sacred Relic he carried, and his own life, to drive the Yason out of the Valley of Lester. Or so the story goes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:90",
   "offset": 1668,
   "jp": "傭兵隊について知りたいなら、$n直接探し出せばいいでしょう？$nそんなこと、ボクに聞かないで下さい。",
-  "en": "",
+  "en": "If you want to know about the mercenaries, why not go and find them yourself? Please don't ask me about that sort of thing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:91",
   "offset": 1764,
   "jp": "傭兵隊は神器を使って通信ができるから、$nそっちに直接聞いて下さいよ。",
-  "en": "",
+  "en": "Mercenaries can use Sacred Relics to communicate, so please ask them directly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:92",
   "offset": 1832,
   "jp": "神器を利用した通信を使えるのは$nすっごく便利なんですが、$nとても費用がかかるんですよね。",
-  "en": "",
+  "en": "Being able to communicate through a Sacred Relic is awfully convenient, but it costs an awful lot, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:93",
   "offset": 1920,
   "jp": "夫がこの前、バイエルに行ってきたんですが、$nすごい村だってはしゃいでました。",
-  "en": "",
+  "en": "My husband went to Bayer the other day, and he came home all excited about what an amazing village it is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:94",
   "offset": 1996,
   "jp": "えぇ、バイエルでは$n村全体が空に浮いているんですって。$nうちの主人がウソついてるんじゃないですよね？",
-  "en": "",
+  "en": "Yes, he says that in Bayer the whole village floats in the sky. My husband isn't telling me fibs, is he?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:95",
   "offset": 2096,
   "jp": "とにかく、主人が言うには、空いっぱいに$n浮いた村に、雪が降っている光景が、$nとても幻想的だったそうです。",
-  "en": "",
+  "en": "Anyway, according to him, the sight of snow falling on a village floating in that wide-open sky was simply magical.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:96",
   "offset": 2200,
   "jp": "あなたは、$nタヅマ将軍と一緒に戦った事ありますか？",
-  "en": "",
+  "en": "Have you ever fought alongside General Tazma?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:97",
   "offset": 2250,
   "jp": "うちの弟が、タヅマ将軍のもとにいるんです。$nタヅマ将軍はここノティアの出身ですから、$nここの人達はあの方の下で戦いたがるんです。",
-  "en": "",
+  "en": "My little brother serves under General Tazma. The general comes from right here in Notia, so people here all want to fight under him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:98",
   "offset": 2378,
   "jp": "タヅマ将軍、ちょっときびしすぎたりしませんか？$n弟が苦労してなければいいんだけど…",
-  "en": "",
+  "en": "Isn't General Tazma a little too strict? I just hope my brother isn't having a hard time of it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:99",
   "offset": 2460,
   "jp": "うちのじいちゃんがね、$n年寄りのくせに傭兵に行くって騒いでんのよ。",
-  "en": "",
+  "en": "You know, my grandpa's making a fuss about going off to be a mercenary, at his age!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:100",
   "offset": 2526,
   "jp": "じいちゃん、バカな真似できないようにしなくちゃ。$nあんたらみたいな元気な若者もバタバタ死んでく$nご時世なのに、なに考えてんのかしら。",
-  "en": "",
+  "en": "I've got to stop Grandpa before he does something stupid. Healthy young people like you are dropping like flies these days, so what is he thinking?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:101",
   "offset": 2658,
   "jp": "このごろの傭兵隊のする仕事って$n危険すぎるでしょ？　ヤソンだけじゃなくて、$nモンスターまで相手にして…",
-  "en": "",
+  "en": "Mercenary work's gotten way too dangerous these days, hasn't it? They have to fight monsters on top of the Yason...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:102",
   "offset": 2760,
   "jp": "そういえば、ミルナで大魔法師だった人が$n暗殺されたってウワサ、聞きました？",
-  "en": "",
+  "en": "Come to think of it, have you heard the rumor that someone who used to be a great Mage was assassinated in Mirna?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:103",
   "offset": 2834,
   "jp": "リジェットというお婆さんなんだけど、$nすごい魔法師だったそうね。",
-  "en": "",
+  "en": "It was an old woman named Lizette. They say she was an incredible Mage.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:104",
   "offset": 2898,
   "jp": "仮面をした正体不明の奴に襲われたんですって。$nひどい話ね。",
-  "en": "",
+  "en": "I heard she was attacked by some stranger in a mask. What a horrible thing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:105",
   "offset": 2956,
   "jp": "アジャ・ウィングに、$n簡単に乗れる方法がありますよ。",
-  "en": "",
+  "en": "There's an easy way to get a ride with Aja Wing, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:106",
   "offset": 3008,
   "jp": "こっそりワイロをあげると、正規ルートじゃない$n場所にも乗せてくれるんですって。$n宝石とか嫌いな人なんていませんからね。",
-  "en": "",
+  "en": "Slip them a little bribe, and I hear they'll even take you places off their regular routes. After all, who doesn't like jewels?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:107",
   "offset": 3126,
   "jp": "わがガルート盟主が過去、$n「蒼い狐」というあだ名で$nよばれていた事を知っていますか？",
-  "en": "",
+  "en": "Did you know that our leader here in Garute used to be called the \"Blue Fox\"?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:108",
   "offset": 3210,
   "jp": "武力を嫌う人で、傭兵だったころも$n巧妙な作戦を立てて、最小限の戦闘だけで$n任務を処理してたそうです。",
-  "en": "",
+  "en": "He dislikes using force. Even in his mercenary days, they say, he'd come up with clever plans and finish his missions with as little fighting as possible.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:109",
   "offset": 3310,
   "jp": "狐のように賢いってことで、$n「蒼い狐」って呼ばれてたんです。",
-  "en": "",
+  "en": "He was as clever as a fox, so they called him the \"Blue Fox\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:110",
   "offset": 3370,
   "jp": "もし飛空艇を大量に作る事ができれば、$n戦争に有利になるんだけどなぁ。",
-  "en": "",
+  "en": "If only we could build lots of airships, we'd have the upper hand in the war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:111",
   "offset": 3438,
   "jp": "でもまだ戦争に使えるほどの、$n飛空艇を作り出せる技術力はないんだ。",
-  "en": "",
+  "en": "But we still don't have the technology to build enough airships for the war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:112",
   "offset": 3504,
   "jp": "いまのところは、村と村の間の連絡網を$n維持するだけでも大変だからね。",
-  "en": "",
+  "en": "Right now, it's all we can do just to keep up the lines of contact between the villages.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:113",
   "offset": 3572,
   "jp": "任務でバイエルから北に行った事が$nあったけど、ひどいもんだったよ。",
-  "en": "",
+  "en": "I once went north of Bayer on a mission, and it was awful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:114",
   "offset": 3638,
   "jp": "どこまでも、氷と雪しか見えなかった。",
-  "en": "",
+  "en": "As far as I could see, there was nothing but ice and snow.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:115",
   "offset": 3674,
   "jp": "どうして「北氷原」って名前がついたか、$n３０分もあたりを歩きまわってみりゃわかるぜ。",
-  "en": "",
+  "en": "Walk around out there for half an hour and you'll know damn well why they call it the \"North Icefield\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:116",
   "offset": 3758,
   "jp": "雑貨屋",
-  "en": "",
+  "en": "General Store",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:117",
   "offset": 3764,
   "jp": "道具屋",
-  "en": "",
+  "en": "Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:118",
   "offset": 3770,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:119",
   "offset": 3788,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:120",
   "offset": 3812,
   "jp": "全品目２５％引きのサービス中です。",
-  "en": "",
+  "en": "Everything is now on sale at 25 percent off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:121",
   "offset": 3846,
   "jp": "全品目１０％引きのサービス中です。",
-  "en": "",
+  "en": "Everything is now on sale at 10 percent off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:122",
   "offset": 3880,
   "jp": "占い屋",
-  "en": "",
+  "en": "Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:123",
   "offset": 3886,
   "jp": "商人",
-  "en": "",
+  "en": "Merchant",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:124",
   "offset": 3890,
   "jp": "工房の主人",
-  "en": "",
+  "en": "Workshop Owner",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:125",
   "offset": 3900,
   "jp": "楽しいご旅行をお望みでしたら、$nぜひともアジャ・ウィングをご利用ください。",
-  "en": "",
+  "en": "If you are looking for a pleasant journey, please be sure to fly with Aja Wing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:126",
   "offset": 3974,
   "jp": "イフェリア大陸のどこにでも、$nお望みのところへお連れいたします。",
-  "en": "",
+  "en": "We will take you anywhere you wish to go on the continent of Efferia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:127",
   "offset": 4038,
   "jp": "料金は少々高いと思われるかもしれませんが、$n安全で快適な旅行をお約束します。",
-  "en": "",
+  "en": "You may find our fares a little high, but we promise you a safe and comfortable journey.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:128",
   "offset": 4114,
   "jp": "ガルートの首都ノティアへ、ようこそ！",
-  "en": "",
+  "en": "Welcome to Notia, the capital of Garute!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:129",
   "offset": 4150,
   "jp": "南はミルナ街道とレスター、$n北はアマバト大寺院につながる、$nイフェリア最大の都市です。",
-  "en": "",
+  "en": "It's the largest city in Efferia, connected to Mirna Road and Lester in the south, and to the Great Temple of Amabat in the north.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:130",
   "offset": 4236,
   "jp": "ヤソンにこのノティアが占領される…$n考えるだけでも、ぞっとします。",
-  "en": "",
+  "en": "Notia, occupied by the Yason... Just thinking about it makes me shudder.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:131",
   "offset": 4302,
   "jp": "私は、マラカットのレミエから来ました。",
-  "en": "",
+  "en": "I come from Remie, in Maracatte.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:132",
   "offset": 4340,
   "jp": "レミエは、ノティアの東方にあります。",
-  "en": "",
+  "en": "Remie is to the east of Notia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:133",
   "offset": 4376,
   "jp": "ノティアは大都市ですが、$n私は故郷のレミエがもっと好きです。",
-  "en": "",
+  "en": "Notia is a big city, but I like my hometown of Remie better.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:134",
   "offset": 4436,
   "jp": "アマバト大寺院から、$nガルートの首都ノティアまで派遣されてきました。",
-  "en": "",
+  "en": "I was sent here from the Great Temple of Amabat, all the way to Notia, the capital of Garute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:135",
   "offset": 4504,
   "jp": "さすがに、大寺院からここノティアまで$n歩いてくるのは、疲れました。",
-  "en": "",
+  "en": "Walking the whole way from the Great Temple to Notia really did wear me out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:136",
   "offset": 4570,
   "jp": "アマバト大寺院がどこにあるかって？$nノティアの北に、決まっているじゃないですか。",
-  "en": "",
+  "en": "Where is the Great Temple of Amabat? Why, north of Notia, of course.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:137",
   "offset": 4650,
   "jp": "ああ、面倒くせえ～！　$n次から次へと、もううんざりだから$n帰ってくれたまえ！$nここは俺んちだからよ～。",
-  "en": "",
+  "en": "Aaagh, what a pain in the neck! One after another, I'm sick and tired of it, so kindly go home! This is my place, y'know!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:138",
   "offset": 4752,
   "jp": "まったくよう！　親父もこんな面倒くさい仕事を$nよくも俺に譲ってくれたもんだ！",
-  "en": "",
+  "en": "Sheesh! Pops had some nerve, dumpin' a pain-in-the-neck job like this on me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1932:139",
   "offset": 4828,
   "jp": "見物するならさっさと見て帰っちまえ！$n俺ぁ酒飲んで寝るんだからよ。",
-  "en": "",
+  "en": "If ya just wanna look, then look and get lost! I'm gonna have a drink and go to bed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,90 +3,90 @@
   "id": "11172@40",
   "offset": 40,
   "jp": "江のカンで満たされているものを探しに、$nランカ山脈に向うぞ。",
-  "en": "",
+  "en": "We're heading for Mt. Ranca to look for something filled with Ice Chi.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11172@588",
   "offset": 588,
   "jp": "江のカンで満たされているものを$n紅の旋風に持って行きましょう。",
-  "en": "",
+  "en": "Let's take the thing filled with Ice Chi to the Tears of Blood.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11172@1136",
   "offset": 1136,
   "jp": "レスターの森にいるフレオンを捕まえよう。",
-  "en": "",
+  "en": "Let's catch the Freon in Lester Woods.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11172@1684",
   "offset": 1684,
   "jp": "紅の旋風本部に戻って、レハスに報告しよう。",
-  "en": "",
+  "en": "Let's go back to the Tears of Blood HQ and report to Lehas.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11172@2232",
   "offset": 2232,
   "jp": "バイルックスで水の欠片の情報を$n調べてみよう。",
-  "en": "",
+  "en": "Let's go to Bairux and look for information on the Water Fragment.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11172@2780",
   "offset": 2780,
   "jp": "レハスさんに通信で連絡をしてみましょう。",
-  "en": "",
+  "en": "Let's try contacting Lehas-san over the communicator.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11172@3328",
   "offset": 3328,
   "jp": "紅の旋風本部が襲撃された。$nみんな、アジトに戻るぞ。",
-  "en": "",
+  "en": "The Tears of Blood HQ has been raided. Everyone, we're going back to the hideout.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11172@3876",
   "offset": 3876,
   "jp": "本部に帰って被害状況を調べてみよう。",
-  "en": "",
+  "en": "Let's return to HQ and check the damage.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11172@4424",
   "offset": 4424,
   "jp": "エフォートのクリスの家を探して、$nロステインさんに会いに行くよ。",
-  "en": "",
+  "en": "We're going to find Chris's house in Efor and see Rostein-san.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11172@4972",
   "offset": 4972,
   "jp": "プノセン図書館で、情報を$n手に入れられると思います。$n$nレミエと繋がっている砂漠を通って行けますよ。",
-  "en": "",
+  "en": "I believe we can get information at Pnosen Library.$n$nWe can get there through the desert that connects to Remie.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

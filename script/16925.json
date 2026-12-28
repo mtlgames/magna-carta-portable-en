@@ -3,18 +3,18 @@
   "id": "16925@20",
   "offset": 20,
   "jp": "「山・まれにみる幸運」と「山・金しばり」を$n合成すると「地・ささやかな幸せ」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Mountain: Jackpot\" with \"Mountain: Bound\" makes \"Earth: Simple Joy\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16925@9756",
   "offset": 9756,
   "jp": "「火・満たされた世界」と「地・守れない命令」を$n合成すると「江・全ては元に」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Fire: Full World\" with \"Earth: Failed Order\" makes \"Ice: All as It Was\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

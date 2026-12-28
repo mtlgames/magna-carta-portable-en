@@ -3,18 +3,18 @@
   "id": "16909@20",
   "offset": 20,
   "jp": "「江・怒りの鉄拳」と「水・脱がされた鎧」を$n合成すると「水・一人は皆のために」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Ice: Fist of Fury\" with \"Water: Armor Off\" makes \"Water: One for All\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16909@9756",
   "offset": 9756,
   "jp": "「火・動き出す心臓」と「雷・雷鳴のとどろき」を$n合成すると「雷・満ちる心」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Fire: Beating Heart\" with \"Lightning: Thunder\" makes \"Lightning: Fullness\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

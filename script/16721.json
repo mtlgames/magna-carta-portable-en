@@ -3,88 +3,88 @@
   "id": "16721:0",
   "offset": 140,
   "jp": "ほお…こいつらは？",
-  "en": "",
+  "en": "Ohh... And who're these folks?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:1",
   "offset": 158,
   "jp": "ラウルさん、お知り合いですか？",
-  "en": "",
+  "en": "Do you know them, Raul-san?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:2",
   "offset": 188,
   "jp": "俺と同じ流派の奴らだ。",
-  "en": "",
+  "en": "They follow the same style I do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:3",
   "offset": 210,
   "jp": "へえ…ラウルさんの後輩という事ですか？",
-  "en": "",
+  "en": "Oh... Then they'd be your juniors, Raul-san?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:4",
   "offset": 248,
   "jp": "ま、後輩っていうか…　$n昔の弟子が道場を開いたってウワサは聞いたが…",
-  "en": "",
+  "en": "Well, I wouldn't exactly call 'em my juniors... I did hear an old pupil of mine had opened a Dojo, though...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:5",
   "offset": 316,
   "jp": "お弟子さんが道場を作ったなんて、$n一体…何歳の時のお弟子さんなんですか？",
-  "en": "",
+  "en": "A pupil of yours opened a Dojo? Just... how old were you when you taught him?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:6",
   "offset": 388,
   "jp": "…まあ、それはおいといて、アゼル、$nこの道場に挑戦してみたらどうだ？",
-  "en": "",
+  "en": "...Well, never mind that. Say, Azel, why don't you challenge this Dojo?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:7",
   "offset": 456,
   "jp": "僕はまだ実力が足りません。$nそれにラウルさんの流派なら……　$nすごく強いんでしょうね…",
-  "en": "",
+  "en": "I'm still not skilled enough. Besides, if it's your style, Raul-san... they must be terribly strong...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:8",
   "offset": 542,
   "jp": "敵を知り己を知れば百戦百勝！$n天命継心流は確かに強くはあるが、$n使うカンが天と風なのは知ってるだろう？$nそしてお前さんの流星一光流は、$n夜叉モードを使えるんじゃないのか？",
-  "en": "",
+  "en": "Know your enemy, know yourself, and you'll win a hundred battles out of a hundred! Tenmei Keishin is strong, all right, but you know it uses Celestial and Wind Chi, don't you? And you can use Counter mode with Ryusei Ikko, can't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:9",
   "offset": 712,
   "jp": "あ！　そうですね～。",
-  "en": "",
+  "en": "Oh! You're right!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16721:10",
   "offset": 732,
   "jp": "敵がいくら強くても、どんなカンを使うかが$n先にわかっていれば、もう半分は勝利したのと$n同じだろう。ま、とにかく頑張ってこいや！",
-  "en": "",
+  "en": "However strong the enemy is, if you know ahead of time what Chi they'll use, you've as good as won half the battle. Anyway, get in there and give it your best, buddy!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

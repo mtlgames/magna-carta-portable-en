@@ -3,108 +3,108 @@
   "id": "7460@40",
   "offset": 40,
   "jp": "早くこの洞窟を抜け出そう。",
-  "en": "",
+  "en": "Let's hurry and get out of this cave.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@588",
   "offset": 588,
   "jp": "ヤソンロベンを脱出しないと。$nここにいると危険だ。",
-  "en": "",
+  "en": "We have to escape from Yason-Roven. It's dangerous to stay here.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@1136",
   "offset": 1136,
   "jp": "レスターはここからすぐ北にある。$n早く行こうぜ。",
-  "en": "",
+  "en": "Lester's just north of here. C'mon, let's get goin'.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@1684",
   "offset": 1684,
   "jp": "早く宿屋に行って、$nエオニスさんとハレンさんに会いましょう、隊長。",
-  "en": "",
+  "en": "Let's hurry to the inn and meet up with Eonis-san and Haren-san, Captain.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@2232",
   "offset": 2232,
   "jp": "将軍に会おう。$nレスターの西部に連合軍の本部があるはずだ。",
-  "en": "",
+  "en": "Let's see the general. The Alliance headquarters should be in the west part of Lester.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@2780",
   "offset": 2780,
   "jp": "そういやカリンツ、さっき旅館の外で$n連合軍の隊長がお前を探してたんだぜ。$n俺は無視したが…",
-  "en": "",
+  "en": "Oh yeah, Calintz, an Alliance captain was lookin' for ya outside the inn just now. I ignored him, but...",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@3328",
   "offset": 3328,
   "jp": "早く巫者を助け出さないとな。",
-  "en": "",
+  "en": "We have to hurry and rescue the priest.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@3876",
   "offset": 3876,
   "jp": "まだ遠くまでは行ってないはずだ。$n多分レスター渓谷辺りにいるんじゃないか？",
-  "en": "",
+  "en": "They can't have gotten far yet. They're probably somewhere around the Valley of Lester, don't you think?",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@4424",
   "offset": 4424,
   "jp": "早くあのヤソンを捕まえに行こう。$n多分レスター渓谷を南に抜けて、$nヤソンロベンの方に逃げるつもりだろう。",
-  "en": "",
+  "en": "Let's hurry and catch that Yason. He probably means to go south through the Valley of Lester and flee toward Yason-Roven.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@4972",
   "offset": 4972,
   "jp": "旅館に行って、アゼルを治療しないとね。",
-  "en": "",
+  "en": "We'd better get to the inn and tend to Azel.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@5520",
   "offset": 5520,
   "jp": "アグレイアン将軍に会ってみよう。$nリースを連れて来ないと。",
-  "en": "",
+  "en": "Let's go see General Agreian. We need to bring Reith along.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7460@6068",
   "offset": 6068,
   "jp": "アゼルは大丈夫かな…様子を見に行ってみるか。",
-  "en": "",
+  "en": "I wonder if Azel's all right... Maybe I'll go check on him.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

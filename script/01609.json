@@ -3,128 +3,128 @@
   "id": "1609:0",
   "offset": 200,
   "jp": "頼みがあるんだ。",
-  "en": "",
+  "en": "I have a favor to ask.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:1",
   "offset": 216,
   "jp": "頼みだと？$nいきなり現れて、なにを言うかと思ったら…$n何年も顔も見せなかった奴が。",
-  "en": "",
+  "en": "A favor? You show up out of the blue, and that's what you've got to say...? You, who haven't shown your face in years?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:2",
   "offset": 298,
   "jp": "あぁ、遠慮してたんですよ。$nまた、どっかの女と仲良く暮らしてる$nかと思ってたんでね。",
-  "en": "",
+  "en": "Yes, well, I was being considerate. I thought you might be living happily with some woman or other again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:3",
   "offset": 382,
   "jp": "フン。$n…で、なんだ？$n頼みっていうのは。",
-  "en": "",
+  "en": "Hmph. ...So, what is it? This favor of yours.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:4",
   "offset": 424,
   "jp": "飛行艇が、必要なんだ。",
-  "en": "",
+  "en": "I need an airship.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:5",
   "offset": 446,
   "jp": "なんだと！？",
-  "en": "",
+  "en": "What did you say!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:6",
   "offset": 458,
   "jp": "それも、砂嵐をくぐりぬけられるほど、$n頑丈なやつさ。",
-  "en": "",
+  "en": "And a sturdy one at that. Sturdy enough to make it through a sandstorm.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:7",
   "offset": 510,
   "jp": "ここにはない。$nわかったら、出て行け。",
-  "en": "",
+  "en": "I haven't got one. Now get out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:8",
   "offset": 548,
   "jp": "まさか、もう作れないってんじゃないだろうね？$n昔は、あんなに熱心に作ってたじゃないか。$n兄さんと一緒に…",
-  "en": "",
+  "en": "Don't tell me you can't build them anymore? You used to be so devoted to it. Together with my brother...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:9",
   "offset": 652,
   "jp": "うるせぇ、この野郎！$nエステインの事を言うんじゃねぇ！",
-  "en": "",
+  "en": "Shut your mouth, you brat! Don't you talk about Estein!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:10",
   "offset": 706,
   "jp": "兄さんが知ったら悲しむよ。$n父さんが飛行艇作りをやめて、酒におぼれて、$n毎日、思い出の中で生きているなんて知ったら…",
-  "en": "",
+  "en": "It'd break my brother's heart if he knew. If he knew you'd given up building airships and spent every day drinking and living in the past...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:11",
   "offset": 822,
   "jp": "お前に、何がわかるってんだ！！$n飛行艇には、これっぽっちも興味がなかったくせに。$n今更のこのこ帰ってきて、作ってくれだと？",
-  "en": "",
+  "en": "What the hell do you know about it!? You never had the slightest bit of interest in airships. And now you come strolling back and tell me to build you one?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:12",
   "offset": 944,
   "jp": "父さん…$n父さんこそ、俺なんか必要なかっただろ？$n$nできのいい兄さんがいたんだから。$nいくら教えてもなにもできない不器用な弟より、$n可愛いのは当たり前だよな。",
-  "en": "",
+  "en": "Father... You never really needed me, did you?$n$nYou had my brother. He was good at everything. Of course you loved him more than his clumsy little brother. No matter how much you taught me, I couldn't do anything right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:13",
   "offset": 1102,
   "jp": "…ワシのせいだと言いたいのか？",
-  "en": "",
+  "en": "...You trying to say it's my fault?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:14",
   "offset": 1132,
   "jp": "ちがうよ。$n俺だって、父さんが教えてくれたことを$n一生懸命覚えようとした。でも…$nいつからか、父さんは教えてくれなくなった…$n兄さんとの飛行艇作りに忙しくなってね。",
-  "en": "",
+  "en": "No. I tried as hard as I could to learn what you taught me, too. But... at some point, you stopped teaching me... You were too busy building airships with my brother.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1609:15",
   "offset": 1296,
   "jp": "…もういい。明日ふたりだけで話そう。$nそれで文句ねえだろ？　だから今日はもう寝ろ。",
-  "en": "",
+  "en": "...Enough. We'll talk tomorrow, just the two of us. That suit you? Now go to bed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

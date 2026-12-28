@@ -3,41 +3,41 @@
   "id": "15229:0",
   "offset": 464,
   "jp": "カンが正常に流れておりません。",
-  "en": "",
+  "en": "The Chi is not flowing as it should.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:1",
   "offset": 494,
   "jp": "数名でその理由を調べていますが、$n神器と関連があるという事だけ、$n明らかになっています。",
-  "en": "",
+  "en": "Several of us are looking into the cause, but all that has come to light is that it is connected to a Sacred Relic.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:2",
   "offset": 582,
   "jp": "しかし、それを知った者達はみな行方が$nわからなくなっています。$nみなどこへいったのでしょう？",
-  "en": "",
+  "en": "And yet everyone who has learned of it has gone missing. Where could they all have gone?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:3",
   "offset": 674,
   "jp": "自然界のカンが乱れる事は、危険です。",
-  "en": "",
+  "en": "It is dangerous for the Chi of the natural world to be disturbed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:4",
   "offset": 710,
   "jp": "自然の秩序がくずれたら、$n荒廃した世界に変わってしまうでしょう。",
-  "en": "",
+  "en": "If the order of nature collapses, the world will be turned into a wasteland.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:5",
@@ -52,256 +52,256 @@
   "id": "15229:6",
   "offset": 775,
   "jp": "未確認の情報ですが、四天王の間に内紛が$n起こるかも知れないそうです。",
-  "en": "",
+  "en": "This is unconfirmed, but they say infighting may break out among the Four Warriors.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:7",
   "offset": 843,
   "jp": "もちろん、ヤソンの内紛は$nもう数十年も前からウワサになっていましたが。",
-  "en": "",
+  "en": "Of course, there have been rumors of infighting among the Yason for decades now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:8",
   "offset": 913,
   "jp": "今回も、残念ながらデマで終わるかも$n知れませんがね。",
-  "en": "",
+  "en": "Sadly, this one may turn out to be just another false rumor, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:9",
   "offset": 965,
   "jp": "アグレイアン将軍に大巫女様と同じだけの$n神力を期待するのは、無理ですよね。",
-  "en": "",
+  "en": "I suppose it is too much to expect General Agreian to have the same divine power as the Grand Priestess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:10",
   "offset": 1039,
   "jp": "神力は、子孫に無条件で$n受け継がれるものではありませんから。",
-  "en": "",
+  "en": "Divine power is not something that is automatically passed down to one's descendants, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:11",
   "offset": 1099,
   "jp": "でも正直なところ、将軍が大巫女様の後を$n継ぐに十分な能力を持っていてくれたらと$n考えてしまいます。",
-  "en": "",
+  "en": "But to be honest, I cannot help wishing that the General had enough of that power to succeed the Grand Priestess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:12",
   "offset": 1197,
   "jp": "何かの情報を得た人達が、$nどんどん失踪しているそうです。",
-  "en": "",
+  "en": "It seems that people who come upon certain information are disappearing, one after another.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:13",
   "offset": 1253,
   "jp": "すごい情報を手に入れたという報告のあと、$n急いで帰還しようとした人達が$nみな消えてしまったのです。",
-  "en": "",
+  "en": "They reported that they had obtained some incredible information and were hurrying back, and then every one of them vanished.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:14",
   "offset": 1351,
   "jp": "一体、どこで情報が漏れているのでしょうか。",
-  "en": "",
+  "en": "Where in the world is the information leaking from?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:15",
   "offset": 1393,
   "jp": "全ての人間がアグレイアン将軍に協力すれば…",
-  "en": "",
+  "en": "If every human being were to cooperate with General Agreian...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:16",
   "offset": 1435,
   "jp": "我々は、すぐにでもこの戦争を$n終わらせられるかも知れません。",
-  "en": "",
+  "en": "Then we might be able to end this war in no time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:17",
   "offset": 1495,
   "jp": "でも、みんな自分の事で頭が一杯のようです。",
-  "en": "",
+  "en": "But it seems all anyone can think about is themselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:18",
   "offset": 1537,
   "jp": "アマバト大寺院の装備屋",
-  "en": "",
+  "en": "Great Temple of Amabat Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:19",
   "offset": 1559,
   "jp": "聖なるアマバト大寺院は身を守るための$n護身具も販売しております。",
-  "en": "",
+  "en": "The holy Great Temple of Amabat also sells protective gear, so that you may defend yourselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:20",
   "offset": 1623,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:21",
   "offset": 1683,
   "jp": "聖なるアマバト大寺院の装備屋",
-  "en": "",
+  "en": "Holy Great Temple of Amabat Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:22",
   "offset": 1711,
   "jp": "アマバト大寺院の道具屋",
-  "en": "",
+  "en": "Great Temple of Amabat Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:23",
   "offset": 1733,
   "jp": "聖なるアマバト大寺院はあなた方を歓迎します。$n何がご入用ですか？",
-  "en": "",
+  "en": "The holy Great Temple of Amabat welcomes you. What do you require?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:24",
   "offset": 1797,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:25",
   "offset": 1823,
   "jp": "聖なるアマバト大寺院の道具屋",
-  "en": "",
+  "en": "Holy Great Temple of Amabat Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:26",
   "offset": 1851,
   "jp": "アマバト大寺院の占い屋",
-  "en": "",
+  "en": "Great Temple of Amabat Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:27",
   "offset": 1873,
   "jp": "あなた方の未来について占って$n差し上げましょうか。",
-  "en": "",
+  "en": "Shall I tell you what your future holds?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:28",
   "offset": 1923,
   "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
-  "en": "",
+  "en": "I pray that good fortune will be with you on the journey ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:29",
   "offset": 1985,
   "jp": "アマバト大寺院の工房",
-  "en": "",
+  "en": "Great Temple of Amabat Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:30",
   "offset": 2005,
   "jp": "危険な任務を行う巫女様達のために$n装備を作らせて頂いております。",
-  "en": "",
+  "en": "We have the honor of making equipment for the Priestesses who undertake dangerous missions.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:34",
   "offset": 2069,
   "jp": "より強力な装備がご入用でしたら、いつでもお越し下さい。",
-  "en": "",
+  "en": "Should you need stronger equipment, please come at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:31",
   "offset": 2123,
   "jp": "聖なるアマバト大寺院の$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of the Holy Great Temple of Amabat",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:32",
   "offset": 2157,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:33",
   "offset": 2175,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:35",
   "offset": 2199,
   "jp": "この門は一度も、$n開けられた事がないそうです。",
-  "en": "",
+  "en": "They say this gate has never once been opened.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:36",
   "offset": 2245,
   "jp": "中に何があるのか、私も気にはなりますが…",
-  "en": "",
+  "en": "I'm curious about what's inside myself, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15229:37",
   "offset": 2285,
   "jp": "ラドリンヌ様のご命令で、$n許可なしには誰も入れません。",
-  "en": "",
+  "en": "By order of Ladrinne-sama, no one may enter without permission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

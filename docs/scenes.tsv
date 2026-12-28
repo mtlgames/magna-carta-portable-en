@@ -1,0 +1,892 @@
+356	0-15 ?unnamed narrator (monologue)	-	KOREAN, not Japanese: reminiscing lines about waiting to meet someone again; looks like unused/placeholder text.	any
+357	0,2,4-6,8,13,15,17-18,20-21,24-25,27-28,30-31 Calintz; 1,3,7,9-12,14,19,22-23,26,29,32 Reith	?Yason Roben	Calintz meets amnesiac Reith, takes her for an Amabat priestess and names her (early draft).	early: after the failed operation; draft of 1965
+358	0-5,11 ?enemy officer (m, ?Azhadi); 6 ?Azel; 7 ?Calintz; 8,9,12 ?Reith; 10,14 ?dev joke	-	KOREAN debug/draft text: enemy threatens to send their heads to Lester; line 10 is a developer joke about when Magna Carta releases.	any; draft of 2123
+419	4 ?Tears of Blood member (?Azel)	-	Single shout "Captain!" to Calintz.	any
+432	0,9,11,13,15,18,21,23 Reith; 5-8,10,12,14,16-17,19-20,22 Calintz	?Yason Roben	First meeting with Reith, older draft (name written リス).	early: after the failed operation; draft of 1965
+443	0 ?Tears of Blood member	-	KOREAN, not Japanese: "Captain!!!" (대장).	any
+453	0,2,12,14,16-17 Reith; 1,13,15 ?Calintz; 3-11 book (diary, m writer)	cave	Reith borrows clothes left in a cave; a diary shows a Dark Yason (written 闇のエルフ, "dark elf") left them as a last gift to his human-side lover Arian.	after Reith joins; draft of 1005 and 1970
+1005	0-3,14,16-17 Reith; 4-12 book (diary, m writer); 13,15 ?Calintz	cave	Same diary scene: writer abandoned the Dark Yason for the humans and left a yellow dress for Arian, a woman who always dressed like a man.	after Reith joins; same as 453
+1202	0-2 old man; 3-5 villager (?boy/m); 6-8 villager (m); 9-10 villager; 11 old man; 12-13 equipment shopkeeper; 14 shout (shop); 15 sign (notice); 16,18 sign (shop name); 17 sign (ad); 19-21 blacksmith/weapon seller (m); 22 item shopkeeper	rural village protected by Agreian	Town NPC chatter: General Agreian, Magna Carta legend of a girl making rain with her late father's knife, Queen Amila masked since a battle wound.	early (Amila still rumoured masked)
+1205	0-1 rough rival hunter (m); 2 ?Haren	-	A rival mocks the party for trying to catch a Horngiga (monster) and challenges them.	any (side quest)
+1240	1,1 system (two @ tables share this key)	-	Dialogue-window preview test strings.	any
+1607	0,2 ?party member (?Reith); 1,3 Chris	Chris's home (Rostein's)	Chris brings the party to his own house and greets his father.	mid: airship quest
+1608	0,3,5,7,9? Rostein; 1,4,6,8 Chris; 2 Angela (f, in Rostein's dream)	Chris's home	Chris wakes his womanizing father from a dream; line 8 is sarcasm (late mother cannot rest in peace thanks to his affairs).	mid: airship quest
+1609	0,2,4,6,8,10,12,14 Chris; 1,3,5,7,9,11,13,15 Rostein	Chris's home	Chris asks his estranged father for an airship able to cross sandstorms; they quarrel over dead elder brother Estein.	mid: airship quest
+1617	0,2,4,6-10 Chris; 1 ?Eonis/?Reith (f); 3,5 Azel	Chris's home	Chris explains Estein died on the first flight of "Rosty 27", after Chris had jealously wished it would fail.	mid: airship quest
+1618	0,2,5-6 Chris; 1,3-4 Rostein	Chris's home	Rostein needs about ten Omalev feathers to build "Rosty 28" and sends Chris to hunt the creature.	mid: airship quest
+1619	0,2 Rostein; 1 Chris; 3 ?Reith/?Eonis (f); 4 ?Haren	Chris's home/workshop	Building the airship; someone worries it will crash again.	mid: airship quest
+1620	0,2,4 Rostein; 1,3,5-6 Chris; 7,13 ?Haren; 8 Calintz; 9,12 Azel; 10 ?Chris; 11 ?Eonis (f)	Chris's home/workshop	Nobody wants to test-ride the new airship until Calintz volunteers and the others follow.	mid: airship quest
+1644	0,2,4,6,9,11,13,15,17 Sdei; 1,8,14,16 Rianna; 3,5 Reith; 7,10 Justina; 12 ?Calintz	-	Sdei, smooth and polite, thanks the party for saving him from being mistaken for Yason; Rianna asks about a grinning pretty-boy adventurer who studies Kan/Carta (her wandering husband).	mid: after Justina and Rianna join
+1907	0-1,3-4,6,8,10,12,14 Calintz; 2,5,7,9,11,13 Reith	?Lester	Calintz tells Reith he killed the Yason (a lie) and they argue over whether all Yason must die.	early; draft of 2146
+1930	1-19 member NPCs (mixed; 10-12 nervous ?f; 16-18 f); 20-23 workshop owner (m); 24-26 member (m)	Tears of Blood headquarters	HQ chatter: Kan storms, General Tazma, Orha leads the Four Warriors and summons a huge crow familiar, Lehas is so cool the meeting room freezes (joke).	mid
+1932	78-115 townsfolk (mixed; 93-95 wife; 99-101 f); 116-117,122-124 sign (shop labels); 118-121 shopkeeper; 125-127 Aja Wing attendant; 128-136 townsfolk/visitors; 137-139 rude shop heir (m)	Notia	Notia NPC chatter: Aja Wing air service, Red Moon mercenaries and captain Kalis, mage Lizette assassinated by a masked person, Galut leader once called the "Blue Fox".	mid
+1936	0 General Tazma; 1 Agreian	-	Tazma refuses Calintz's greeting (line has a muttered thought about the "brat"); Agreian tells him to retreat if it gets dangerous.	early: before the great magic; draft of 1955/1956
+1939	0-17 townsfolk (mixed); 18-21 sign (shop labels); 22-25 shopkeeper; 26-28 Grange jeweller; 29-31 dojo keeper (m)	Remie (Maracatte)	Remie chatter: Dr Bronx has a twin doctor brother; Grand Priestess Ladrinne's son by General Cid is Agreian.	mid
+1953	0,4,6,8 Calintz; 1 Haren; 2 ?Eonis; 3,7 ?Azel; 5 ?Chris; 9-10 ?Calintz and ?Haren	Tears of Blood headquarters or camp	Calintz briefs the unit to guard the mages during the secret great-magic operation; the last exchange is two people each still searching for someone.	early: before the great magic
+1954	0,2-4,6-7,9-10,12 ?unnamed talker (rough); 1,5,8,11 ?unnamed listener	-	Exposition on Yason, their Bindi tattoos, the Light Tree, Eight Heroes and Blast Worms; listener only says "Huh" until scolded.	early: before the great magic
+1955	0,2,4,6,8 Tazma; 1,3,5,7 Calintz	Alliance camp	Tazma berates Calintz for thrashing Alliance soldiers at the Sobon victory feast and leaving without permission; Calintz's politeness is barbed.	early: before the great magic
+1956	0,2-3,5,7,9,11-12 Agreian; 1,4,6,8,10,13 Calintz	Alliance camp	Agreian (hiding that he is Neikan) sees Calintz off and warns him not to overdo it; the "old general" is Tazma, the Golden Lion.	early: before the great magic
+1957	0 ?mage (Baiel); 1 Calintz	-	A client thanks them for taking the escort job.	early: great magic operation
+1958	0,2,4,6 Orha; 1,3,5 Calintz	Yason Roben	Orha confronts Calintz and says the Queen already knows the humans' plan and will block the great magic.	early: great magic operation
+1959	0,2,6 ?Azel; 1,3,5 ?mage (m); 4 ?Haren; 7 ?soldier; 8 ?Eonis; 9 Calintz	Yason Roben	The great magic fails and rebounds, blocked by Amila using the Magna Carta; Blast Worms attack and Calintz orders retreat to Lester.	early: the failed operation
+1960	0,2,4,6 Mano (child); 1,3,5,7 ?teacher (?Zekart/?Freya)	-	Flashback: young Mano (Calintz) asks about the Magna Carta and revenge on the Yason.	flashback to childhood
+1963	0,3,5-6,8,10 Mano; 1 ?teacher (f, ?Freya); 2 Hugo; 4,7,9 ?child girl (?Amila); 11 ?Haren	?Fuget Woods	Childhood fragments (girl gets angry at mention of Hugo); line 11 is a separate adult line seeking a Yason with a black butterfly Bindi on the left arm.	flashback
+1964	0,7,9,11,14,18 Calintz; 1,3,6,8 Haren; 2,4 ?Eonis; 10,12-13,15 ?Azel	bridge	Haren recognises the girl whose familiar killed Felicia and refuses to leave; Calintz stays behind on the collapsing bridge (18 is a thought).	early: retreat after the failed operation
+1965	0,2,4,9,11,13,15,18,21,23 Reith; 1,3,5-8,10,12,14,16-17,19-20,22 Calintz; 24 ?	?Yason Roben	Calintz wakes, draws his sword by reflex on the woman who healed him, and names her Reith.	early: after the failed operation
+1969	0 ?Four Warrior (?Roxy); 1,3 Calintz; 2 Haren	bridge	Enemy blocks escape with the familiar Steel Heart; 3 is a thought that its weight will break the bridge.	early: retreat
+1970	0,2,4,6,8 Reith; 1,3,5,7 Calintz; 9-13 book (diary of Biryu Escrano)	cave	After reading the diary Calintz tells Reith to keep the dress; writer betrayed the only friend who understood him.	after Reith joins; same as 1005
+1972	0 ?Yason soldier (m); 1 -; 2,4,6 Reith; 3 Haren; 5,7 Calintz	-	Reith naively asks enemy Yason if they are lost too; they are after the party.	early: with Reith
+1973	0,6 Yason soldier (m); 1,3,5,8,11 Reith; 2,4,7,9-10,12 Calintz	-	Reith wants to treat wounded Yason; Calintz forbids it and says trusting one once made him regret it terribly.	early: with Reith
+1977	0 Calintz; 1 Reith	cave	They find someone's old dwelling; Reith has borrowed clothes from it.	after Reith joins
+1983	0-1,3,5,8 Lehas; 2 Calintz; 4,6 Chris; 7 Reith	Tears of Blood headquarters	Lehas asks about unexplained payments from the General; Chris covers with a "secret mission" story (they hide the truth about Reith).	after Reith is handed to the unit
+1984	0,3 Azel; 1,6,9,11-12,16 Chris; 2 ?Eonis; 4,14,17 Haren; 5,8,10,13,15 Rianna; 7 ?Reith	-	Reith seems to have lived near Fuget Woods, Calintz's home; Rianna, married three years and looking for her husband, joins.	mid: Rianna joins
+1985	0,3 Haren; 1 ?Eonis; 2,6 Lehas; 4 Azel; 5 Calintz	Tears of Blood headquarters	Sent to Milna (to keep out of Tazma's sight); Lehas resents being left out of decisions.	after the Lester jail affair
+1986	0-1,3,5,7-8,10,23 Calintz; 2,4 wounded soldier (m); 6,9,11,13,15,18,20,22 ?Eonis; 12,14,16 Haren; 17,19,21 Lehas	Tears of Blood headquarters	A dying soldier reports Reith taken on Mount Raede; Calintz rushes off and the others follow, Lehas covering Milna.	after Reith leaves with the escort
+1987	19,21-22 ?Eonis; 20,23 Calintz; 24 Chris	-	A woman member catches up, saying Lehas pushed her to come; Chris jokes about rescuing the princess with "Maya-tan".	during Reith rescue
+1988	4 ?Calintz; 5 ?Eonis; 6 ?Haren	Mount Raede	They find a dead body and guess she fled into the mountain.	during Reith rescue
+1989	0-2,4,6 Lehas; 3,5,7 Chris; 8 Azel; 9 Haren; 10 Calintz; 13 ?Lehas	Tears of Blood headquarters	Lehas passes a Maracatte Liberation Front request to find a Yason spy; they decline for the "secret mission" and Calintz says it is too early to tell her.	after Reith is handed to the unit
+1990	0,2,4,6,8,10-12,14,16,18 Lehas; 1,3,5,7,9,13,15,17 Reith	Tears of Blood headquarters	Lehas comforts Reith: Haren lost his lover to Yason, she lost her captain (someone dear) at Hargon, not all Yason are evil.	mid: Reith at HQ
+2102	0 ?villager/?Azel; 1-2 child Reith (memory); 3 Azel; 4,6 Reith; 5,7 Rianna	Fuget Woods	Ruins of Fuget Woods, destroyed by Yason ten years ago; Reith recalls asking her papa to live there; Rianna hoped to run into her husband.	mid: after Rianna joins
+2118	0,2,4,6,8 Reith; 1,3,5,7 Calintz	-	Calintz takes Reith to Galut and Amabat; she is frightened by how he changes when fighting Yason.	early
+2119	0,2 ?unnamed man (enemy, ?masked group); 1 ?silent companion	Mount Raede	Speaker concludes the object they seek is on Mount Raede and it will not be stolen.	mid
+2120	0-1 Yason soldier (m, mocking)	-	Yason soldiers corner fleeing humans.	early: retreat
+2122	0,2 enemy officer (m, ?Azhadi); 1,3,5,7,9 Calintz; 4,6,8 Reith	-	Calintz tells Reith to run when fighting starts and promises to follow.	early: before reaching Lester
+2123	0-2,6 enemy officer (m, ?Azhadi); 3 ?Calintz; 4 Azel; 5 Chris	-	Chris swoops in to rescue them just as the enemy threatens to send their heads to Lester.	early: before reaching Lester
+2124	0,5,7,11,13,16,18 Chris; 1,3,9,17 Azel; 2,4,8,12,15 Calintz; 6,10,14 Reith	aboard Chris's airship "Chris the Great No. 22"	Reunion aboard; Reith introduces herself, Chris flirts, the airship starts smoking.	early: rescue
+2125	0,2,4 Azel; 1,3,9 Chris; 5 ?; 6,8 Calintz; 7 Reith	near Lester	Crash-landing aftermath; boosters backfired, Lester is close.	early: rescue
+2126	0,13,18,22 Azel; 1,3,5,20 Reith; 2,4,6,9-11,15,21 Alliance soldiers (m; 15 from Ineid Village); 7 ?; 8,12,17 Calintz	Lester	Soldiers taunt the Tears of Blood over the failed operation; one blames them for Ineid Village being burned (Yason set the fire).	early: arrival at Lester
+2127	0,3,8,11,17 Eonis; 1,4,6,18 Calintz; 2,5,7,14,16 Haren; 9 Azel; 10,12-13,15 Reith	Lester inn	Haren punches Calintz for the reckless bridge stunt; Reith keeps repeating her new name.	early: arrival at Lester
+2128	0,2,4,6-7 Agreian; 1,3,5 Calintz	Lester	Agreian is relieved Calintz is alive and suggests Reith be treated at Amabat; his mother (Ladrinne) would know her.	early: arrival at Lester
+2129	0 ?Calintz	-	Waves of enemies; "they won't let an ant through to Galut".	early
+2130	0,2-3,5 Alliance officer (m); 1,4 Calintz	Lester	Officer asks them to meet a late shaman (巫者) coming from Amabat through Lester Forest.	early: Lester
+2131	0,2,6 Calintz; 1 shaman (巫者); 5 ?Eonis	Lester Forest	Calintz escorts the shamans and fights off attackers.	early: Lester
+2132	0,2 Calintz; 1,4 Alliance officer (m); 3 shaman	Lester	Delivery and pay; officer says the unit returns courtesy for courtesy.	early: Lester
+2133	0,2,4 soldier A (m); 1,3 soldier B (m); 7 -	Lester	Soldiers gossip that a captured Blast Worm is a Four Warriors spy who will be beheaded after interrogation.	early: Lester
+2134	0 ?teacher; 1-2 ?students	-	A lesson/practice ends with thanks.	any
+2135	0-1 ?	-	Cries of pain only.	any
+2136	0,5,7 Azel; 1,3 Calintz; 2 ?Chris; 4 Eonis; 6 Haren	Lester	Reith is reported abducted by the Yason met at the entrance to Lester.	early: Lester
+2137	0,2-3,5-6 weapon peddler (m, sly, ?Astal); 1,4 Calintz	Lester	Nosy merchant probes about the unit's missions and jokes about Calintz and Tazma not getting along.	early: Lester
+2138	0 Eckran (Yason m); 1 Minet (Yason f); 2 Calintz; 3 Reith; 4,6 Chris; 5 ?Haren	-	The two Yason argue over keeping the hostage Reith; the party arrives.	early: abduction
+2139	0 ?Eonis; 1 Reith; 2 Haren; 3 Azel; 4 ?; 5 Calintz	-	Reith apologizes for causing trouble; Haren is angry.	early: abduction
+2140	0-1,6,20,22 Alliance soldiers (m); 2 ?Haren; 3 ?Chris; 4,8,25,27,29 Agreian; 5,9-11,14-15,23,26,31-32 Calintz; 7 ?Azel; 12,21 Reith; 13,16-17,19,28,30 Tazma; 18 ?Azel	Lester	Reith is accused of freeing a Yason prisoner; Calintz offers to recapture him to clear her and Agreian backs him (7 is sarcasm: soldier acts differently before generals).	early: Lester jail affair
+2141	0,2 Minet; 1,3 Eckran; 4 -	-	Minet says "that person" ordered the human woman brought back unharmed.	early: escape
+2142	0 Eckran or Minet; 1 Calintz; 2 Minet	-	Calintz asks why they tried to take Reith.	early: escape
+2143	0,4-5,7 Minet; 1 ?Haren; 2,6 Eckran; 3,8 Calintz; 9 Azel	-	Minet was ordered to rescue Eckran or kill him; she blows them both up, trying to take the party with them.	early: jail affair end
+2144	0,8 ?Haren; 1,6 ?Eonis; 2,4,7 Azel; 3,5,9 Calintz	-	Azel is badly wounded shielding Calintz and they head back to Lester.	early: jail affair end
+2145	0,2,4-5,7 Minet; 1,3,6 Eckran; 10 -	-	Minet finds Eckran; he says Reith is an Amabat priestess held only as hostage.	early: escape
+2146	0-1,3-4,6,8,10,12,14 Calintz; 2,5,7,9,11,13 Reith	Lester	Calintz lies that he killed the two Yason and tells Reith that even Yason children will take up swords.	early; same as 1907
+2147	0,2,4 Calintz; 1,3,5 Eonis	Lester infirmary	Eonis reports on Azel and suggests going back to HQ; Calintz takes over the watch.	early: after Azel is wounded
+2148	0-2,4,6-7 Eonis; 3,5 Reith	Lester inn	Eonis explains Calintz lied about killing the Yason so Reith would face reality sooner.	early: after Azel is wounded
+2149	0,2-5,7,9,11 Reith; 1,6,8 Calintz; 10,12 Azel	Lester infirmary	Reith says she knows the truth and wants to find a way to end the war; Azel interrupts from his bed.	early: after Azel is wounded
+2150	0,2,4 attendant (Yason); 1,3,6 the Queen (?Serina posing as Amila); 5,7-8,10-11 ?Orha; 9 ?another Four Warrior	Yason capital Ependard	The Queen is to appear bark-skinned from Amute disease, presented as the price of blocking the great magic; there is a further secret.	early: meanwhile after the great magic
+2151	0 the Queen (?Serina as Amila); 1,3,5 ?Azhadi; 2,4,6,9 ?Carian	Ependard	The Four Warriors react gleefully to the Queen's Amute disease; succession candidates will court them.	early: follows 2150
+2152	0 Calintz; 1 Chris; 2 Haren	Lester	Azel is recovering; they look for work so Lehas won't scold them.	early: after Azel is wounded
+2153	0,3,6,8 Tazma; 1,4,10 Calintz; 2,5,7,9 Agreian	Lester	Calintz reports the captured Blast Worm died by self-destruction; Agreian has Reith released over Tazma's objections.	early: jail affair end
+2154	0 Alliance soldier; 1 Calintz	Lester	Agreian is waiting at the inn.	early: Lester
+2155	0,2-3,5,7-8,10,12 Agreian; 1,4,6,9,11 Calintz	Lester inn	Agreian sends the unit to Milna and arranges an escort to take Reith to Amabat.	early: after jail affair
+2156	0,2,4,6,8,10,12 Calintz; 1,3,5,7,9,11 Reith	Lester	Calintz says goodbye: the soldiers will take her to Amabat.	early: parting
+2157	0,5,7 Eonis; 1,8 Calintz; 2 Chris; 3 Azel; 4,6 Haren	Lester	Members regret Reith leaving; 5 says Reith resembles Felicia (to Haren, who snaps back in 6).	early: parting
+2161	0,2,4,7,10,12,14,16 Mano; 1,3,5-6,8-9,11,13,15 unnamed child girl (boyish speech, ?Amila)	forest (?Fuget Woods)	Flashback: a tough girl teases crying Mano, trains him, and will tell her name only if he beats her.	flashback
+2163	0,2,4,6,8 Chris; 1 Azel; 3,5,7 Haren	Tears of Blood headquarters	Chris fusses over mute Maya as her self-appointed "papa"; Haren mocks him.	any (HQ)
+2165	0,2,4 Lehas; 1,5 ?Eonis; 3 Chris; 6 Calintz	Tears of Blood headquarters	Return from a job; Lehas complains funds were running short.	any (HQ)
+2166	0,2,6,8,10 weapon peddler (m, ?Astal); 1,7,9 ?Haren; 3-4 system (marked 削除予定, to be deleted); 5 ?Calintz	Amabat Highway	Roadside weapon merchant gives his pitch and asks about their mission.	mid
+2167	0,3,5 Yason soldier; 2,4 Yason officer	Mount Raede	Orders to capture the woman (Reith) unharmed or be punished.	during Reith abduction
+2168	0,4 ?Haren; 1,3 Yason soldier; 2 Calintz	Mount Raede	The party catches Yason searching for a human woman.	during Reith rescue
+2169	0 Reith; 1 Alliance soldier	Lester	Reith learns the Tears of Blood already left.	early: after parting
+2170	0 ?Chris; 1 ?Eonis; 2 Azel	Mount Raede	Remarks on the terrible weather, like this for over ten years.	during Reith rescue
+2171	0,3 Calintz; 1,4 Yason soldier	cave on Mount Raede	Calintz says he has come to take the woman back.	during Reith rescue
+2172	0,2,4 Calintz; 1,3,5,7 Yason soldier; 6,8 Haren	Mount Raede	Interrogation reveals Roxy gave the order; Haren says "good timing" because she is Felicia's killer.	during Reith rescue
+2173	0,2 Yason soldier; 1 Haren	Mount Raede	Haren calls them small fry.	during Reith rescue
+2174	0,2,4,7,9 Reith; 1 ?Eonis; 3,8,10 Calintz; 5 Chris; 6 Azel; 11 ?Calintz	cave on Mount Raede	Reunion with Reith; a shout of "Reith!" as something happens.	during Reith rescue
+2175	0,2,4,7,11,13,16,18 Roxy; 1,3,5-6,8,12,19 Haren; 9 ?Eonis; 10,14 Reith; 15,17 ?; 22 system (dev note); 44 ?	Mount Raede	Haren confronts Roxy over Felicia (only her arm was found); Roxy's familiar poisons Reith and she has no antidote; 16 is Roxy's thought.	during Reith rescue
+2176	0-3 ?Calintz and members; 6 system (dev note)	Mount Raede	Reith has a high fever; they rush her to Amabat.	after 2175
+2177	0,2,6 Calintz; 1,3 Yason soldier; 4 Azel; 5 Chris	Mount Raede	Interrogating a Yason about why they want Reith; another heads to Raede.	during Reith rescue
+2178	0,4 Calintz; 1 masked man (?Turvo); 2 Haren; 3 ?Eonis	Amabat Highway	Masked attackers try to eliminate the party; getting Reith treated comes first.	after 2175
+2179	0 ?priestess/nurse (f)	Amabat Grand Temple	Staff takes in the patient.	after 2175
+2182	0,2 Calintz; 1 Ladrinne	Amabat Grand Temple	Ladrinne takes over Reith's treatment.	after 2175
+2184	0,2 ?priestess (f); 1 Calintz	Amabat Grand Temple	Told treatment is done and to visit the sickroom.	after 2182
+2185	0 ?masked enemy; 1 ?Calintz	-	Enemy vows to kill them all.	mid
+2186	0,2,6,8,11,20 Reith; 1,13-14 Calintz; 3,16,19,21 Eonis; 4,10,12,18 Haren; 5,9,17 Chris; 7,15 Azel; 46 ?	Amabat sickroom	Reith is not a priestess after all; Calintz keeps her in the unit, threatening to leave with her if anyone objects.	mid: at Amabat
+2187	0,2,4,6,8,10 Lehas; 1,3,5,7,9 Calintz	Amabat (by communication)	Lehas reports Milna was overrun by monsters and rebukes Calintz as a captain; see Agreian on the temple 2F.	mid: at Amabat
+2190	0-1,3,5-6 Agreian; 2,4 Calintz; 7 soldier	Amabat Grand Temple	Angry Agreian arrests Calintz for disobeying the Milna order; Calintz takes sole blame.	mid: at Amabat
+2193	0,2,4,6,9,11,13,15 Calintz; 1,3,5,7-8,10,12,14,16 Ladrinne	Amabat Grand Temple	Reith cured herself with divine power; she is not an Amabat priestess; Ladrinne teases Calintz about caring for her.	mid: at Amabat
+2194	0,2 Calintz; 1 masked intruder; 3 Reith; 4 Azel; 5 Haren	Amabat Grand Temple	Intruder wanted the shard and offers Calintz death over a painful truth.	mid: at Amabat
+2195	0,2,4 Hugo (child); 1,3 Mano (child); 14 -	-	Flashback: the boys exchange most treasured things as proof of friendship.	flashback
+2196	14,16,18-19,21-22,24 Agreian; 15,17,20,23,25 Calintz; 27 system (dev note)	Amabat Grand Temple	Agreian shows the dagger and says he is Hugo, Ladrinne's son, asking to be called by that name in private (hides that he is Neikan).	mid: at Amabat
+2198	31,33,35,37-38,40,42,44-45,47,49-52,54,59,61 Agreian; 32,34,36,39,41,43,46,48,53,55,58,60,62 Calintz	Amabat Grand Temple	Agreian warns of a secret society and spy, and reveals the Thunder Shard is a Light of Salvation; teacher Freya was killed by Yason (as he tells it).	mid: follows 2196
+2199	21,24,26,36 Justina; 22-23,25,28-29,31,33,35,38 Ladrinne; 27 attendant; 30 Reith; 32,34,37,39 Calintz; 41 system (dev note)	Amabat Grand Temple	Ladrinne wants Reith as a Grand Priestess candidate and assigns Justina to help recover her memory.	mid: Justina joins
+2201	0,2,11 Calintz; 1,3 masked man (?Turvo); 5 system (dev note); 12-13 ?	-	A masked enemy says "so you met my comrades".	mid
+2204	0 Reith; 1 Justina; 2 Calintz	Amabat	Justina will take Reith to Remie for memory treatment.	mid: after 2199
+2211	0,2,4,6,8,10,12 ?Orha; 1,3,5,7,9,11 Roxy	Yason side	Yason commander scolds her for poisoning the human woman and suspects a spy among the Blast Worms; 4 is his thought.	mid: meanwhile after Raede
+2213	0,2,4,6 ?Carian (f); 1,3,5,7 silent listener (?)	-	A Yason woman talks of the Queen's Amute disease and suspects Orha is behind something ("that vixen" cannot defy Orha; who is unclear).	mid
+2214	0 ?Ladrinne	Amabat	"Your mission is very important, be careful."	mid
+2215	0 Justina; 1 Bronx	Remie, Bronx's clinic	Justina greets Dr Bronx, who has read the letter.	mid: memory treatment
+2216	0,2 Justina; 1,3-4,7,9 Bronx; 5,8 Reith; 6 ?Calintz	Remie, Bronx's clinic	Under therapy Reith relives shouting that they must stop it and save everyone.	mid: memory treatment
+2217	0-1,3 Lehas; 2 Calintz	by communication	Calintz says he will return to HQ after Reith's matter; Lehas is glad the General understood.	mid
+2218	0 ?Eonis; 1,13 Haren; 2,12,14 Chris; 3,11,16 Calintz; 15 Azel	-	They decide to research the Eight Heroes at Punosen Library in the Entless Desert.	mid: after 2198
+2219	0,2,4,10,12,37 Calintz; 1,3,5-6,11,13,38 Reith; 7,9 ?teacher (f, ?Freya, flashback); 8 Mano (flashback); 14 Azel; 15 Eonis	Remie	Reith feels like a burden; Calintz comforts her with words borrowed from his master; the others whisper that it is obviously romance.	mid: after memory treatment
+2220	0,2 Haren; 1,3,9,11 Chris; 4,7,27 Eonis; 5,28 Azel; 6,8,10,29 Calintz; 30 Reith	Remie	They choose to fly to Punosen by Aja Wing from Notia and consider leaving Reith with Alex, Bronx's brother.	mid: after 2218
+2221	0 ?Justina; 1 ?Eonis; 2,4,7 Reith; 3,9 Calintz? (3 Haren?); 5,6 Azel; 8,10 Chris	?Malacat (Bronx's house)	Justina says Alex was reached and she will take Reith to Notia; Haren/Calintz coldly says the mercenaries part ways there, Chris flirts with her.	early: after the failed operation, Reith amnesiac
+2222	0,2,5 Calintz; 1,3,6,8 Reith; 7 ?Justina	-	Calintz leaves on an urgent mission he will not explain (it is to kill supposed Yason spies); Reith suspects he hides something.	early: amnesiac Reith with party
+2223	0,2,4 Agreian; 1,3,5 Calintz	-	Agreian orders the Crimson Whirlwind to kill Yason seen near Remie in Malacat before they report back.	early; before 2224
+2224	0 ?disguised envoy (shaman); 1,5,7,9,10,12,16 Calintz; 2,3?,4,6,8,11,13,15,17-19 Reith; 14 Azel	?near Remie, Malacat	Reith shields people who look Yason to the others but are disguised humans; Calintz threatens to cut her down; 14 'the general's orders', 'captain' = Calintz.	early; after 2223
+2225	0,2,4-6,8,10,11 Bronx (doctor, older m); 1,3,7,9 ?Justina	Malacat (Bronx's clinic)	Bronx finds only 10 of 100 of Reith's Kan remain, explaining her childlike regression; refers them to his brother Alex in Notia.	early: before Notia
+2226	0 ?Justina	-	Someone starts to suspect something about Reith.	early
+2227	0 ?Calintz; 1,3,5,6 ?disguised envoys (shamans, look Yason); 2,4,7 Haren	?near Remie, Malacat	Party corners apparent Yason who insist they are human on a secret mission; nobody believes them.	early; before 2224
+2228	0,1,3,5-7 Justina; 2 Calintz; 4 Chris	?near Remie, Malacat	Justina explains they were Radrinne's spies into Yason Rhoben; Reith undid their disguise; 'young lady' = Reith? (4: Chris says he did her wrong, they really looked Yason).	early; after 2224
+2229	0,2,4,6,8,10 Calintz; 1,3,5,7,9,11 Agreian; 13 ?Justina	-	Calintz reports the aborted mission; Agreian accuses him of mixing private feelings; Calintz sarcastically says 'merciful Amabat' only hides what the army also does.	early; after 2228
+2233	0,2,4,6,8,10 Justina; 1,3,5,7,9 Radrinne (high priestess)	-	Radrinne reveals she disguised shaman spies as Yason (they cannot undo it); Justina realizes the Whirlwind was sent after them and follows.	early; before 2227
+2526	0-12 NPC soldiers/townsfolk; 13,14,19 sign; 15-18 shopkeeper/sign; 20 ?; 21-23 ?Haren (member); 24 ?Azel; 25 ?Azel; 26,27 Reith	?army town (Lester)	Town NPC lines about the war, General Tazuma's unpopularity and the spy, plus party small talk with the captain.	early: before/around the great magic (25 heads to the great magic circle)
+2820	0,2,12,14 pursuer (m, Liberation Front); 1,8,10,13,16 chased man (suspect); 3,7,19 ?Rianna; 4 ?; 5 ?pursuer; 6,15 Reith; 9,11,18,20 pursuers; 17 Justina; 21 Rianna	?Malacat	Two Malacat Liberation Front men chase a man they call a half-Yason spy; he denies having a bindi and mocks their torture threat; Reith's group intervenes.	mid: Reith's party
+2832	0 Eonis; 1 ?Calintz; 2 Azel	-	Party discusses preparing for the heat of an active volcano.	mid: before Fayzen volcano
+2864	0,2,6,8 Justina; 1,10 ?Eonis; 3,5,7 Chris; 4,11 Reith; 9 ?Haren; 12 Calintz; 28 ?Chris	?Aja Wing / town	Party splits: Justina escorts Reith; Chris gives a signal flare and flirts; regroup at Whirlwind HQ.	mid: split into two parties
+2890	0,2,4,11,15,16 Reith; 1,3,6,8,10,14 Rianna (ex-mercenary, wife); 5,7,9,12,13 Justina	road to Fugetsurin	Reith invites Rianna along to Fugetsurin (built by the wind hero) over Justina's distrust; 'your husband' studies Kan and cards.	mid: Reith's party
+3133	0 ?Rianna; 1,3,10,12,14-16 Reith; 2,4,6,8,13 ?Justina; 5,7,9,11 Rianna	Fugetsurin	Reith regains a flash of memory; Rianna says her husband once cured a patient shamans could not; Reith vows to recover her memory to end the war (line 1 and 15 same words).	mid: after 2890
+3449	0,2 Reith; 1 Calintz	?dungeon	Reith thinks she came from a room to the left; Calintz notices something on a desk.	any dungeon
+3470	0 ?; 1,2 ?Calintz; 3 Reith	?road to Galut	Blocked-path messages; a different Blast Worm is too dangerous to fight now.	mid
+3479	0,1,8 Calintz; 2 ?; 4-6 dojo master (m?); 7 ?Eonis	field/dojo	Field barrier messages (save Reith, go rest in Lester) and a style dojo master's greetings.	any
+3572	0-15,17-19 NPC townspeople; 16 ?grieving man; 20-22 old man (ex-soldier); 23-33 NPCs/soldiers; 34 ?party member (Azel); 35-41 NPC child (girl); 42-55 shop staff/signs	Lester and other towns	NPC chatter on Amila's Magna Carta, Emon, the Eight Heroes, army infighting, a child waiting for her papa, and Lester shop signs.	mid: after Amila stopped the great magic
+3583	1,3,7,9,12,23 ?Azel; 2,8,15,18,21,24-25,29,31-32,35,37 Calintz; 4-5,10,14,16,19-20,22,39 ?Haren; 6,13 ?Eonis/?Chris; 11,26 ?Chris; 17,27-28,30,33-34,36,38 Eonis	?Tears of Blood HQ / operation site	Party talks before the great-magic operation: Alliance takes credit, HQ is guarded by a maze barrier, and Eonis doubts attacking civilian-filled Epentar with forbidden magic.	early: before the great-magic operation
+3600	1,3,5-6,8,10 Reith; 2,4,7,9 Calintz	-	Amnesiac Reith is anxious; Calintz says follow me.	early: just after meeting Reith
+3602	1-2 ?guard (m)	-	Routine radio report: nothing unusual.	any
+3609	1,3,5,8-9,11,13,15,19,26,30,36,42,49,51,54-55,59,64 ?Haren; 2,10,12,17,20,24,28,32,34,38,43,52,56,61 Calintz; 4,22,31,33,35,37,39,44,46,58 Azel; 6-7,14,40,45,48,50,53,57,60,62 Chris; 16,18,21,23,25,27,29 Eonis; 41,47,63 Maya (silent)	-	Arguments over bringing along amnesiac Reith (Calintz's lifesaver) and over a clash with Alliance soldiers under General Tazma, with Chris and Haren teasing about romance.	early: after meeting Reith
+3622	0-2 ?Calintz	field	Cannot go there yet messages; shamans rescued, return to Lester.	early-mid
+3939	0 ?Eonis; 1,7 Calintz; 2,6,9 ?Justina; 3-5,8,10 Haren	battlefield toward the great magic circle	Field-mode (Counter/Dash, R, rest with square) tutorial before the great magic.	start of game
+4044	1,5,9,13,17,20 choice (player questions); 2-4,6-8,10-12,14-16,18-19,21 ?explainer (polite, ?Azel)	?HQ	Encyclopedia-style Q and A on the Yason, Blast Worms, Amyut disease, Queen Amila, the Four Warriors and familiars.	early: before the Magic Circle operation
+4059	1,4,8,11,15,20 choice (player questions); 2-3,5-7,9-10,12-14,16-19,21-23 ?explainer (f, あたし/わ, ?Lehas)	?HQ	Q and A on Vindhi, the Eight Heroes, Magna Carta, Chi, Amabat and General Agreian (Ladrinne's son).	early: same as 4044 period
+4060	0-9,12 ?Azel (tutorial guide, calls Calintz captain); 10,11 choice (Calintz)	camp	Camp Mode, friendliness and Leadership tutorial.	early tutorial
+4505	0,2,4 drunk caretaker (m); 1 ?Azel; 3 Chris; 5 Haren; 6 Raul	Notia (fire hero's birthplace)	Drunk caretaker lives in Ija's house; Chris bribes him; Raul says he knows well how annoying hero legends are (he is secretly Lansony).	mid-late; same as 5372
+4667	0 Yason general/elder; 1,3,5 ?elder; 2 ?Blast Worm general; 4 Amila; 6-8 ?fragments (Amila?); 10 system (dev note)	Yason Rhoben (palace)	Yason court: the war is to find the Light of Salvation to cure Amute disease; line 10 is an untranslated developer placeholder note.	flashback / Yason side
+4668	13-25 book (Joshua's memoir); 0,3 ?Calintz; 1,8 ?Eonis; 2,5 Haren; 4,6,11 Chris; 7 Azel; 9,12 Calintz; 10 ?Chris (joking as 'dad' to Maya)	?library/HQ	Joshua's memoir on the Light of Salvation shards, then the party decides to collect them for the Magna Carta; IDs are out of order (13-25 page order 13,22,21..16).	mid-late; memoir same as 5051
+4669	10-20 book (Eight Heroes); 0 ?Chris; 1,2,4 ?Calintz; 3 Reith; 5 Calintz (thought); 6,8 young Calintz; 7 master (Zekart)	library	Book on the Eight Heroes; Calintz realises Zekart Somun was his master, who left for the 'pure white world' (snow).	mid-late; book same as 5049
+4671	0,7,9 Azel; 1,2,4,6,8,10 Amon (old librarian, m); 3 Calintz; 5 Chris	Punosen Library	Amon warns that books release ghosts and monsters.	mid: at Punosen Library
+4672	0,2,4,7 ?Roxy (f); 1,3,5,6 Orha	Yason Rhoben	Orha asks her to secretly find 'that woman' (Amila) on the chiefs' orders without telling Her Majesty (regent?), threatening to kill her if it leaks.	mid: after Amila goes missing
+4673	0,2,4,6,10,12 Aja Wing clerk; 1,3,8 ?Azel; 9 ?Azel; 5,14 Haren; 7 Chris; 13 Calintz; 15 system; 16,17 choice	Aja Wing counter (Lester?)	Ticket to Punosen Library costs 10000 Sid; Haren calls it a rip-off, Chris excuses him as broke from gambling.	mid: heading to Punosen
+4674	0,2 ?pilot; 1 ?Haren	airship over Entress Desert	Sandstorm too strong, airship goes down.	mid: after 4676
+4675	0 Azel; 1 Haren; 2 Chris; 3 Calintz	Aja Wing counter	'Your great whatever' = Chris's home-built ship, he takes it as praise of his talent.	mid: after 4673
+4676	0,3,4 clerk; 2 Calintz	Aja Wing counter	An 'aerial gill' (空中エラ) is accepted as payment; departure tomorrow.	mid: after 4675
+4698	0,1,19-23 sign; 2,3 shopkeeper; 4-18 NPCs (merchants, priestesses); 24-26 caretaker under Radrinne	Amabat	NPC chatter about a travelling arms merchant, dark Yason with bindi, and Agreian's upbringing.	any mid
+4762	0-2,4,6,8 Radrinne; 3,5,7 Agreian	Amabat	Radrinne defends Amabat's secret spying; Agreian (her son) wishes he had been told; also warns the Eryned Order is courting the army.	early; after 2228
+4800	0-16 NPCs (priestesses, townsfolk); 17-23 sign/shop; 24 ?; 25-27 gate guard	Amabat	NPC chatter on the Eryned Order, Rianna's missing husband, Roxy at the great magic, scout priestesses, dark Yason chief Azhadi; reverse ID order.	mid: after the great magic
+4804	0,1 guard/priestess	Amabat temple	Come back after the treatment; no entry to the high priestess's quarters.	mid
+4855	1 ?Eonis	-	Reminds Calintz to tell Lehas and Agreian about going to Milna.	mid
+4939	0 ?Calintz; 1 ?; 2 ?; 3 Calintz	-	Unrelated fragments: searching for a Yason with a black butterfly bindi on the left arm (mentor's killer); great magic fired; clear weak Blast Worms before Orha.	early-mid mix
+4985	0-16 NPCs (townsfolk, soldiers); 17-23,25,26 sign/shop; 24 sign	Malacat (near Emon / Grange shop)	NPCs criticise the Liberation Front harassing Emon, mention the desert library, Kan disorder and divine tools.	mid
+4987	0 ?; 1 ?Calintz	-	Found them; hurry, more Blast Worms coming.	any battle
+4994	1 ?Haren; 0 ?Justina	?Fayzen volcano	So hot we might barbecue; be careful.	mid-late
+4998	0,3 Chris; 1 Azel; 2 Haren	airship (Rosty)	Chris's craft actually flies; Haren says it took ten years off his life.	mid: after Rosty built
+4999	0,2,4 Chris; 1,3,5? Rostein (old inventor, Chris's father)	Effort	Chris asks for Rosty 28; Rostein refuses, it will rival Aja Wing; 4 Chris mocks him for claiming sole credit.	mid: getting the airship
+5027	0 attendant; 1,3,6 Amila; 2,4,5 Orha	Yason palace	Amila asks Orha to drop formality when alone; he warns she is watched and three tribe chiefs gather (4 and 5 overlap).	Yason side, before Amila goes missing
+5033	0,1 system	-	Examine-object message about a book.	any
+5046	0,1 old man (sage/guard, m); 2 system	?dungeon	Old man says train more; door is locked.	any
+5047	2-6 book; 0,1 Calintz (thought)	library	Book on jeweller Grange; Calintz recognises the crest from his bracelet.	mid; before 5167
+5048	0-5 book	library	Copy of the Grange book.	same as 5047
+5049	0-10 book	library	Eight Heroes reference book.	same as 4669
+5051	0-11 book	library	Joshua's memoir part 1.	same as 4668
+5065	0-20 NPCs (Effort villagers)	Effort	Villagers on Rostein (lost son Estein, womanizer), Liberation Front paranoia, Emon, Amila returned, Punosen Library.	mid; same as 5066
+5066	0-20,30-32 NPCs; 21-29 sign/shop; 33,34 gate guard	Effort / Astine	Same village chatter plus shop signs, Astine Lake tip and Yason border guard.	mid; same as 5065
+5140	0 sign; 1-5 merchant	?near Entress Desert	Merchant hints an item lets you cross the desert; 5: that's it, you can leave now.	mid: Entress
+5166	17,21 Haren; 18,23,24 Chris; 19 Azel; 20 Calintz; 22 ?	Entress Desert	Crash-landed again; Chris reluctantly knows another way to Punosen via Effort.	mid: after 4674
+5167	0,2,4-6,8,10,11,13,15,17 jeweller (Grange, m); 1,3,7,9,12,14,16,18 Calintz	Grange jewellers (Remie)	Calintz learns his bracelet was one of a pair ordered by General Seed Estalot of Malacat for his Galut lover, so he may be the general's son; 'best friend' has the bracelet.	mid-late
+5169	0,1,4,6,8,11,13,15 Calintz; 2,5,7,9,10,12,14,16 Agreian	-	Agreian (secretly Neikan/Hugo, Calintz's childhood friend) says he will raise the Magna Carta and crush the Yason, though he cannot tell his pacifist mother; offers help avenging 'our teacher'.	late
+5173	0 Haren?; 1 ?Eonis; 2,6 Lehas; 3 Haren; 4 Azel; 5 Calintz	Whirlwind HQ	Sent to rural Milna to keep out of General Tazuma's sight; Lehas resents being left out; Haren sneers at her.	mid
+5175	1,3,6,9,11,13,32,45,57 Azel; 2,4-5,7,10,12,15,21,33,36,38,40,43 Calintz; 8,16,18,22,27,29,34,46,50 Eonis; 17,20,23,25-26,28,30-31,41-42,44,47,51,54,56 Haren; 14,19,35,37,39,48-49,64-65 ?Chris; 24,52-53,55,58,60 ?Calintz/?Chris; 59,61-63 ?Maya (silent)	-	Debate about using the Light of Salvation for revenge or to end the war, about Emon, and Haren's grudge over dead fiancee Felicia.	mid: collecting the Light of Salvation, Reith away
+5176	1,4,8,11,14,17,19,22,24,26,35,88,95,98 Reith; 2,12-13,15,47,54,58,63,66,70,74,78,82,86,89,92,96 Calintz; 3,7,18,20,69,72,75,84 ?Haren; 5,9,16,23,36,40,43,46,48,50,53,57,59,61,80 Chris; 10,21,56,60,65,68 ?Eonis; 25,31,51,62,64,67,71,73,76,81,85,87,93 Azel; 28,30,34,49,90,94,97 ?woman (?Justina); 29,32-33,38-39,41-42,55,91 ?; 6,27,37,44-45,52,77,79,83 Maya (silent)	-	Many short skits: Reith's terrible first cooking, Maracatte as Chris's hometown, Chris's three-sizes and bedwetting teasing (七歳の時の名前はマノ is about Calintz), and Reith's future as Grand Priestess candidate.	mid: Reith with Calintz, memory not yet back
+5177	1,3,7,19,21,31,33,38 Azel; 2,6,10,17,20,23,25 ?Calintz; 4,12,14,16,27,29,32,34,37 Chris; 5,8,13,15,22,24,26,30,39 ?Haren; 9 ?Azel/?Chris; 11,18,35,41 Eonis; 28,36,40 Maya (silent)	?Maracatte	Skits about Reith's group and Lehas, Chris the much-jilted flirt and Haren not visiting Felicia's grave.	Reith's party away from Calintz
+5178	1,3,7,9,14,26,30,38,40 Chris; 2,4,12,16,18,20,23-24,39 Calintz; 5,11,13,15,17,19,21,28 Eonis; 6,8 ?Azel; 22,25,29,33,35-36,41 ?Haren; 10,27,31-32,34,37 Maya (silent)	-	Chris's look-alike father Rostein, teasing Calintz about Reith, and fear of flying over the desert in the airship (Chris speaks for Maya).	mid: after meeting Rostein
+5180	1,3,7,9,23,25,28 ?Haren; 2,6,11,13,17,20,26,31,36,38,41,43,45,47,49 Calintz; 4,10,12,14,35,37,39,42 Azel; 5,15-16,18,21,44,46,48,50 Eonis; 8,22,24,27 Chris; 19,29-30,32-34,40 Maya (silent)	Road to Amabat / Mirna	Whether to rescue Reith or follow the General's order to Mirna; Azel recalls Calintz saving him from freezing on the Road to Amabat.	after Reith is captured
+5182	0-18 NPCs; 19-27 sign/shop; 28-33 NPCs	town (Lester/Milna)	NPC chatter on half-Yason, Emon, Eight Heroes, the Whirlwind's bad reputation, new volcanic zone, Milna highway.	mid
+5187	0,3 Calintz; 1,2 Reith	battlefield	Calintz holds off an enemy while Reith flees.	early (battle)
+5197	0,3 ?Reith; 1,4 Haren; 7 ?Calintz; 2 Eonis; 5 ?Rianna	field	Lantern (Kan crystal) tutorial; 7 speaker uses Fugetsu style.	any tutorial
+5206	0,1,4,5,6,12,13 child (boy, ボク); 2,3,8,9 choice; 7,10,11,14 candy seller	town	Star candy side quest; child calls the party 'mister'.	any
+5213	0 Azel; 1,9 Haren; 2,11 ?Calintz; 3,6,12 ?Eonis; 4,5 ?; 7,8 ?; 10 ?Azel	battle tutorial	Battle style/Shura/Rasetsu/Yasha mode tutorial.	early tutorial
+5214	1-2 ?Alliance soldier (m)	-	No Yason intrusion reported, but some were sighted at the border.	any; same as 5218
+5216	0-2 dojo master	dojo	Style master greetings.	any; same as 3479 4-6
+5217	1-2 ?guard (m)	-	Nothing unusual.	any; same as 3602
+5218	1-2 ?Alliance soldier (m)	-	Same Yason border sighting report.	any; same as 5214
+5219	1-2 system	-	Contact is offline.	any
+5220	1-2 ?woman	-	Says nothing special on her side.	any
+5221	1-2 system	-	Offline.	any; same as 5219
+5222	1-2 system	-	Offline.	any; same as 5219
+5223	1-2 ?woman	-	Tells the listener to go see the general (Agreian) soon.	mid
+5224	1-2 ?operator	-	Reports Yason slipped into Garute and Blast Worm attacked the Alliance on the Road to Amabat.	mid
+5225	1,3 ?Justina; 2 ?Calintz	-	Relief it ended safely, with a hint to think before acting.	mid
+5226	1,3 ?Agreian (m); 2 Calintz	-	Greets Calintz by his childhood name Mano; speaker knew him as a child.	early-mid
+5227	1-2 system	-	Offline.	any; same as 5219
+5250	1-2 ?woman	-	All fine here; she heard they are treating a girl named Reith.	early: Reith newly found
+5251	1 ?soldier (m); 2 Calintz (thought); 3 ?soldier	-	Yason often appear searching for something and investigators were found dead; Calintz thinks Hugo (Agreian) was right about a spy in the Alliance.	mid
+5252	1,3,4 ?Agreian; 2 Calintz	-	The speaker's mother (母上 = Grand Priestess Ladrinne, inferred) is considering the Great Prayer Festival despite the war.	mid: before the Great Prayer Festival
+5253	1,3,5,6 ?woman; 2,4 Calintz	-	So it was General Agreian's misunderstanding; the Grand Priestess had sent a spy into Yason-Roven.	mid
+5254	1-2 system	-	Offline.	any; same as 5219
+5255	1-2 ?commander (m)	-	"Good work."	any
+5256	1,3,5,6 Reith; 2,4 Calintz	-	Reith's first contact call: amazed that Calintz looks tiny on the device; she is fine with Justina.	mid: party split
+5257	1,3 Calintz; 2 Reith	-	Reith just wondered if Calintz was well.	mid: party split
+5258	1-2 ?commoner (m)	-	Aja Wing of Notia is too expensive for ordinary people.	any
+5259	1,3,5,7 ?Agreian; 2,4,6 Calintz	-	Old friend offers Amabat's help to use the Aja Wing; Calintz declines, both teasing about his stubbornness.	mid
+5260	1,3,5 ?woman; 2,4,6 Calintz; 7 system	-	Woman asks about the secret mission ordered by the general and is hurt at being shut out as an outsider.	mid
+5261	1-2 ?healing priest (m, one of twins)	-	"Give my elder brother my regards."	any; same speaker as 5265
+5262	1,3,4 ?Agreian; 2 Calintz	-	They failed because of a fierce sandstorm; Calintz will find another way.	mid: desert
+5263	1-2 system	-	Offline.	any; same as 5219
+5264	1-2 ?townsperson (m)	Notia	Rumor that the Aja Wing was wrecked.	mid
+5265	1-2 healing priest (m, younger twin)	-	Asks whether you met his elder twin brother, who looks just like him.	any
+5266	1-2 ?woman	Efor	Asks why you went to Efor, whether it is Chris's homecoming.	mid
+5267	1,3,5,7 ?informant (m); 2,4,6 Calintz	-	Joshua's memoir was stolen, auctioned and split among collectors; Joshua (Ice hero, called a saint) acted strangely late in life.	mid
+5268	1-2 ?person (1: two sentences, maybe two voices)	Entress Desert	Talk of the legendary Pnosen Library; who builds a library in a desert (2 differs from 1).	mid
+5269	1-2 system	-	Offline.	any; same as 5219
+5270	1-2 system	-	Offline.	any; same as 5219
+5271	1-2 system	-	Offline.	any; same as 5219
+5295	0,1 ?Reith/Eonis; 3 Calintz; 4 ?Chris	field	Blocked-path messages (Fugetsurin, waiting on general's message, just back to base).	mid
+5296	0 Haren	field	This isn't the road to Notia.	early
+5297	0 Calintz; 1 ?Chris	field	Save Reith; sick of lightning.	mid-late
+5298	0 ?Raul; 1 Haren	field/Amabat	Teleport door leads very high; speaker dislikes heights, didn't used to; not going to Malacat.	mid-late
+5299	0 ?Haren; 1 ?Chris	field	Place is a maze; report at Remie then rest.	mid
+5300	0 ?Eonis; 1,2 ?Calintz; 3 Haren; 4 Justina	field/Remie	Blocked-path lines; Bronx's house doubles as inn and clinic, southeast Remie.	early
+5301	0 ?	field	No need to go here yet.	any
+5302	0 ?Chris; 1,2 ?Justina/Rianna (f)	field	Not yet: Reith/someone hasn't had Alex's treatment.	early
+5303	0 ?Eonis; 1 ?Lehas/Eonis (f)	field	Milna highway closed due to monsters.	mid
+5304	0 Haren; 1 Azel; 3 guard (Yason/sentry)	Astine Marsh	Haren refuses Yason territory; guard turns them away.	mid
+5350	0 Yason soldier; 1 ?Chris	Yason territory	Caught by a Yason who followed them.	mid-late
+5351	0 ?Azel; 1 ?Chris; 2 ?Haren	?dungeon	Found it at last, but trouble brewing.	any
+5352	0 ?Calintz; 1 ?Eonis	?Yason territory	Mission not done until they escape.	any mid
+5372	0,2,4 drunk caretaker; 1 ?Azel; 3 Chris; 5 Haren; 6 Raul	Notia	Same as 4505.	same as 4505
+5373	0,4,6,10 Blast Worm generals (4 ?Orha, 6 ?Carian, 10 ?); 1-3,5,7-9 Amila	Yason palace	Amila, no longer able to fight in her condition, entrusts the Light of Salvation search to the generals and promises Blast Worms will not be persecuted once the Tree of Light revives.	Yason side, flashback/early
+5374	0,2 ?Orha; 1,3,5 Amila; 4 Roxy; 6 Carian (thought)	Yason palace	Amila orders the Whirlwind dealt with and Roxy to get the water shard; Carian thinks ironically 'hope it goes your way, Your Majesty'.	mid: Amila restored
+5375	0,5 Justina; 1,3 ?Reith; 2,4,6 Alex	Notia (Alex's house)	Meeting Alex, Bronx's identical twin.	early: arrival in Notia
+5377	0,2,4,5,7 Alex; 1,3,6 Justina	Notia	Alex: amnesia would heal in 1-2 months but missing Kan cannot be treated; restoring memory from remaining Kan.	early
+5378	0,2,4,6,8,10 Lehas; 1,3,5,7,9 Reith	radio to HQ	Reith's first radio talk with Lehas; Reith is childlike and delighted to be called pretty.	early
+5389	0 ?Eonis; 1 Calintz; 3 Azel; 4 ?Chris; 5 ?Calintz; 6-16 book (Joshua memoir 2)	?HQ/library	Fayzen volcano lead (Smith at HQ); memoir 2: Arian's death was dark Yason posing as mercenaries, holders stop aging (Joshua, Elaine, Zekart).	mid-late
+5390	0,4,8,10,12 Carian; 2 Azhadi; 1,3,5-7,9,11 Roxy (silent ……)	Yason Rhoben	Generals discuss the Light of Salvation; Carian scorns it as a mere weapon that only must not reach Amila.	mid
+5391	0 ?Carian (f)	-	Teasing: what could they be looking for?	mid
+5393	0 ?Eonis; 1 Azel; 2 Calintz; 3 enemy (m); 4 Haren; 5 Chris	?dungeon	Party wants to go to Reith's group; enemy blocks them.	mid: split parties
+5420	0-22 NPCs; 23-31 sign/shop; 32-40 NPCs	town (Effort/HQ area)	NPC chatter: dark Yason history, Chris the troublesome inventor, Bronx's skill, widow hating Carian, Whirlwind gripes (19-21 ?member), Fayzen volcano, Ija house.	mid-late
+5421	0-20 NPCs (soldiers, villagers, engineers)	Effort	NPC chatter on Blast Worm advance, coexistence at Emon, airship cores, Eight Heroes legend, the Big Four rumoured to eat humans.	mid
+5500	0 ?Calintz	-	Go to inn and tell Reith army work comes first.	mid
+5556	0,2,4,6 Azhadi; 1 ?Azel; 3 Haren; 5 Calintz	Yason territory near Fayzen volcano	Azhadi confronts the party; Calintz echoes his words back mockingly.	mid-late: Fayzen
+5557	0,2,5 Azhadi; 1 ?Eonis; 3 Calintz	Fayzen volcano	Azhadi toys with them, then sees something (probably Reith/Amila) and reacts.	mid-late; after 5556
+5560	0 Calintz; 1 Azel; 2 Haren	Lester	Visit General Agreian at army HQ in west of town.	early-mid
+5613	0,2,4-7,9,10 Agreian; 1,3,8,11 Radrinne	-	Radrinne insists on going to Lester to heal the wounded; Agreian, her son, gives in but will arrange everything.	mid: after great magic failed
+5614	0,3 Calintz; 1 Eonis; 2 Haren	HQ	Memoir points to the mountain shard in the Northern Icefield; Eonis is from Bayel.	late
+5615	0,2,4,6,8,10 Agreian; 1,3,5,7,9 Calintz	radio	Aja Wing can't fly to the icefield; Agreian says a Great Prayer Festival escort order may come but to prioritise the mountain shard.	late; before 5620
+5617	0,2,3,8,10,12,16 Lehas; 1 ?Reith; 4 Justina; 5,7,9,23 Calintz; 6 ?Reith; 11 Azel; 13 ?; 14,15,22 Chris; 17,19,21 Haren; 18,24 Justina; 20 Reith	Whirlwind HQ	Festival with decoy high priestesses; escort one from Elestin to Fugetsurin; Calintz's group takes a secret mission, so Justina's group (with Reith) does the escort.	late: split before 5628
+5618	0,11 ?Orha; 1,3,4,6,8,10,12 Amila; 2,5 Carian; 7 Azhadi; 9 Roxy; 13 ?Orha	Yason palace	Carian proposes abducting the high priestess, with Azhadi; Roxy gets Bayel; someone is sent to investigate Fayzen (11-13).	mid-late
+5619	0,2 Carian; 1 Roxy (silent)	Yason Rhoben	Carian leaves with Azhadi for the festival and sneers at how Roxy will look when she returns (2 names Roxy, so 1 may be another).	late; after 5618
+5620	0,2 Calintz; 1 Chris	HQ	Chris says Rosty solves reaching the icefield.	late
+5621	0,2,4,7,8 Rostein; 1 ?Azel; 5,6 choice	Effort	Rostein agrees to fly the upgraded Rosty 28 north.	late
+5622	0 Chris; 1,2,4 Rostein; 3 ?Azel	Northern Icefield approach	Winds force a landing; Rostein waits.	late
+5623	0 ?Chris; 1 Eonis	Northern Icefield	Freezing arrival.	late
+5624	0 Azel; 1 Eonis	Northern Icefield	A mountain only decades old.	late
+5625	0 ?	-	'Finally showed up.'	any
+5626	0 Azel; 1 Chris	Northern Icefield	Done safely, Chris wants out of the cold.	late
+5627	0 ?old man (Zekart?/guardian)	-	'So you move at last; I won't let you have your way.'	late
+5628	0 ?Reith; 1 ?Rianna; 2 Reith; 3,4,6,8,10 disguised fake high priestess(es); 5,7,9,11 Justina	Elestin	Identical fake high priestesses via divine-power disguise, but Reith sees each as different people.	late; after 5617
+5629	0,3,5,6,12,16,19,30 Rianna; 1,7,9,11,13,15,18,23 Raul; 2,10,14,17,21,25,27 Justina; 4 ?; 8,20,22,31 Reith; 24,26,28 decoy high priestess (as Radrinne)	road Elestin-Fugetsurin	A starving, robbed Raul joins as bodyguard over Justina's objection ('all women' party); Reith argues Calintz took her in as a stranger.	late; after 5628
+5630	0 ?Justina; 1,3,5,7 Carian; 2 ?Reith; 4 Justina; 6 ?Rianna	?Fugetsurin road	Carian ambushes the escort knowing real from fake; Justina hints someone leaked it; Rianna claims the real one is in Lester.	late; after 5629
+5631	0,7,14,18-20,25 Carian; 1,4,21,24,26 ?Raul; 2,10-12 ?Reith (10 ?Justina, 11 ?Justina repeat); 3 ?Rianna; 5,9,13,16 Ladrinne; 6,8,15 Justina; 17 ?Raul; 22-23 ?Alliance soldiers (m)	-	Carian attacks; Ladrinne drops an illusion disguise (Reith saw through it and kept quiet at Ladrinne's request), Carian's familiar refuses to obey, and Raul is relieved he was not found out (hidden identity).	early: Ladrinne escort
+5632	0,2,5,9 Agreian; 1,4,6,10 Ladrinne; 3,7-8 ?Justina	-	After the escort fight Agreian thanks his mother Ladrinne; they conclude there is a traitor inside the Alliance, since Carian knew the real Grand Priestess was coming (Agreian, the one promising to unmask him, is secretly the culprit).	right after 5631
+5634	0,2 Lehas; 1,8 Rianna; 3,5,7,9?,15 Raul; 4,6,11,16 Calintz; 10,12 Reith; 13 ?Chris; 14 ?Azel	Tears of Blood HQ	Raul is introduced as a new member; Rianna says she saved him from starving and he offered to be bodyguard; Calintz grudgingly welcomes him.	after the escort (see 7096)
+5635	0,2,4,7 Serina posing as Queen Amila (called Your Majesty); 1 ?Carian; 3,5-6 ?Orha; 8 ?Serina thought (f)	Epentar?	Yason court: a report that Carian's familiar refused orders and Roxy reached Bayer; the Grand Priestess abduction failed; line 8 asks "why are you there?" of an unnamed person.	after Ladrinne escort
+5636	0,2,4,6 ?silent man; 1,3,5,7,10 Carian; 8 ?man superior; 9,11 ?subordinate (m)	-	Carian wonders who overpowered her familiar, suspects "that little girl" (Reith), and orders a subordinate to get into Tears of Blood HQ, whose barrier her illusions can beat.	after 5635
+5640	0,4 ?man (schemer, Turvo or Agreian); 1,3 silence; 2 ?man	-	Secret talk: the Water Hero is a tough obstacle and one of them will meet her in person.	before the Water Fragment quest
+5641	0,2,4,6 Calintz; 1,3,5,7 ?Agreian	Tears of Blood HQ?	The Water Fragment is traced to the Water Hero's retirement home, Inburg floating castle in Bayer; go to Bairux for information.	Water Fragment quest
+5642	0 ?Lehas (f); 1,3,5,11,13 Calintz; 2 ?Chris; 4,6,8 ?Azel; 7 Haren; 9 ?Eonis; 10,12,14 Chris	Tears of Blood HQ	Before setting out for Inburg someone announces it is Calintz's birthday; Haren scoffs, Chris teases him about telling Reith.	Water Fragment quest
+5643	0,2,8 Lehas; 1,3,7,9,11,13 Haren; 4 ?Azel; 5,12 ?Eonis; 6 ?Chris; 10,14 Calintz	Tears of Blood HQ	Departing on a secret mission, the men and Lehas trade barbs about Calintz's birthday; line 8 is Lehas hiding hurt; "あいつ" in 13 is Lehas.	after 5642; before the HQ raid
+5644	0 narration; 1 ?Chris (m); 2 ?Calintz	Inburg Floating Castle?	A water-element Keeper blocks the way and must be fought.	Inburg castle
+5645	0 system; 1,3 ?Calintz; 2 Chris	Inburg Floating Castle?	The Keeper absorbs attacks; Chris suggests his invention "World of Ice", so they call Lehas.	Inburg castle
+5646	0,2,4 ?HQ member (m), wounded, by radio; 1,5 ?Azel; 3 ?Calintz	-	A radio call: the hideout is being attacked by Yason despite its barrier, and Lehas is struggling.	during the Water Fragment quest
+5647	0,2,4,6,8-9,11,13,15 Lehas; 1,3,5,7,10,12,14 Sdei	Tears of Blood HQ	Sdei raids HQ looking for Reith; Lehas, crippled earlier by him at the Hargon battle where her captain Shiben died, draws the sword Claybuster.	HQ raid
+5648	0 ?Azel; 1 Lehas; 2,8 ?Haren; 3,5,7 Sdei; 4,6 ?Calintz	Tears of Blood HQ	The party finds Lehas hurt and confronts Sdei, who asks where Reith is.	HQ raid, after 5647
+5649	0,3,5,7,11 Calintz; 1,4,6,8,10 Lehas; 2 ?Haren; 9 ?Azel	Tears of Blood HQ	Lehas dies, asking that Claybuster be taken to her comrades' grave and wishing Calintz a late happy birthday.	HQ raid aftermath
+5650	0,2,5,8 Reith; 1,3 Calintz; 4 ?Azel; 6,7,9 ?Justina	Tears of Blood HQ	Calintz demands to know who Reith really is; it is decided she moves to the Great Temple for now.	after Lehas's death
+5651	0,2-3,5-6,8 Agreian; 1,4,9 Calintz; 7 silence	-	Agreian tells Calintz that Lehas had led members to defend Mirna in Calintz's place and defended him; he warns that Reith's lost past should be investigated.	after Lehas's death
+5652	0 ?Raul; 1,19,25 Justina; 2-3,7,10,12,15,22,24,27 Reith; 4,6,8,11,13,17-18,21,23,26 Rianna; 5,14?,16?,20 ?Raul; 9 ?Reith/Justina; 29 narration	-	After guarding the Grand Priestess, Rianna is back from searching for her husband ("ダンナ"); Reith recalls a grey castle and they decide to go to Pnosen Library on Rostein's airship Rosty; line 29 is a caption "a little before that".	Reith's party, after the escort
+5653	0 ?Chris; 1,8,11,13,15,17,27 ?Rianna; 2,4,6,10,14,16,21,23,25 Lehas; 29,5,7,9,18,20,22,24,26 Reith; 3 Chris; 12,19 ?Haren	Tears of Blood HQ	Flashback: Lehas secretly cooks a birthday feast for Calintz, who has already left on a job; she hides her hurt. Line ID 29 is Reith saying she didn't know it was his birthday.	flashback, the "little before" of 5652; same day as 5642/5643
+5654	0,3,5,9 Reith; 1,4 ?Rianna; 2,6,8,11 Raul; 7,10 Justina	Efor (Rostein's house)	Rostein is away, so Raul says Pnosen can be reached on foot through the Entress Desert from Remie.	Reith's party
+5655	0 ?Raul	Pnosen Library?	"Here it is, let's go in."	Reith's party
+5656	0,4,6 Reith; 1,3,5 ?Justina; 2 ?Rianna	Pnosen Library	Reith identifies a picture as the castle she remembered: Inburg floating castle in Bayer.	Reith's party, after 5654
+5657	0,2 ?Justina; 1 ?Rianna; 3 ?Reith	-	They weigh Aja Wing or Rosty to reach the floating castle.	after 5656
+5658	0 ?Rianna; 1 Reith	Efor?	Rostein is still gone; a call comes in from HQ.	just before the HQ raid news
+5659	0,2,4 Reith; 1,3 ?HQ member (broken radio)	-	A broken radio plea to come to HQ.	same moment as 5646
+5660	0 ?Reith; 1 ?Justina; 2 Reith; 3 ?Raul	Tears of Blood HQ	Reith's party arrives to find HQ attacked.	HQ raid aftermath
+5661	0 ?Chris (m); 1 ?Azel	Tears of Blood HQ	Reith has run out; they go to find her.	after 5650
+5662	0,2,7,11 Rianna; 1,3,9 Reith; 4,10 ?Raul; 5,6,8 ?Justina (6 repeats 5)	-	Reith blames herself for the raid and learns Lehas is dead; they head to Amabat Great Temple and will stay away from HQ.	after the HQ raid
+5663	0,5,8,10,12 Sdei; 1,4,7 Reith; 2-3 ?Rianna; 6 Rianna; 9,11 ?Raul	-	Sdei, whom Reith once saved from execution, sarcastically "repays" her; he is half-Yason with no bindi, and his master wants Reith dead.	after the HQ raid
+5664	0 ?Justina	-	"Hurry to Amabat."	after the HQ raid
+5665	0,2 Ladrinne; 1 Justina	Amabat Great Temple	Justina asks Ladrinne to treat Reith.	after the HQ raid
+5666	0,2-3,5-6,9,11,13,15-16,18,20-22 Rianna; 1,4,8,10,12,14,17,19,23 Reith	Amabat Great Temple	Rianna admits her story of a wandering husband was a lie: he left a farewell note, and he is a (probably half-)Yason; she comforts Reith over saving Sdei.	after the HQ raid
+5667	0,2 ?Yason man (general or Turvo); 1,3 Carian	-	They decide to bring in "that person", a snake-tongued informant, to investigate behind the scenes.	after the HQ raid
+5668	0,1 Reith (1 is thought)	-	Reith vows to regain her memory and wonders about Calintz and the Tears of Blood.	after being separated
+5669	0-2,4,6,8 Reith; 3,5,7,9 ?Agreian	-	Reith waits for Agreian, notices a bracelet, and asks how Calintz is.	after her Great Temple treatment
+5671	0,2 ?Reith; 1 ?Roxy or Carian; 3 ?; 4-5 ?Haren/Rianna (5 あたし, Rianna)	-	The party runs into one of the Four Warriors again.	mid
+5672	0-2 ?Yason general (Four Warriors, handler)	-	A general threatens a familiar that is afraid and disobeys.	mid
+5673	0,4 ?Rianna; 1,5 Raul; 2 ?enemy; 3,6 Reith	-	Raul steps in and defeats Steel Heart with an unexpected technique, then tells them to get back to fighting.	Reith's party, after Raul joins
+5674	0,2,4 ?Rianna; 1,3,5-7,9 Raul; 8,10 ?Reith	-	Questioned about who he is, Raul claims to be a mere ronin with a body-straining sword art (he is Lansony, hidden); he turns it back to why the familiar spared them.	after 5673
+5676	0-1 ?man (unidentified)	-	Negotiations break down with contempt.	any
+5677	0,2 Justina; 1,4 ?Rianna; 3,5 Reith	-	Reith is seeing returning memories and says "next is that forest".	Reith's memory recovery
+5679	0 Calintz; 1 ?Haren; 2 ?Eonis; 3 sigh	Tears of Blood HQ	Despite the loss they will keep hunting the Water Fragment; one wants to see the Yason destroyed.	after Lehas's death
+5680	0,2,4,6,8,10,12,15,17 Agreian; 1,3,5,7,9,11,13,16 Calintz	-	After Lehas's funeral Agreian says Reith is recovering under his mother's care; Calintz heads to the floating castle aboard an Aja Wing ("ヒューゴ" is Agreian's birth name).	after Lehas's death
+5681	0,2 ?man (host); 1 ?visitor	-	Old acquaintances meet; the visitors are after a Light of Salvation.	mid
+5682	0,5 ?Eonis; 1,3 Chris; 2,4,6,9,11,13,15,18,20 Elaine (old-woman speech); 7-8 ?Azel; 12,14,16,19 Calintz; 17 ?Haren	Inburg Floating Castle	The party mistakes Elaine for a lost child; she traps them, recognizes Calintz's sword as Zekart's school, and says the Water Fragment keeps her young.	Water Fragment quest
+5683	0,2,4,7,9-13,15,17,24,27-28 Elaine; 1,3,5,8,26 Calintz; 6 ?Haren; 14,16,18,20,22-23 ?Dark Yason assassins (m); 19,21,25 ?party; 29-30 cries	Inburg Floating Castle	Same meeting as 5682, then Dark Yason attackers stab Elaine with a poisoned dagger inside her own magic circle; she says they came for revenge.	same as 5682 (0-9), continues to her death
+5684	0 ?Rianna; 1-2 ?Eonis; 3,6,10 Reith; 4 Raul; 5 ?Haren; 7,9 Justina; 8 ?Eonis	Inburg Floating Castle	Reith's party finds Calintz's party over Elaine's body; Justina arrests Calintz for assassinating the Water Hero (he did not do it).	right after 5683
+5685	0 Elaine; 1 ?Calintz	Inburg Floating Castle	Elaine's dying words naming the Dark Yason.	same as 5683:28
+5686	0,2,6,19,21 Agreian; 1,4,7-10,13,15,17,20,22 Ladrinne; 3,5,11,12 Justina; 14,16,18 Reith	Amabat Great Temple	Ladrinne orders Calintz freed and Justina to watch over him; "あの子" is Calintz, whom she calls like a son (he is her real son); 8-10 are duplicates of 7.	after Calintz's arrest
+5687	0,2,3?,5,7,9,11-12,14-15 Reith; 1,4,6,8,10,13 Calintz	Amabat (prison)	Reith brings word of Calintz's release and says she remembered things at Fuget Woods and the floating castle.	after 5686
+5688	0,2-3,5,7,9,11 Reith; 1,4,6,8,10 Calintz	-	Calintz says he grew up at the Fuget Woods dojo and insists on going there with her now.	after release
+5689	0 ?Calintz; 1 Reith	Lester Woods	Reith recognizes the area around Fuget Woods.	after 5688
+5690	0 ?boy (m); 1 ?girl or woman (f)	-	"I've improved, right?" "Not yet." Likely a training memory.	flashback?
+5691	0,2,4,6-7 Reith; 1,3,5 Calintz	Fuget Woods	Reith murmurs "Mano" (Calintz's childhood name) but does not tell him.	memory recovery
+5692	0,2 Reith; 1 Calintz	-	Reith says she cannot return to the Tears of Blood; Calintz says "welcome home" and she answers "I'm home".	mid-late
+5693	0,2,4 Serina as Queen; 1,3 ?Orha	Epentar?	The queen scolds the Four Warriors and orders them to find who is after the Lights; the Tree of Light must be revived.	after Elaine's death?
+5694	0,2 Justina; 1,3,8,10 Haren; 4-5 Calintz; 6 ?Azel; 7 Reith; 9,11 Chris	Tears of Blood HQ	Justina says Reith got Calintz freed and can put a triple barrier on HQ; Calintz resigns as captain and Haren refuses to accept it.	after release
+5695	0-1,7,9,11 Agreian; 2-6,8,10,12 Calintz	-	Secret debrief: the Dark Yason may be behind it; Agreian tells Calintz to lie low and will hide from his mother why Calintz met the Water Hero.	after Elaine's death and Calintz's release
+6066	0,2,4-5 Agreian; 1,3,6 assassin (m)	Alliance quarters?	An assassin attacks Agreian, who calls for help.	late-mid
+6067	0 ?guard; 1,3 ?accuser (m); 2,9 Haren; 4 ?guard; 5-6 Calintz; 7-8 ?	-	The party is accused of coming to assassinate Agreian, then hears the intruder alarm and rushes in.	same time as 6066
+6068	0 ?assassin; 1-2,7,9,12 Calintz; 3-4,8,11 Agreian; 5 Chris; 6 Haren	Great Temple?	Agreian jokes he nearly got killed for refusing a man's "proposal"; the assailant knew about Magna Carta, so they must silence him before he reaches Yason-Roven.	after 6067
+6174	0,3 ?Calintz; 1 ?Haren; 2,5,7 Chris; 4,6 Rostein	Efor	They get Rostein to fly them to HQ on Rosty 28; he says it is free only this time.	mid
+6277	0 Azel; 1-2 Calintz; 3 Chris; 4 ?Eonis; 5 ?Haren	near Tears of Blood HQ	They will report to Lehas without mentioning the Lights (General's secret mission); "ice witch" is Lehas.	before Lehas dies (early Water Fragment quest)
+6278	0 ?Reith; 1 ?Chris; 2 ?Haren	-	Reith catches up with them; someone is annoyed.	same as 6279:10-13
+6279	0 ?Rianna; 1,4,6 Justina; 2 Rianna; 3,5,7 Raul; 8,10 Reith; 9 ?Calintz; 11 ?Reith; 12 ?Chris; 13 ?Haren	Lake Astine?	Reith's party waits for someone late again (Rianna's husband), then meets Calintz's party.	before 6280
+6280	0 ?Reith; 1,6-7,11-12 ?Calintz's party (6 ?Haren, 7 ?Calintz); 2,5,8-9,14?,16-17,19 Rianna; 3 ?; 4,10,18,20,23 Astal; 13,21 Calintz; 15 ?Raul; 25 Reith	Lake Astine	Rianna's husband Astal is exposed as the man behind the Water Hero's killing and the HQ raid, and the man who destroyed Fuget Woods; Calintz hunted him for ten years; line 11 is sarcastic.	Astal confrontation
+6281	0,2,5 Calintz; 1,4 ?Astal; 3,6 ?Rianna; 7 ?Reith; 8 ?	Lake Astine	The fight ends as someone (probably Rianna) steps between Calintz and Astal.	after 6280
+6293	0 ?(f); 1 Calintz (thought); 2 ?Calintz; 3 ?Azel	-	Travel-block lines refusing wrong routes; Fuget Woods holds bad memories for Calintz.	early
+6294	0,6,8,11,13 Roxy; 1,10 Reith; 2,5,7,12 Justina; 3,9 Rianna; 4 ?Raul	-	Roxy appears wanting Reith; "someone wants to see you".	Reith's party, after the HQ raid
+6351	0 sign; 1-2 merchant	-	Shop label and greetings.	any
+6357	0 ?party (m)	-	Not the time to go to Notia.	any
+6358	0,2-4 Smith; 1,5 ?Azel; 6 ?Chris; 7 ?Haren; 8 Calintz; 9 ?Haren; 10,12 Chris; 11 Azel	Smith's workshop then HQ	They ask about the Mt. Feissen volcano, hiding why; Chris mocks someone for not knowing where Calintz's office is, but gets it wrong himself (Azel: left end of 2F; right is the men's bedroom).	mid-late, fire Fragment
+6434	0 book (letter)	-	A letter by one of the Eight Heroes about nightmares, mentioning Moria and Elaine.	any (document)
+6435	1-3 book (diary; IDs out of order 1,3,2)	-	A diary of a hero tormented by the living stone and dreams of the Tree of Light and burning.	any (document)
+6436	0-2 book (notes to Moria, order 1,0,2)	-	Notes to Moria from her lover (likely Ija): he goes to Pnosen Library to learn how to destroy "this devil" and says "I love you".	any (document)
+6442	0 ?Rianna; 1,13,18 Carian; 2,5,9,11,15 Rianna; 3 ?; 4,7,14,17 Justina; 6,8,10,12,16 Reith	-	Carian traps them in an illusion wall that Reith cannot even see; Reith is honestly baffled.	Reith's party, before Ladrinne reveals herself
+6457	0 ?(f); 1 ?; 2 ?Calintz	-	Travel-block lines; 2 means hurry to Reith's group.	any
+6464	0 ?(m, gruff)	-	Go to the Yason now and you won't return alive.	any
+6495	0,2,4,11-12,17-18,20 ?Eonis; 1,3,5,13,16,19 Haren; 6-10 Felicia (letter); 14 silence; 15 ?Calintz	Tears of Blood HQ	A letter from Haren's dead fiancee Felicia, written years ago, asks him to meet at Erestine; she died months after writing it.	side quest
+6512	0,2 ?ambusher (m); 1,3 ?party (m)	-	The ambush was expected.	any
+6513	0,2,4-5,13 Rianna; 1,6 Reith; 3 ?messenger; 7-12 Astal (letter); 14 ?Justina; 15 ?	-	Astal's posthumous parcel: research notes and a map of the Turvo hideout, saying he loved Rianna.	after Astal's death
+6514	0-1,3,5-7 old man teacher (m); 2,4 children	village (flashback)	An old man tells children Magna Carta belongs only to the worthy, then asks the visitors what they want.	flashback
+6515	0-2 book (report letter from an agent); 3-4 ?reader	-	A report: Turvo appears only where the Tears of Blood is; Agreian personally sent the unit; Turvo is enemy to both sides.	late-mid (Fire Ruins)
+6518	0,2,8,10 Haren; 1 ?Eonis; 3-7 Felicia (letter); 9 ?Calintz	Erestine	Haren reads Felicia's gift letter about how they met; he says there is no need to come here to remember her.	after 6495
+6542	0,9 Rianna; 1,7,11 Carian; 2,4,10,12 Reith; 3 Roxy; 5-6 ?Orha; 8 ?Rianna	-	Carian, Roxy and a third general corner Reith; Rianna tells her to throw something (a signal flare) as a long shot.	Reith's party, just before 6729
+6555	0,3,5,9,11,13,15,20,24,27,29,31 Calintz; 2,4,6,10,12,14,16,19,21,25,28,30,32 Agreian	Alliance office?	After Astal's death a third man (spy) remains; Elyned has ordered Rianna's arrest as a scapegoat, and Agreian delayed giving Calintz the order.	after Astal's death
+6680	0,3,6,8,11,15 Reith; 1,4,13-14 Justina; 2,5,7,9 Ladrinne; 10,12 ?Rianna	Amabat Great Temple	Under treatment Reith recalls her father dying and a village that Ladrinne says is probably Fuget Woods, destroyed ten years ago.	memory recovery, before going to Fuget Woods
+6715	0 ?; 1 ?Calintz	cave	Go to Garute, Reith's group is in danger.	mid
+6729	0 Azel; 1 Chris; 2 ?Haren; 3 ?Eonis; 4 ?; 5 Calintz; 6 Calintz (thought)	-	They see a signal flare toward Fuget Woods and rush to save Reith.	after 6542
+6733	0,2-3,5-6,37 Eonis; 1,4,11,14,17,19,21,23,25,29 Calintz; 7-8 Smith; 9-10,12-13,15-16,18,20,22,24,26-28,30 Lehas; 31-36 book (Joshua's memoir); 38 ?Haren; 39,41 Chris; 40 Azel	HQ / Smith's workshop	Calintz makes the "Moon Mage" charm for Lehas's birthday; then the Joshua memoir (his turmoil over the Lights and Ija, Biryu, Moria); 38-41 same as 6358:9-12.	side quest before Lehas dies; 38-41 same as 6358
+6748	0 ?Calintz; 1-2,4-5,7-8 Astal; 3,9 Rianna; 6 Calintz	Lake Astine	Dying Astal says Turvo lives on while the third man, Neikan, lives; Rianna grieves; 8 repeats 7.	Astal's death
+6814	0 ?HQ member	HQ	Lehas was looking for you for a meeting.	early
+6815	0 ?Raul; 1 ?Azel; 2 ?Eonis; 3 ?; 4 ?Azel	-	Travel-block lines: go to the Northern Icefield via Rostein, not Astine.	mid-late
+6827	0 ?party	-	A barrier; who set it?	any
+6828	0-1 ?Justina	-	Escort the Grand Priestess to Fuget Woods, not Notia.	Ladrinne escort
+6829	0 Reith; 1 ?Justina; 2,4 ?Four Warrior (m); 3 Calintz	-	A Four Warrior mocks Calintz as Reith's knight arriving.	mid-late
+6832	0,3,5 Calintz; 1-2,4,6 Zekart	-	Calintz meets his master about the Lights; Zekart tells him to draw his sword.	late (master trial)
+6834	0-2 Zekart	-	Zekart's lesson on the formless sword: empty your mind.	after 6832
+6837	0 ?HQ member	HQ	Everyone is waiting in the meeting room.	any
+6887	0 ?(f); 1 ?Haren; 2 ?; 3 ?Azel	-	Travel-block lines: go to Alex for treatment, not yet time for Amabat, Ferbren Plains too hard.	any
+6992	0,2,5,8,10 ?Orha; 1,3-4,6-7,9,11 Serina as Queen	Epentar	The general warns about Carian and Azhadi's plots; the queen bitterly says she is just his puppet and lets him go to attack the Tears of Blood.	late
+6996	0 ?member (m, 俺); 1 ?; 2 ?Azel; 3-4 ?female member; 5-6 ?female member	HQ	HQ chatter: a found key, a mud pack, and that Reith has brightened Calintz.	optional, any with Reith
+7039	0 ?Haren (m); 1-2 peddler; 3-4 sign	Northern Icefield	Peddler shop lines.	any
+7096	0 ?Rianna; 1 Justina; 2 Reith; 3 Raul	-	The escort is done and Justina doubts the Tears of Blood will accept Raul.	early: before 5634
+7152	0 ?(f); 1 ?; 2 ?Reith; 3 ?Rianna; 4-6 ?	HQ area	Travel-block lines and meeting-room reminders.	any
+7211	1-2 system	-	Offline.	any; same as 5219
+7212	1-2 ?priest (m)	-	Many wounded lately; priestesses and priests are overworked.	mid
+7213	1-2 system	-	Offline.	any; same as 5219
+7214	1-2 system	-	Offline.	any; same as 5219
+7232	1-2 ?superior (m)	-	A Fire Fragment seems possible; asks you to handle it.	mid: gathering Fragments
+7233	1-2 ?	-	Nothing new here.	any
+7234	1-2 system	-	Offline.	any; same as 5219
+7235	1-2 ?soldier (m)	-	Azhadi is the worst of the Four Warriors, very cruel.	any
+7236	1-2 system	-	Offline.	any; same as 5219
+7237	1-2 Rostein	-	Will upgrade Rosty 28 into an airship far better than the Aja Wing.	mid-late
+7239	1-2 ?	-	"Good luck."	any
+7241	1-2 ?woman	-	If you keep acting on your own, you do not need me.	mid
+7244	1-2 ?person (polite)	-	Hopes you regain your memory soon (to Reith).	mid: Reith amnesiac
+7245	1-2 ?woman	-	"Let's take it easy from now on."	late or post-crisis
+7246	1-2 ?person	-	War makes everywhere dangerous; women should not travel alone.	any
+7247	1-2 ?healing priest (m, one of twins)	-	Asks if you tried meeting his elder brother.	any
+7248	1-2 system	-	Offline.	any
+7249	1,4 Reith; 2,3,5,6 ?woman	-	Explains Fuget Woods is Calintz's lost home, south of Notia near the Tears of Blood hideout.	mid: Reith amnesiac
+7250	1-2 ?soldier (m)	-	The Four Warriors are Orha (central), Roxy, Carian, Azhadi, who serve Queen Amila.	any
+7251	1-2 system	-	Offline.	any; same as 7248
+7252	1-2 system	-	Offline.	any; same as 7248
+7253	1,3 Rostein; 2 ?Calintz	-	Rostein introduces himself as president of the Rosty Transport Company, set to outgrow the Aja Wing.	mid-late: company founded
+7255	1-2 ?Agreian	-	Worried that his mother (Ladrinne) is going ahead with the Great Prayer Festival.	mid: before the festival; follows 5252
+7256	1-2 system	-	Offline.	any; same as 7248
+7257	1-2 ?informant (私)	-	A Mirna merchant once priced Joshua's memoir so high that no collector could buy it.	mid
+7258	1-2 ?person (m)	-	Wonders when the war will end.	any
+7259	1-2 Rostein	-	Asks if his "idiot son" (Chris) is well, affectionately.	mid
+7260	1-2 system	-	Offline.	any; same as 7248
+7261	1-2 system	-	Offline.	any; same as 7248
+7262	1-2 system	-	Offline.	any; same as 7248
+7263	1-2 system	-	Offline.	any; same as 7248
+7264	1-2 system	-	Offline.	any; same as 7248
+7265	1-2 ?superior (m)	-	Entrusts the Great Prayer Festival to you.	mid: before the festival
+7266	1-2 system	-	Offline.	any; same as 7248
+7267	1-2 ?person	-	Encourages Reith, who is regaining memory bit by bit.	mid
+7268	1-2 ?person	-	"Be careful, it is dangerous work."	any
+7269	1-2 system	-	Offline.	any; same as 7248
+7270	1-2 system	-	Offline.	any; same as 7248
+7271	1-2 system	-	Offline.	any; same as 7248
+7272	1-2 ?soldier (m)	-	The Great Prayer Festival raised soldiers' morale.	mid: after the festival
+7273	1-2 system	-	Offline.	any; same as 7248
+7274	1-2 ?older person (m)	-	"How are you?"	any
+7275	1-2 ?person (m)	-	Fairly well, since they stay shut at home.	any
+7276	1-2 ?person (m)	Bairux	Advises going to Bairux, where information gathers.	any
+7277	1-2 ?Aja Wing boss (m)	-	Bayer can only be reached by flying, so the Aja Wing profits; come all the way here.	mid
+7278	1-2 ?person	-	Never been there, but Bayer is said to be closed off.	mid
+7280	1-2 system	-	Offline.	any; same as 7248
+7281	1-2 system	-	Offline.	any; same as 7248
+7283	1-2 ?person	-	Notes that you (Reith) recovered another memory.	mid
+7284	1-2 ?person (polite)	-	How long will this life go on; it is hard.	any
+7285	1-2 ?scholar (m)	-	Recommends the Pnosen Library for research.	mid
+7296	0 messenger; 1,3,6,11,13-14 Rianna; 2,5,9 Reith; 4 Astal (letter); 7-8,12 ?Justina; 10 ?Raul	-	Astal's letter asks Rianna to Lake Astine; 14 is her thought wondering how he knew where she was.	before 6279
+7297	1-2 system	-	Offline.	any; same as 7248
+7298	1-2 system	-	Offline.	any; same as 7248
+7299	1-2 ?person (m)	-	Bayer is up north and cold; take care.	mid
+7300	1-2 ?soldier (m)	-	Hopes never to meet the Four Warriors on the battlefield.	any
+7301	1-2 ?person (m)	-	Nobody blames you; cheer up.	mid: after a loss
+7302	1-2 system	-	Offline.	any; same as 7248
+7303	1-2 ?person	-	"Watch out."	any
+7304	1-2 ?older man (ワシ), probably Rostein	-	"You need my power, do you?"	mid-late
+7305	1-2 ?person (m)	-	Lehas is gone, but don't take it too hard.	after Lehas's death
+7306	1-2 ?Bayer official	Bayer	Bayer is closed but will not look away from Efferia's crisis.	mid-late
+7307	1-2 ?person (m)	-	The Eight Heroes are already legend after only 50 years, mostly in false tales; they were just people.	mid
+7308	1-2 ?Agreian	-	Asks for more caution: his mother (Ladrinne) must not learn about the Light of Salvation.	mid: gathering the Light of Salvation
+7309	1-2 ?person (polite)	-	Surprised HQ was raided; what were they after.	after the HQ raid
+7310	1-2 ?person	-	Asks if you are all right after the HQ attack.	after the HQ raid; same as 7309
+7323	0 ?Reith or woman (f); 1 ?(f); 2 ?attendant; 3 Serina	-	Farewell to Serina, promising to meet at Lake Astine.	late
+7333	1-2 system	-	Offline.	any; same as 7248
+7334	1-2 ?person	-	Hopes not to run into the dreadful ファミリア (Familia/familiar, unclear).	mid-late
+7335	1-2 ?old scholar	-	Come with me once Reith's memory returns; wants to study how lost Chi is regenerated.	mid: Reith amnesiac
+7336	1-2 ?healer (m)	-	Treated a Yason from Emon who approached the Alliance thinking humans and Yason coexist everywhere and was attacked; line 2 is a different short question on coexistence.	mid-late
+7337	1-2 system	-	Offline.	any; same as 7248
+7338	1-2 ?older man	-	If you want to trust Calintz, trust him, even if it hurts.	mid: Calintz under suspicion
+7339	1-2 ?person	-	When times are hard, rest often (casual saying).	any
+7340	1-2 Rostein	-	His company is apparently outpushing the Aja Wing because it is cheap.	mid-late
+7341	1-2 ?person (polite)	Amabat	Asks if the rumor that Agreian was attacked at Amabat is true.	mid-late
+7342	1-2 ?person	-	"Are you all right?"	any
+7343	1,3 ?older man; 2 ?Reith	-	Offers shelter in a tough spot; the reply politely declines so as not to burden him.	mid: fugitives
+7355	0 ?; 1,5 Chris; 2,10,15 Haren; 3 ?; 4,6-7,9,11,13 Raul; 8 Reith; 12,14 ?Azel; 16 ?Eonis	Mt. Grayton foot	Raul warns of the Wood Golem he fought 50 years ago (he is Lansony); Reith climbs because Calintz waits.	rescuing Calintz
+7358	0,2 ?attendant; 1,3-4 Serina; 5 ?attendant (f)	-	Serina admits "he" is on her mind; the Alliance is near, so they flee.	late
+7360	0,4,8,10,12-16,18-19,21-25,28-29,31-34 ?Orha; 2,6,9,11,17,20,26-27,30 Calintz; 3,7 ?guard	Yason-Roven prison	The captive Calintz is interrogated about the Lights, joking sarcastically (bound hands, "not enough kindness"); only a few know about Magna Carta; 15, 23-24, 27, 29, 32, 34 are duplicate fragments.	Calintz captured
+7362	0-3 Reith (thought); 4 ?Rianna; 5 ?Reith	-	Reith saw script she could nearly read and heads to Efor for Rosty.	Reith's party memory quest
+7364	0-1,3 Rostein; 2 ?Reith	Efor	Rostein cannot fly straight to the barred floating castle, only to Bairux.	Reith's party
+7390	0 ?	-	A sigh.	any
+7443	0-2 ?Raul (dying)	-	He learns someone is Neikan and struggles to get the name to Calintz.	late: Neikan revealed
+7453	0-1,4-5,7 ?Dark Yason enemy (m); 2-3,6,8 ?Calintz's side	-	The enemy speaks of the oppressed whose existence was buried.	late
+7454	0-2,4-5 ?man (mocking); 3 silence; 6-7,9 ?enemy (m); 8,10 ?disciple (Calintz?)	-	Banter about a "date", then the enemy insults the disciple's female master, who he says begged for her life.	late
+7455	0 ?Azel; 1 ?Haren; 2,4-5 Calintz; 3,6 ?Astal	Lake Astine?	The man with the bindi is the Yason who tricked Calintz and destroyed Fuget Woods.	Astal confrontation
+7456	0 ?Azel; 1 ?Eonis; 2,4-5 Calintz; 3 ?	-	Calintz insists on pursuing him to hell.	after 7455?
+7466	0,2 Reith; 1 Calintz (thought)	Fuget Woods	Reith wants to look around more.	first visit with Calintz
+7488	0,8?,10-11,25-26 ?Eonis; 1-2,4?,9,12,18,27,33 Calintz; 3,23-24 ?; 5-6,13-17,21,28,30-32,34 Chris; 19 ?; 20 ?Lehas; 22 Lehas; 29 ?Haren	Lester Woods / Mt. Ranca / HQ	Chris builds "World of Ice" to freeze a fire beast and flirts while leaving it with Lehas ("your cold gaze").	before Lehas dies (20-24 to Lehas)
+7508	0,8 Azel; 1,3 ?Eonis; 2,9 Haren; 4-5 Rianna; 6 Justina; 7 Chris	-	The team urges a broken, silent Calintz after Reith (Amila) died protecting him; "おふくろさん" means Ladrinne, his mother.	very late: after Amila's death
+7533	1,3,5,7,16,29 Haren; 2,6 ?Calintz/?Eonis; 4,9,11,13,15,21,23,26,30,37 Chris; 8,17-18,20,28,34 Eonis; 10,12,14,19,22,24,27,32,35 Calintz; 25,31,33,36 Azel	-	Returning to HQ after leaving Reith at Amabat; teasing Calintz about visiting her; Azel was injured protecting them.	after Reith parts for Amabat (early-mid)
+7536	0,2,4-6,8-9,11,14 old librarian ghost (m); 1,16 ?Reith; 3 ?; 7,10,17 ?Justina; 12,15 ?Rianna; 13 silence	Pnosen Library	The old curator, who served Pnosen 300 years ago, receives word of his master's remains, gives a pendant and vanishes.	side quest
+7542	0 ?(f); 1 ?Calintz; 2 ?	Amabat Great Temple	The warp door to Ladrinne's room is gone, take the stairs.	late
+7554	0,6 ?Reith; 1,3 ?Azhadi; 2,7 ?; 4 ?Azel; 5 ?; 8 ?Chris; 9 Carian; 10,13 ?Orha; 11-12,14 ?Azhadi	-	A familiar turns on its master to save Calintz; Carian sneers that even "the great Orha" fell (sarcasm).	late
+7555	0,2,4,6,8-9,11-12,15 Orha; 1,3,5,7,10 Calintz; 13-14 rebel Yason soldiers	Yason-Roven prison	Wounded Orha frees Calintz during a Yason revolt, claiming only pride, and stays behind to fight.	Calintz's escape
+7581	0-1 ?Agreian or Calintz; 2 ?; 3 ?Azel; 4 ?(f); 5 ?Calintz	Tears of Blood HQ	Short lines about moving to the office to discuss the Water Fragment; strange noise from the meeting room.	Water Fragment quest
+7593	0-1,4,6,11 Chris; 2-3,5,7,9 Rostein; 8 ?Azel; 10 ?Calintz	Efor?	Chris and his father bicker; Rostein flies them to Bayer.	mid
+7597	0 ?Yason enemy; 1 ?Calintz	-	The hero rejects being called a bug and accepts his dirty past.	late
+7642	0 ?Raul or Chris; 1 ?Lehas; 2,8 ?Justina; 3,6 ?Haren; 4 silence; 5 Rianna; 7 ?Eonis	near HQ	Debrief after three of the Four Warriors appeared; Haren blames Reith.	Reith's party, before the HQ raid
+7653	0 Calintz; 1 ?Azel	Inburg Floating Castle?	Calling Lehas for "World of Ice", but she is not connected (HQ under attack).	same moment as 5645
+7657	0 ?Agreian	-	Calintz and company are fine, don't worry.	any
+7658	0-1,6-8 sign; 2-5 merchant/sign	-	Shop labels and greetings.	any
+7675	0 Aja Wing pilot; 1 ?Chris; 2 ?Haren; 3 ?Chris or Rostein; 4 ?Azel	-	Free Aja Wing ride on Agreian's order; rivalry with Rosty 28.	Water Fragment quest
+7682	0-1 chant (Yason, with kana reading); 2-6 ?man (party or enemy)	ruins?	The chant makes the diagrams clear; the real threat is the one behind the Tears of Blood and a "final weapon".	late
+7684	0-1 ?Eonis; 2 ?Azel; 3 ?Haren; 4 Calintz; 5 ?	-	Lead: the Hero Joshua often visited Mirna Road, once a village.	mid
+7685	0-5,8-11 old villager (m, じゃ); 6-7 choice; 12 ?Rianna; 13 ?Justina	village by Entress Desert	Elder sells "Sand Wind" (3000 Sid) to cross the desert.	to Pnosen Library
+8057	0,3 Chris; 1,4-5 ?Haren; 2 Rianna; 6 ?Justina; 7 ?Raul; 8,10,12 Reith; 9,11 ?Rianna	border of Yason-Roven	Joking about having to recross the mountains, then Reith reels as memory returns and apologizes to everyone.	rescuing Calintz, before she is Amila again
+8065	0,2,4-5,7 Yason boy (m, 俺); 1,3,6 young Mano (僕)	Fuget Woods (flashback)	The boy Calintz (Mano) hides an injured Yason boy with odd ears.	childhood flashback
+8068	0,2 young Mano; 1,3 Yason boy	Fuget Woods (flashback)	The boy says everyone of his is dead; Mano says he has a teacher and friends.	childhood flashback
+8085	0,2,4 young Mano; 1,3 Yason boy	Fuget Woods (flashback)	Mano innocently explains the sacred relic that keeps the barrier (the boy's interest is suspicious).	childhood flashback
+8086	0,2 Yason boy; 1,3 young Mano	Fuget Woods (flashback)	The boy feigns or suffers a fit and asks for medicine from another village, drawing Mano out.	childhood flashback
+8087	0,2,4 young Mano; 1,3,5 female teacher (?Freya); 6 ?friend (m)	Fuget Woods (flashback)	During the massacre the teacher tells Mano it isn't his fault and to survive.	childhood flashback
+8088	0,2,4 ?friend (boy); 1,3 young Mano	Fuget Woods (flashback)	Mano wants to go back, blaming himself.	childhood flashback
+8125	1,3,6,8-9,11,13,15,17,19,21,23 ?Justina; 2,4-5,7,10,12,14,16,18,20,22 Reith	-	Justina asks Reith to aim for Grand Priestess and criticizes her idealism, quoting Eonis in Reith's answer (line 18 is Reith).	Reith's party, memory lost
+8126	1,3,5,7,9,12,14,16,18,20,23,25,27,29,31,33,35,38 ?Rianna (あたし); 2,4,6,8,11,13,17,19,22,28,30,34,36 Reith; 10,15,21,24,26,32,37 ?Justina	-	Rianna mocks pacifism, then pries into Reith's love life and talks about a lover who vanished without a word, with Justina sniping at her.	Reith's party, soon after meeting Rianna
+8127	1,3,5-6,8,12,19,23,44,60 ?Eonis; 2,4,7,9,11,13,17,20,26,30,35,37,39,41,46,49,51,54,68,73,77 Calintz; 10,16,18,21,25,27,29,31,33,43,48,56,59,62,70,76,80 Haren; 14,22,24,32,53,55,58,61,63,65,67,69,75,79 Chris; 15,28,34,36,38,40,42,45,47,50,52 Azel; 57,64,71-72 ?; 66,74,78 Maya (silent)	-	Joshua's memoir and the Light of Salvation, dread of the Northern Icefield, Calintz trusts ヒューゴ (General Agreian's birth name), Azel stung by "Alliance's lapdog", Chris's interest in Justina.	mid-late: before the Northern Icefield
+8145	1,3,5,7,9,12,14,17,19,22,26,35,38 Justina; 2,4,6,8,11,13,15,18,20,23-24,27,29,31,33,36 Reith; 10,16,21,25,28,30,32,34,37,39 Rianna	-	Guarding Ladrinne on a risky operation (a decoy Grand Priestess is sent); Justina tells how Ladrinne saved her after her family died in Maracatte, and Rianna mentions her former home life with a husband who did the housework.	Reith's party before the Magic Circle operation, memory lost
+8210	0-3,5,7,9,11,13 Serina; 4,6,8,10,12,14-16 Calintz	-	Serina (who mimicked her sister Amila) tries to comfort Calintz over Raul's death; Calintz blames himself and vows to end it with Hugo (Agreian).	very late
+8213	0,2,4,6,8,11,16,20 Calintz; 1,3,5,7,9-10,12-15,17-19,23-25 ?Orha; 21-22 Tears members	-	A Yason commander takes hostages; Calintz surrenders and disbands the Tears of Blood; "彼女" is Reith.	before Calintz's imprisonment
+8214	0,2,7,9 Calintz; 1,3-6,8,10 ?Amila (possibly an illusion)	-	A cold Amila blames Calintz, calls Reith an incomplete self and asks him to bleed for her.	very late, after Amila's death?
+8215	0,5,9 Calintz; 1,3-4,6-8,10,13 Reith; 2 Calintz	Calintz's inner world?	Calintz wants to vanish, saying he is nothing without hatred, and Reith reaches him, teases him, and tells him to live.	late: after Calintz's collapse into despair
+8216	0 illusion of Reith?; 1,3 Calintz; 2 Zekart?	Zekart's training place?	A vision of "Reith" begging for help is a training illusion; Calintz asks his master to stop and can now see the flow of chi.	late: training under Zekart
+8230	0,3-4,6-7,10-11,13-14,17-18,20-21 Calintz; 1-2,5,12,15-16,19 Reith; 8 Calintz?; 9 Reith?	-	Night talk: Calintz asks whether revenge is right if the enemy is precious to someone, admits he fled leaving loved ones to die, and Reith says everyone is here because of him.	mid: Reith traveling with the unit, before her memory returns
+8249	0 system; 1-2 choice	-	Player chooses whether to continue with Calintz's party or Reith's party.	any split-party chapter; same as 10996
+8270	0-4,6-7,9 Agreian (called Hugo); 5,8,10 Calintz	-	Agreian asks Calintz, for his mother (Ladrinne), to escort the acrophobic Alex from Notia to Amabat by Aja Wing; says Reith's group left after a letter from someone.	mid: parties split
+8272	0,2,4 Haren; 1,3 Chris; 5 ?woman (Eonis?); 6 ?party member (Calintz/Azel)	Notia	Chris jokes that Haren sounds like he is going to kidnap old man Alex, and a woman stops the quarrel.	mid: Alex escort; after 8270
+8273	0-1 Alex (old man); 2 ?party member (polite); 3 Calintz?	Notia	Calintz's party meets Alex and sets out for the Amabat Great Temple.	mid: Alex escort
+8299	0 ?polite member (Azel/Justina?); 1 ?(m); 2 ?(Haren?); 3-4 Reith	-	Reith's party sees a flare from HQ, not from Calintz's group, and hurries back.	mid: parties split
+8306	0 ?polite (arriving, Reith's side); 1,3,5 ?member who stayed (m, Chris?); 2,4,6,9,12 Reith; 7 Rianna; 8 ?(m, 俺); 10,13 Haren?; 11 Azel?; 14 ?woman (Lehas?); 15,17 Haren?; 16 Rianna/Lehas?	Tears of Blood HQ	Orha took Calintz and demands Reith be brought to Yason-Roven; the unit refuses, is then attacked, disbands for the day and flees.	mid-late: after Calintz is captured by Orha
+8332	0-1 ?Alliance messenger	-	A messenger sent by General Agreian invites the Tears of Blood to board an Aja Wing to Notia.	mid
+9933	0 ?party member (Calintz); 1-2,4,10 Alex; 3,6-7 Calintz; 5 ?woman (Justina/Eonis)	Amabat	Alex pays the unit a tip after the escort, they accept reluctantly, and part ways (he goes to see Ladrinne).	mid: end of Alex escort
+9934	0 Chris; 1 ?(Haren); 2,5 Calintz; 3 Azel; 4 ?(Chris/Haren)	-	Swarmed by far more enemies than expected, Calintz blames himself, then an emergency flare shows HQ is under attack.	mid: during a mission
+9954	0 ?(Haren); 1 ?woman; 2 ?(Calintz)	-	Members insist on finishing the Alex escort before doing anything else (Mirna-side errand); first meet Alex.	mid: route-blocking lines during Alex escort
+9965	0,2,4-5 ?Mano's female teacher (Freya?); 1,3,6 Mano (child Calintz)	Fuget Woods?	Flashback: the teacher orders young Mano to flee north and believe in himself, then he screams; line 5 is a near-duplicate of 4.	past: Fuget Woods attack
+9968	0,2-3,5-6 Calintz; 1 ?member (Haren?); 4 Azel	-	Calintz goes in alone, telling the others to join Raul if he is not back within an hour.	mid-late
+9971	0 Ladrinne?; 1 ?person nearby; 2 Ladrinne; 3 ?old man (Alex); 4 Agreian	Amabat Great Temple	After an assassination attempt on Agreian, people ask Calintz to check on him and catch the culprit (Agreian, secretly Neikan, plays the friend).	mid: after assassination attempt
+9972	0 ?woman; 1 ?(m, rough, Haren); 2 ?polite member; 3 ?(Chris?)	-	Route-blocking reminders: finish business at the temple, hunt the would-be assassin, look into Rianna's husband (Mt. Rhyde is not this way).	mid
+9975	0 ?(Calintz/m); 1 Haren?; 2 Chris?; 3 Justina?; 4 ?woman (Eonis?); 5 Azel; 6 ?; 7 ?polite member (Azel?)	-	Route-blocking reminders while chasing the assassin or heading to Emon, Rance, Lake Astine; "Rianna's promise" means the promise made to Rianna.	mid; various chapters
+9980	0,2-3,12,22 Calintz; 1,4,6,13-14,16-17 Agreian/Neikan; 5,7,10 Ladrinne; 9 Calintz?; 15 ?; 18-19 ?member (Azel?); 20 Calintz?; 21 Haren?; 24 Agreian?	-	Agreian (Hugo) reveals he used a bracelet to pose as Ladrinne's son and says "that one" (Calintz) is the real Agreian; he is Neikan and demands the Earth Fragment for Ladrinne's life.	late: Neikan's reveal
+9984	0-1 ?woman; 2 ?polite woman (Reith/Justina); 3 ?polite member; 4 ?(Raul)	Lightning Ruins cave?	Reith's party enters a monster cave to find the lightning sacred artifact and traces of Rianna's husband.	mid
+9985	0-1,3,9,12 Reith; 2,5,10-11 Rianna; 4,6,8 Raul; 7 Rianna?	cave of the lightning artifact	Reith recalls being held here after Roxy's side kidnapped her; Calintz's group already took the artifact and Raul knows suspiciously much (hidden hero); 10 puns on カン (just a hunch).	mid; after Reith's kidnapping
+9988	0 ?woman	-	Route-blocking line: we came to search for Rianna's husband, no need to go to Garute.	mid
+9989	0 ?guard or notice (narration); 1 ?woman	-	Access for civilians is restricted this way; the woman heard it from Justina.	any
+9992	0-5,7 Agreian; 6 ?aide	Agreian's office	Agreian muses on the old exchange of his knife for Calintz's bracelet, envies Calintz, and resumes work after his wound healed (he is secretly Neikan).	mid-late: after assassination attempt
+9993	0,2,4,6,8,11 Raul?; 1,3,5,7,10 Rianna; 9 Reith	-	Rianna, wanted, insists on going home for something precious before priests wreck the house; the man gives in, and she apologizes only to Reith.	mid: Rianna wanted
+10278	0,3-4,6,8,10 Amila; 1-2,5 ?Orha; 7,9,11 Orha	Epentar palace?	Orha reports on the Dark Yason under Neikan, and Queen Amila orders him to investigate Ladrinne's life without asking why.	mid-late: after Amila regains memory
+10824	0,2,4,7,17 Rianna; 1,3,5-6,8 ?man warning her (Raul?); 9,19-21,24-25 Alliance/Eryuned soldiers; 10 ?soldier; 11,15,22-23,26 Calintz; 12 ?the warning man; 13 ?woman; 14 ?(m); 16,18 Reith	-	Rianna is to be arrested as a spy over Astal; Calintz seems to side with Agreian but then turns on the soldiers (15, 22, 26 are sarcastic).	mid: Rianna's arrest
+10869	0 Zekart?; 1,3-4 Reith; 2,6 Calintz; 5 ?woman	-	Reith comes because people care about Calintz and tells him to live; then someone says there is big trouble.	late: Calintz recovering; line 4 = 8215:13
+10870	0-2 fighters (Astal/Calintz's men?); 3 Rianna?; 4 Astal?; 5 ?party member; 6 Rianna; 7 ?(Astal?); 8 ?(Haren/Calintz)	-	Fight with Astal; Rianna tries to stop it and is wounded by Astal.	mid: just before 11413
+10892	0,5,9 Ladrinne?; 1 ?Yason envoy; 2 ?guard; 3 ?; 4,6,10 Agreian; 7 ?Yason man; 8 ?(Agreian/priestess); 11 ?	Amabat Great Temple?	Yason try to take Ladrinne on the queen's orders for peace talks; Agreian calls it Amila's lie and silences the one who knows who he really is.	mid-late
+10913	0,2,4,6 ?Dark Yason messenger (m); 1,3,5,7 party (3 Haren?); 8 messenger?	-	Enemies hold the Grand Priestess hostage and demand the Ice Fragment be brought to Lake Astine; only Calintz can open its door in the temple.	mid-late
+10924	0 ?member; 1 ?(m); 2,14 Rianna; 3 Azel?; 4-5,7,10,12-13,16 Calintz; 6 Azel; 8 Rianna?; 9 Chris?; 11 ?member; 15 ?polite member	Epentar	The unit came to rescue Calintz, but Reith went missing in the middle of the Epentar fight and they rush to find her.	late: Calintz rescue
+10988	0 ?old man (Zekart?)	-	An old man sees "they" have moved and vows not to let them get their way.	mid-late
+10996	0 system; 1-2 choice	-	Choose Calintz's party or Reith's party.	any split-party chapter; same as 8249
+11018	0 ?enemy thought; 1 ?party member	-	Someone decides to retreat, and another notices a fragment left behind.	mid
+11066	0 Rianna; 1 ?(m); 2 thought ?; 3 ?	-	Route-blocking: do not return to the HQ (we'd be caught), Fuget Woods later, go to Emon after Reith.	mid; various
+11068	0 ?polite woman (Justina?); 1 ?(m)	-	Route-blocking: no time to visit Notia; Calintz, you forgot the way to Maracatte.	mid
+11081	0 Reith; 1-2 ?member	-	Urge to hurry to Emon.	mid
+11091	0,3 ?member; 1 Haren; 2 ?woman (Eonis?); 4 Azel; 5 Calintz	Great Temple door	Haren cannot budge a door only Calintz can open, and it opens by itself.	mid-late: after 10913
+11092	0 ?member (polite); 1 Calintz	Great Temple, Ice Fragment room	They find the Ice Fragment, and Calintz asks if it means to test him (お前 = the fragment or its guardian).	mid-late
+11094	0-1,6-8 sign/shop labels; 2-3 ?shopkeeper; 4-5 system	shops	Shop names, greetings and discount notices.	any
+11099	2 ?party member; 3 ?enemy; 4-6 ?party member	-	Facing a reckless enemy who says death makes sanity moot, then a phoenix appears.	-
+11133	0,2,5,7,10 ?priest or soldier guard (m); 1,8 ?polite woman; 3,11 Haren?; 4 Rianna; 6 ?; 9 ?woman	checkpoint near Amabat?	Guards call them wanted and reveal that Chief Seiton was assassinated, and the party fights or retreats.	mid: after leaving Emon
+11134	0,2-4,6-9 Carian?; 1 ?fellow general (Azhadi?); 5 Azhadi?	Yason-Roven	Generals scheme against Orha and Queen Amila, who has Amute disease, and vow to find what happened during the great magic.	mid: while Amila is away or just returned
+11135	0 ?(m, 俺ら); 1 thought	-	Route-blocking: we are heading to Emon, Fuget Woods later, chase Reith first.	mid
+11163	0 ?woman	-	Route-blocking: treating Reith comes first, go to Remie.	mid: Reith ill
+11165	0 Azel; 1 Haren; 2 Calintz?	-	A crowd looks about to fight, and someone in yellow looks like Reith.	mid: parties reuniting
+11216	0-1 Reith; 2 ?; 3 ?Yason (m); 4,6-7 Amila; 5 Orha?	Yason-Roven	Reith recovers her memory as Queen Amila, rebukes Yason who attack her, and calls her journey a sad one.	Reith regains her memory
+11217	0,16,18 ?member (Rianna?); 1,3,5,11-12,14 Justina?; 2,4,7,10,13 Rianna; 6,9,15,17,19,22-24,26-28,30-32 Raul; 8,20,25,29 ?woman (Reith?); 21 ?	Emon?	Raul is exposed as Lansony Abel, Hero of the Sky, over 60 yet not ageing, and warns that the Light of Salvation (あのクソッタレ) destroys minds and the world.	mid: after Seiton's assassination
+11218	0-2 ?member; 3,5 Chris?; 4 Calintz; 6-9 ?member (7-8 polite)	-	Route-blocking lines sending the party to report, back to HQ, to the Turvo hideout at Mt. Selton, or through Rance Woods to Emon.	mid; various
+11252	0,3,8,10,14,20 Calintz; 1-2,4-7,9,11-13,15-16 Serina (as queen); 17,19 Orha?; 18 Orha? (to queen)	Yason-Roven, queen's back garden	Serina, standing in for Amila, breaks down about living in her sister's shadow while Calintz thinks he faces the Yason queen; then a general accuses him of attempted assassination.	late: Calintz in Yason-Roven
+11253	0-1,3,5,7,9,11,13,15,17,19-20,22 Agreian; 2,4,6,8,10,12,14,16,18,21,23 Calintz	Agreian's office	Wanted Calintz tells Agreian that Neikan destroyed Fuget Woods and plans a raid on the hideout; Agreian, who is Neikan, feigns friendship.	mid-late; same as 11423
+11306	0-5 Calintz	Yason village	Calintz sees Amute disease sufferers and questions his whole hatred and revenge against the Yason.	late
+11347	0,2,4,7 Calintz; 1,3,5 Serina; 6 Amila (remembered)?	Yason-Roven?	Calintz refuses to befriend Serina because her side killed Lehas and comrades, yet she reminds him of Reith.	late: traveling with Serina
+11409	0 Calintz?; 1 Chris; 2 Haren?	-	They stay a few days while Azel recovers, and worry Lehas will scold them about lost earnings.	mid
+11410	0,5 Justina; 1,3 ?woman (Reith?); 2,4,6 Alex	Alex's house, Notia	Justina's group mistakes Alex for his twin Bronx.	mid
+11411	0 ?(m); 1 ?(enemy)	-	Short confrontation: "I'll finish you here" / "Try it."	-
+11412	0 ?polite woman (Justina?); 1 Reith?; 2 ?(m, Raul?); 3,5 Rianna; 4 Reith	Tears of Blood HQ?	Reith's side leaves the unit (the grown "yellow chick" means Reith) to stay at Amabat, and Rianna says it is not Reith's fault.	mid
+11413	0,2,5,8,10-12,14-15 Rianna; 1,3-4,6-7,9,13,16 ?woman who reads lips (Justina?; 16 Reith?)	-	Rianna wakes after Astal's death; he deliberately missed her vitals and revealed a third man, a secret society and a "darkness of destruction".	mid: after Astal's death
+11414	0,2,4,6,9,11 silent superior (Neikan?); 1,3,5,7-8,10,12 ?Turvo subordinate (m)	-	One-sided report: traitor Astal is dead and the item (his parcel) was not found; lines that are only "..." are the superior.	mid: after Astal's death
+11415	0 ?member; 1,4 ?soldier or priest; 2 ?member; 3 Rianna?	-	Wanted party is ambushed, mocks the authorities and fights.	mid: fugitives
+11416	0,3,6 Rianna; 1 ?member (m); 2 ?(m); 4 Reith; 5,7,9-10 Raul?; 8 Justina?	-	Wanted across Efferia over Rianna's husband being a Yason tool, they decide the only refuge is Emon; 3 is sarcastic thanks.	mid: fugitives
+11417	0,5,8,10 Haren?; 1,3-4,6-7,9,11-13,15,17 Calintz; 2 Azel; 14,16 ?member (Azel/Eonis)	Tears of Blood HQ?	Eryuned Holy Order has stepped in, so Calintz plans to "capture" Rianna's group first to protect them and heads for Emon.	mid: after Rianna's arrest order
+11418	0,2,4-5 ?Emon gatekeeper (m); 1,3,6 ?party member (Raul?)	Emon, Garden of Light	The gatekeeper reluctantly admits the fugitives on condition of no political trouble.	mid: fugitives reach Emon
+11419	0-1,3,6-7,9,11-13,15 ?old man of Emon (Seiton?); 2,4-5,18 Rianna; 8 ?member; 10 Justina; 14 Chris?; 16 Reith?	Emon	The elder says Astal was not the Dark Yason's head and a third man uses them; Rianna evades about Astal's research (5 is a dodge).	mid: at Emon
+11420	0-4 Calintz	-	Calintz broods on Neikan and Turvo and wonders what Hugo (Agreian, actually Neikan) would do.	mid
+11421	0-1,5-6,9 ?old man of Emon (Seiton); 2,7-8,10 Reith; 3-4 Rianna; 11 Rianna?	Emon	Reith volunteers to carry the elder's peace message to Grand Priestess Ladrinne despite being wanted.	mid: at Emon
+11422	0,4-5,7,10,15 Calintz; 1,3 Reith; 2 ?woman teasing; 6,9,14 Rianna; 8,12 Reith?; 11 ?woman (Justina?); 13 ?member; 17-21 book (Dark Yason member's diary, Astal?)	Emon	Calintz reunites with Reith's group, and Astal's parcel diary tells how Neikan succeeded chief Deryun, razed Fuget Woods disguised as Blast Worm, and formed Turvo.	mid: after Astal's death
+11423	0-1,3,5,7,9,11,13,15,17,19-20,22 Agreian; 2,4,6,8,10,12,14,16,18,21,23 Calintz	Agreian's office	Same conversation as 11253 (small wording differences); Agreian is Neikan.	mid-late; same as 11253
+11424	0,2,4,6 ?Turvo subordinate; 1,3,5 silent superior (Neikan?)	-	One-sided orders: assassinate Chief Seiton and track the Tears of Blood.	mid
+11425	0,2,4-6,8-9 Carian?; 1,3,7 ?subordinate	Yason-Roven	The coup started too early, so she plans to frame Orha as colluding with humans using the escaped captive and the strange human woman (Reith).	mid-late; same as 13142
+11430	0-21 book (Lehas's diary)	-	Lehas's diary: former mercenary under Captain Shiben, the Hagon defeat, her friend Felicia (Haren's lover), joining the Tears of Blood, Felicia's death at Essend.	past; found after Lehas's death?
+11431	0 ?member; 1 ?enemy; 2 ?woman; 3 Chris?; 4 ?member; 5 ?woman (Rianna)	outside Emon	Ambushed right after leaving Emon with suspiciously exact intel; 4 "popularity is tough" is irony.	mid
+11432	0-3,5-6 ?former ally turned enemy (soldiers); 4 ?party member; 7 Calintz?	-	Supposed allies side with Eryuned against the unit, and someone says that makes it easier.	mid-late
+11433	0,4,6 Calintz; 1 Azel; 2 Haren?; 3,5,7 ?Turvo member	Turvo hideout, Mt. Selton	The raid was anticipated, and Calintz asks if Neikan is inside.	mid-late
+11434	0 Haren?; 1 Chris; 2 Eonis; 3 Azel; 4 ?member; 5-6 Calintz	Turvo hideout	Overwhelmed, Calintz orders a retreat though his enemy is within; 1 puns on キリがない/キリキリ舞い.	mid-late: after 11433
+11449	0,2,4-5,11 ?member; 1 ?woman; 3,12,14 Reith; 6-10,15 Raul; 13 ?member	Yason village	They see Amute disease; Raul blames the Light of Salvation that he and the Eight Heroes sealed, and Reith's memory stirs.	mid: before Reith fully remembers
+11463	0 ?Ryusei Dojo student; 3-4,7-21 dojo instructors (ranks: assistant, beginner, intermediate, advanced, grand master (m)); choice lines	Ryusei Dojo	Dojo training, rank awards and Ryusei Ikko Kai scroll (the KEY appears three times in the input).	any
+11478	1-2 Reith	-	Cheerfully tells Calintz she is doing well.	mid: party split; same as 16591
+11500	0-12 Calintz (1 ?)	Calintz's nightmare; old Fuget Woods	Calintz raves over Reith's "death", is helped by the familiar, remembers the childhood girl was Reith, and vows Hugo will regret it.	late: after Reith's death
+11630	0,2,4,6,10,12-13,15,17,20 Orha; 1,3,5,7-9,11,14,16,18-19 ?Yason soldiers (m)	Epentar	Orha is branded a traitor after "Her Majesty's death" and learns Carian, with the tribe chiefs, has rebelled; 偽者 is the stand-in Serina.	late: Carian's coup
+11737	0 thought (Orha?)	-	Only Emon is safe for me and Serina; go meet the others there.	late: after the coup
+11739	0 Chris; 1 Haren; 2,26 Azel; 3,5,14,23 Rianna?; 4 Eonis?; 6,20,27,30,32 ?Haren/Chris; 7 Raul?; 8,10,12 ?member; 9,13,15,17,19,24,28,31 Raul; 11,16 Chris; 18 Justina; 21-22,25,29 Reith	Emon?	Planning to rescue Calintz, Raul offers the old expedition route over Mt. Grayton into Yason-Roven; オジサマ is Raul.	late: after Calintz's capture
+11740	0,2 Chris; 1,3 Haren; 4 Rianna; 5 ?woman; 6 Raul; 7-8 ?member; 9 ?member; 10-12 ?woman; 13-14 Reith	Mt. Grayton crossing	"Lovely villa" is sarcasm for a grim place; they trust Orha's word that he is holding Calintz safe.	late: on the way to rescue
+11745	0 ?member; 1 Haren; 2,4 Azel; 3,6 Raul?; 5 Eonis	Emon?	With Calintz broken, Haren says the unit is finished while the others decide to wait for him.	late: Calintz's despair
+11747	0-1 ?Yason soldiers; 2 ?member; 3 Chris/Raul?; 4 ?woman	Yason-Roven border	Yason spot the intruders, and someone jokes as the "invincible army of justice" (mock-heroic).	late: entering Yason-Roven
+11748	0 Reith	-	Orha is buying them time and will surely return, so Calintz must hurry.	late: escape from Yason-Roven
+11749	0 Calintz?	-	Hunted by humans and Yason, their only destination is Emon.	late
+11758	0-1,3,5,7,10,12,14,16,20 Serina; 2,4,6,8-9,11,13,15,19,22 Calintz; 17 Serina?; 21,23 Azel	night camp in Yason-Roven; then pre-final	Calintz comforts Serina about her sister (6,8 describe Amila as Reith), learns she is turning into a tree from Amute disease, then heads to fight Hugo; 22 names the 無形剣 technique.	final chapter
+11833	0,10 Calintz; 1,9 Haren; 2 Azel; 3,5 Justina; 4,8 Chris; 6-7 ?member	-	Justina explains a transfer gate in the Turvo hideout leads to the waterway under Amabat Great Temple.	late: after Raul's parting
+11837	0 Raul?	-	You are no match for Agreian yet, though I won't stop you if you want to die.	late
+11839	0 ?member	-	Route-blocking: Garute is dangerous for fugitives, go to Mt. Selton.	late; after 11833
+11841	0 ?woman (Justina?); 1 ?member (Calintz?)	-	Do not charge the temple's front; priests are human too, so avoid fighting them.	late; after 11833
+11844	0 Calintz?; 1 ?woman (Justina?)	Turvo hideout	They find the transfer gate.	late
+11865	0 Chris?; 1,5,13 Haren?; 2 ?member; 3-4,6,8 ?executioner/soldier; 7 ?member; 9 ?onlooker; 10-11 ?soldier; 12 ?member; 14 Calintz	execution ground, Amabat	Members are about to be hanged on Agreian's order when Calintz rescues them.	late
+11933	0,2,4-5,9 Agreian; 1 Calintz; 3 Azel; 6-8,10 Raul?	-	Agreian overpowers Calintz and someone (likely Raul, one of the 50-year-old heroes) covers the retreat, saying find Zekart.	late: just before Calintz seeks Zekart
+11943	0,3,6-7,18-19 Reith/Amila; 1-2,4,16 Calintz; 5,8,10,12 Agreian; 9,11,13 Ladrinne; 14 ?Yason; 15 ?	-	Calintz strikes at Amila, realizes she is Reith, and she dies asking him to destroy the Tree of Light; Agreian reveals he used Calintz and plays "son" to Ladrinne.	climax: Amila's death
+11948	0 Eonis?; 1,3,5,9,11-12 Calintz; 2 Haren; 4 Azel; 6 Chris; 7 Maya; 8 Rianna; 10 Justina	-	Calintz takes leave of each member to find Zekart in the "white world" (probably Bayer); Raul, Reith and Astal are gone.	late: before Zekart training
+11955	0-2 Zekart; 3-4 choice	Zekart's training place	Zekart tells Calintz to empty his mind, not rush, and asks if he is ready to escape the past.	late: training
+12008	0 Raul; 1 Calintz; 2-4,6-8,10 ?member; 5,9,11-13 ?member	various	Mixed map lines: Raul's memory of 50 years ago, orders to regroup, and short notices (locked door, priests outside, hide, wrong way).	mid to late; mixed
+12031	1,3,6 Azel; 2,7,10,14,21,27,32? Calintz; 4,23?,24? ?Chris; 5,13,16,18,26,28,30,33,35 Haren; 8,11,15,17,22,25,31,34 Eonis; 9 ?Reith; 12,19,20? Chris; 29 ... ?Calintz	-	Party talk: doubts over gathering the Light of Salvation (Water Fragment), Calintz's birthday (Haren is jealous of Eonis), the closed mage town Bayer, and whether the war will ever end.	mid: while gathering the Fragments
+12034	1,3,5,15,20 Azel; 2,6,10,18,21,25,30? Calintz; 4,23,24?,26,31?,32,34? Chris; 7,9,11?,14 Eonis; 8,12,13,16,17,19,22,27,29,36? Haren; 28 Calintz?; 33,35,37 Maya (gesture)	-	Argument over operator Lehas, who was hurt and sulked at HQ; こいつ in 27-29 means the teammate whose joke set her off (probably Chris, whom Haren unusually defends).	mid: before Lehas dies
+12035	1,5? ?Rianna; 2,6,11,14,17,19,22,24,26,29,34,36,38,43,45,49,53,56,59 Reith; 3,8,15,28,32,42,44,47,52,54,57,60 Raul; 4,10,13,20,21,23,25,30,33,35,37,40,48,50,58? Justina; 7,9,12,16,18,27,31,39,41,46,51,55,61 Rianna	-	Reith's party talks about her memory and whether she should stay with the Tears of Blood; Justina poses a Grand Priestess interview dilemma, then Raul joins and Reith says she trusts him; オヤジ is Raul.	mid: Reith still amnesiac, Raul just met
+12036	1,9,11,13 ?Justina; 2,8,10,12,14,15,17,19,24,26,28,29,32,34 Reith; 3,22 ?; 4,18,20,23,25,27,31,33?,36 Raul; 5,7,16,21,30,35 Rianna; 6 ?Raul	-	Rianna and Raul console Reith, who blames herself for what Sdei did to Lehas (Raul's fruit-seller apple analogy).	after Lehas's death
+12037	1,3,5,8 Azel; 2,4,11,17,20,21?,22,26,28? Calintz; 6,9,14,18?,24?,25,27,29 Haren; 7,10,12,15,30 Eonis; 13,16,23 Chris; 19 ...	-	The party mourns Lehas; Haren regrets that their last exchange was a quarrel, like the one with his dead fiancee Felicia.	after Lehas's death
+12038	1,3,6,8,10,13,18,66 Eonis; 2,9,11?,16,19,25,27,28,29,31,34,38,42,44,50?,54,61,63,65 Calintz; 4,7,15,17,20,24,26,30 Azel; 5,12,14,21,37?,45,48,55,57,59,62,64 Haren; 22,32,36,40,41,43,46,47,49,51,53,56,58,60 Chris; 23 ?; 33,35,39,52 Maya (gesture)	-	Secret pact with Hugo (= Agreian) to hide the Light of Salvation from Grand Priestess Ladrinne, teasing Calintz about Reith, and Chris/Haren/Calintz on revenge (Chris's mother died shielding his philandering father).	mid-late: after Calintz and Reith make up
+12039	1,3,6,10?,14,15,26 Rianna; 2,4,7,12,18,21,23,24 Reith; 5,8,17,19,20,22,25,27 Raul; 9,11,13,16 Justina	-	Reith's party argues whether to keep trusting Calintz, who was released as not guilty but is still under suspicion.	mid: after the Floating Castle incident
+12040	1,3,5,9,11,13,17,21 Rianna; 2,4,6,8,15,18,19,26,29?,31 Reith; 7,10,14,16,20,22,24,28 Justina; 12,23,25,27,32 Raul; 30 ...	-	Rianna gets a sudden letter from her ダンナ (her man Astal, who left her); the others suspect a trap; お嬢ちゃん is Reith or Justina as addressed by Raul.	mid: before Astal is exposed
+12041	1,3,8,10,12,14,19,21,23,34,36,40,42? Justina; 2,5,7,11,16,18,20,22,24,26,31,33,37,39,44,46,48,50,52,55,57,58,60,65,67,69,71,73,75,77 Reith; 4,15,17,25,27,30,32,35,38,43,45,47,49,51,53 Rianna; 6,62 ...; 9,13,28,29,41,54?,56,59,61,63,64,66,68,70,72,74,76 Raul	-	Reith's party flees after Calintz obeyed an order to arrest Rianna (Elyuned's doing); Rianna says she stabbed Astal from behind (49); Raul then draws out Reith's recovered memories (Fuget Woods, Floating Castle).	mid: after Astal's death, Rianna wanted as a spy
+12042	1,3,5,7,12,14,16,23,25,27,29 Raul; 2,4,6,8,11,13,15,18,20,21?,28,31,33,36 Reith; 9,17,19,22,24,26,34 Rianna; 10,30,32,35,37? Justina	-	On the way to Amabat to clear Rianna's name and seek talks with the Yason; Raul warns Reith that her insistence endangers the others.	mid: after 12041
+12043	1,3,6,8?,15,18,22,41? Justina; 2,4,7,9,11,14,17,19,24,26,28,30,32,35,36,38,40,43,45,47,50,52,54 Reith; 5,10,12,16,20,25,29,31,34,37,39,49,55 Rianna; 13,27,51 ...; 21,23,33,42,44,46,48,53 Raul	-	Reith blurts that she will never abandon "my subordinates" and speaks like a different person (Amila, the queen, surfacing), then fears her past self was evil.	mid: Reith still amnesiac
+12044	1,3,8,10,13?,20,21 Rianna; 2,4,7,15,18,22 Reith; 5,11,16 Raul; 6,9,12,14,17,19 Justina	-	Raul is revealed as one of the Eight Heroes of 50 years ago; then Shinen/Seiton chief's assassination before the secret talks throws suspicion on Calintz.	mid: after Raul's identity comes out
+12045	1,3,7,10 Azel; 2,6,8,11,15,17,19,21,23,25 Calintz; 4,13?,18,20,24 Haren; 5,12,14,16,26 Eonis; 9 ?Chris; 22 ?Raul	Turvo base	Assault on the Turvo stronghold to kill Neikan, who Calintz notes may already be passing as human; the party argues about retreating.	late
+12046	1,4,6?,8,16? Haren/?Chris; 2,5,7,9,12,19 Calintz; 3,18 Chris; 10,15,17 Azel; 11,13,20 Maya (gesture); 14,21?,23 Haren; 22 Eonis; 24 Calintz	-	HQ fires a signal flare; knowing it may be a trap, they discuss letting Maya and Azel fight or escape; クリス・ザ・グレート22世号 is Chris's aircraft; 親バカ teases the one fussing over Maya.	mid-late: second attack on HQ
+12047	1,3,6,15? Azel; 2,5,8,10,12,14,16,20,22,26,28,30,32,34,35,37,40,43,45,47,49,54,58,61,67,71,73,75,77,79,82,84,86,87,89,91,94,96,98,99,101 Reith; 4,18?,25,27,29,31,33,36,39,41,80,81?,88? Eonis; 7,9,11,13,17,19?,21,24,56,60,63,65,69?,72,92 ?Chris; 23,42,44,46,48,64 Haren; 38,66,68,70,74,76,78 Justina; 50,90? Rianna; 51,52? ...; 53,55,57,59,62 Maya (gesture); 83,85 ?; 93,95,97,100,102 Raul	-	Calintz has taken a losing role on himself and is in danger; the others talk about his loneliness, ask Reith to stay by him, and Reith resolves to fight the Yason (without killing) to rescue him.	mid-late: before rescuing Calintz; Reith's memory partly back
+12048	1,5 Eonis; 2,4,6,7,9,14,16,18,20,23,25,27,29,33,35,37,38 Calintz; 3 ?Eonis; 8,10 ?; 11,17,22,24,26,28,30 Azel; 12 ...; 13,15,19,21,32,36?,40,42 Haren; 31 ?Eonis; 34,39,41 Chris	-	Reith has been taken by the Yason/Turvo side; Calintz says he cannot go after her before attacking the Turvo base (あいつ = Reith); Haren complains about Chris's archery.	late: after Reith is captured
+12049	1,3?,5?,12 Haren; 2,6,8,10,14,16 Calintz; 4 ?Eonis; 7 ?Chris; 9,11,13 Azel; 15 Eonis	-	Turvo demands the Ice Fragment from the Great Temple, implying they can harm Ladrinne; the party suspects a spy inside the Alliance.	late
+12050	1,3,5,7,9,11,13,15,30,33,37 Eonis; 2,10,12,14,17,19,21,23,25,28,32,34,36,39,41,43,45,47,49,51,56,58,59,63,65,67,69,71 Calintz; 4,6,16,18,20,22,26,40,42,44,46,48,52,55? Haren; 8?,38,50,54?,61 Chris; 24,67 ...; 27,29,31,35,53,55 Azel; 57,60 Maya (gesture); 62,64,66,68,70,72 Serina	-	Before attacking Agreian/Hugo; Calintz pretends to have lost his memory as a joke (39-41), tells Maya to stay behind, and Amila's twin Serina tells him she watched him as Mano at Fuget Woods and asks if she has a chance.	late: final assault, Reith gone (believed dead by Calintz)
+13142	0,2,4-6,8-9 Carian?; 1,3,7 ?subordinate	Yason-Roven	Identical to 11425: framing Orha after the coup started too early.	mid-late; same as 11425
+13143	0 ?member; 1-2,4,9-11,13-16 Raul; 3,8 Calintz; 5-7,12 ?member	-	Raul suspects the vanished Reith is Yason, warns against gathering the Light (Joshua attacked him for it), and leaves to find the Sky Fragment.	mid-late: after Reith disappears
+13144	0,2,4,6,8,10,12,14,16 Agreian; 1,3,5,7,9,11,13,15 Calintz	Agreian's office	Agreian says he gathers the Light to end the war and learns where Raul hid the Sky Fragment (Mt. Secreit); he is secretly Neikan.	mid-late: after 13143
+13145	0,2 Carian; 1,4 Amila; 3 ?general (Orha?)	Epentar palace	Amila, back from the north, rebukes the Seryun chief (Carian) and says she now knows how to end the war.	after Reith regains her memory
+13146	0,6 Orha?; 1-2,4-5,8 Amila; 3,7 Carian?; 9 Amila (thought)?	Epentar palace	Amila orders the Light of Salvation recovered to destroy it though the Tree of Light will wither, over her generals' objections, and senses a traitor.	after Amila returns; after 13145
+13179	0 Calintz (thought)	Zekart's training place	Focus on training with Master Zekart; going elsewhere wastes time.	late: training
+13196	0,2,4,6,8 Serina; 1,3,5,7 Calintz	Yason-Roven?	Calintz and Serina quarrel (don't treat me like baggage; your side killed Lehas), then he apologizes and she thanks him.	late: escape with Serina
+13197	0,3,7-21 Kokuun Dojo student and instructors (women); 1-2,5-6 choice; 4 ?student	Kokuun Dojo	Dojo training and Daichi Gouha scroll, magic style taught in polite feminine speech.	any
+13223	0,4 Calintz?; 1 ?Calintz; 2 narration; 3 ?enemy (Agreian?); 5 ?member	-	Amila turns away without regret to the Blast Worms, answering someone's question, and the party retreats.	late: Reith identified as Amila
+13224	0,2,4,6,8,10-11,13,15,17,21,23,25 Serina; 1,3,5,7,9,12,14,16,18-20,22,24,27 Amila	Epentar, Serina's cell	Amila first plays the cold villain (7,9 deliberate act, Serina sees through it at 11) and promises Serina a life in sunlight.	after Amila returns; before the coup
+13226	0,2-3,14 Calintz; 1 ?member; 4 Amila (remembered); 6,13 ?member; 7,11 Rianna?; 8 ?woman; 9 Chris; 10 Maya; 12 Azel	Floating Castle?	The Tree of Light drains chi from the Yason through the Vindhi, which explains Amila's request, and the party preps for the last battle.	final dungeon
+13227	0,2,4,6,8,10 Agreian (Hugo); 1,3,5,7,9 Calintz	final battle	Calintz returns the knife Hugo once gave him; they are now just enemies.	final battle
+13229	0,3,7-21 Ara Dojo student and instructors (m); 1-2,5-6 choice; 4 ?student	Ara Dojo	Dojo training and Housen Shukan scroll.	any
+13264	0-2 Calintz (thought); 3 system	-	All of Calintz's attacks are countered, then he learns the special ability 無形剣.	late: Zekart training
+13280	1-2 ?superior	-	"Then I leave it to you."	any
+13294	0,3,7-21 Tendo Dojo student and instructors; 1-2,5-6 choice; 4 ?student	Tendo Dojo	Dojo training and Tenmei Keishin scroll.	any
+13311	0,3,7-21 Haja Dojo student and instructors (m, archaic); 1-2,5-6 choice; 4 ?student	Haja Dojo	Dojo training and Ranka Shoretsu scroll.	any
+13349	0,3,7-21 Hakushu Dojo student and instructors (m, archaic); 1-2,5-6 choice; 4 ?student	Hakushu Dojo	Dojo training and Daichi Myakudo scroll.	any
+13355	0,3,4,7-28 Takon Dojo instructors (m, 我/お主; ranks rise; 23,27 use 俺); 1,2,5,6 choice (Calintz)	Takon Dojo	Dojo challenge, rank exams up to Master, succession trial (19 uses the Taizan "great mountain" image) and counts of actions left (22-27).	any
+13361	0,3,4,7-28 Seiin Dojo instructors (f, ladylike ですわ); 1,2,5,6 choice (Calintz)	Seiin Dojo	Dojo challenge where the player must survive N attacks; Suiren style; succession trial.	any
+13362	0,3 ?Reith (f); 1,2,4 Calintz	on the way to Lake Astine	Calintz finds an item like one he gave あいつ (Hugo), sees the colour differs, then says it is nothing and hurries on.	late: Calintz suspects Hugo
+13398	0 Calintz (narration/thought)	-	Calintz decides to go to the Northern Icefield to find his master Zekart.	late: after Raul's death; same plan as 13605
+13402	0 ?Calintz (thought)	-	Thought that going to Yason-Roven now would be pointless.	any
+13410	0,2,4-6,8,10 Agreian/Hugo (8 lucid, 6 and 10 possessed); 1,3,7,9 Calintz; 11 ?Serina; 12 ?Calintz	?Epentar	Final fight: Hugo, taken over by the Light of Salvation, rants; second half of 6 is the possessing voice or his paranoia about Calintz; 9 Calintz calls him Hugo and says he still will not let go of the Light.	final battle; before 14259
+13421	0 ?Orha (m); 1,3,5,9 Carian (f); 2 ?Orha; 4 ?Roxy (f); 6,10,12,13 Roxy; 7 ?Serina (f); 8,11 Orha	-	Carian attacks the loyalists; Roxy stays behind so Orha and 陛下 (likely Serina) can flee, confessing she loved Orha (12, past tense).	mid-late: coup in Yason capital; before 13422
+13422	0,2,4,6,10,14 Azhadi; 1,3,5,7,9 Orha; 8 Serina; 11 Calintz; 12 ?Yason soldier (m); 13 ?Azhadi	-	Azhadi ambushes Orha and Serina ("kin of Her Majesty"), sneers that Yason-Roven has no ruler, and Calintz steps in; 2 is cut off by an attack that just misses (3).	after 13421
+13423	4,6 ?enemy (m, taunting; Agreian or Azhadi); 5 ?Raul (laughing, says イレイン)	-	A villain mocks a worn-out opponent and spares them until next time.	?late
+13489	0-2 Tears of Blood soldier (m); 3-11 members (9 f); 12-17 female member; 18-20 comm-device attendant (?f); 21-24 tutorial members (m); 25 member (f)	Tears of Blood HQ	Chatter and tutorials on the Four Warriors, Eight Heroes (named by Chi: Water Hero etc.), Magna Carta, Great Temple, Ladrinne, her son Agreian, comm device and elemental affinity/opposition.	early: before the great-magic operation
+13490	0,1,2,4,6,9,11,14,16,18,21,24,26,28,30,32,34,36,38,42,43,45,47,49,52,53,55,57,59,60 Calintz; 3,5,7,20,22,44,46 Eonis; 8,10,12,41,48,50 Haren; 13,15,17,19,33,35,37,40,51,61 Azel; 23,25,27,29,31 Agreian; 39 ?Eonis; 54,56,58 Lehas (f)	Tears of Blood HQ	Calintz wakes from a recurring dream, gets Agreian's secret order to guard Bayer mages casting great magic on Epentar from Mt. Aremori; side talks on Haren's dead fiancee Felicia (a priestess), Eonis's parents and Lehas running HQ.	early: before the great-magic operation
+13491	0,2,4,6,7,9,11,13,15,17,19,22,24,26,28,30,31,33,34,37,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71 Calintz; 1,3,5,8,10,12,14,16,18,20,21,23,25,27,29,32,35,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72 Azel	on the way to Mt. Aremori	Combat tutorial (Trinity Circle, leadership gauge, Trinity Drive, styles, Shura/Rasetsu/Yasha); Azel jokes about a Golden Pendant from Lester.	early: before the operation
+13492	0-17 HQ members (2,3 m soldiers; 9-11,15-17 f); 18-25 tutorial guide (?f)	Tears of Blood HQ	Lore on Yason-Roven, Light Tree, Amute disease, Blast Worms, Amila, Familiars and bindi, then save-point and ranged-attack tutorial.	early
+13498	1-2 ?Agreian	Mt. Aremori	Urges Calintz to come to Mt. Aremori, where he will wait.	late
+13519	0,3,4,6,8,10 Eonis; 1,7,11 Azel; 2,12 Haren; 5 Calintz; 9 ?Eonis	-	Fortune-telling and talisman-combining tutorial (吉/大吉/凶/大凶 are fortune grades).	early: before the operation
+13520	0,2,5,7 Azel; 1,3,4,6 Calintz	workshop	Calintz explains workshops and their quests to Azel.	early
+13567	0 ?Chris; 1,6,20,27 Haren; 2,26 Azel; 3,5,14,23 ?Rianna; 4 Eonis; 7,30 ?Chris; 8 ?; 9,13,15,17,19,24,28,31 Raul; 10,12 ?Rianna; 11,16,32 ?Chris; 18 ?Justina (f); 21,22,25,29 Reith	-	With Calintz captured and Amabat now hostile, Raul offers the Eight Heroes' route over Mt. Grayton (50 years old, half the men survive); 6 is sarcasm; 12 means dumping "this fine old gentleman" (Raul) past the woods.	mid: after Calintz is captured
+13578	0,1 Yason soldiers	-	Yason shout that humans have found a new way in.	mid: after 13567
+13579	0 Reith; 1,2 party (?Eonis/Justina, f); 3 ?Raul; 4 Yason soldier; 5 Haren; 6 ?Rianna	Yason-Roven	Reith is in pain as memories stir; the party is attacked and protects her.	mid: Reith not yet recovered
+13583	0 ?Haren; 1,2 ?Rianna; 3 ?Eonis (私); 4 ?Raul; 5 ?Chris; 6 ?Azel	enemy lines	The party realizes Reith has gone missing mid-battle.	mid: just before she regains her identity
+13585	11,13,15,18,21,23 Carian; 12,14,16 silent other; 17 ?Carian's ally; 19,20,22,24,27 Amila; 26 Orha	Epentar	Carian talks with a silent partner about their deal, then Amila unmasks as not pure Yason (why she wore a mask and confined her sister Serina) and orders the traitors arrested; Sdei tried to kill her.	mid: after Amila regains memory
+13587	0,2,4 Raul; 1 ?Azel; 3 party member (?f)	-	Raul says the Celestial Fragment is hidden on Mt. Secreit in Maracatte and that the Light of Salvation controls minds (Joshua and Biryu headed for Yason-Roven).	late
+13588	0 Haren; 1 ?Chris; 2 Azel; 3 Calintz	?Turvo hideout	The hideout is empty; Calintz guesses the enemy expected them and cleared out.	mid; ?near 14007
+13590	0,2 Calintz; 1 Azel; 3 ?Haren; 4 ?Rianna/Eonis (f)	-	Calintz wants to go to the Great Temple alone over the Ice Fragment threat against Ladrinne; the others insist on escorting him.	after 13787
+13592	0 ?Azel; 1 ?Calintz	Great Temple, Ladrinne's room	They note it is Ladrinne's room and plan to slip out.	with 14291
+13593	0 Haren; 1 ?Chris/Rianna; 2 Azel	-	Waiting is pointless since Calintz has not come, so they go to find him.	mid-late: Calintz missing
+13594	0,2,4,6,8,10,12 Serina; 1,3,5,7,9,11 Calintz	-	Orha has not returned; Serina accuses Calintz of loving her sister Amila (Reith) and always mistaking her for Amila; 5 is bitter sarcasm.	late: after Reith's death
+13595	0,2 Azel; 1,3,7 Calintz; 4 ?Eonis (f); 5,6 ?Haren/Chris	-	Calintz returns with a woman (Serina, not named here); 6 teases him for always bringing women home.	late: after 13594
+13600	0 Haren; 1,4,6,12,14-16,18 Calintz; 2 ?Eonis; 3 ?Azel; 5,10,13 silence; 7 ?; 8 ?Chris; 9 ?Rianna (あたし); 11,17 Serina	-	Debate on accepting Serina (called the former Yason queen, "Reith's sister"); 9 cites Astal, a Yason who was just Astal to the speaker.	late: after 13595
+13602	0,2,4,6,10,12,13,15,16,18,22 Raul; 1,3,8,9,11,19,20 Calintz; 5,7,17 Haren; 14 ?Rianna	-	Injured Raul tries to stop them attacking Agreian; 12 is sarcastic thanks; Calintz says he helped Hugo become what he is.	late: before Raul's death
+13603	0,4,6,8 Agreian/Hugo; 1,7 Calintz; 2,3,5 Serina	-	Serina accuses Hugo of driving her sister to death; he blames Calintz.	late
+13604	0 ?Calintz; 1 ?Justina; 2,3 ?Eonis; 4 ?Rianna; 5 ?Chris; 6 Serina	?Emon	Ladrinne is still not herself, Raul died warning them (the monster = Hugo), and Serina regrets being used like a puppet.	late: after Raul's death
+13605	0,2,3,5,7,9 Calintz; 1,6 Haren; 4,8 Azel; 10 ?Eonis (f)	?Emon	Calintz leaves alone to find Zekart, wind hero, per Raul's last words, somewhere in a "pure white world".	late: after 13604
+13606	0 ?Justina; 1 ?Rianna; 2,4 Haren; 3,14 ?Eonis; 5,6,8,10,12 Chris; 7 Maya (silent); 9,11,13 Serina	Emon	Alliance troops arrive; Chris, Haren and Rianna act as decoys while the rest escape with Ladrinne to Lake Astine; Serina is to tell Calintz.	late: Calintz away training
+13607	0 Calintz; 1 Serina (f)	?Northern Icefield	Finish training first, then go to Lake Astine to find the others.	late: after 13606
+13608	0,2,4,6,8,9,11 Zekart; 1,3,5,7,10 Calintz; 13 system	Northern Icefield	Zekart explains Magna Carta, the Light Tree and the Light of Salvation; Calintz says Reith vanished using all her Chi and that Amila meant to destroy the tree; True Fuget learned.	late: Zekart training
+13711	0-2 Calintz	-	Calintz swears to protect Reith even if she is Yason, then screams.	mid-late: losing Reith
+13727	0,2,4,6 Carian; 1,8,11,12 Calintz; 3,5,7,9 Serina; 10 Orha	-	After Azhadi falls, Carian blocks the way (2 sneers at Yason siding with humans); Serina and Orha stay so Calintz can go on.	finale
+13785	0,2,4,6,8,10 Calintz; 1 ?Justina (polite f); 3,5,7,9 ?Rianna (f); 11 ?Lehas/Justina; 12 ?Chris	?Tears of Blood HQ	Split: Reith's group goes to Amabat to get Ladrinne to call peace talks while wanted; Calintz's group continues his mission with Agreian (11 is a jab at it).	mid
+13786	0,6 Orha; 1,2,4,5,8,9 Amila; 3 ?Carian; 7 ?Roxy/other general	Epentar	Amila, back as queen, plans to destroy the Light of Salvation and let the tree wither; officers object; 9 is her thought about who the traitor is.	mid: after memory returns
+13787	0,2,4,6,8 ?dark Yason/Turvo agent (m); 1,5 Calintz; 3 Haren; 7 ?Azel	-	Enemy holds Ladrinne hostage (a bluff per 14291) and demands the Ice Fragment be brought to Lake Astine.	late: before 13590
+13788	0-3 Azel (narration)	Emon	Azel recounts: joined Raul in Orbonne Woods, branded as Ladrinne's kidnappers, Reith died, Agreian hailed as hero after attacking Epentar, Calintz vanished.	late: recap after Reith's death
+13790	0,2 ?Rianna (あたし); 1,3,6-9 Raul; 4 ?Azel	-	Raul wakes; he had knocked them out and run off, and warns gathering the Light brings nothing good, as 50 years ago.	late: before 13602
+13792	0,1,4,5,7,9,11,12,14 Alliance officer (m); 2,6,8,10,13,15 Agreian	Alliance front	Agreian halts the winning army, pleased Carian started a power struggle in Epentar; 8 threatens the officer's life; 12 scream.	mid-late: after the coup
+13794	0,2,4,6 ?Lehas/Eonis (f); 1,3,5 Calintz	?Tears of Blood HQ	Light farewell; she teases him to bring back a souvenir and he objects he is not going on a pleasure trip.	any
+13797	0-3,6-10 Zekart; 4,5 choice	Northern Icefield	Zekart's Formless Sword trial: shed the past, then fight with True Fuget, reading yin (X) and yang (O).	late: training
+13826	0,3 Calintz (0 ?); 1 Azel; 2 Chris	-	Azel and Chris (with Maya) hold off Blast Worms so Calintz can go ahead.	finale
+13830	0 Calintz (thought)	-	For those who stayed behind he cannot turn back.	finale
+13838	0,2,4,6,8 Azhadi; 1,3,5 Serina (5 ?); 7 ?Azel; 9 ?Calintz; 10,12 Haren; 11 Calintz	?Epentar	Azhadi mockingly greets 陛下 (Serina), reveals he will revive the Light Tree only after the Yason grovel; Haren stays to fight him.	finale
+13840	0 ?Serina (f)	-	Urges Calintz on so Haren's help is not wasted.	finale: after 13838
+13888	0 Calintz	-	Thanks to everyone he got here; he must defeat Hugo.	finale
+13892	0,2,4,6 Reith; 1,3,5,7 Calintz	Tears of Blood HQ	Reith leaves for Amabat, blaming herself for Lehas's death; Calintz apologizes for harsh words and says come back anytime.	mid: after Lehas dies
+13894	0-3,5,7 Rianna; 4,9 Reith; 6 ?Haren/Chris; 8 ?Azel	-	Rianna asks Reith to come to a cave on Mt. Rhyde (thunder artifact) for traces of her husband.	early-mid: side quest
+14007	0 Calintz; 1 Haren; 2 ?Reith (f)	-	Setting out again for the Turvo hideout.	mid
+14094	0,3 ?Serina (f); 1 ?Azel; 2 Calintz	sewers	She complains of the stink; Calintz coldly says he cannot shield her this time.	late: Calintz hostile to Serina or ?Reith
+14113	0,2 ?asker (party); 1,4,6 ?Eckran (m); 3 silence; 5 ?Minet	-	Someone asks about a Yason with a black butterfly bindi on the left arm; 4 is sarcastic ("thanks for being a hostage"); 5 and Eckran flee.	side scene; ?mid
+14130	0 ?Calintz; 1 Azel; 2 ?Haren; 3 Chris; 4 ?Justina; 5 ?Eonis; 6 Reith	Mt. Selton, way to Remie	Heading to Remie to restore Reith's memory; Haren dreads Lehas's nagging and Chris says she is kind underneath.	early-mid: Reith amnesiac
+14147	0,1 ?Calintz	-	Wrong-way warnings: go to Notia, not Amabat or Entress Desert.	early-mid
+14148	0 ?Haren	-	Wrong-way warning: forest maze with strong monsters.	any
+14149	0 ?Haren	-	No need to enter this cave again.	any
+14259	0,3,5 Hugo; 1,2,4,6,8,10,12-14,16,18 Calintz; 7,9,11,15,17,19 Serina	-	Hugo dies cursing Calintz, then dying Serina confesses she loved him since before her sister did (childhood mix-up); her last sentence is cut off.	ending
+14288	0-5 library keeper (old m, じゃ)	Pnosen Library	Keeper warns of monsters by level and says his master probably has the key upstairs.	any
+14291	0 ?temple guard; 1,2,4,7,9,12 Ladrinne; 3,8 Calintz; 5 ?; 6 ?Calintz/Haren; 10 ?Reith/Justina; 11 ?Calintz	Great Temple	Ladrinne was never kidnapped, they were tricked into taking the Ice Fragment; she takes charge of it, then someone cries out and Amila appears.	late: after 13787
+14293	0 ?Orha	-	Laments that 陛下 was within reach yet could not be saved.	late: after Amila's death
+14295	0 ?Calintz; 1 ?conspirator (polite, m?)	-	Interrogated agent evades: Reith dying is enough for them.	mid
+14325	0 Azel; 1,2 ?Calintz; 3,7 ?f (Eonis); 4-6,8 ?party	HQ and field exits	Lehas's locked diary, then separate wrong-way lines blocking the road to Epentar and similar.	mid
+14335	0,2,7,9,11 Calintz; 1,3-6,8,10 Zekart	Northern Icefield	Zekart explains seeing the Chi flow and the Formless Sword (無形剣, read Mugyoken), then tells him to calm down and fetch food.	late: training
+14360	0 ?Lehas (f)	Tears of Blood HQ	Says she does not know what the secret mission is but to be careful.	mid
+14370	0,2 Calintz; 1,3,4 Zekart	Northern Icefield	Calintz returns; Zekart warns the Formless Sword trial can kill the mind.	late: after 14335
+14371	0,1,3 Calintz (3 ?); 2,4,5 ?vision Yason (m)	trial vision	Vision argument over destroyed homelands and attacking noncombatants sick with Amute disease (5 may be Calintz's retort).	late: Formless Sword trial
+14372	0,2,4 ?vision (f, ?Reith); 1,3 Calintz	trial vision	The vision calls Calintz a murderer of all Yason, even babies.	late: trial
+14373	0,2,3 ?vision enemy (m); 1,4 Calintz (3 ?Calintz)	trial vision	A bloodthirsty vision calls Calintz its own kind.	late: trial
+14374	0,2,3,5,6 ?vision of a dead old guardian/hero (じゃ, お主); 1,4,7 Calintz	trial vision	Vision blames Calintz for being tricked by the Dark Yason into losing the Water Fragment and ruining what the Eight Heroes guarded.	late: trial
+14375	0,2,4 ?vision of Carian (f); 1,3,5 Calintz	trial vision	Mocking woman says he has lived in disgust, revenge and blood.	late: trial
+14376	0,2,4 ?vision (self or Zekart); 1,3 Calintz	trial vision	The voice demands he accept his ugliness; he does and is told to pay for it.	late: trial
+14377	0,3,8,9 Zekart; 1,2,4-7 Calintz	Northern Icefield	Calintz wakes enlightened: Hugo never mattered, he stands up for his friends.	late: after trial
+14378	0,3 Calintz; 1 Zekart; 2 ?Serina (f)	Northern Icefield	Calintz takes leave and reports it went well.	late: after 14377
+14379	0,2,3 Azel; 1,4,6 Calintz; 5 ?Eonis (f); 7 Justina	?Lake Astine	Chris, Haren and Rianna were captured, rumoured for public execution in Lester.	late: after 14378
+14380	0,4 Haren; 1,3,5 Calintz (3 ?); 2 Rianna	?Lester	After the rescue; Calintz says Hugo is surely regretting the Light's power by now.	late: after 14379
+14381	0,4,12 Azel; 1 ?Chris; 2 silence; 3 ?Rianna; 5,7,9,11 Calintz; 6 ?Haren; 8,13 ?Justina; 10 ?Eonis; 14 Chris	-	Everyone reunited; Calintz says Hugo must be stopped before the Darkness of Destruction takes him; Chris will ask his father to hide Ladrinne.	late: before final battle
+14382	0 ?Rostein (old m); 1 ?Calintz; 2 ?Calintz	?Rostein's home	Ladrinne is left in his care; the speaker of 2 tells her "Mother" he will be back soon (likely Calintz, her real son; verify).	late: before finale
+14386	0,3,5 ?enemy (m); 1,2,4 Calintz	-	Third meeting in one day; Calintz demands to know where Reith is.	mid; same as 14388
+14388	0,3,5 ?enemy (m); 1,2,4 Calintz	-	Identical to 14386.	mid; same as 14386
+14390	0,2 ?Calintz; 1,3 ?Agreian	-	One blames the other as cause of the war; the reply mocks blaming others.	?late
+14391	0 ?Calintz; 1 ?Orha (私)	-	Told to stop holding back, the opponent agrees to fight at full strength.	any (boss battle)
+14392	0,4 temple priest (m); 1,3 Calintz	Great Temple	Priest calls them traitors; Calintz asks where the Grand Priestess is.	late
+14393	0,2 temple priest (m); 1 Calintz	Great Temple	Calintz says Ladrinne is in danger.	late; same scene as 14392
+14394	0,2 temple priest (m); 1 Calintz; 3 ?Calintz; 4 Calintz (thought)	Great Temple	Ladrinne left in secret two days ago with a double in place; Calintz wonders who leaked it (大祈願祭 = the great prayer festival).	late: after 14393
+14522	0 Haren; 1 ?Chris	-	Grumble that this opponent is far weaker than the last one.	any (battle)
+14713	0 ?Lehas (f)	Tears of Blood HQ	She says she is safe at HQ, so do as you like.	mid
+14895	0-8 townsfolk; 9-14 townswomen (12-14 pointing out workshop); 15 ?companion, 16 grieving man, 17 townsman; 18-23 old man; 24-29 child (boy); 30,31 ?; 32-35,39-41 Alliance soldiers; 36-38 townsfolk; 42,44 fortune teller/sign; 43 priest; 45,46,48 workshop master; 47 sign; 49 Azel	Lester	Town talk after the failed great magic: weather anomalies, Amila resting after blocking it alone, half-Yason, Amute disease.	early-mid: after the failed operation
+14898	0-5 townsman; 6-9 townsfolk; 10,11,13-18 priestess (f); 12 priestess; 19,25,26 signs; 20-24 shop clerks; 27-29 gate guard; 30-39 shop staff, workshop master, fortune teller (32-37 polite shops; 39-40 blessing)	Amabat, Great Temple	Amabat talk on half-Yason, the Erined holy order, Agreian's upbringing elsewhere, Chi disorder and seeker priestesses, plus shop lines.	any: before the Ladrinne crisis
+14899	0-2,3-17 HQ members/residents (16,17 f); 18,19,21 merchant; 20 sign; 22,23 tutorial guide	Tears of Blood HQ	Talk on Chi storms, General Tazma, Orha (leads the Four, crow-like Familiar), fear and war-weariness.	mid
+14900	0-17 HQ members (0-2 Dark Yason lore, 6-8 about Chris, 13,14 a widow blaming Carian); 18,19 Smith (m); 20,21 signs/shop	Tears of Blood HQ	HQ talk: Dark Yason, Chris's troublesome inventions, Dr Bronx, the Alliance dumping jobs on them; HQ is a repaired abandoned temple.	mid
+14901	0-17 townsfolk; 18-23 townsfolk/old man (21 ワシ); 24,26-28 townsfolk; 29,30,34 child (boy); 31-33 child; 35-37 jeweller; 38-44,47 shop staff/fortune teller; 45,46,58 workshop master; 50-57 signs and shop greetings	Remie	Town talk on Dr Bronx (has a twin?), the Maracatte Liberation Front harassing Emon, Grange jewels and artifacts, plus shop lines.	mid
+14902	0-1 townsman?; 2-4 ?commoner (m, 俺ら, rough); 6-8 ?townsperson (f?); 9-11 ?wife (her husband visited Bayer); 12-14 ?woman (brother serves under Tazma); 15-16 ?granddaughter; 17 same?; 18-23 old man (ワシ); 24-29 ?priestess/devout woman (f); 30-32 boy; 33-34 small boy; 35-36 workshop owner (old m?); 37-38 sign; 39-40 fortune teller; 41 sign	Notia	Townsfolk talk about Aja Wing (air service) fares and rudeness, the Red Moon mercenaries, floating Bayer, General Tazma, the desert library rumour, Agreian's good name and the Grand Priestess's secret plan; in 6-8 the "Red Moon mercenary band" is a nasty rival group.	early: around the great-magic operation, before Tears of Blood turns outlaw
+14903	0-2 ?townsman; 3-5 ?townsman (boyish, ボク); 6-8 ?townsman; 9-11 ?townsperson (f?); 12-13 ?townsperson; 14-16 ?widow (f, husband Kars); 17-22 old man; 23-25 ?townsman; 26-28 ?airship engineer (m); 29-30 child; 31-33 little girl; 34-36 lazy young man (俺, inherited the job from his father); 37-41 Aja Wing clerk	-	Gossip includes the tale 'Kalis of the Red Moon' (a story-book mercenary captain resembling Calintz), Lizette's assassination by a masked attacker, the Garute leader once nicknamed the Blue Fox, and the Eight Heroes living forever through the Magna Carta.	early: after the great-magic operation
+14904	0-2 ?townsperson; 3-5 ?townsperson; 6-8 ?rough man (俺); 9-11 young woman; 12-14 wife of a soldier; 15-16 ?townsperson; 17-22 old man; 23-25 ?ex-soldier (m); 26-28 soldier (m); 29-31 child; 32-33 small child; 34-35 item shop clerk; 36-37 sign; 38-39 equipment shop clerk; 40-41 sign	Notia	Rumours of a woman mercenary searching for her missing scholar husband (Rianna) and a charming merchant who haunts war zones (Astal), a husband traumatised by Carian, and the Yason's survival after the Tree of Light was sealed.	early
+14905	0-2 ?townsman; 3-5 wary villager (m, 俺); 6-8 ?townsman (僕); 9-11 ?villager; 12-14 mother (son at the front, gossipy); 15-17 old man (lost a son); 18-20 old man; 21-26 ?soldier (m); 27-29 little girl; 30-31 little girl; 33-35 ?villager woman; 36-38 fortune teller; 39-40 shopkeeper	Efor	Villagers discuss Rostein's drinking since his son Estein died in an airship crash, spy paranoia caused by the Maracatte Liberation Front, Amila returning to duty after illness and the Pnosen Library as a cursed museum of traps.	early: after Amila (in fact stand-in Serina?) returns to duty
+14906	0-2 ?townsman; 3-5 ?townsperson; 6-8 ?townsperson; 9-11 ?proud townsperson; 12-14 ?woman; 15-17 ?woman; 18-20 old man (son killed by Orha); 21-23 old man; 24-26 Alliance soldier (僕); 27-29 ?airship craftsman (m); 30-32 boy; 33-35 boy; 36 sign; 37-38 equipment clerk; 39-40 sign; 41-42 item clerk; 43-44 sign; 45-46 workshop owner (old m); 47 sign	Efor	Efor residents grumble about the Liberation Front, incompetent allies, the legend of the Eight Heroes' eight relics and the Four Warriors, and whether humans and Yason can coexist like Emon.	early
+15097	0-1 peddler; 2 sign; 3 system	Road to Amabat	Roadside peddler's sales talk with a 20% off notice.	any
+15099	0-1 peddler; 2 sign; 3 system	Mirna Road	Roadside peddler's sales talk with a 10% off notice.	any; same as 15097 (near)
+15208	0-2 ?priest or soldier; 3-5 ?priestess; 6-8 soldier (m, 僕); 9-11 ?informant; 12-14 priestess (f); 15-17 ?priestess; 18-21 equipment clerk/sign; 22-25 item clerk/sign; 26-28 fortune teller (26 sign); 29-32 workshop owner (polite; 29, 32 signs); 33-34 shopkeeper; 35-37 ?temple guard	Great Temple	Temple people fear the Yason queen's power, lament the Elyuned Holy Order's feud with Agreian, report Azhadi is chief of the pardoned Dark Yason and await the Great Prayer Festival guarded by Agreian.	early: after the failed great-magic operation, before the Great Prayer Festival
+15209	0-2 ?mercenary (m, 僕の聞いた話); 3-5 ?mercenary; 6-8 ?hot-tempered man; 9-11 woman mercenary (f); 12-14 woman mercenary (f); 15-17 ?mercenary (f?); 18 sign; 19-20 peddler; 21 system	Tears of Blood HQ	Members complain about the Elyuned fanatics and one woman says the Tears of Blood only became famous, mostly infamous, thanks to Captain Calintz (a back-handed remark).	early
+15210	0-2 ?mercenary (m, grudging); 3-5 ?mercenary (deserter mood); 6-8 ?mercenary (m, 俺); 9-11 ?mercenary (f, ちょうだい); 12-14 ?mercenary (f); 15-17 ?mercenary (f); 18 name (Smith); 19-20 Smith (m, gruff); 21 system; 22 name (Dorothy); 23-24 Dorothy (f, refined); 25 system	Tears of Blood HQ	Mercenaries discuss Agreian's patronage (七光り = riding on his coat-tails), Reith and lost memories, and why Amyut Disease does not affect Blast Worms; Dorothy says her work does not match her father's.	early to mid: Reith is with the unit
+15211	0-2 ?townsperson; 3-5 ?townsman; 6-8 ?townsperson; 9-11 ?woman; 12-13,15-16 ?townsperson (a traveller's tales); 18-20 old man; 21-23 old man; 24-25 ?priest or scholar; 27-29 ?woman; 30-31 child; 33-35 child; 36-39 equipment shop (sign/clerk); 40-43 item shop (sign/clerk); 44-46 fortune teller; 47-50 workshop owner; 51-52 shopkeeper; 53-55 Grange jeweller	Remie	Remie gossip says the Grand Priestess married a Remie man so Agreian is General Cid Estarot's direct heir; also the Fuget Woods tragedy (Calintz's home) and half-breeds rejected by both races.	early to mid
+15212	0-2 ?person being pestered (repeatedly greeted); 3-5 airship craftsman (m, jealous of Rostein); 6-8 ?townsman; 27-28 ?mage or scholar; 30-32 young woman (bitter at Yason); 33-35 ?townsperson; 9-14 old man; 15-17 ?soldier (自分); 18-20 ?soldier; 21 child (raspberry); 24-26 child; 36-38 fortune teller (36 sign); 39-40 shopkeeper	Efor	Efor gossip about Rostein's skill, forgotten history of the humans' migration, generals' power struggle and hostility toward Yason prisoners; 0-2 are replies to someone asking how they are, increasingly irritated.	early
+15213	0-1 irritable man (俺); 2-4 same or ?man apologising for venting (僕?); 6-8 ?townsperson; 9-11 ?woman; 12-14 young woman (あたし); 15-17 ?townsperson; 18-20 old man (laughs); 21-23 old man; 24-26 soldier (m); 27-29 soldier (m, sweetheart Elma); 30-32 boy (pea-shooter); 33-35 boy playing 'General Magna Carta'; 36-39 equipment shop; 40-43 item shop; 44-47 workshop owner	Efor	Townsfolk vent, talk of the growing desert and love's betrayal; a soldier plans to marry Elma and keep sheep; children play war.	early to mid; shops same as 14906
+15214	0-2 ?man (俺); 3-4,6-8 proud Bayer resident (私); 9-11 Bayer woman (hostile to outsiders); 12-14 Bayer woman; 15-17 ?woman; 18-20 old man; 21-23 old man; 24-26 ?townsman; 27-29 ?woman; 30-32 child (boy, ボク); 33-34 child; 35-38 equipment shop; 39-42 item shop; 43-45 fortune teller; 46-49 workshop owner (polite); 50-51 shopkeeper	Bairux (Bayer)	Bayer people boast of their mages, resent being drafted by outsiders (南部の輩 = people from the south) and recall a traveller who floated the village; one says an old man claims to know the long-dead water hero (actually Elaine is alive).	first visit to Bayer, before meeting Elaine
+15215	0-2 ?man (俺, forgets); 3-5 ?townsperson; 6-8 ?informant; 9-11 ?woman; 12-14 ?townsperson; 15-16 ?woman; 18-20 old man; 21-23 old man; 24-26 soldier (m); 27-29 ?man; 30 ?child or person eating; 33-35 child; 44-46 fortune teller (46 sign); 47-50 workshop owner (old m) and signs	Lester	Talk of human-looking Yason spies, Turvo siding with humans, the hermit swordsman of the Northern Icefield, an attack on Epentar being prepared, and an old man recalling a boy caught in a Yason trap that destroyed Fuget Woods (Calintz).	mid: Agreian preparing a major operation
+15216	0-2 ?townsperson; 3-5 ?townsperson; 6-7 ?townsperson; 9-10 ?woman; 12-14 ?gossipy woman; 15-17 grieving woman (アンタ達); 18-20 old man; 21-23 ?townsperson; 24-26 ?townsperson; 27-28 ?man; 30 child; 31 child; 33-34 frightened child; 36-39 item shop (38-39 signs); 40-43 equipment shop (42-43 signs); 44-45 shopkeeper	Lester	Villagers shun the party after hearing the Tears of Blood betrayed the Alliance; one tolerates them only out of regard for Agreian, and a woman blames them for her man's death (彼 = her dead lover).	mid: after the Tears of Blood is branded traitor
+15217	0-2 ?priest; 3-5 ?priest; 6-8 ?priestess; 9-11 ?scholar priest; 12-14 ?priestess; 15-17 ?informant; 18-25 item/equipment shop clerks and signs; 26-28 fortune teller (28 sign); 29-32 workshop owner and signs; 33-34 shopkeeper; 35-37 ?temple guard	Great Temple	Temple staff contrast divine power with Bayer magic, voice the heretical theory that Yason, divine and magic powers share one source, and report worsening Chi anomalies.	early to mid; lines 6-8, 15-37 partly same as 15208
+15218	0-1 ?frightened mercenary; 3-5 ?mercenary (m, 俺達); 6-7 ?despairing man; 9-11 ?woman; 12-14 ?woman mercenary (f); 15-17 ?mercenary (f); 18-19 peddler; 20 sign; 21 system	Tears of Blood HQ	Members fear HQ is unsafe, some trust Calintz regardless, one guesses Calintz and Agreian are old acquaintances and another suggests attacking the Four Warriors directly, ignoring their familiars.	mid: after the Tears of Blood is in trouble
+15219	0-2 ?mercenary; 3-5 soldier/officer (私の部隊); 6-8 ?scout; 9-11 ?rear staff; 12-14 ?mercenary about Lehas (f); 15-17 ?woman mercenary (f); 18-19 Dorothy (f); 20 name; 21 system	Tears of Blood HQ	People praise Agreian for a past rescue, report a Yason scout party searching for someone (Amila, i.e. Reith) and explain Lehas seems cold because she lost all her comrades.	mid; lines 18-21 same as 15210 lines 22-25
+15220	0-1 ?man (俺達); 3-5 ?man; 6-8 ?info seller (m); 9-11 ?townsperson; 12-14 ?bitter woman; 15-19 old man; 21-22 ?townsperson; 24-25 ?townsperson; 30 child; 33-35 boy (オレ); 36-39 item shop; 40-43 equipment shop; 44-46 fortune teller; 47-50 workshop owner; 51-52 shopkeeper; 53-55 ?girl or woman (私); 56-58 Grange jeweller	Remie	Gossip about a woman whose husband turned out to be a Yason spy, Carian's illusions, Agreian seeming changed, and a warning that truth lies behind lies.	mid; shops same as 15211
+15221	0-2 ?townsman; 3-5 ?townsman; 6-8 ?townsman; 9-10,43 ?woman; 11-13 ?townsperson; 14-15 ?woman; 17-19 old man (history); 20-22 old man; 23-25 ?townsperson; 26-28 ?townsperson; 29-30 child; 32-33 child; 35-37 fortune teller (37 sign); 39-42 workshop owner and signs	Notia	Talk of Bayer's fence-sitting, the Emon outcasts that "we" drove out, the spy scare, humans being the later arrivals who expelled the Yason, and the hated Elyuned Holy Order (彼らに追われる = being hunted by the Order).	mid: during the spy scandal
+15222	0-1 ?man; 3-5 ?man (俺, envies Agreian); 6-8 ?townsperson; 9-11 ?despairing woman; 12-14 ?mystic or fortune teller (f); 15-17 same?; 18-20 old man; 21-23 old man; 24-26 ?bounty hunter (m); 27-29 ?ex-bounty hunter (m); 30 child; 33-34 little girl; 36-37 shopkeeper; 38-40 lazy young man (俺)	-	Rumours include spies inside the Elyuned Order, petrification disease among human ancestors, and garbled wanted notices (red hair and golden eyes; a five-year-old mage boy) that someone seems to be manipulating.	mid: while there are wanted notices; lines 36-40 same as 14903 lines 34-36, 40-41
+15223	0-2 ?man (オレ); 3-4 ?man; 6-8 ?man (rough); 9-10 ?woman (scolding); 12-14 ?mother (nightmares); 15-17 ?woman; 18-20 old man; 21-22 ?townsperson; 24-26 ?townsman; 27-29 soldier (m); 30-31 girl; 33 child; 36-39 item shop and signs; 40-43 equipment shop and signs	Notia	Townsfolk resent Bayer, fear Yason raids, regret sealing the Tree of Light, speculate Amila is ill and wonder why veterans are being pulled from the front.	mid; shops same as 14904
+15224	0-2 ?man; 3-5 ?townsperson; 6-7 ?townsperson; 9-11 ?townsperson (heading to HQ to protest); 12-13 ?woman; 15-16 ?woman; 18-19 old man; 21-23 old man (saved once by the Tears of Blood); 24-26 man (オレ); 27-29 ?fed-up man (俺); 30-32 child; 33-34 ?child; 36-38 fortune teller (38 sign); 39-40 shopkeeper	Efor	The Tears of Blood is wanted; some locals pretend not to have seen them out of respect for Agreian (24-26) or gratitude, with 21-23 deliberately feigning ignorance.	mid: Tears of Blood wanted by the Alliance
+15225	0-1 ?townsperson; 3-5 ?townsman; 6-8 ?townsperson; 9-11 ?woman; 12-14 ?woman; 15-17 ?townsperson; 18-20 ?man (俺/思うぜ); 21-22 old man; 24-25 ?townsperson; 27-28 ?soldier; 30-31 child; 33-35 child; 36-39 item shop; 40-43 equipment shop; 44-47 workshop owner	Efor	Suspicious rumours about Emon and the Tears of Blood, Turvo double agents, Agreian helping "traitors" and the Four Warriors leaving the front.	mid: Tears of Blood branded traitor; shops same as 14906
+15226	0-2 Emon resident (idealist); 3-5 Emon resident (wary); 6-8 Emon resident; 9-11 ?woman guardian of the children; 12-13 Emon resident; 15-17 Emon resident; 18-20 Emon elder (なされ); 21-23 ?resident/greeter; 24-25 child; 27 child; 30-33 item shop and signs; 34-35 equipment clerk; 36-37 sign; 38-39 workshop owner; 40-41 sign; 42-43 fortune teller; 44 sign; 45-46 shopkeeper; 47-49 ?man, maybe the Emon chief (wants talks with the Grand Priestess)	Emon, Garden of Light	Emon residents, both welcoming and wary, explain it is no utopia but a village of people abandoned by humans and Yason, and warn the party not to harm the children.	first visit to Emon (mid)
+15227	0-2 ?townsperson; 3-5 ?man (俺); 6-8 ?older man; 9-11 ?townsperson; 12-14 ?woman; 15-17 ?anxious townsperson; 18-20 ?townsman; 21-23 old man; 24-25 ?zealous supporter; 27-29 ?zealous supporter; 30-32 boy (僕); 33-34 sulking person or child; 39-41 fortune teller (39 sign); 42-45 workshop owner and signs	Lester	Talk of Chi disorder, Agreian suddenly gaining uncanny power and being hailed as superhuman, the danger of the Magna Carta and the Northern Icefield sage.	later: after Agreian changes
+15228	0-2 ?man; 3-5 ?scholar; 6-8 ?townsman; 9-11 ?woman; 12-14 wife of a soldier; 15-16,35 ?mother; 17-19 old man; 20-22 old man; 23-25 ?Agreian supporter; 26-28 ?soldier; 29-31 ?dreaming child; 32-34 sulking child; 36-39 equipment shop and signs; 40,45 shopkeeper; 41-44 item shop and signs	Lester	Rumours that Agreian wants to become king of the Yason, praise for his results, fear of him, and shared strange dreams (a man weeping alone) caused by Chi resonance.	later: after Agreian takes command
+15229	0-2 ?priest; 3-4 ?priestess; 6-8 ?informant; 9-11 ?priest; 12-14 ?priest; 15-17 ?priest; 18-21 equipment shop; 22-25 item shop; 26-28 fortune teller; 29-31,34 workshop owner and signs; 32-33 shopkeeper; 35-37 ?temple guard	Great Temple	Temple staff report people vanishing after learning about the Chi anomaly and sacred relics, possible strife among the Four Warriors, and doubt Agreian inherited his mother's power.	mid; shops same as 15208
+15230	0-2 ?mercenary; 3-5 ?mercenary (m, angry); 6-8 ?mercenary (m, lives to fight Yason); 9-11 ?frightened refugee at HQ (説明して下さい); 12-14 ?mercenary; 15-17 ?weary mercenary; 18 sign; 19-20 peddler; 21 system	Tears of Blood HQ	HQ morale collapses because the barrier is broken, the Alliance has become an enemy and the Yason have started counterattacking (連中 and 猟犬 refer to the Alliance generals and being their lapdog).	mid: after the HQ barrier is broken and the Alliance turns hostile
+15231	0-2 ?mercenary (m); 3-5 ?mercenary (m, lives for revenge); 6-8 ?mercenary; 9-11 ?woman mercenary; 12-14 ?townsperson or mercenary; 15-17 ?mercenary; 18 name (Dorothy); 19-20 Dorothy (f); 21 system	Tears of Blood HQ	Members urge unity and cooperation with the Alliance, long for an ordinary life and describe nightmares of humans turning into monsters.	mid to later; lines 18-21 same as 15210 lines 22-25
+15232	0-2 ?townsman (僕); 3-5 ?townsperson; 6-8 ?townsperson; 9-11 ?townsperson; 12-14 ?Alliance loyalist; 15-17 ?townsperson; 18-20 tired old man; 21-23 old man; 24-26 ?informant; 27-29 ?temple devotee; 30-32 child; 33-35 child (僕, hates errands); 36-39 equipment shop; 40-43 item shop; 44-46 fortune teller; 47-50 workshop owner; 51-53 Grange jeweller; 54-55 shopkeeper	Remie	Talk of bad news about the Tears of Blood and Emon, the human Petrification Disease behind the migration, a rumour that Fuget Woods burned for another reason and that Amila has a younger sister (Serina).	mid to later; shops same as 15211
+15233	0-1 cheering crowd; 3-5 ?townsperson; 6-8 ?townsperson; 9-11 ?townsperson; 12-14 ?townsperson; 15-17 bereaved woman; 18-20 old man (hawkish); 21-22,35 old man; 23-25 ?priest (アマバト); 26-28 ?priest/soldier; 29-30 young man (僕); 32-34 boy; 36-37 fortune teller; 38 sign; 39-40 workshop owner; 41-42 sign	Notia	Jubilation and hawkishness as Agreian seizes real power, alongside a widow who refuses to hate the Yason since humans did the same to them; an old man likens the Yason to a festering boil.	late: after Agreian takes real power
+15234	0-2 ?man (俺); 3-5 ?man; 6-8 ?fervent supporter (m); 9-11 ?woman (わたし); 12-14 ?woman; 15-17 ?woman; 18-20 old man; 21-23 old man; 24-26 ?soldier (m); 27-29 ?soldier (m); 30-31 girl (あたし); 33-35 girl/woman jilted by Iss; 36-37 shopkeeper; 38-40 lazy young man (俺)	-	Widespread fervour for Agreian (魂を捧げる = total devotion), fear that the cornered queen may take humans with her, and a jilted girl (Iss dislikes her).	late: Agreian in power; lines 36-40 same as 15222
+15235	0-2 ?townsperson; 3-5 ?townsperson; 6-8 ?man (rough); 9-11 ?townsperson; 12-14 ?woman; 15-17 ?woman (grandfather's tale); 18-20 old man; 21-23 old man; 24-26 ?soldier; 27-29 ?supporter; 30-32 small child (lost); 33-35 snooty little girl (ワタクシ); 36-39 item shop and signs; 40-43 equipment shop and signs	Notia	Rumour that Queen Amila is dead, the sage said to split mountains, humans having fled a continent destroyed by the Magna Carta and mixed views of Agreian's cautious retreats (11 sneers that he thinks he is a High Priest and archmage).	late: after rumoured death of Amila; shops same as 14904
+15236	0-2 ?townsman (rough); 3-5 ?townsperson; 6-8 airship craftsman (俺達); 9-11 ?townsperson; 12-14 ?townsperson; 15-17 ?woman; 18-20 old veteran (30 years at war); 21-23 old man; 24-26 ?Agreian believer (m); 27-29 ?man (俺); 30 child (あたし); 33-34 little girl; 36-38 fortune teller (36 sign); 39-40 shopkeeper	Efor	Efor braces to become a battlefield, doubts that Amila's death would end the Yason and that a Magna Carta holder would be an ally; a girl wants an Alliance Agreian doll.	late
+15237	0-2 ?proud Efor man; 3-5 ?townsperson; 6-8 ?townsperson; 9-11 ?woman; 12-14 ?woman; 15-17 ?woman; 18-20 ?old or wise man; 21-23 old man; 24-26 soldier; 27-29 ?veteran (cynical); 33-34 boy; 36 boy/child; 39-42 equipment shop; 43-46 item shop; 47-50 workshop owner	Efor	Efor people dismiss the generals, pity the Tears of Blood as wrongly branded rebels, ask about postwar coexistence and one (18-20) tells the fugitive party a hero is made by popular support.	late: party hunted as rebels; shops same as 14906
+15238	0-2 Emon resident (blames party); 7-9 Emon resident (does not want the Yason ruined); 10-12 ?resident; 3-5 Emon resident; 6,13 hostile resident (13 あたし, f); 15-17 ?priest-like resident; 18-19 ?elder; 20-23 old man; 24-25 child; 27-29 child boasting of being praised as smart; 30-33 equipment shop and signs; 34-37 item shop and signs; 38 sign; 39-40 fortune teller; 41,44 sign; 42-43 workshop owner; 45-46 shopkeeper	Emon, Garden of Light	Emon residents blame the hunted party for bringing trouble, report Yason decline and Agreian's sudden power, and predict Emon will be proven right after the war.	late: party wanted by the Alliance; shops same as 15226
+15239	0-8 ?Bayer townspeople; 9-17 ?Bayer mages (f); 18-20 ?old mage (m); 21-23 ?old man; 27-32 ?researcher (m, 僕); 33-35 ?hungry child; 36-37 little girl; 39,42-43,46-47,50,53 sign (shop names/labels); 40-41,44-45,48-49,51-52,54-55 shopkeepers	Bairux, Bayer	Townsfolk chatter about the Northern Icefield, Bayer's mage-only monarchy, Magna Carta, the Tree of Light and General Agreian being out of his mind, plus shop lines.	during the search for Magna Carta, Agreian already acting strangely
+15240	0-1 ?Yason; 3-8 ?Yason warrior (m); 9-13 ?Yason civilians (13 f); 26-29 ?Yason widow (f); 14-19 ?old Yason man; 20 ?Yason child; 23-25 ?Yason child (f?); 30,32-34,36-37 ?Yason shopkeepers; 31,35 ?shopkeepers; 39-46 ?shopkeepers	Epentar	Yason react to humans in their capital with hatred and fear (a child believes humans eat Yason); shopkeepers greet the party; 3-5 repeats as 6-8.	after humans reach Epentar; 30-37 same as 16363
+15653	0 Calintz; 1 Reith	-	Calintz suggests resting at the inn for today.	Reith with Calintz
+15655	0 Calintz; 1 Reith	?inn	They say good night.	same period as 15653
+15676	0 ?woman (Amila/Serina?); 1 ?Calintz/?Haren	-	Someone facing death pleads, and the other says one responsible for so many human war deaths has no right to beg for life.	late?: a Yason leader confronted
+15801	0 ?Raul (Lansony)	-	The speaker admits never intending to hand over the Celestial Fragment because the Light of Salvation must never be gathered.	while collecting Fragments for the Light of Salvation
+15872	0 ?Haren	-	No time to go down to the 1st floor; go find out what happened to General Agreian.	during an incident involving Agreian
+15882	0-1 book	-	Book "Structure of Airships": the core is essential; the Yason have not managed to build airships.	any
+15885	0-1 book	-	Book on the absence of theology in Efferia; faith was lost in the Great Exodus.	any
+15886	0-1 book	-	Book on the origin and present of smithing, tied to airship building.	any
+15887	0-2 book	-	Book "On War": primitive weapons limit harm; study combat history to understand war.	any
+15888	0-1 book	-	Book of observations on the Yason as a race: wood versus human stone civilization.	any
+15889	0-1 book	-	Gourmet book of Maracatte home dishes (quail, boar).	any
+15890	0-4 book	-	Tragic romance "Tricas and Yustin": Garute's best warrior loves a Yason girl (the name ユースティン is not Justina).	any
+15891	0-2 book	-	"Nameless memoir" of a bard (吾, archaic) from Cartian Cross judging his own dissolute life.	any
+15892	0-2 book	-	Book on the Firm Oath assault unit, former traders between humans and Yason with leaf-patterned daggers.	any
+15893	0-2 book	-	Efferia war history: human tactical knowledge gave the Alliance the early advantage.	any
+15894	0-3 book	Yason-Roven	Book questioning the Eight Heroes' sealing of the Tree of Light, which caused Amyut disease, and their disappearance.	any
+15895	0-3 book	-	Book on the Yason and human languages merging in the Frontier era.	any
+15896	0-1 book	-	Book on the Great Exodus and wandering; old humans may have had a Vindhi-like organ.	any
+15897	0-2 book	-	"History of Self-Attachment": doubts that the Yason burned a human village (they hated fire), the supposed cause of the war.	any
+15898	0-2 book	Bayer, Floating Castle	Encyclopedia of strange tales, no. 109: the Floating Castle and rumored monster.	any
+15899	0-2 book	-	"Dynamics of Chi, vol. 3": Chi is neither created nor destroyed and cannot revive the dead.	any
+15900	0-2 book	-	"Unknown truths, ch. 8": legendary Pillar of the World destroyed by human wars over it.	any
+15901	0-2 book	Garute	Book on the origin of Territorial Protectionism: Iron-blooded monarch Kimern's Yason expulsion edict.	any
+15902	0-1 book	-	Book on the rise of the Unified Yason Kingdom.	any
+15903	0-3 book	-	Great Exodus history: petrification disease at home, 4 of 120 ships arrive (Garute, Maracatte, Amabat, Bayer).	any
+15904	0-3 book	Mt. Grayton	"Elegy of a Forgotten Hero": Kennis Lustiga of Garute held off the Yason but was overshadowed by the Eight Heroes.	any
+15905	0-1 book	-	Frontier era, the only time humans and Yason coexisted.	any
+15906	0-5 book	Emon	History of Emon: people rejected by both sides settled on the border and survive because of it.	any
+15907	0 system	Bairux?	Examining a picture: Bayer's Floating Castle is drawn there.	any
+15914	0-2,4,9-10 Chris; 3,11 ?Haren; 5 ?Maya/?all (silent); 6 ?Calintz; 7 ?Haren; 8 ?Eonis	Entress Desert	Finding a gold pendant with a long name ending in Pnosen; Chris wants to sell it under Maya's scornful look and they decide to take it to Amon (the owner likely died in the desert).	desert quest; before 16103
+15943	0,2,4,8,13 ?Orha; 1,3,9-10,12 ?Calintz; 5 ?Calintz/?Serina; 6,11,14 Serina; 7 ?Azhadi	?Epentar	Orha asks Calintz to save Serina, Reith's only relative, saying Her Majesty sacrificed herself to save him (the お前 is Calintz), and Serina unwillingly follows.	late: after Amila's sacrifice
+15949	0 ?Calintz	-	The speaker cannot return to the comrades yet and must find the master.	?Zekart search
+15950	0,2 ?woman (Eonis/Justina); 1,3 ?Calintz	Great Temple	Grand Priestess Ladrinne wants to talk about Reith; her room on 2F is next to General Agreian's.	at Amabat with Agreian present
+16034	0 Reith; 1 ?Rianna; 2 ?Justina	-	Reith feels something calling her and wants to stay and look around.	Reith's party
+16038	0 ?Chris	-	The speaker has no wish to go back into the Entress Desert just crossed.	after crossing the desert
+16040	0 ?Calintz	-	First find that Yason and bring them to General Agreian, to save Reith.	after Reith is captured/held
+16041	0 Azel; 1 ?Haren; 2 ?Chris; 3 Haren; 4 ?Calintz	maze	Party reacts to a hot maze.	same area as 16697
+16053	0,2,4,6,8 Justina; 1,3,5,7 Reith	-	Going to meet Alex, Justina warns that two 青術 users drain the same Chi and Reith misses the point, making Justina despair.	Reith and Justina alone
+16058	0 ?Blast Worm woman	-	Boss taunt: can you beat my familiar?	boss battle
+16068	1-2 ?Calintz	-	Hopes Reith is doing well.	mid: party split
+16095	0,4 Calintz; 1,3,5 Chris; 2 Haren	-	Deciding to go to the volcanic area via Amrond Woods; Chris boasts, then is left behind.	before the Fire Ruins
+16103	0 ?Chris	-	Take the pendant to the old man at Pnosen Library, though it is a shame to part with it.	after 15914
+16104	0 ?system/?Calintz	-	Noticing something inside a book.	any
+16111	0 ?Haren/?Rianna; 1 Reith; 2 ?man (俺)	-	Three variants warning of strong monsters that look like those of Orbonne Woods.	any; same line by different party leaders
+16120	0 Calintz; 1 Reith	-	Area gate: monsters too strong, come back later (two variants).	any
+16143	0-2 narration (next-episode preview)	-	Preview teaser about Astal's plot, a mysterious third person and Calintz and Reith's love.	demo/preview
+16198	0 ?boss (m)	-	Boss taunt: try my familiar.	boss battle
+16291	0-1 ?soldiers (m)	prison path	"This is the way to the cells" / "Fall back for now."	breakout/pursuit event
+16329	0 ?woman boss	-	Boss taunt about her Steel Heart familiar.	boss battle
+16331	0 ?woman boss	-	Retreating boss vows next time will differ.	boss battle
+16363	0-1,3 ?Yason shopkeeper; 2,3,6,7 sign; 4-5 ?Yason shopkeeper	Epentar	Item and equipment shop lines in the Yason capital.	same as 15240
+16520	0-2 ?boss (m); 3 ?woman boss	-	Battle barks; the man calls a Succubus to feed on the foe.	boss battle
+16573	0-7 ?Zekart (master)	-	A master teaches Calintz to read enemy Chi by element during training.	training event/tutorial
+16587	0,2,4,6-7,9 Calintz; 1,3,5,8,10 Reith	-	Calintz explains style Scrolls and the 4-style battle limit, giving Reith a Water (青術) Scroll.	early, tutorial; Reith new
+16590	1-2 ?Calintz	-	Hopes Reith is doing well.	mid: party split; same as 16068
+16591	1-2 Reith	-	Tells Calintz she is well, don't worry.	mid: party split; same as 11478
+16592	0,2,4,10 Haren; 1,7 ?Azel; 3,6,8 Eonis; 5,9,11 ?Calintz	Haja Dojo	Haren wants to thrash the Haja Dojo, whose Ranka Shoretsu rivals his Gekisho Shinzan, and Eonis explains dojo trials.	any (side content)
+16631	0 ?Haren; 1 ?Calintz	Mt. Selton	Go by the Mt. Selton underground passage and avoid the Great Temple so as not to hurt priests again.	after becoming fugitives/enemies of the General
+16642	0,2,4-5,7-9 Rostein; 1,3,6,10 Calintz	-	Rostein finishes Rosty No. 29 and offers free flights to the Tears of Blood (バカ息子 = Chris), reachable by communicator.	mid: airship unlocked
+16644	1-2 ?Rosty pilot	-	"Now, where shall I take you?"	mid-late: airship travel
+16650	1-2 Rostein	Lester	Chris seems to have been captured; he could not land the Rosty at Lester and begs you to save Chris.	mid-late: Chris captured
+16651	1-2 ?Rosty pilot (m, ex-Aja Wing)	-	Flies Rosty for Rostein-sama; the Aja Wing broke down constantly; line 2 offers to fly anywhere.	mid-late
+16655	1,3,8,11,16,18,20,22,24,32,34,36,38 choice (questions); 2,4-7,9-10,12-15,17,19,21,23,25-31,33,35,37,39-41 system (polite tutorial speaker, refers to Captain Calintz)	-	Battle tutorial Q&A: Trinity Circle, Leadership gauge, ambient Chi, Trinity Drive, styles and Shura/Rasetsu/Yasha modes, shields, MAX DAMAGE/RECORD.	any
+16693	0,2,4,6,9,11,13,15,17,19,21 Justina; 1,3,5,7-8,10,12,14,16,18,20,22 Reith	-	Reith saw a vision of her child self in Fuget Woods and was left with a stone; Justina says it is a relic holding her memory-Chi and to tell no one, not even Calintz or Rianna.	before Reith regains memory
+16697	0 Azel; 1,14 Calintz; 2,6,8,10,13,15 Chris; 3 ?Maya/?Haren; 4 ?Eonis; 5 Maya (stage direction); 7,9,12 Haren; 11 Eonis	maze	Chris unveils his maze gadget "迷路ヌケヌケ君" (rotate view with right stick).	mid; same area as 16041
+16721	0,2,4,6,8,10 Raul; 1,3,5,7,9 Azel	Tenmei Keishin dojo	Raul finds his old pupil's dojo (dodging how old that makes him) and urges Azel to challenge it.	any after Raul joins
+16750	0 ?Yason soldier; 1 ?Orha	?prison	Guards block a door against the "traitors", and the speaker demands they move.	coup/escape, with 16291
+16751	0,5 ?Orha; 1,3 Serina; 2,4,6 Carian	-	Carian calls Serina a fake who can stop pretending to be queen.	Serina's deception exposed
+16752	0,2,4,6,15 Orha; 1 ?Orha; 3,8,10,13 Serina; 5,7,9,11-12,14 ?Yason soldiers (Carian's)	Epentar?	Orha had to kill his own men; soldiers drag Serina to execution for impersonating the queen and killing her, and Orha stops them.	late: after coup; with 15943
+16761	1,3,5,7,9,11,18 Azel; 2,4,8,10,14,16,20,22,24 Calintz (choice); 6,12,13,15,17 Haren; 19,21,23 Eonis	-	Pre-mission chat: Agreian's important assignment, Calintz's lack of interest in women, Bayer astrology versus Garute custom (Calintz is from Garute, Eonis from Bayer).	early: eve of the great-magic operation
+16762	1,19,21,23 Azel; 2,4,6,10,12,15,17 Haren; 3,5,7,9 Eonis; 8,11,13?,14,16,18,20,22 Calintz (choice)	-	The great magic fails because Amila blocked it; Haren blames the Alliance and Amila while retreating.	early: the failed operation
+16763	1,3,5,8,9,11,13,15,17 Reith; 2,4,6,7,10,12,14,16,18 Calintz (18 thought)	Mysterious Cave exit?	Calintz and amnesiac Reith get outside; he jokes they are going to Amabat to play and regrets it, blaming Chris's influence.	early: just after meeting Reith
+16764	1,3,6,18,20 Chris; 2,5,7,12,14,16 Calintz (choice); 4,8,10,11,13,17,19 Azel; 9 Reith; 15 ?Haren	-	Chris teases Calintz about being trapped in a cave with Reith; Azel says he worried and resents being treated as a child.	early: after the cave
+16765	1,3,5,8 Haren; 2,4,6?,7,9 Calintz; 10 Eonis; 11 ?Haren; 12 Azel	-	Haren is angry that Calintz risked himself; they argue over sacrifice and revenge (Felicia).	early
+16767	1,3,5,8,40,42,47 Haren; 2,7,10,13,15,16,22,24,26,28,30,32,33,38,39,45 Calintz; 4,6,12,14,17,18,20,23,31,35,37 Eonis; 9,11,43 Azel; 19 ?Haren; 21,36,41,44,46,48 Chris; 25,27,29,34 Reith	-	Mission to find a missing priest; Eonis says the Chi is unstable since Amila blocked the great magic, Calintz rejects that it is the Magna Carta; "仲間" for Reith means a priest companion, then her too.	early: Reith just joined
+16768	1,3,6,8,11 Haren; 2,4,5,7,10,14,18,20 Calintz; 9 ...; 12,16 Azel; 13,15,17,19 ?Eonis	-	Reith has a fever with no sign of poison while heading to Amabat; Haren likens her trouble to his dead fiancee Felicia; Eonis left the Mirna assignment to follow.	early-mid: en route to Amabat
+16799	0 ?Eonis	-	"I'll look after Azel."	when Azel is hurt, same as 16930
+16827	0 ?Calintz	-	Enough food gathered; return to the master.	?childhood flashback
+16831	0 system	-	Calintz obtains the ability "Crimson Stigma" (Phoenix protection halving all damage).	any
+16900	1-2 ?talisman expert (polite)	-	Talisman synthesis depends on element affinity, not always.	any
+16901	1-2 ?talisman expert	-	Lists matching and opposing Chi pairs; SELECT shows Chi information.	any
+16902	1-2 ?talisman expert	-	Order of talismans changes the result.	any
+16903	1-2 ?talisman expert	-	Shop talismans are the basics; combined ones not sold are rare.	any
+16904	1-2 ?talisman expert	-	Useful talismans from synthesis and chests are not sold in shops.	any
+16905	1-2 ?talisman expert	-	Recommends a recipe that yields an HP-recovery talisman.	any
+16906	1-2 ?talisman expert	-	One synthesis recipe.	any
+16907	1-2 ?talisman expert	-	One synthesis recipe.	any
+16908	1-2 ?talisman expert	-	One synthesis recipe.	any
+16909	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16910	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16911	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16912	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16913	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16914	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16915	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16916	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16917	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16918	1-2 ?talisman expert	-	One synthesis recipe.	any
+16919	1-2 ?talisman expert	-	One synthesis recipe.	any
+16920	1-2 ?talisman expert	-	One synthesis recipe.	any
+16921	1-2 ?talisman expert	-	One synthesis recipe.	any
+16922	1-2 ?talisman expert	-	One synthesis recipe.	any
+16923	1-2 ?talisman expert	-	One synthesis recipe.	any
+16924	1-2 ?talisman expert	-	One synthesis recipe.	any
+16925	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes.	any
+16926	1-2 ?talisman expert	-	Lines 1 and 2 give different recipes (same ingredients, reversed order, different result).	any
+16927	1-2 ?talisman expert	-	One synthesis recipe.	any
+16930	0 ?Calintz	-	Worried about Azel's condition; hurry back to the inn.	when Azel is hurt
+16959	0 ?Justina; 1 Reith (thought)	-	To learn what Calintz is doing, ask General Agreian, no need for Mt. Rhyde now.	Reith's party, separated from Calintz
+22861	0 ?Calintz; 1,3 ?woman; 2 ?Reith; 4 ?Chris	-	Heading to Emon; someone thanks Reith and a man complains he gets no thanks.	before Emon; ?PSP extra
+22862	0,2,4 ?Calintz; 1,3 ?Azel	-	Chase Reith to Emon via Rance Woods and then south.	after Reith leaves for Emon

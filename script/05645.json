@@ -3,32 +3,32 @@
   "id": "5645:0",
   "offset": 56,
   "jp": "攻撃が通じない",
-  "en": "",
+  "en": "Attacks have no effect.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5645:1",
   "offset": 70,
   "jp": "だめだ…攻撃はすべて吸収されてしまう。$n水の力のせいか？$nだとしたら凍らせることができれば…",
-  "en": "",
+  "en": "It's no good... It absorbs every attack. Is that the power of Water? Then maybe if we could freeze it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5645:2",
   "offset": 162,
   "jp": "なあなあ、こないだ俺が作ったのあるじゃん。$nあれなら使えるんじゃないかな。$n「氷の世界」ってヤツ。",
-  "en": "",
+  "en": "Hey, hey, there's that thing I made a while back. I'll bet we could use that. You know, the \"World of Ice.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5645:3",
   "offset": 260,
   "jp": "レハスに連絡してみよう。",
-  "en": "",
+  "en": "Let's contact Lehas.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

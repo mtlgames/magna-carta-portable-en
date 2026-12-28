@@ -3,18 +3,18 @@
   "id": "7257@20",
   "offset": 20,
   "jp": "ジョシュアの回顧録か私も聞いたことがある。$nミルナで、ある商人が偶然手に入れて、$n収集家が殺到した事があった。$nしかし、とんでもない高値をつけたので、$n誰も手に入れられなかったがな。",
-  "en": "",
+  "en": "Joshua's memoir... I've heard of it too. A merchant in Mirna once happened upon it, and collectors flocked to him. But he asked such an outrageous price that none of them could afford it.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7257@9756",
   "offset": 9756,
   "jp": "ジョシュアの回顧録か私も聞いたことがある。$nミルナで、ある商人が偶然手に入れて、$n収集家が殺到した事があった。$nしかし、とんでもない高値をつけたので、$n誰も手に入れられなかったがな。",
-  "en": "",
+  "en": "Joshua's memoir... I've heard of it too. In Mirna, a merchant once came by it by chance, and collectors flocked to him. But he put such an outrageous price on it that none of them could get their hands on it.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

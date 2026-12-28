@@ -3,24 +3,24 @@
   "id": "7542:0",
   "offset": 44,
   "jp": "ラドリンヌ様の部屋に通じる転移の扉が$nなくなったわ。",
-  "en": "",
+  "en": "The transfer gate to Ladrinne-sama's room is gone.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7542:1",
   "offset": 96,
   "jp": "仕方ない。$n階段で上がるしかないな。",
-  "en": "",
+  "en": "Nothing for it. We'll have to take the stairs.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7542:2",
   "offset": 132,
   "jp": "そっちに行ってもムダだぜ。$n転移の扉がないから、塞がった道と同じさ。",
-  "en": "",
+  "en": "No use goin' that way. The transfer gate's gone, so it's as good as a dead end.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,45 +3,45 @@
   "id": "11169@40",
   "offset": 40,
   "jp": "月の魔法師を作るためには、$n月の欠片、泥、ジェギュラの骨が必要だわ。",
-  "en": "",
+  "en": "To make a Moon Mage, we need a Moon Fragment, some mud, and a Geckra bone.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11169@588",
   "offset": 588,
   "jp": "ロスティ２８号に乗って北氷原に行こうぜ！",
-  "en": "",
+  "en": "Let's hop on the Rosti 28 and head for the North Icefield!",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11169@1136",
   "offset": 1136,
   "jp": "山の遺跡。きっと光の神器もありますよね？",
-  "en": "",
+  "en": "The Mountain Ruins. I'm sure there's a Sacred Relic of Light there too, right?",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11169@1684",
   "offset": 1684,
   "jp": "ラドリンヌ様に変装したこの方を、$n早く風月林までお連れしようよ。",
-  "en": "",
+  "en": "Let's hurry and get this lady, who's disguised as Ladrinne-sama, to Fuget Woods.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11169@2232",
   "offset": 2232,
   "jp": "会議室に行って、$n紅の旋風のみんなに会いましょう。",
-  "en": "",
+  "en": "Let's go to the meeting room and see everyone from the Tears of Blood.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

@@ -3,32 +3,32 @@
   "id": "15950:0",
   "offset": 56,
   "jp": "リースの件でラドリンヌ様からお話があるそうよ。",
-  "en": "",
+  "en": "Ladrinne-sama says she'd like to talk to you about Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15950:1",
   "offset": 102,
   "jp": "そうか。$nではラドリンヌ様の部屋に行かないとな。",
-  "en": "",
+  "en": "I see. Then I'd better go to Ladrinne-sama's room.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15950:2",
   "offset": 150,
   "jp": "ラドリンヌ様の部屋は、２階の$nアグレイアン将軍の部屋のすぐ隣だったわね。",
-  "en": "",
+  "en": "Ladrinne-sama's room was on the second floor, right next to General Agreian's, wasn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15950:3",
   "offset": 222,
   "jp": "ああ、わかっている。",
-  "en": "",
+  "en": "Yeah, I know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

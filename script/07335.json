@@ -3,18 +3,18 @@
   "id": "7335@20",
   "offset": 20,
   "jp": "リースが記憶を取り戻したら、$n一緒に来ておくれ。失われたカンが、$nどんな風に再生されるのか調べたいんだ。",
-  "en": "",
+  "en": "Once Reith gets her memory back, do bring her here with you, eh? I want to study how lost Chi is regenerated.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7335@9756",
   "offset": 9756,
   "jp": "リースが記憶を取り戻したら、$n一緒に来ておくれ。失われたカンが、$nどんな風に再生されるのか調べたいんだ。",
-  "en": "",
+  "en": "Once Reith gets her memory back, do bring her here with you, eh? I want to study how lost Chi is regenerated.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

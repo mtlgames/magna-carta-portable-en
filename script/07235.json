@@ -3,18 +3,18 @@
   "id": "7235@20",
   "offset": 20,
   "jp": "四天王で最悪なのは、アサドって奴です。$nとても残忍なので、戦場で出会いたくないですね。",
-  "en": "",
+  "en": "The worst of the Four Warriors is the one called Azhadi. He's so cruel, I'd hate to run into him on the battlefield.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7235@9756",
   "offset": 9756,
   "jp": "四天王で最悪なのは、アサドって奴です。$nとても残忍なので、戦場で出会いたくないですね。",
-  "en": "",
+  "en": "The worst of the Four Warriors is the one called Azhadi. He's so cruel, I'd hate to run into him on the battlefield.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

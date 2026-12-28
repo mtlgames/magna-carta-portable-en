@@ -3,64 +3,64 @@
   "id": "16573:0",
   "offset": 104,
   "jp": "見ようとするのではなく、感じるのだ。$nまだ目の前の敵が把握できないのか？$nあいつは「雷のカン（陽陰陰）」を使っている。",
-  "en": "",
+  "en": "Do not try to see. Feel. Can you still not sense the enemy before you? He is using \"Lightning Chi (yang-yin-yin)\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16573:1",
   "offset": 222,
   "jp": "敵を感じるように努力しろ。$nそうすれば、おのずと見えてくるはずだ。$nあいつの攻撃は「火のカン（陽陰陽）」だ！",
-  "en": "",
+  "en": "Strive to feel the enemy. Do so, and he will reveal himself to you in time. His attack is \"Fire Chi (yang-yin-yang)\"!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16573:2",
   "offset": 330,
   "jp": "周りのカンの流れを感じるのも重要だ。$n敵も周りのカンを使うからだ。$nいま敵は「地のカン（陰陰陰）」を使っている。",
-  "en": "",
+  "en": "It is also vital to feel the flow of the Chi around you, for the enemy uses that same Chi. He is now using \"Earth Chi (yin-yin-yin)\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16573:3",
   "offset": 442,
   "jp": "カンを感じるようになると、お前は敵の攻撃に$n反撃できるようになるだろう。$nいま敵は「江のカン（陽陽陰）」を使っている。",
-  "en": "",
+  "en": "Once you come to feel Chi, you will be able to strike back against an enemy's attacks. He is now using \"Ice Chi (yang-yang-yin)\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16573:4",
   "offset": 560,
   "jp": "自分自身を鍛える事はもちろん重要だ。$nしかし相手のカンの流れを読み攻撃を加える事で、$n予想以上のダメージを与える事が出来るだろう。",
-  "en": "",
+  "en": "To train yourself is important, of course. But read the flow of your opponent's Chi as you attack, and you will deal greater damage than you ever expected.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16573:5",
   "offset": 690,
   "jp": "いま攻撃してくる敵のカンは$n「天のカン（陽陽陽）」だ。",
-  "en": "",
+  "en": "The Chi of the enemy now attacking you is \"Celestial Chi (yang-yang-yang)\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16573:6",
   "offset": 744,
   "jp": "さて、相手の技のカンを教えるのはこれで最後だ。$n敵はいま、「山のカン（陰陰陽）」を使っている。",
-  "en": "",
+  "en": "Now, this is the last time I will tell you the Chi of your opponent's skill. The enemy is using \"Mountain Chi (yin-yin-yang)\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16573:7",
   "offset": 838,
   "jp": "カンの流れを感じろ。$n相手のカンの流れを感じるのだ。$nいまこそ真の世界に目覚める時だ、カリンツ！",
-  "en": "",
+  "en": "Feel the flow of Chi. Feel the flow of your opponent's Chi. Now is the time to awaken to the true world, Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

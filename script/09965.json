@@ -3,56 +3,56 @@
   "id": "9965:0",
   "offset": 92,
   "jp": "マノ！　早く行きなさい！$n北へ逃げるのよ！！　早く！",
-  "en": "",
+  "en": "Mano! Go, now! Run to the north!! Hurry!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9965:1",
   "offset": 144,
   "jp": "嫌です！　一人でなんて…先生！",
-  "en": "",
+  "en": "No! I won't go all by myself... Teacher!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9965:2",
   "offset": 174,
   "jp": "マノ…",
-  "en": "",
+  "en": "Mano...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9965:3",
   "offset": 180,
   "jp": "…っ。",
-  "en": "",
+  "en": "...Ngh.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9965:4",
   "offset": 186,
   "jp": "…行くのです、マノ。$nもう私は、お前を助けてやれないのよ。$n$nでも、ここで身につけた事が…$nきっとお前を生かしてくれるはず…$n自分自身を信じなさい…マノ。",
-  "en": "",
+  "en": "...You must go, Mano. I cannot help you anymore.$n$nBut what you have learned here... I am sure it will keep you alive... Believe in yourself... Mano.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9965:5",
   "offset": 340,
   "jp": "でも、ここで身につけたことが$nきっとお前を生かしてくれるはず。$n自分自身を信じなさい…マノ。",
-  "en": "",
+  "en": "But I'm sure what you've learned here will keep you alive. Believe in yourself... Mano.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9965:6",
   "offset": 432,
   "jp": "アアアーーっ！！",
-  "en": "",
+  "en": "Aaaaaaah!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

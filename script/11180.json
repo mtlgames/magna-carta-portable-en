@@ -3,9 +3,9 @@
   "id": "11180@40",
   "offset": 40,
   "jp": "セルトン山脈のテュルボのアジトに向かうぞ。",
-  "en": "",
+  "en": "We're heading for Turvo's hideout on Mt. Selton.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

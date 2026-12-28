@@ -3,80 +3,80 @@
   "id": "7508:0",
   "offset": 128,
   "jp": "隊長！$n隊長、ここにいたんですね！",
-  "en": "",
+  "en": "Captain! So this is where you were, Captain!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7508:1",
   "offset": 162,
   "jp": "隊長…？",
-  "en": "",
+  "en": "Captain...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7508:2",
   "offset": 170,
   "jp": "何とか言えよ！　いきなり雲隠れしやがって、$nどれだけ心配したかわかるか！？",
-  "en": "",
+  "en": "Say somethin', dammit! Ya up and vanish on us like that... You got any idea how worried we were!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7508:3",
   "offset": 244,
   "jp": "カリンツ…！？",
-  "en": "",
+  "en": "Calintz...!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7508:4",
   "offset": 258,
   "jp": "甘ったれてんじゃないよ。$nリースが死んで悲しいのは、$nあんただけだと思ってんの？",
-  "en": "",
+  "en": "Quit feeling sorry for yourself. You think you're the only one who's sad that Reith is dead?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7508:5",
   "offset": 338,
   "jp": "リースが…アミラだったなんて… それでも、$nあんたを守ろうとして犠牲になったんだろ！？$nなのに…なのに、なんだよ、その情けない姿は！",
-  "en": "",
+  "en": "Reith was... Amila... And even so, she gave her life trying to protect you, didn't she!? And you... you just sit there like this! Look at yourself!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7508:6",
   "offset": 469,
   "jp": "カリンツさん、ラドリンヌ様は$nあの日以来心を閉ざされてしまったの。$nあなたが必要なのよ。だから…だから…お願い。",
-  "en": "",
+  "en": "Calintz-san, Ladrinne-sama has closed off her heart ever since that day. She needs you. So... so... please.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7508:7",
   "offset": 581,
   "jp": "なあカリンツ、言いたくないなら$n無理に話さなくていい。けど、せめて$n大巫女様のそばにいてさしあげろよ。$nせっかく会えたおふくろさんだろ。",
-  "en": "",
+  "en": "Listen, Calintz, if you don't want to talk, you don't have to. But at least go and stay by the Grand Priestess's side. She's your mother, and you've only just found her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7508:8",
   "offset": 717,
   "jp": "隊長…お願いです、何か言ってください。$nねぇ？　お願いです、隊長！",
-  "en": "",
+  "en": "Captain... Please, say something. Won't you? Please, Captain!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7508:9",
   "offset": 783,
   "jp": "くっそ！　こんなにやわな奴が、$n俺達の隊長だったのかよっ！",
-  "en": "",
+  "en": "Shit! Our captain was this much of a weaklin' all along!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

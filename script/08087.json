@@ -3,56 +3,56 @@
   "id": "8087:0",
   "offset": 92,
   "jp": "先生…先生…ごめんなさい。",
-  "en": "",
+  "en": "Teacher... Teacher... I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8087:1",
   "offset": 118,
   "jp": "マノ…早く、早く逃げるのよ。",
-  "en": "",
+  "en": "Mano... Hurry! Run! Hurry!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8087:2",
   "offset": 146,
   "jp": "でも…",
-  "en": "",
+  "en": "But...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8087:3",
   "offset": 152,
   "jp": "よく聞いて。$nこれは、あなたのせいじゃないわ。",
-  "en": "",
+  "en": "Listen to me carefully. This is not your fault.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8087:4",
   "offset": 198,
   "jp": "先生…",
-  "en": "",
+  "en": "Teacher...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8087:5",
   "offset": 204,
   "jp": "早く逃げなさい。$n何があっても、生き残るのよ、マノ。",
-  "en": "",
+  "en": "Run, quickly. Whatever happens, you must survive, Mano.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8087:6",
   "offset": 256,
   "jp": "マノ、行こう。このままじゃ危険だ。",
-  "en": "",
+  "en": "Mano, let's go. It's dangerous to stay here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

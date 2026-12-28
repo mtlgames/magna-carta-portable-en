@@ -3,40 +3,40 @@
   "id": "22862:0",
   "offset": 68,
   "jp": "リースを追って、早くエモンに行こう。",
-  "en": "",
+  "en": "Let's go after Reith. We need to get to Emon, fast.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "22862:1",
   "offset": 104,
   "jp": "それで…隊長！ 質問ですけれども、エモンに行くためにはどうすればいいんですか？",
-  "en": "",
+  "en": "Um... Captain! I have a question. How do we get to Emon?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "22862:2",
   "offset": 181,
   "jp": "とりあえずランスの森に行って、そこからずっと南の方へ行けばいいと思う。",
-  "en": "",
+  "en": "For now, we go to Rance Woods. From there, I think we just keep heading south.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "22862:3",
   "offset": 251,
   "jp": "では、まずはランスの森に行くんですよね？",
-  "en": "",
+  "en": "Then our first stop is Rance Woods, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "22862:4",
   "offset": 291,
   "jp": "そう。戸惑ってる時間はない。早く行こう。",
-  "en": "",
+  "en": "Right. There's no time to hesitate. Let's move.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

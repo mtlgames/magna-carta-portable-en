@@ -3,176 +3,176 @@
   "id": "9980:0",
   "offset": 272,
   "jp": "ヒューゴ…？　どういう事だ？",
-  "en": "",
+  "en": "Hugo...? What's going on?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:1",
   "offset": 300,
   "jp": "ご苦労だったな、カリンツ。$nこれだけは、お前でなければ$n手に入れる事ができなかったんだ。$n大巫女の後を継ぐほどの力を$n持つ者でなければな。",
-  "en": "",
+  "en": "Well done, Calintz. This was the one thing that nobody but you could obtain. It had to be someone with power enough to succeed the Grand Priestess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:2",
   "offset": 438,
   "jp": "ヒューゴ…最初から知っていたのか？$nラドリンヌ様がよく似た腕輪を$n持っておられるのは…ただの偶然なんだろう？",
-  "en": "",
+  "en": "Hugo... Did you know from the start? Ladrinne-sama having a bracelet so much like that one... It's just a coincidence, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:3",
   "offset": 546,
   "jp": "大巫女の後を継ぐ？　…ヒューゴ$nラドリンヌ様がよく似た腕輪を持っておられることと$n何か関わりがあるのか？",
-  "en": "",
+  "en": "Succeed the Grand Priestess? ...Hugo, does this have something to do with Ladrinne-sama having a bracelet so much like that one?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:4",
   "offset": 650,
   "jp": "フフフフ…まさにこの腕輪が$n私を「アグレイアン」にしてくれた。$n大巫女の息子である事を証明する唯一の品だ。",
-  "en": "",
+  "en": "Heh heh heh heh... This very bracelet is what made me \"Agreian.\" It is the only thing that proves one to be the Grand Priestess's son.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:5",
   "offset": 756,
   "jp": "アグレイアン？",
-  "en": "",
+  "en": "Agreian?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:6",
   "offset": 770,
   "jp": "ああ母上、ご紹介しましょう。$nあれが、アグレイアンです。",
-  "en": "",
+  "en": "Ah, Mother, allow me to introduce you. That man there is Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:7",
   "offset": 826,
   "jp": "それはどういう事ですか？　$nあなたは、腕輪を…",
-  "en": "",
+  "en": "What do you mean by that? You have the bracelet...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:9",
   "offset": 872,
   "jp": "その腕輪は…もともと私のものです。",
-  "en": "",
+  "en": "That bracelet... was mine to begin with.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:10",
   "offset": 906,
   "jp": "何ですって？",
-  "en": "",
+  "en": "What did you say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:12",
   "offset": 918,
   "jp": "アグレイアン…$nお前が…ネイカンだったのか。",
-  "en": "",
+  "en": "Agreian... So you were... Neikan.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:13",
   "offset": 962,
   "jp": "フ、フフフフ…",
-  "en": "",
+  "en": "Heh, heh heh heh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:14",
   "offset": 976,
   "jp": "私と戦えるかな？",
-  "en": "",
+  "en": "Can you bring yourself to fight me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:15",
   "offset": 992,
   "jp": "大巫女様！",
-  "en": "",
+  "en": "Grand Priestess!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:16",
   "offset": 1002,
   "jp": "君には、救援の光を探す命令を下したはずだ。$n任務は最後までまっとうすべきではないかな？$n$n天の欠片も私の手に収まったし、$n残りは、大地の欠片のみ。",
-  "en": "",
+  "en": "I believe I ordered you to search for the Light of Salvation. Shouldn't you see your mission through to the end?$n$nNow that the Celestial Fragment is in my hands as well, all that remains is the Earth Fragment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:17",
   "offset": 1148,
   "jp": "ここへ持って来てくれないか？$nようやく再会した母親と、また別れたくなければ。",
-  "en": "",
+  "en": "Would you be so kind as to bring it here? That is, if you do not wish to part again with the mother you have only just found.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:18",
   "offset": 1224,
   "jp": "隊長。どうしたんですか？",
-  "en": "",
+  "en": "Captain. What's the matter?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:19",
   "offset": 1248,
   "jp": "ラドリンヌ様…！",
-  "en": "",
+  "en": "Ladrinne-sama...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:20",
   "offset": 1264,
   "jp": "ラドリンヌ様が危ない。$nアミラと戦って…大地の欠片を回収する。",
-  "en": "",
+  "en": "Ladrinne-sama is in danger. We fight Amila... and recover the Earth Fragment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:21",
   "offset": 1326,
   "jp": "アグレイアンのやつ、どうしたんだ。$nなんで闇のヤソンたちがそばにいるんだ。",
-  "en": "",
+  "en": "What the hell's gotten into Agreian? Why's he got Dark Yason at his side?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:22",
   "offset": 1400,
   "jp": "あいつが…ネイカンだったんだ。",
-  "en": "",
+  "en": "It was him... He was Neikan.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9980:24",
   "offset": 1430,
   "jp": "決着をつけよう、アミラ。",
-  "en": "",
+  "en": "Let us settle this, Amila.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

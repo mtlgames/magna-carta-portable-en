@@ -3,17 +3,17 @@
   "id": "7597:0",
   "offset": 44,
   "jp": "汚くて醜い人間のくせに。$nお前はただの虫けらのような存在だ。",
-  "en": "",
+  "en": "You filthy, ugly human. You're nothing but an insect.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7597:1",
   "offset": 104,
   "jp": "虫けらだと言われようと、構わないさ。$n俺はこれから自分のために生きていく。$n汚れた過去もすべて受け入れる。 $nもうこれ以上、心が揺れる事はないだろう！",
-  "en": "",
+  "en": "Call me an insect. I don't care. From now on, I'll live for myself. I'll accept all of it, even my dirty past. My heart won't waver anymore!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7597:2",

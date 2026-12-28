@@ -3,96 +3,96 @@
   "id": "5628:0",
   "offset": 152,
   "jp": "全部同じ人じゃないか！",
-  "en": "",
+  "en": "They're all the same person!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:1",
   "offset": 174,
   "jp": "変装に決まってるでしょ。",
-  "en": "",
+  "en": "They are obviously disguised.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:2",
   "offset": 198,
   "jp": "そうなの？$nわたしには、みんな別人に見えるけど。",
-  "en": "",
+  "en": "Are they? They all look like different people to me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:3",
   "offset": 246,
   "jp": "やっぱり、あなたの目はごまかせないんですね。",
-  "en": "",
+  "en": "So you really can see through the disguise.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:4",
   "offset": 290,
   "jp": "よく来てくれました。",
-  "en": "",
+  "en": "Thank you for coming.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:5",
   "offset": 310,
   "jp": "紅の旋風と申します。 ラドリンヌ様…$n…ではありませんよね？",
-  "en": "",
+  "en": "We are the Tears of Blood. You are not... Ladrinne-sama, are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:6",
   "offset": 369,
   "jp": "そうです。神力で変装しました。$n先を急ぐので出発しましょう。",
-  "en": "",
+  "en": "That is right. I have disguised myself with divine power. We must hurry, so let us be on our way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:7",
   "offset": 429,
   "jp": "え…？",
-  "en": "",
+  "en": "Pardon...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:8",
   "offset": 435,
   "jp": "よろしく。",
-  "en": "",
+  "en": "I am in your care.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:9",
   "offset": 445,
   "jp": "あの…",
-  "en": "",
+  "en": "Um...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:10",
   "offset": 451,
   "jp": "お願いします。",
-  "en": "",
+  "en": "If you please.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5628:11",
   "offset": 465,
   "jp": "あ、はい。",
-  "en": "",
+  "en": "Ah, yes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

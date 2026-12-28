@@ -3,32 +3,32 @@
   "id": "15097:0",
   "offset": 56,
   "jp": "安くていい装備と道具を販売しております。",
-  "en": "",
+  "en": "I sell good equipment and items at low prices.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15097:1",
   "offset": 96,
   "jp": "安さだけは自信ありですから、$nたくさん買ってくださいな。",
-  "en": "",
+  "en": "If there's one thing I'm sure of, it's my low prices, so please buy plenty.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15097:2",
   "offset": 152,
   "jp": "アマバト街道の行商人",
-  "en": "",
+  "en": "Peddler on the Road to Amabat",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15097:3",
   "offset": 172,
   "jp": "全品目２０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 20 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

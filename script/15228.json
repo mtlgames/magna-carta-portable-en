@@ -3,368 +3,368 @@
   "id": "15228:0",
   "offset": 560,
   "jp": "アグレイアン将軍についてのウワサなぞ、$n全部たわごとだ。",
-  "en": "",
+  "en": "Those rumors about General Agreian are all nonsense.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:1",
   "offset": 616,
   "jp": "将軍がヤソンの国王になろうとしているだって？",
-  "en": "",
+  "en": "The General's trying to become king of the Yason, they say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:2",
   "offset": 660,
   "jp": "そんな有りえないデマまで$n飛び交ってるんだぜ。バカバカしい。",
-  "en": "",
+  "en": "That's the kind of nonsense going around these days. What a joke.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:3",
   "offset": 720,
   "jp": "マグナカルタは、どんな存在なのか？",
-  "en": "",
+  "en": "Just what is the Magna Carta, exactly?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:4",
   "offset": 754,
   "jp": "私達が考えている最終兵器という考え方は$n本当に正しいのか？",
-  "en": "",
+  "en": "We think of it as the ultimate weapon, but is that really correct?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:5",
   "offset": 812,
   "jp": "もしかして兵器ではなく、何らかの$n無形の能力を意味してるのではないか？",
-  "en": "",
+  "en": "Might it not be a weapon at all, but rather some kind of formless ability?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:6",
   "offset": 882,
   "jp": "カンが不安定になったせいか、天気もスッキリしないな…",
-  "en": "",
+  "en": "Maybe it's because the Chi's become unstable, but even the weather won't clear up...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:7",
   "offset": 934,
   "jp": "モンスターが人間達が住んでいる地域まで$n活動範囲を広げているようだ。",
-  "en": "",
+  "en": "Seems the monsters are roaming farther afield, right into the areas where people live.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:8",
   "offset": 1002,
   "jp": "このまま放っておく訳にはいかないのだが、$n対策がないのが実情だ。",
-  "en": "",
+  "en": "We can't just leave things like this, but the truth is, nobody has a solution.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:9",
   "offset": 1066,
   "jp": "どちらが勝つとしても、$nこの泥沼の戦争が早く終わってくれれば$nいいんです。",
-  "en": "",
+  "en": "I don't care which side wins anymore. I just want this endless war to be over soon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:10",
   "offset": 1140,
   "jp": "まぁ…そう言っても、$n人間の…アグレイアン将軍の勝利を$n望んでおりますけれども。",
-  "en": "",
+  "en": "Well... even so, I do hope we humans... that General Agreian will win.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:11",
   "offset": 1220,
   "jp": "ふぅ、もう疲れましたわ。",
-  "en": "",
+  "en": "Whew. I'm so tired of it all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:12",
   "offset": 1244,
   "jp": "夫が無事に帰って来れるのならば、$n例えアグレイアン将軍が悪魔であっても$n構いません。",
-  "en": "",
+  "en": "If my husband can come home safely, I don't care if General Agreian is the devil himself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:13",
   "offset": 1328,
   "jp": "多分、夫を戦争に取られた多くの女性が$nそう思っていますよ。",
-  "en": "",
+  "en": "I imagine many of the women whose husbands were taken off to war feel the same way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:14",
   "offset": 1386,
   "jp": "将軍に対する悪意的なウワサなんて$n気にしてませんよ。",
-  "en": "",
+  "en": "We pay no mind to malicious rumors about the General.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:15",
   "offset": 1438,
   "jp": "変な夢を見るようになった人が$n多くなりました。",
-  "en": "",
+  "en": "More and more people have started having strange dreams.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:16",
   "offset": 1484,
   "jp": "うちの子も妙な夢を見たと言っているんです。",
-  "en": "",
+  "en": "My little one had a strange dream, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:35",
   "offset": 1526,
   "jp": "カンの異常で共鳴するのだというんですが…$n共鳴ってどんな意味ですか？",
-  "en": "",
+  "en": "They say something's wrong with the Chi and it's making people resonate... What does 'resonate' mean?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:17",
   "offset": 1594,
   "jp": "数々の若者達が血を流し倒れたこの地で…",
-  "en": "",
+  "en": "On this ground, where so many young people have bled and fallen...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:18",
   "offset": 1632,
   "jp": "いまさらマグナカルタなんぞを起こして$n何の意味がある？",
-  "en": "",
+  "en": "What would be the point of invoking the Magna Carta now, after all that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:19",
   "offset": 1686,
   "jp": "人間達のつまらない欲望は際限がないな。",
-  "en": "",
+  "en": "There's no end to the petty greed of humans, is there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:20",
   "offset": 1724,
   "jp": "もし、マグナカルタがヤソンに有益で$n人間に害を与える力ならどうするつもりじゃ？",
-  "en": "",
+  "en": "What will you do if the Magna Carta turns out to be a power that helps the Yason and harms humans, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:21",
   "offset": 1802,
   "jp": "人間達にアミュート病のような災難が$n起こるとしたら、一体誰が$nその責任を取ると言うのじゃ。",
-  "en": "",
+  "en": "If some calamity like Amyut Disease were to strike humans, just who would take responsibility for it, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:22",
   "offset": 1892,
   "jp": "それを覚悟した上で、$nマグナカルタを探しているのか？",
-  "en": "",
+  "en": "Are you prepared to face those consequences in your search for the Magna Carta?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:23",
   "offset": 1944,
   "jp": "アグレイアン将軍がもっと早くに権力を$n手に入れていたらと、悔しい気持ちで一杯です。",
-  "en": "",
+  "en": "It makes me so bitter to think of what might have been, had General Agreian come to power sooner.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:24",
   "offset": 2026,
   "jp": "見て下さい！　数十名の将軍達が$n何年努力しても得られなかった結果です。",
-  "en": "",
+  "en": "Just look! Dozens of generals tried for years and could never achieve results like these.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:25",
   "offset": 2096,
   "jp": "アグレイアン将軍は権力を手に入れてすぐに$n成し遂げました。無能な指揮官の下で$n空しく死んでいく兵士はもういません。",
-  "en": "",
+  "en": "General Agreian did it as soon as he came to power. No more soldiers will die in vain under incompetent commanders.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:26",
   "offset": 2210,
   "jp": "時々、アグレイアン将軍が$n恐ろしくなります。",
-  "en": "",
+  "en": "Sometimes General Agreian frightens me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:27",
   "offset": 2254,
   "jp": "まるで近づけない領域に入ってしまった人を$n見ているようです。",
-  "en": "",
+  "en": "It's like looking at a man who has gone somewhere no one else can follow.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:28",
   "offset": 2314,
   "jp": "限りなく前に進みながら戦功を$n上げているんです。本当に、$n信じられないほどです。",
-  "en": "",
+  "en": "He just keeps pushing forward without end, winning battle after battle. Honestly, it's hard to believe.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:29",
   "offset": 2394,
   "jp": "夢…変な夢…",
-  "en": "",
+  "en": "A dream... I had a weird dream...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:30",
   "offset": 2406,
   "jp": "一人で涙を流す男の夢…",
-  "en": "",
+  "en": "A dream about a man crying all by himself...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:31",
   "offset": 2428,
   "jp": "何がそんなに悲しいんだろう…",
-  "en": "",
+  "en": "I wonder what he's so sad about...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:32",
   "offset": 2456,
   "jp": "もう…知らない！",
-  "en": "",
+  "en": "Hmph... I don't care anymore!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:33",
   "offset": 2472,
   "jp": "話したくない！",
-  "en": "",
+  "en": "I don't wanna talk!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:34",
   "offset": 2486,
   "jp": "いや！",
-  "en": "",
+  "en": "No!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:36",
   "offset": 2492,
   "jp": "レスターの装備屋",
-  "en": "",
+  "en": "Lester Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:37",
   "offset": 2508,
   "jp": "ガルート南部でこれより良質の装備は$nお目にかかれないと思います。",
-  "en": "",
+  "en": "I do not believe you will find better equipment than ours in southern Garute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:38",
   "offset": 2572,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:39",
   "offset": 2632,
   "jp": "ガルート南部の最大の都市$nレスターの装備屋",
-  "en": "",
+  "en": "Equipment Shop of Lester, the largest city in southern Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:41",
   "offset": 2674,
   "jp": "レスターの道具屋",
-  "en": "",
+  "en": "Lester Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:42",
   "offset": 2690,
   "jp": "いらっしゃいませ。何をお探しでしょうか。",
-  "en": "",
+  "en": "Welcome. What can I help you find today?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:43",
   "offset": 2730,
   "jp": "ありがとうございました。$nぜひまたお越し下さい。",
-  "en": "",
+  "en": "Thank you very much. Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:44",
   "offset": 2778,
   "jp": "ガルート南部の最大の都市$nレスターの道具屋",
-  "en": "",
+  "en": "Item Shop of Lester, the largest city in southern Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:40",
   "offset": 2820,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15228:45",
   "offset": 2838,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,176 +3,176 @@
   "id": "13311:0",
   "offset": 272,
   "jp": "我は破邪道場で最高師範の『乱火翔烈流』を$n修得するため日夜修行に励んでおる。$nおぬしも共に精進せぬか？",
-  "en": "",
+  "en": "Here at the Haja Dojo, I train day and night to master our head instructor's 'Ranka Shoretsu.' Will you not devote yourself to it alongside me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:1",
   "offset": 374,
   "jp": "精進します。",
-  "en": "",
+  "en": "I'll devote myself to it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:2",
   "offset": 386,
   "jp": "精進しません。",
-  "en": "",
+  "en": "I won't.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:3",
   "offset": 400,
   "jp": "なら、付いて来るが良い。",
-  "en": "",
+  "en": "Then you may follow me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:4",
   "offset": 424,
   "jp": "なんだ、もう帰るというのか？",
-  "en": "",
+  "en": "What, you mean to go home already?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:5",
   "offset": 452,
   "jp": "帰ります。",
-  "en": "",
+  "en": "I'm going home.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:6",
   "offset": 462,
   "jp": "まだ帰りません。",
-  "en": "",
+  "en": "I'm not going home yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:7",
   "offset": 478,
   "jp": "我は破邪道場の師範代である。",
-  "en": "",
+  "en": "I am the assistant instructor of the Haja Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:8",
   "offset": 506,
   "jp": "いざ、勝負！",
-  "en": "",
+  "en": "Now, have at you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:9",
   "offset": 518,
   "jp": "基本は出来ているようだな。$n初伝を認定しよう。",
-  "en": "",
+  "en": "You seem to have mastered the basics. I grant you the rank of Beginner.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:10",
   "offset": 564,
   "jp": "まだまだだな。$nお主は修行が足りぬぞ。",
-  "en": "",
+  "en": "You have a long way to go. Your training is lacking!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:11",
   "offset": 602,
   "jp": "では、また会おう。",
-  "en": "",
+  "en": "Then we shall meet again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:12",
   "offset": 620,
   "jp": "我は破邪道場の初級師範である。",
-  "en": "",
+  "en": "I am the junior instructor of the Haja Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:13",
   "offset": 650,
   "jp": "正確な動作ができるようだな。$n中伝を認定しよう。",
-  "en": "",
+  "en": "Your movements are precise. I grant you the rank of Intermediate.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:14",
   "offset": 698,
   "jp": "我は破邪道場の中級師範である。",
-  "en": "",
+  "en": "I am the intermediate instructor of the Haja Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:15",
   "offset": 728,
   "jp": "臨機応変に動けるようだな。$n奥伝を認定しよう。",
-  "en": "",
+  "en": "You know how to adapt to any situation. I grant you the rank of Advanced.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:16",
   "offset": 774,
   "jp": "我は破邪道場の上級師範である。",
-  "en": "",
+  "en": "I am the senior instructor of the Haja Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:17",
   "offset": 804,
   "jp": "お見事。そなたの力を存分に見せてもらった。$n皆伝を認定しよう。$nこれで流派継承の資格を取ったわけだ。",
-  "en": "",
+  "en": "Splendid! You have shown me the full extent of your strength. I grant you the rank of Expert. You are now eligible for the Master trial.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:18",
   "offset": 904,
   "jp": "我は破邪道場の最高師範である。",
-  "en": "",
+  "en": "I am the head instructor of the Haja Dojo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:19",
   "offset": 934,
   "jp": "当流の継承の試練に挑むというのはお主か？　$n我はこの道場の最高師範である。$n$n拳とは人間の生まれ持つ、もっとも基本であり、$n強力である武器や意思、または力ともいえよう。$n乱火翔烈流はこの三つの意味での拳術の精髓。$n我を下す事が出来れば、おぬしに技を伝授しよう。",
-  "en": "",
+  "en": "So you are the one who would take the Master trial? I am the head instructor of this dojo.$n$nThe fist is the simplest and most powerful weapon we are born with. It is also an expression of our will and an embodiment of our strength. Ranka Shoretsu embodies all three aspects of the art of the fist. Defeat me, and I shall teach you its techniques.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:20",
   "offset": 1194,
   "jp": "お見事。そなたのその力、$n当流を継承するに相応しいものだ。$nそなたに乱火翔烈流の秘伝書を授けよう。",
-  "en": "",
+  "en": "Splendid! Your strength makes you worthy of inheriting our style. I bestow upon you the Scroll of Ranka Shoretsu.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13311:21",
   "offset": 1292,
   "jp": "一緒に精進したくなったら、また来るがよい。",
-  "en": "",
+  "en": "If you wish to devote yourself to training with us, you may come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

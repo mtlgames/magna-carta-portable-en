@@ -3,280 +3,280 @@
   "id": "5066:0",
   "offset": 428,
   "jp": "あぁ、ロステインさん？$nあの人、昔は有名な発明家だったそうだぜ。",
-  "en": "",
+  "en": "Oh, Rostein-san? They say he used to be a famous inventor, way back when.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:1",
   "offset": 492,
   "jp": "でも息子のエステインが、$n飛空艇の墜落事故で亡くなったせいで、$nあの人は酒におぼれてしまったんだ。",
-  "en": "",
+  "en": "But his son Estein died in an airship crash, and after that the man drowned himself in drink.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:2",
   "offset": 590,
   "jp": "だがな、あいかわらず女グセの悪さは健在だ。$nまぁ、ちょっとおかしな人だよ。",
-  "en": "",
+  "en": "Mind you, he's as bad with the ladies as he ever was. Well, he's a bit of an odd one.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:3",
   "offset": 664,
   "jp": "あんたら、ここの人間じゃないね？",
-  "en": "",
+  "en": "You folks ain't from around here, are ya?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:4",
   "offset": 696,
   "jp": "もしかして、ヤソンのスパイじゃないよな？$nよそ者は信じられねぇからな。",
-  "en": "",
+  "en": "You ain't Yason spies, are ya? Can't trust outsiders, see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:5",
   "offset": 766,
   "jp": "俺が疑り深いのはしょうがねぇことなんだ。$nここエフォートは、国境の村だからな。",
-  "en": "",
+  "en": "Can't help bein' suspicious. Efor here's a border village, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:6",
   "offset": 844,
   "jp": "マラカット解放戦線のせいで、$nここの状況はあまりいいとは言えません。",
-  "en": "",
+  "en": "Because of the Maracatte Liberation Front, things aren't very good here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:7",
   "offset": 912,
   "jp": "ヤソンに国を奪われた彼らの気持ちはわかるけど…$nヤソンへの憎悪が度をすぎていて、関係のない$n人達までヤソンのスパイだと疑いがちです。",
-  "en": "",
+  "en": "I understand how they feel, having their country taken by the Yason... But their hatred of the Yason goes too far, and they tend to suspect even innocent people of being Yason spies.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:8",
   "offset": 1044,
   "jp": "僕の知り合いも、マラカット解放戦線に$nスパイ扱いされた事がありましたよ。",
-  "en": "",
+  "en": "Someone I know was once treated as a spy by the Maracatte Liberation Front, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:9",
   "offset": 1116,
   "jp": "マラカット解放戦線の連中に会ったら、$n気をつけなよ。",
-  "en": "",
+  "en": "If you run into that Maracatte Liberation Front bunch, watch yourselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:10",
   "offset": 1168,
   "jp": "光の園エモンが自分達にスパイを$n送ったとかいって、ピリピリしているからな。",
-  "en": "",
+  "en": "They're on edge, claiming Emon, Garden of Light sent a spy to them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:11",
   "offset": 1242,
   "jp": "ヘタすりゃ、あんた達もヤソンのスパイだとか、$n光の園エモンの日和見主義者とかって、$nうるさく言われるぜ。",
-  "en": "",
+  "en": "One wrong move, and they'll be hounding you too, calling you Yason spies, or fence-sitters from Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:12",
   "offset": 1346,
   "jp": "ここは、本当に生活が苦しいんですよ。$n知り合いがまた、家族をつれて光の園エモンに$n行ってしまいました。",
-  "en": "",
+  "en": "Life is truly hard here. Another person I know has taken their family and gone off to Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:13",
   "offset": 1448,
   "jp": "マラカットの領土がヤソンに占領されたせいで、$nマラカットは、ばらばらになってしまったんです。",
-  "en": "",
+  "en": "Maracatte's territory was occupied by the Yason, and that left Maracatte torn to pieces.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:14",
   "offset": 1540,
   "jp": "おかげで生活は余計に厳しくなってます。$nそのせいか、たくさんの人々が光の園エモンに$n移っているんです。",
-  "en": "",
+  "en": "Thanks to that, life has gotten even harder. Maybe that's why so many people are moving to Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:15",
   "offset": 1642,
   "jp": "ちょっと、聞いたかい？$nそれがさ、療養中だったアミラ女王が$n復帰したんですってよ…",
-  "en": "",
+  "en": "Say, have you heard? Queen Amila was recovering from her injuries, but now they say she's back...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:16",
   "offset": 1724,
   "jp": "だから、またブラストワームが$n北に侵攻を始めたそうですよ。",
-  "en": "",
+  "en": "And so the Blast Worms have started invading the north again, I hear.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:17",
   "offset": 1782,
   "jp": "うちの息子も戦線に出てるけど、$nわたしゃあの子の身になんかありゃしないかって、$n心配でたまらないわ。",
-  "en": "",
+  "en": "My boy's out on the front lines too, dearie, and I'm worried sick that something might happen to him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:18",
   "offset": 1882,
   "jp": "え！？$nプノセン図書館を探してるんですか？",
-  "en": "",
+  "en": "What!? You're looking for Pnosen Library?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:19",
   "offset": 1924,
   "jp": "この村でも、その図書館に行った人がいたけど、$n誰ひとり帰ってはこなかったわ。",
-  "en": "",
+  "en": "There were people from this village who went to that library, too, but not one of them ever came back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:20",
   "offset": 2000,
   "jp": "聞いた話によれば、あそこは図書館じゃなくて$n博物館なんですって。ワナと呪いの博物館。$n$nこの世に存在する、すべてのワナと呪いの魔法を$n経験できるっていうけど…",
-  "en": "",
+  "en": "From what I've heard, it isn't a library, it's a museum. A museum of traps and curses.$n$nThey say you can experience every trap and curse that exists in this world there, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:21",
   "offset": 2158,
   "jp": "雑貨屋",
-  "en": "",
+  "en": "General Store",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:22",
   "offset": 2164,
   "jp": "道具屋",
-  "en": "",
+  "en": "Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:23",
   "offset": 2170,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:24",
   "offset": 2188,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:25",
   "offset": 2212,
   "jp": "全品目２５％引きのサービス中です。",
-  "en": "",
+  "en": "Everything is now on sale at 25 percent off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:26",
   "offset": 2246,
   "jp": "全品目１０％引きのサービス中です。",
-  "en": "",
+  "en": "Everything is now on sale at 10 percent off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:27",
   "offset": 2280,
   "jp": "占い屋",
-  "en": "",
+  "en": "Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:28",
   "offset": 2286,
   "jp": "商人",
-  "en": "",
+  "en": "Merchant",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:29",
   "offset": 2290,
   "jp": "工房の主人",
-  "en": "",
+  "en": "Workshop Owner",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:30",
   "offset": 2300,
   "jp": "アスティネ湖には、行ったことあるかい？",
-  "en": "",
+  "en": "Ever been to Lake Astine?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:31",
   "offset": 2338,
   "jp": "とても綺麗な場所だったよ。$nハニーと一緒に行ったんだけど、$nファンタスティックだったなぁ。",
-  "en": "",
+  "en": "It was such a beautiful place. I went there with my honey, and oh, it was fantastic!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:32",
   "offset": 2428,
   "jp": "時間がある時にでも、行ってみるといいよ。$nこっちに行けば、アスティネ沼を通って$nアスティネ湖までいけるんだ。",
-  "en": "",
+  "en": "You should go see it when you have the time. If you head this way, you can go through Astine Marsh and on to Lake Astine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:33",
   "offset": 2536,
   "jp": "この先は、ヤソンの領域だ。",
-  "en": "",
+  "en": "Beyond this point is Yason territory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5066:34",
   "offset": 2562,
   "jp": "許可なしには、誰も通すわけにはいかない。",
-  "en": "",
+  "en": "We cannot let anyone through without permission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

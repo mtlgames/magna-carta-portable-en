@@ -3,152 +3,152 @@
   "id": "1990:0",
   "offset": 236,
   "jp": "調子はよさそうね。",
-  "en": "",
+  "en": "You seem to be doing well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:1",
   "offset": 254,
   "jp": "うん。",
-  "en": "",
+  "en": "Yeah.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:2",
   "offset": 260,
   "jp": "どう？$n少しは記憶が戻った？",
-  "en": "",
+  "en": "How is it? Has some of your memory come back?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:3",
   "offset": 288,
   "jp": "まだまだ…$n早く記憶を取り戻してハレンに信じてもらいたい。$nでも…",
-  "en": "",
+  "en": "Not yet... I want to get my memory back soon, so that Haren will believe me. But...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:4",
   "offset": 354,
   "jp": "気にすることないわ。$nハレンはもともと口が悪いの。$n文句ばかりの、へそまがりなんだから。",
-  "en": "",
+  "en": "Don't let it bother you. Haren's always had a foul mouth. He's stubborn as a mule and never stops complaining.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:5",
   "offset": 442,
   "jp": "ううん。ハレンは強くて勇敢よ。$nそれに、ヤソンに恋人を殺されたんだもの…$n無理ないわ。",
-  "en": "",
+  "en": "No, Haren is strong and brave. And the Yason killed the woman he loved... So I can't blame him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:6",
   "offset": 528,
   "jp": "みんな同じよ。$n私もハーゴンの戦闘で隊長を失ったわ。",
-  "en": "",
+  "en": "It's the same for everyone. I lost my captain, too, in the Battle of Hargon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:7",
   "offset": 580,
   "jp": "そう…$nその人、レハスの大事な人だったんでしょうね。",
-  "en": "",
+  "en": "Oh... Your captain must have meant a lot to you, Lehas.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:8",
   "offset": 632,
   "jp": "ま…まあ、そうね。",
-  "en": "",
+  "en": "W-well... yes, I suppose so.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:9",
   "offset": 650,
   "jp": "わたし…まだヤソンのことがわからない。$nだからかな。憎いとは思わないの。$nでも…みんなは、ヤソンと戦う事を願ってる。 ",
-  "en": "",
+  "en": "I... still don't understand the Yason. Maybe that's why I don't hate them. But... everyone else wants to fight them. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:10",
   "offset": 767,
   "jp": "ヤソンだから悪い、とは言わないわ。$nヤソンの中にも戦争を嫌う人がいるだろうし、$n純粋な心の持ち主もいると思うの。$nでもね、それでも戦争は起きてしまうのよ。",
-  "en": "",
+  "en": "I won't say they're evil because they're Yason. There must be Yason who hate war, and some with pure hearts, too, I think. But even so, war still happens.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:11",
   "offset": 921,
   "jp": "戦争は、権力を握った少数の人が起こすもの。$n残りの大部分は、そいつらの指揮で悲鳴や嘆きの$n音楽を奏でさせられ、道化のように踊らされる。 ",
-  "en": "",
+  "en": "Wars are started by the few who hold power. They wield the baton, and the rest of us are forced to make music out of our screams and cries of despair and dance like clowns. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:12",
   "offset": 1056,
   "jp": "戦わずに済むのなら、そうしたいわ。$nでも、命がおびやかされるなら、戦うしかない。$n$nすべてが悪いヤソンではないのと同じように、$nすべてが良いヤソンでもないから。$n自分を守るための戦いに、悩む必要はないわ。 ",
-  "en": "",
+  "en": "If we could get by without fighting, I would prefer that. But when our lives are threatened, we have no choice but to fight.$n$nJust as not all Yason are bad, not all Yason are good, either. When you fight to protect yourself, there is no need to agonize over it. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:13",
   "offset": 1261,
   "jp": "レハスって……優しいのね。",
-  "en": "",
+  "en": "Lehas... you're so kind.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:14",
   "offset": 1287,
   "jp": "えっ？",
-  "en": "",
+  "en": "What?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:15",
   "offset": 1293,
   "jp": "誰かが…$nそう言ってくれるのを待ってた気がする。",
-  "en": "",
+  "en": "I feel like I was waiting... for someone to say that to me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:16",
   "offset": 1341,
   "jp": "私は別に…$n役に立たないアドバイスばかりで…",
-  "en": "",
+  "en": "I didn't really... My advice is never of any use...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:17",
   "offset": 1385,
   "jp": "ううん。$n本当に勉強になったわ。ありがとう。",
-  "en": "",
+  "en": "No, I really learned a lot. Thank you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1990:18",
   "offset": 1429,
   "jp": "そんな…私はただ…",
-  "en": "",
+  "en": "Oh, no... I was only...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

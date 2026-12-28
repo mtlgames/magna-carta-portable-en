@@ -3,9 +3,9 @@
   "id": "11179@40",
   "offset": 40,
   "jp": "和平会談は後よ！　とりあえず、$nランスの森を通ってエモンに行くわよ。",
-  "en": "",
+  "en": "The peace talks can wait! For now, we're going through Rance Woods to Emon.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

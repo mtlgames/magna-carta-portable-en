@@ -3,17 +3,17 @@
   "id": "15233:0",
   "offset": 524,
   "jp": "このままヤソンを滅ぼしてやれ！！",
-  "en": "",
+  "en": "Wipe out the Yason, once and for all!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:1",
   "offset": 556,
   "jp": "アグレイアン将軍、万歳！！",
-  "en": "",
+  "en": "Hurrah for General Agreian!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:2",
@@ -28,233 +28,233 @@
   "id": "15233:3",
   "offset": 583,
   "jp": "カンを特別な方法で集められるらしいんですが、$nご存知ですか？",
-  "en": "",
+  "en": "They say there's a special way of gathering Chi. Did you know that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:4",
   "offset": 643,
   "jp": "神器とか言うらしいですよ。",
-  "en": "",
+  "en": "It's something called a Sacred Relic, apparently.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:5",
   "offset": 669,
   "jp": "では、マグナカルタは神器を全部集めたら$n使えるようになるのではないでしょうか。",
-  "en": "",
+  "en": "Then wouldn't it mean that you can use the Magna Carta once you've collected all the Sacred Relics?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:6",
   "offset": 747,
   "jp": "ちょっとおかしなウワサを聞いたんですけど…",
-  "en": "",
+  "en": "I heard a slightly strange rumor...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:7",
   "offset": 789,
   "jp": "いままでおとなしくしていたヤソンが$nなんで急激に北上し始めたのでしょうか？",
-  "en": "",
+  "en": "The Yason were keeping quiet until now, so why have they suddenly started pushing north?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:8",
   "offset": 863,
   "jp": "そして急に実権を握ったアグレイアン将軍は$nヤソンを圧倒できるほどの力を見せてくれる$nのでしょうか？",
-  "en": "",
+  "en": "And will General Agreian, who has so suddenly taken power, show us enough strength to overwhelm the Yason?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:9",
   "offset": 961,
   "jp": "いつも自分のそばにいてくれる$n仲間がいるというのは、大事ですよね。",
-  "en": "",
+  "en": "It's important to have friends who are always by your side, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:10",
   "offset": 1027,
   "jp": "そのためにはまず…$n仲間を信じなければなりませんよね。",
-  "en": "",
+  "en": "And for that, first of all... you have to believe in your friends.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:11",
   "offset": 1081,
   "jp": "その信じる心は、最後にはあなたのもとに$n戻って来ると思います。",
-  "en": "",
+  "en": "I think that faith will find its way back to you in the end.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:12",
   "offset": 1143,
   "jp": "私、カンのことはよくわかりませんが…",
-  "en": "",
+  "en": "I don't know very much about Chi, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:13",
   "offset": 1179,
   "jp": "カンが自然界の根本的な力というのならば$nマグナカルタも同じなのではないでしょうか？",
-  "en": "",
+  "en": "If Chi is the fundamental power of the natural world, then isn't the Magna Carta the same?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:14",
   "offset": 1261,
   "jp": "では、マグナカルタも結局のところ$n自然界のある法則に依存するという$n意味じゃないでしょうか？",
-  "en": "",
+  "en": "Then wouldn't that mean that the Magna Carta, too, depends on some law of nature in the end?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:15",
   "offset": 1353,
   "jp": "私の夫も子供達も…",
-  "en": "",
+  "en": "My husband, and my children, too...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:16",
   "offset": 1371,
   "jp": "みなヤソンの手で…$n私にはもう何も残ってないんです。",
-  "en": "",
+  "en": "All of them... at the hands of the Yason... I have nothing left.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:17",
   "offset": 1423,
   "jp": "でも私はヤソンを憎んだりしません。$n私達も同じ事をヤソンにしたんですから。",
-  "en": "",
+  "en": "But I don't hate the Yason. We did the very same thing to them, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:18",
   "offset": 1497,
   "jp": "出来物が痛いと言ってほっとくと$nそこから腐ってしまうんじゃ。",
-  "en": "",
+  "en": "If you've got a boil and you leave it be because it hurts, the rot sets in from there, it does.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:19",
   "offset": 1557,
   "jp": "ヤソンは、わしら人間にとって$n出来物のような存在だ。",
-  "en": "",
+  "en": "To us humans, the Yason are just like a boil.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:20",
   "offset": 1609,
   "jp": "この機会に、全てを潰してしまうのじゃ！",
-  "en": "",
+  "en": "Now's our chance to lance every last one of 'em, I say!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:21",
   "offset": 1647,
   "jp": "マグナカルタがカンを利用して$n出来るものだとしたら…",
-  "en": "",
+  "en": "If the Magna Carta is something made by using Chi...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:22",
   "offset": 1699,
   "jp": "やはり大巫女様のように、特異な力を持って$n生まれた者だけが使えるもんかのう？",
-  "en": "",
+  "en": "Then I suppose only someone born with an extraordinary power, like the Grand Priestess, could use it, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:35",
   "offset": 1775,
   "jp": "普通の人間に、そんな力が$nあるはずもないしのう。",
-  "en": "",
+  "en": "An ordinary human couldn't possibly have that kind of power, no.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:23",
   "offset": 1823,
   "jp": "アマバトの全ての者がアグレイアン将軍に$n従うわけではありません。",
-  "en": "",
+  "en": "Not everyone in Amabat obeys General Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:24",
   "offset": 1887,
   "jp": "ただあの方が大巫女様の息子である事は$n尊重しています。",
-  "en": "",
+  "en": "We simply respect the fact that he is the Grand Priestess's son.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:25",
   "offset": 1941,
   "jp": "あまりにも酷い命令でなければ、$n私達はあの方の命令に従います。",
-  "en": "",
+  "en": "As long as his orders are not too cruel, we will follow them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:26",
   "offset": 2003,
   "jp": "一つだけ、はっきりしてる事があります。",
-  "en": "",
+  "en": "There is one thing that is perfectly clear.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:27",
   "offset": 2041,
   "jp": "アグレイアン様は物凄いカリスマの$n持ち主であるということです。",
-  "en": "",
+  "en": "Agreian-sama is a man of tremendous Charisma.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:28",
   "offset": 2103,
   "jp": "あの方に従う兵士が多いのも、$nその高い統率力に圧倒されたからでしょう。",
-  "en": "",
+  "en": "I imagine so many soldiers follow him because they're in awe of his remarkable Leadership.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:29",
   "offset": 2173,
   "jp": "僕を好きになってくれる女の子はいないのかな？",
-  "en": "",
+  "en": "Isn't there any girl out there who'll fall for me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:30",
   "offset": 2217,
   "jp": "そんな子がいれば優しくしてあげるのに…",
-  "en": "",
+  "en": "If there were, I'd be so nice to her...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:31",
@@ -269,80 +269,80 @@
   "id": "15233:32",
   "offset": 2256,
   "jp": "本当に変な夢を見たんだ。",
-  "en": "",
+  "en": "I had a really weird dream.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:33",
   "offset": 2280,
   "jp": "白い花びらで世界中がいっぱいになる夢。",
-  "en": "",
+  "en": "A dream where the whole world was filled with white flower petals.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:34",
   "offset": 2318,
   "jp": "すごく綺麗なお姉さんが…$nその花びらの真ん中に立ってたんだ。",
-  "en": "",
+  "en": "And this really, really pretty lady... was standing right in the middle of all the petals.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:36",
   "offset": 2378,
   "jp": "あなた方の未来について占って$n差し上げましょうか。",
-  "en": "",
+  "en": "Shall I tell you what your future holds?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:37",
   "offset": 2428,
   "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
-  "en": "",
+  "en": "I pray that good fortune will be with you on the journey ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:38",
   "offset": 2490,
   "jp": "ノティアの占い屋",
-  "en": "",
+  "en": "Notia Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:39",
   "offset": 2506,
   "jp": "ワシがここノティアの工房の主人だ。",
-  "en": "",
+  "en": "I'm the owner of the workshop here in Notia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:40",
   "offset": 2540,
   "jp": "強力な装備が必要ならいつでも来な。",
-  "en": "",
+  "en": "If ya need powerful equipment, come on by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:41",
   "offset": 2574,
   "jp": "ノティアの工房",
-  "en": "",
+  "en": "Notia Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15233:42",
   "offset": 2588,
   "jp": "ガルートの首都$nノティアの工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Notia, the capital of Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

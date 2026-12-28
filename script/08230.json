@@ -3,176 +3,176 @@
   "id": "8230:0",
   "offset": 272,
   "jp": "いつまで隠れてるつもりだ？",
-  "en": "",
+  "en": "How long do you plan on hiding there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:1",
   "offset": 298,
   "jp": "あ！　……バレてた？",
-  "en": "",
+  "en": "Ah! ...You noticed?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:2",
   "offset": 318,
   "jp": "あの、だから…ごめん、邪魔しないから…",
-  "en": "",
+  "en": "Um, I just... I'm sorry. I won't get in your way...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:3",
   "offset": 356,
   "jp": "いいよ、リース。",
-  "en": "",
+  "en": "It's all right, Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:4",
   "offset": 372,
   "jp": "そばにいても構わない…",
-  "en": "",
+  "en": "You can stay here with me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:5",
   "offset": 394,
   "jp": "カリンツ…疲れたでしょ？",
-  "en": "",
+  "en": "Calintz... you must be tired.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:6",
   "offset": 418,
   "jp": "さあ…わからない。",
-  "en": "",
+  "en": "Who knows... I can't tell.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:7",
   "offset": 436,
   "jp": "お前なら…どうした？　仇が自分や他の誰かの$nもっとも大事な存在だったら…",
-  "en": "",
+  "en": "What would you do... if the one you wanted revenge on was the most precious person in the world to you, or to someone else?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:8",
   "offset": 508,
   "jp": "深い恨みがあれば$nそれが他人の大切な人だとしても$n復讐すべきなのか？　復讐なんて…",
-  "en": "",
+  "en": "If the grudge runs deep enough, should you take revenge, even on someone another person holds dear? Revenge is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:9",
   "offset": 590,
   "jp": "それは…",
-  "en": "",
+  "en": "That's...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:10",
   "offset": 598,
   "jp": "大切な人達を見殺しにして、俺は一人逃げた。$nこの過去をこそ消したかったとしたら？",
-  "en": "",
+  "en": "I left the people I loved to die and ran away alone. What if that past was what I really wanted to erase?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:11",
   "offset": 678,
   "jp": "復讐心と羞恥心の、どこが違うというんだろうな…",
-  "en": "",
+  "en": "What's the difference between wanting revenge and feeling ashamed, I wonder...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:12",
   "offset": 724,
   "jp": "でも過ぎたことだし$nそのお陰で今はこうして生きてるじゃない。",
-  "en": "",
+  "en": "But that's all in the past. And because of it, you're here now, alive.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:13",
   "offset": 784,
   "jp": "死が全てを終わらせるわけではない。だが…",
-  "en": "",
+  "en": "Death doesn't put an end to everything. But...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:14",
   "offset": 824,
   "jp": "生きる事が、すべての言い訳になりはしない。$nそう思わないか？",
-  "en": "",
+  "en": "Being alive doesn't excuse everything, either. Don't you think?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:15",
   "offset": 884,
   "jp": "違うよ。$nカリンツがいなかったら、わたしもここにいないし$n紅の旋風も存在しないはずだもの。$nカリンツがいるから…みんながいるんでしょう？$nカリンツがいなかったら…誰もいないのと同じ。",
-  "en": "",
+  "en": "That's not true. Without you, Calintz, I wouldn't be here. There wouldn't be a Tears of Blood, either.$nWe're all here because you're here... right? Without you... it'd be like none of us were here at all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:16",
   "offset": 1066,
   "jp": "カリンツがいるから、みんながいるんでしょう。",
-  "en": "",
+  "en": "Everyone is here because you are, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:17",
   "offset": 1110,
   "jp": "フッ…",
-  "en": "",
+  "en": "Heh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:18",
   "offset": 1116,
   "jp": "なんでお前が泣きそうになってるんだ？",
-  "en": "",
+  "en": "Why are you the one who's about to cry?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:19",
   "offset": 1152,
   "jp": "カリンツが、ガマンしてるからでしょう。",
-  "en": "",
+  "en": "Because you're holding it in, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:20",
   "offset": 1190,
   "jp": "んんっ、まぁ…俺は…だから…",
-  "en": "",
+  "en": "Mm, well... I'm... I mean...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8230:21",
   "offset": 1218,
   "jp": "大丈夫だよ、俺は。",
-  "en": "",
+  "en": "I'm all right. Really.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,16 +3,16 @@
   "id": "5298:0",
   "offset": 32,
   "jp": "アマバト大寺院の連中に聞いたんだが…$nこっちの方に行くと転移の扉があるらしいぞ。$n$nそれで移動すると、先が見えないほど高い$nところに行くんだってよ。$n$n…高いところはあまり好きじゃないんだなぁ。$n昔はそんな事もなかったんだけどね。",
-  "en": "",
+  "en": "I heard this from the folks at the Great Temple of Amabat... Seems there's a transfer gate if you go this way.$n$nThey say it takes you someplace so high up you can't see what's ahead.$n$n...I'm not too fond of high places, buddy. Didn't use to be that way, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5298:1",
   "offset": 262,
   "jp": "おい、今はマラカットに行く予定はねぇぞ。",
-  "en": "",
+  "en": "Hey, we ain't got no plans to go to Maracatte right now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

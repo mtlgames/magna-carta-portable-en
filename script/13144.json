@@ -3,136 +3,136 @@
   "id": "13144:0",
   "offset": 212,
   "jp": "大丈夫なのか、君は？",
-  "en": "",
+  "en": "Are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:1",
   "offset": 232,
   "jp": "あぁ、心配するな。$nもうすぐ闇のヤソンの正体を暴いてやるからな。",
-  "en": "",
+  "en": "Yeah, don't worry. I'll have the Dark Yason exposed soon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:2",
   "offset": 296,
   "jp": "もしわかったら、すぐ私に連絡するんだ。$n奴らがどう出るかわからない。$n深追いせずに、すぐに引いてくれ。$nリースも助けないといけないのだろう？",
-  "en": "",
+  "en": "If you find out who they are, contact me at once. There's no telling what they'll do. Don't pursue them too far, and pull back right away. You have to save Reith as well, don't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:3",
   "offset": 436,
   "jp": "ああ。それに、ラウルが天の欠片を$n探しに行くと言っている。$nヤソンに狙われる前に取り戻す、と。",
-  "en": "",
+  "en": "Yeah. Also, Raul says he's going to look for the Celestial Fragment. He wants to get it back before the Yason come after it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:4",
   "offset": 530,
   "jp": "確かに、天の英雄である彼が$n直接探した方がいいだろう。$n彼は、天の欠片をどこに隠していたんだ？",
-  "en": "",
+  "en": "Indeed, he is the Hero of the Sky, so it would be best for him to look for it himself. Where did he hide the Celestial Fragment?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:5",
   "offset": 624,
   "jp": "アマバト領からそれほど遠くないところだ。$nセクレイト山だと言っていたな。",
-  "en": "",
+  "en": "Somewhere not too far from Amabat's territory. Mt. Secreit, he said.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:6",
   "offset": 696,
   "jp": "そうか…",
-  "en": "",
+  "en": "I see...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:7",
   "offset": 704,
   "jp": "ラウルは、救援の光の事を警告していた。$n救援の光は精神を支配するそうだ。$n$nその力には、聖者ジョシュアでさえ、$n逆らえなかった…と。",
-  "en": "",
+  "en": "Raul gave me a warning about the Light of Salvation. He says it takes control of your mind.$n$nEven the saint, Joshua, couldn't resist its power...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:8",
   "offset": 836,
   "jp": "知っている。",
-  "en": "",
+  "en": "I know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:9",
   "offset": 848,
   "jp": "知ってる？　$nそれなのに、どうして！？",
-  "en": "",
+  "en": "You know? Then why!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:10",
   "offset": 886,
   "jp": "戦争を終わらせるためだ。",
-  "en": "",
+  "en": "To end the war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:11",
   "offset": 910,
   "jp": "そのために、自分を犠牲にしてもいいと言うのか？",
-  "en": "",
+  "en": "You're saying you'd sacrifice yourself for that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:12",
   "offset": 956,
   "jp": "もしも、私が取り返しの付かない状態になったら……$nその時は君に頼む。すべてを終わらせてくれ。",
-  "en": "",
+  "en": "If I should ever pass the point of no return... then I leave it to you. Put an end to everything.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:13",
   "offset": 1048,
   "jp": "ヒューゴ…何を言ってるんだ…？",
-  "en": "",
+  "en": "Hugo... What are you talking about...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:14",
   "offset": 1078,
   "jp": "多くの犠牲を出してまで進めてきた計画を、$nここでやめるわけにはいかない。$n君も命がけでやっただろう？$n…それは私も同じだ。",
-  "en": "",
+  "en": "We've come this far with our plan at the cost of so many lives. I can't stop here. You risked your life for it, too, didn't you? ...It's the same for me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:15",
   "offset": 1200,
   "jp": "だが、ラウルが天の欠片を$n渡してくれるかどうか…$n$n彼は、救援の光を集めるなと警告した。$nもしかしたら、天の欠片と共に$n消えるつもりかもしれない。",
-  "en": "",
+  "en": "But I don't know if Raul will hand over the Celestial Fragment...$n$nHe warned me not to gather the Light of Salvation. He may be planning to disappear along with the Celestial Fragment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13144:16",
   "offset": 1346,
   "jp": "ラウルのことは私にまかせておけ。$n説得してみよう。",
-  "en": "",
+  "en": "Leave Raul to me. I'll try to persuade him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

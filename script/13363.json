@@ -3,18 +3,18 @@
   "id": "13363@12",
   "offset": 12,
   "jp": "晴陰道場・初伝",
-  "en": "",
+  "en": "Seiin Dojo: Beginner",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13363@316",
   "offset": 316,
   "jp": "晴陰道場の初伝をクリア$nするためには、道場の師範代に$n勝たなければなりません。$n水連流は青術ですので、$n青術の使えるキャラクターのみ$n選べます。$nなお、師範の３回の攻撃に$n耐えてもクリアとなります。",
-  "en": "",
+  "en": "To clear the Beginner rank of the Seiin Dojo, you must defeat the dojo's assistant instructor. Suiren is a Blue Magic style, so only characters who can use Blue Magic can be selected. Withstanding 3 of the instructor's attacks also clears it.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

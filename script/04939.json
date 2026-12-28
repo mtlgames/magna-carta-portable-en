@@ -3,32 +3,32 @@
   "id": "4939:0",
   "offset": 56,
   "jp": "左腕に黒い蝶のようなビンディがあるヤソンを$n探している。心当たりはないか？ ",
-  "en": "",
+  "en": "I'm looking for a Yason with a Vindhi on his left arm, shaped like a black butterfly. Does that mean anything to you? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4939:1",
   "offset": 131,
   "jp": "何を言ってるんだ？",
-  "en": "",
+  "en": "What are you talking about?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4939:2",
   "offset": 149,
   "jp": "とうとう、大魔法が発動されたようだな！",
-  "en": "",
+  "en": "So they've finally unleashed the great magic!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4939:3",
   "offset": 187,
   "jp": "みんな、オルハの前にブラストワームを$n処理しよう。弱い奴から叩くぞ。",
-  "en": "",
+  "en": "Everyone, let's deal with the Blast Worms before Orha. Take down the weak ones first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

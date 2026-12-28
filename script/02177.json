@@ -3,56 +3,56 @@
   "id": "2177:0",
   "offset": 92,
   "jp": "言え！　彼女はどこだ？",
-  "en": "",
+  "en": "Talk! Where is she?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2177:1",
   "offset": 114,
   "jp": "なぜそこまでして、あの女を…？$n貴様らの…仲間か？ ",
-  "en": "",
+  "en": "Why go so far for that woman...? Is she... one of yours? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2177:2",
   "offset": 165,
   "jp": "質問に答えろ。$n彼女をどうするつもりだ！？ ",
-  "en": "",
+  "en": "Answer the question. What do you plan to do with her!? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2177:3",
   "offset": 208,
   "jp": "知らん…$nめ、命令だ…命令に従っただけだ…",
-  "en": "",
+  "en": "I don't know... O-orders... I was only following orders...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2177:4",
   "offset": 250,
   "jp": "どうしてヤソンがリースさんを$n狙ってるんでしょうか？ ",
-  "en": "",
+  "en": "Why would the Yason be after Reith-san? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2177:5",
   "offset": 303,
   "jp": "なーんか、ありそうだな。 ",
-  "en": "",
+  "en": "Something tells me there's more to this. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2177:6",
   "offset": 328,
   "jp": "別のヤソンがラエデ山へ向かったな。$n奴を追うぞ。 ",
-  "en": "",
+  "en": "Another Yason went off toward Mt. Rhyde. We're going after him. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

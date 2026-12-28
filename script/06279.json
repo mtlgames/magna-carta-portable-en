@@ -3,112 +3,112 @@
   "id": "6279:0",
   "offset": 176,
   "jp": "いないじゃない。$nもしかして、何かあったんじゃ…",
-  "en": "",
+  "en": "He's not here. You don't think something happened to him...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:1",
   "offset": 224,
   "jp": "すぐに来るわよ。そんなにあせらないで。",
-  "en": "",
+  "en": "He will be here soon. Do not be so impatient.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:2",
   "offset": 262,
   "jp": "あせっちゃいないよ！　クソ、また約束に遅れて！$n来たら一発殴ってやるからな！",
-  "en": "",
+  "en": "I'm not impatient! Damn it, he's keeping me waiting again! I'm gonna sock him one when he gets here!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:3",
   "offset": 338,
   "jp": "見張りもいないし、まぁ特に問題はなさそうだ。",
-  "en": "",
+  "en": "There aren't any lookouts, either. Well, doesn't look like there's any real problem.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:4",
   "offset": 382,
   "jp": "何を期待していたの？　あなたは何者？",
-  "en": "",
+  "en": "What were you expecting? Just who are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:5",
   "offset": 418,
   "jp": "何の事だ？",
-  "en": "",
+  "en": "What do you mean?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:6",
   "offset": 428,
   "jp": "目的が何だろうと構いません。$nただ、私がアマバトの一員だってこと、$n忘れないでくださいね。",
-  "en": "",
+  "en": "I do not care what your purpose is. Only, please do not forget that I am a member of Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:7",
   "offset": 518,
   "jp": "はいはい、覚えときます。",
-  "en": "",
+  "en": "Yeah, yeah, I'll keep it in mind.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:8",
   "offset": 542,
   "jp": "無事だったんだ！　心配してたのよ！",
-  "en": "",
+  "en": "You're safe! I was so worried!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:9",
   "offset": 576,
   "jp": "どうしてひとりで来なかったんだ？",
-  "en": "",
+  "en": "Why didn't you come alone?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:10",
   "offset": 608,
   "jp": "えっ…どうしてって…？",
-  "en": "",
+  "en": "Huh...? What do you mean, why...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:11",
   "offset": 630,
   "jp": "カリンツ？",
-  "en": "",
+  "en": "Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:12",
   "offset": 640,
   "jp": "あれ？　リース？",
-  "en": "",
+  "en": "Huh? Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6279:13",
   "offset": 656,
   "jp": "ちっ、もう嗅ぎつけたのかっ。",
-  "en": "",
+  "en": "Tch, they sniffed us out already?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

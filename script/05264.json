@@ -3,18 +3,18 @@
   "id": "5264@20",
   "offset": 20,
   "jp": "ノティアでは、$nアジャ・ウィングが大破したってウワサだぞ。",
-  "en": "",
+  "en": "Word in Notia is that an Aja Wing airship got wrecked.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5264@9756",
   "offset": 9756,
   "jp": "ノティアでは、$nアジャ・ウィングが大破したってウワサだぞ。",
-  "en": "",
+  "en": "Word in Notia is that the Aja Wing got wrecked.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

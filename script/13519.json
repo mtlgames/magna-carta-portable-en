@@ -3,104 +3,104 @@
   "id": "13519:0",
   "offset": 164,
   "jp": "ねぇみんな、$n作戦行動の前に『占い』をやってみない？",
-  "en": "",
+  "en": "Say, everyone, why don't we have our 'fortunes' told before the operation?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:1",
   "offset": 216,
   "jp": "へえ…占いですか？",
-  "en": "",
+  "en": "Oh... Our fortunes?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:2",
   "offset": 234,
   "jp": "チェッ、俺は興味ないぜ。",
-  "en": "",
+  "en": "Tch, count me out. I ain't interested.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:3",
   "offset": 258,
   "jp": "占いの効果はすでに有名な学者達によって$n認められているのよ。$n$n『吉』か『大吉』なら戦闘でより多くの$n経験値をもらえるって事が$n最近の研究によって証明されたんだから。",
-  "en": "",
+  "en": "The effects of fortune-telling have already been recognized by famous scholars, you know.$n$nRecent research has even proven that with 'Good Luck' or 'Great Luck', you gain more experience points in battle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:4",
   "offset": 424,
   "jp": "その時は『厄払い』をしてもらえば済む事でしょ。$nそれに少し時間が経てば効果は消えてしまうわ。$nそうね戦闘数回分くらいの時間かしら。$nあと占いは経験値以外にも色々なところで$n影響を与えるから、出来る限り吉以上で$nずっと維持しておきたいわね。",
-  "en": "",
+  "en": "If that happens, you can simply have a 'Purification' done. Besides, the effect wears off after a little while. Let me see... after a few battles or so, I'd say.$n$nFortunes affect all sorts of things besides experience points, too, so it's best to keep yours at Good Luck or better whenever you can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:5",
   "offset": 662,
   "jp": "エオニス、占いもいいが$n今回の作戦に必要な『呪符』はもう十分なのか？",
-  "en": "",
+  "en": "Eonis, fortunes are all well and good, but do we have enough of the 'Talismans' we need for this operation?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:6",
   "offset": 730,
   "jp": "必要な分だけの数は揃えたつもりだけど、$n足りないようなら買い足すか、持ってる呪符を$n組み合わせて、調達する事にしましょう。",
-  "en": "",
+  "en": "I believe I've gathered as many as we need. If we run short, let's either buy more or combine the Talismans we have.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:7",
   "offset": 852,
   "jp": "『呪符を組み合わせる』っていうんですか？",
-  "en": "",
+  "en": "'Combine Talismans'? You can do that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:8",
   "offset": 892,
   "jp": "呪符はカンの力を込めた紙で、$n様々な効能を持つのよ。$n$nそして、その効能の強さによっていくつかの$nレベルで分けられるの。$n$n下位のレベルの呪符でも、２枚を組み合わせれば$n上位のレベルの呪符になるんだけど、$nこのような呪符の組み合わせが行えるのは$n特殊な技術を持った専門の占い屋にしか$n出来ない事なのよね。",
-  "en": "",
+  "en": "Talismans are slips of paper filled with the power of Chi, and they have all kinds of effects, you know.$n$nThey're divided into several levels, according to how strong those effects are.$n$nEven with lower-level Talismans, combining two of them makes a higher-level one. But only a professional fortune-teller with special skills can combine Talismans like that, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:9",
   "offset": 1196,
   "jp": "組み合わせる事でしか$n作れない呪符もある。",
-  "en": "",
+  "en": "There are also Talismans that can only be made by combining others.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:10",
   "offset": 1238,
   "jp": "ただし、組み合わせに失敗したら$n元の呪符２枚は消えてしまうから$n注意しないとね。",
-  "en": "",
+  "en": "If the combination fails, though, you lose both of the original Talismans, so we do have to be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:11",
   "offset": 1318,
   "jp": "組み合わせの事よくわかりました。$nさすがエオニスさん！　それじゃあ出発前に$nみんなで一緒に運試しでもしましょうか？",
-  "en": "",
+  "en": "Now I understand how to combine Talismans. You really know your stuff, Eonis-san! Well then, shall we all try our luck together before we leave?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13519:12",
   "offset": 1432,
   "jp": "しかし、『凶』か『大凶』が出たら$n逆に損するだけだろうが！",
-  "en": "",
+  "en": "Yeah, but if ya get 'Bad Luck' or 'Terrible Luck', you just end up worse off, dammit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

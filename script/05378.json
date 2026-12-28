@@ -3,88 +3,88 @@
   "id": "5378:0",
   "offset": 140,
   "jp": "こちら紅の旋風本部、レハスです。",
-  "en": "",
+  "en": "This is Tears of Blood Headquarters, Lehas speaking.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:1",
   "offset": 172,
   "jp": "…レハス？$nあ、はじめまして、わたしは…",
-  "en": "",
+  "en": "...Lehas? Oh, um, nice to meet you, I'm...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:2",
   "offset": 212,
   "jp": "リースね？",
-  "en": "",
+  "en": "Reith, is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:3",
   "offset": 222,
   "jp": "わたしのこと、知ってるんですか？",
-  "en": "",
+  "en": "You know about me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:4",
   "offset": 254,
   "jp": "話は聞いてるわ。 ",
-  "en": "",
+  "en": "I've been told about you. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:5",
   "offset": 271,
   "jp": "わたしも、レハスさんの事は聞いてます。$nとってもキレイな方なんですって！",
-  "en": "",
+  "en": "I've heard about you too, Lehas-san. They say you're really, really pretty!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:6",
   "offset": 343,
   "jp": "え…？　あ、あなたもね。",
-  "en": "",
+  "en": "Huh...? Y-you are too, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:7",
   "offset": 367,
   "jp": "ホント？$nそんなこと初めて言われた！",
-  "en": "",
+  "en": "Really? No one's ever told me that before!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:8",
   "offset": 403,
   "jp": "そ、そう…そんなに喜ばれたのも初めてよ。",
-  "en": "",
+  "en": "I-is that so... No one's ever been that happy to hear it from me before, either.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:9",
   "offset": 443,
   "jp": "ありがとう、ホントに。",
-  "en": "",
+  "en": "Thank you. I mean it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5378:10",
   "offset": 465,
   "jp": "こちらこそ。$nリース、これからよろしくね。$n紅の旋風の仲間として、歓迎するわ。",
-  "en": "",
+  "en": "Thank you, too, Reith. I'm looking forward to working with you. Welcome to the Tears of Blood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

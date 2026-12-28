@@ -3,96 +3,96 @@
   "id": "9993:0",
   "offset": 152,
   "jp": "まったく…お前さんの家が、巫者に$n目をつけられてるって事くらい、わかるだろ？$n俺でも考えつくことだぜ。",
-  "en": "",
+  "en": "Good grief... You must know the priests have got their eye on your house, right? Even I can figure that much out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:1",
   "offset": 254,
   "jp": "でも行かなきゃ！$n奴らがうちをめちゃくちゃにする前に、$nアレだけは持ってこなくちゃいけないんだ。",
-  "en": "",
+  "en": "But I've got to go! Before they turn my place upside down, there's one thing I just have to get out of there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:2",
   "offset": 350,
   "jp": "巫者どもがお待ちかねだって言ってるだろうが。",
-  "en": "",
+  "en": "I'm telling you, the priests are sitting there waiting for you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:3",
   "offset": 394,
   "jp": "大事なものがあるんだ！$n怖いなら、あんたは逃げなよ。$nあたしはひとりでも行くからね！",
-  "en": "",
+  "en": "There's something important to me in there! If you're scared, then you run. I'm going, even if I have to go alone!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:4",
   "offset": 478,
   "jp": "指名手配されてるんだ。$n捕まったらその場でおしまいなんだぜ？",
-  "en": "",
+  "en": "You're a wanted woman. If they catch you, it's all over right then and there, you know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:5",
   "offset": 538,
   "jp": "だから、あたし一人で行くってば！",
-  "en": "",
+  "en": "That's why I said I'll go alone!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:6",
   "offset": 570,
   "jp": "そうかい…$n…で、その大切なものって何なんだ？",
-  "en": "",
+  "en": "That so...? ...And? What is this important thing, anyway?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:7",
   "offset": 616,
   "jp": "…それは…知らない方がいいよ。",
-  "en": "",
+  "en": "...That's... You're better off not knowing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:8",
   "offset": 646,
   "jp": "わかった、負けたよ。$nその、なんだか知らないけど$n大切なものを、探しに行こうじゃないか。",
-  "en": "",
+  "en": "All right, you win. Let's go find this important whatever-it-is of yours.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:9",
   "offset": 734,
   "jp": "けんか…終わった？",
-  "en": "",
+  "en": "Is the fight... over?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:10",
   "offset": 752,
   "jp": "ああ。$n…わがまま言ってごめんよ、リース。",
-  "en": "",
+  "en": "Yeah. ...I'm sorry for being so selfish, Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9993:11",
   "offset": 794,
   "jp": "おい、なんでリースにだけ謝るんだ？",
-  "en": "",
+  "en": "Hey, how come Reith's the only one who gets an apology?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

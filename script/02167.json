@@ -3,40 +3,40 @@
   "id": "2167:0",
   "offset": 68,
   "jp": "連合軍はみな始末しました。$n女は洞窟に逃げたようですが、$nすぐに捕らえます。",
-  "en": "",
+  "en": "We have disposed of all the Alliance soldiers. The woman seems to have fled into a cave, but we will capture her shortly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2167:2",
   "offset": 144,
   "jp": "ご苦労。そろそろ撤収の準備をしよう。$n我々は安全な道を確保する。$nお前は女を捕獲しろ！",
-  "en": "",
+  "en": "Good work. Let us prepare to withdraw. We will secure a safe route. You go and capture the woman!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2167:3",
   "offset": 230,
   "jp": "はっ。",
-  "en": "",
+  "en": "Yes, sir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2167:4",
   "offset": 236,
   "jp": "くどいようだが、女は無傷で捕らえろ。$nどんなに抵抗しても、だ。女に傷を負わせたら、$n厳罰に処するという命令だ。忘れるな！",
-  "en": "",
+  "en": "I know I am repeating myself, but capture the woman unharmed. No matter how she resists. Our orders say that anyone who wounds her will be severely punished. Do not forget it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2167:5",
   "offset": 356,
   "jp": "はっ、わかりました。",
-  "en": "",
+  "en": "Yes, sir! Understood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

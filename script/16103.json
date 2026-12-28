@@ -3,8 +3,8 @@
   "id": "16103:0",
   "offset": 20,
   "jp": "とりあえずプノセン図書館の御爺さんに$nこのペンダントを持って行こうか。$n…手放すのはちょっと惜しいけどね。",
-  "en": "",
+  "en": "For now, shall we take this pendant to the old gentleman at Pnosen Library? ...Though it does pain me a little to part with it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

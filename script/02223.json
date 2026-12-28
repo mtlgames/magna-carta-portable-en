@@ -3,48 +3,48 @@
   "id": "2223:0",
   "offset": 80,
   "jp": "緊急事態だ。複数のヤソンが、$nマラカットのレミエ付近で目撃された。",
-  "en": "",
+  "en": "We have an emergency. A number of Yason have been sighted near Remie, in Maracatte.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2223:1",
   "offset": 146,
   "jp": "また、スパイか？",
-  "en": "",
+  "en": "Spies again?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2223:2",
   "offset": 162,
   "jp": "おそらくな。$n面倒な事になる前に、急いで奴らを始末してくれ。",
-  "en": "",
+  "en": "Most likely. Make haste and dispose of them before this becomes troublesome.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2223:3",
   "offset": 222,
   "jp": "生け捕りにしなくてもいいのか？",
-  "en": "",
+  "en": "We don't need to take them alive?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2223:4",
   "offset": 252,
   "jp": "連合軍の機密情報を持ち帰ろうとしているんだ。$nレスターの時のように、ヤソンロベンに戻る余裕を$n与えてはならない。 ",
-  "en": "",
+  "en": "They're trying to take Alliance secrets back with them. We must not give them a chance to return to Yason-Roven as we did at Lester. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2223:5",
   "offset": 365,
   "jp": "……わかった。$n紅の旋風が、そいつらを始末する。",
-  "en": "",
+  "en": "...Understood. The Tears of Blood will dispose of them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

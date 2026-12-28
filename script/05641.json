@@ -3,64 +3,64 @@
   "id": "5641:0",
   "offset": 104,
   "jp": "どうしたんだ？",
-  "en": "",
+  "en": "What's going on?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5641:1",
   "offset": 118,
   "jp": "水の欠片が、ありそうな場所を割り出した。",
-  "en": "",
+  "en": "I have worked out where the Water Fragment is likely to be.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5641:2",
   "offset": 158,
   "jp": "どうやって？",
-  "en": "",
+  "en": "How?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5641:3",
   "offset": 170,
   "jp": "昔の文書を調査して、情報を総合してみたんだ。$n水の英雄は、魔法学校の校長を辞めてから、$n個人が所有する浮遊城に隠居していたようだ。",
-  "en": "",
+  "en": "I looked into old documents and pieced the information together. It seems that after stepping down as head of the magic academy, the Water Hero retired to a privately owned Floating Castle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5641:4",
   "offset": 300,
   "jp": "浮遊城…ということは、バイエルか。",
-  "en": "",
+  "en": "A Floating Castle... So it's in Bayer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5641:5",
   "offset": 334,
   "jp": "城の名は、インビュルク城。正確な場所は不明だ。$nおそらく、そこへ行く手段は隠されているだろう。$nなにしろ魔法師の隠居先だからな。",
-  "en": "",
+  "en": "It is called Inburg Castle. Its exact location is unknown, and I suspect the way there is hidden. It is a Mage's retreat, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5641:6",
   "offset": 462,
   "jp": "直接探すしかないか…バイエルに行ってみるよ。",
-  "en": "",
+  "en": "So we'll have to look for it ourselves... I'll go to Bayer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5641:7",
   "offset": 506,
   "jp": "それならまず、バイルックスへ行くといい。$n情報が集まるところだからな。",
-  "en": "",
+  "en": "In that case, I suggest you visit Bairux first. It's an excellent place to gather information.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

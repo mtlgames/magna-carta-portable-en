@@ -3,18 +3,18 @@
   "id": "7306@20",
   "offset": 20,
   "jp": "バイエルは閉ざされた地です。$nしかし、イフェリアの危機を前に$n見てみぬふりをするような事はしない。",
-  "en": "",
+  "en": "Bayer is a closed land. However, with Efferia in crisis, we will not simply look the other way.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7306@9756",
   "offset": 9756,
   "jp": "バイエルは閉ざされた地です。$nしかし、イフェリアの危機を前に$n見てみぬふりをするような事はしない。",
-  "en": "",
+  "en": "Bayer is a closed land. However, with Efferia in crisis, we will not simply look the other way.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

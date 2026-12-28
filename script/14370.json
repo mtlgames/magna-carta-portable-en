@@ -3,40 +3,40 @@
   "id": "14370:0",
   "offset": 68,
   "jp": "ただいま帰りました。",
-  "en": "",
+  "en": "I'm back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14370:1",
   "offset": 88,
   "jp": "少しは気持ちが落ち着いたようだな。$n疲れているだろうから休んだらどうだ？$nそれから始めよう。",
-  "en": "",
+  "en": "Your heart seems to have settled a little. You must be tired. Why not rest? We will begin after that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14370:2",
   "offset": 180,
   "jp": "時間がありません。",
-  "en": "",
+  "en": "There's no time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14370:3",
   "offset": 198,
   "jp": "わずかでも邪念があれば、$n無形剣は会得できない。$n$n無形剣を会得するためには、$nこれまで積んで来たお前自身のすべてと$n向かい合わなければならない。",
-  "en": "",
+  "en": "With even a trace of distraction in your heart, you cannot master the Formless Sword.$n$nTo master it, you must come face to face with everything you have built up within yourself until now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14370:4",
   "offset": 344,
   "jp": "おのれの無意識に押しつぶされ、$n精神的な打撃を受けることもあり得る。$n心が死に至るほどのな。$nだからこそ、心を落ち着かせろと$n言っているのだ。",
-  "en": "",
+  "en": "Your own unconscious mind may overwhelm you and deal a devastating blow to your spirit. One that could destroy it entirely. That is why I insist that you calm yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

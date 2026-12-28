@@ -3,208 +3,208 @@
   "id": "13489:0",
   "offset": 320,
   "jp": "前の戦いで四天王を見ましたが、$n凄まじい光景でした。$n単にアミラ女王を護衛する四人の将軍だとばかり$n思っていましたが、$n実は自ら指揮を執り前線で戦う$nブラストワーム部隊の隊長だったんです。",
-  "en": "",
+  "en": "I saw the Four Warriors in the last battle, and it was a terrifying sight. I'd thought they were just the four generals who guard Queen Amila, but they're actually Blast Worm commanders who lead their troops into battle and fight alongside them on the front lines.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:1",
   "offset": 508,
   "jp": "「アミラの影」と呼ばれるから自分はてっきり…$nとにかく、あの四天王のお陰で$n連合軍の被害は甚大です。",
-  "en": "",
+  "en": "They're called \"Amila's Shadows\", so I just assumed... Anyway, thanks to those Four Warriors, the Alliance has taken terrible losses.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:2",
   "offset": 608,
   "jp": "今回の作戦をもし四天王が邪魔してきたら、$n俺達は苦しい戦いを強いられるはずです。$n$nあいつらのファミリアはとても強力で、$n手が出ません。",
-  "en": "",
+  "en": "If the Four Warriors get in the way of this operation, we'll be in for a hard fight.$n$nThose Familiars of theirs are so powerful, we can't touch them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:3",
   "offset": 744,
   "jp": "もし５０年前の八英雄がいなかったら、$n我ら人間は、いまこの地に立ってないはずさ。",
-  "en": "",
+  "en": "If it weren't for the Eight Heroes fifty years ago, we humans wouldn't be standing on this land today.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:4",
   "offset": 824,
   "jp": "命懸けでヤソンロベンの深部にまで忍び込み、$n光の樹を封印するなんて…普通の人間には$n想像も出来ない事だよ。",
-  "en": "",
+  "en": "Risking their lives to sneak into the very heart of Yason-Roven and seal the Tree of Light... An ordinary person couldn't even imagine doing that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:5",
   "offset": 930,
   "jp": "八英雄は自然界を構成するカンの種類を当てて$n呼んでるから、水の英雄とか火の英雄…$nという風に呼ばれてる。$nまあ、伝説的な存在だから$n似合うんじゃないかな？",
-  "en": "",
+  "en": "The Eight Heroes are named after the kinds of Chi that make up the natural world, so they're called the Water Hero, the Fire Hero, and so on. Well, they're the stuff of legend, so I'd say it suits them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:6",
   "offset": 1084,
   "jp": "マグナカルタさえ起こせれば争いはなくなる。$n昔から伝わるこの言い伝えは、$nただの戯言ではないと思う。$n強いカンの込められたカケラを集めてこそ$n引き起こせる奇跡、というわけだ。",
-  "en": "",
+  "en": "If only the Magna Carta could be awakened, all fighting would end. That's the old legend, and I don't think it's just idle talk. It's a miracle you can only bring about by gathering Fragments filled with strong Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:7",
   "offset": 1258,
   "jp": "でも強いカンって$nそんなに容易く集められるもんかな。$n誰もマグナカルタを見た事ないし。",
-  "en": "",
+  "en": "But can you really gather strong Chi that easily? I mean, nobody's ever even seen the Magna Carta.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:8",
   "offset": 1344,
   "jp": "無限に近いカンをもってしても、$nマグナカルタを起こすのは無理だという話もある。$n別の何かが必要なのかな？",
-  "en": "",
+  "en": "Some say that even with nearly limitless Chi, you couldn't awaken the Magna Carta. I wonder if it takes something else?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:9",
   "offset": 1448,
   "jp": "カンがなかったら、この世は存在しないわよ。$n本当だってば。$n人間の記憶もカンの働きによるものだもん。",
-  "en": "",
+  "en": "Without Chi, this world wouldn't exist, you know. It's true, I'm telling you! Even human memories are the work of Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:10",
   "offset": 1548,
   "jp": "数多くのカンが存在するからこそ、$n技も魔法も使えるの。$nヤソンはビンディでカンの力を利用してるし。",
-  "en": "",
+  "en": "It's because there's so much Chi of so many kinds that we can use skills and magic. The Yason use their Vindhi to draw on the power of Chi, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:11",
   "offset": 1646,
   "jp": "人間も、ヤソンも、$n結局カンに頼って生きてる存在という点では$nまったく同じだね。",
-  "en": "",
+  "en": "Humans and Yason both depend on Chi to live, when you get right down to it. In that sense, we're exactly the same.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:12",
   "offset": 1726,
   "jp": "アマバト大寺院がなかったら、$n世の中は病で苦しむ人で一杯になってるはずよ。$n$n神力と呼ばれる特別な力で病人を救ってくれる。$n戦時だと、もっとも必要な存在なのよ。",
-  "en": "",
+  "en": "Without the Great Temple of Amabat, the world would be full of people suffering from disease, you know.$n$nThey save the sick with a special gift called divine power. In wartime, there's no one we need more.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:13",
   "offset": 1886,
   "jp": "アマバト大寺院の首長である大巫女、$nラドリンヌ様は物凄い神力を持ってらっしゃるわ。$n$n広範囲への回復魔法のような$n神業をも使うんですって。",
-  "en": "",
+  "en": "The head of the Great Temple of Amabat is the Grand Priestess, Ladrinne-sama, and her divine power is just tremendous.$n$nThey say she can even work miracles, like healing magic that covers a huge area.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:14",
   "offset": 2024,
   "jp": "大祈願祭というものなんだけど、$n以前その力を使って病人だけじゃなく$n健康な者にも驚くような元気を与えたって話よ。$n戦場で行われれば$n兵士達に大きな力を与えてくれるはずよね。",
-  "en": "",
+  "en": "It's called the Great Prayer Festival. I heard she once used that power there, and it gave amazing energy not just to the sick, but to healthy people, too. If it were held on a battlefield, it would surely give the soldiers great strength.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:15",
   "offset": 2196,
   "jp": "大巫女様の息子が、アグレイアン将軍なの。$n華奢な外見からは想像できない凄腕の剣士で、$n連合軍の中でもかなりの実力者なのよ。",
-  "en": "",
+  "en": "General Agreian is the Grand Priestess's son, you know. You'd never guess it from his slender build, but he's a brilliant swordsman, one of the very best in the Alliance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:16",
   "offset": 2318,
   "jp": "曲がったことに厳しく、$n一切の妥協も許さないくらいの$n高潔な心の持ち主で、$n正しいことには何の躊躇もなく$n自分の意見を出すお方です。",
-  "en": "",
+  "en": "He has no tolerance for wrongdoing. He's a man of such integrity that he refuses to compromise his principles. And he never hesitates to speak up for what he believes is right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:17",
   "offset": 2450,
   "jp": "将軍に神力があったら次期大巫者になったかも。$n私達、紅の旋風はそんな将軍の指揮を受ける事が$nできて、ほんとよかったわ。$nヤソンへの恨みを晴らすために私達は集まり$n組織されたけど、公式の場で私達が$n認められるようになったのは、$nすべてアグレイアン将軍の$n優れた決断力のお陰なんだから。",
-  "en": "",
+  "en": "If the general had divine power, he might have become the next Grand Priest. We in the Tears of Blood are really lucky to serve under a man like him.$n$nWe formed the Tears of Blood to take revenge on the Yason, but we owe our official recognition entirely to General Agreian's decisive leadership.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:18",
   "offset": 2732,
   "jp": "これは通信機です。$n離れた人とリアルタイムで話す事ができる、$nとても便利な装置です。$nただし、相手もこの通信機の近くにいる事が$n前提となりますが。",
-  "en": "",
+  "en": "This is a communicator. It is a very convenient device that lets you speak in real time with someone far away. The other person must also be near a communicator, however.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:19",
   "offset": 2878,
   "jp": "誰かから、あなたに通信が入った場合や、$nあなたと連絡をとりたい方がいる場合…$n$nこの通信機を使用するだけで、$nその方と会話を行う事ができます。$n$nまた特に用件がない場合でも、$n通信機の近くにいる相手には、$nこちら側から話しかける事ができます。",
-  "en": "",
+  "en": "If someone has contacted you, or if there is someone who wishes to reach you... simply use this communicator, and you can hold a conversation with that person.$n$nEven when you have no particular business, you can call anyone who happens to be near a communicator.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:20",
   "offset": 3120,
   "jp": "もう一つ、通信機には$nゲームの進行の流れを調整する役目もあります。$n$nパーティーが二つに分かれていれば、$n通信機を通じて進行中のパーティーを$n切り替えることができます。$nもちろん、この機能も相手側が$n通信機の近くにいないと利用できません。$n$nそういえば、私の後ろの階段から地下へと$n降りる事が出来るのですが…$nそこにある鍵の掛かった宝箱…気になりませんか？",
-  "en": "",
+  "en": "The communicator has one more role: it lets you control the flow of the game.$n$nWhen your party is split in two, you can use the communicator to switch between the parties. Of course, this also works only if the other party is near a communicator.$n$nBy the way, the stairs behind me lead down to the basement... Aren't you curious about the locked treasure chest down there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:21",
   "offset": 3476,
   "jp": "戦闘から逃げられるかどうかは、$n統率力の状態がカギとなります。$n$n統率力をなるべく溜めてから逃げないと、$n失敗する確率が高くなりますので$nお気をつけください。",
-  "en": "",
+  "en": "Whether you can escape from a battle depends on the state of your Leadership.$n$nIf you try to run without building up as much Leadership as you can, you are more likely to fail, so please be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:22",
   "offset": 3634,
   "jp": "カンの『相応・相反』って知ってるか？$n相応のカンは互いに和を成して、$n相反のカンは互いに反発する。",
-  "en": "",
+  "en": "Ever heard of 'compatible and opposing' Chi? Compatible Chi work in harmony, and opposing Chi repel each other.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:23",
   "offset": 3732,
   "jp": "天と風、山と地、江と水、火と雷は、$nそれぞれ相応のカンだ。$n$n天と山、風と地、江と火、水と雷は、$nそれぞれ相反のカンとなる。",
-  "en": "",
+  "en": "The compatible Chi are Celestial and Wind, Mountain and Earth, Ice and Water, and Fire and Lightning.$n$nThe opposing Chi are Celestial and Mountain, Wind and Earth, Ice and Fire, and Water and Lightning.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:24",
   "offset": 3856,
   "jp": "モンスターが使うカンと$n相応関係のカンを使って技を出しても、$nダメージはあまり大きくはならん。$n例えば、風のカンを使うモンスターに$n天のカンを使う技を出してもあまり効果がない、$nというわけだ。$nしかし、相反関係のカン、$nつまり風の相反である山か地のカンを使う技であれば$n一発でものすごいダメージを与えられるぞ。",
-  "en": "",
+  "en": "If you use a skill whose Chi is compatible with the monster's, it won't do much damage. For example, a skill that uses Celestial Chi won't have much effect on a monster that uses Wind Chi.$n$nBut if you use a skill with opposing Chi, which for Wind means Mountain or Earth, you can deal tremendous damage in a single blow!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13489:25",
   "offset": 4166,
   "jp": "とにかく、作戦は失敗しないように$nお願いしたいわ。",
-  "en": "",
+  "en": "Anyway, I do hope you'll make sure the operation doesn't fail.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

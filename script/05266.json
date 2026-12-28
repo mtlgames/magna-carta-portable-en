@@ -3,18 +3,18 @@
   "id": "5266@20",
   "offset": 20,
   "jp": "今度はエフォート？ 　$n一体何しに行ったの？$nクリスの里帰り？",
-  "en": "",
+  "en": "Now it's Efor? What in the world did you go there for? Is Chris paying his family a visit?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5266@9756",
   "offset": 9756,
   "jp": "今度はエフォート？ 　$n一体何しに行ったの？$nクリスの里帰り？",
-  "en": "",
+  "en": "Now it's Efor? What in the world did you go there for? Is Chris paying his family a visit?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

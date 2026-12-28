@@ -3,48 +3,48 @@
   "id": "1619:0",
   "offset": 80,
   "jp": "この野郎！$n気をつけて扱え！",
-  "en": "",
+  "en": "You dolt! Handle that with care!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1619:1",
   "offset": 108,
   "jp": "わかったってば！$nいちいち、うるさいなぁ。",
-  "en": "",
+  "en": "I know, I know! You never stop nagging, do you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1619:2",
   "offset": 150,
   "jp": "わかってんなら、$n小言を言われないように仕事しやがれ！",
-  "en": "",
+  "en": "If you know, then do the job so I don't have to nag you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1619:3",
   "offset": 204,
   "jp": "楽しみね。",
-  "en": "",
+  "en": "I'm looking forward to this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1619:4",
   "offset": 214,
   "jp": "…また、墜落するって事は、ねえだろうな？",
-  "en": "",
+  "en": "...It ain't gonna crash on us again, is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1619:5",
   "offset": 254,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

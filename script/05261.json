@@ -3,18 +3,18 @@
   "id": "5261@20",
   "offset": 20,
   "jp": "兄者によろしく伝えておくれ。",
-  "en": "",
+  "en": "Do give my elder brother my regards.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5261@9756",
   "offset": 9756,
   "jp": "兄者によろしく伝えておくれ。",
-  "en": "",
+  "en": "Do give my elder brother my regards.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

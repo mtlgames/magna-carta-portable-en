@@ -3,192 +3,192 @@
   "id": "14899:0",
   "offset": 296,
   "jp": "カンの嵐が、激しくなったようです。",
-  "en": "",
+  "en": "The Chi storms seem to have grown fiercer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:1",
   "offset": 330,
   "jp": "何かが、カンのバランスを$n崩しているって事でしょうか？",
-  "en": "",
+  "en": "Does that mean something is throwing the Chi off balance?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:2",
   "offset": 384,
   "jp": "強力な神器に近づくと、$nこういう事が起こるらしいのですが…",
-  "en": "",
+  "en": "They say this sort of thing happens when you get close to a powerful Sacred Relic, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:3",
   "offset": 442,
   "jp": "タヅマ将軍と、一緒に戦ったんですって？",
-  "en": "",
+  "en": "I hear you fought alongside General Tazma?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:4",
   "offset": 480,
   "jp": "あの人、若い頃から勇猛な武将だったらしいですね。$nガルート盟主に絶対的な忠誠を誓ってるし。",
-  "en": "",
+  "en": "They say he's been a fearless commander since he was young. And he's sworn absolute loyalty to the leader of Garute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:5",
   "offset": 570,
   "jp": "ただ、かなりガンコな人なんで、$n部下達からあまり好かれてはいないようです。",
-  "en": "",
+  "en": "But he's awfully stubborn, so it seems his men aren't too fond of him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:6",
   "offset": 644,
   "jp": "四天王については、いろんなウワサを耳にしました。",
-  "en": "",
+  "en": "I've heard all sorts of rumors about the Four Warriors.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:7",
   "offset": 692,
   "jp": "オルハとかいう奴が四天王のリーダーなんですが、$n事実上、ヤソン軍の総指揮官らしいです。$n忠義心に厚い奴だと聞きました。",
-  "en": "",
+  "en": "One called Orha is the leader of the Four Warriors, but they say he's really the supreme commander of the whole Yason army. I hear he's a deeply loyal man.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:8",
   "offset": 810,
   "jp": "彼を見わけるのは簡単です。$nカラスのようなファミリアが、$nいつもそばにいるらしいですから。",
-  "en": "",
+  "en": "It's easy to recognize him. They say a crow-like Familiar is always at his side.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:9",
   "offset": 900,
   "jp": "ここが安全なのは、確かでしょうか？",
-  "en": "",
+  "en": "Are we really sure it's safe here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:10",
   "offset": 934,
   "jp": "「結界」とかで、保護されているんですよね？",
-  "en": "",
+  "en": "We're protected by some kind of 'Barrier', aren't we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:11",
   "offset": 976,
   "jp": "ここは紅の旋風の本部だから$n安全だとは思いますけど、$nでも怖いですっ！！",
-  "en": "",
+  "en": "This is the Tears of Blood headquarters, so I'm sure it's safe, but I'm still scared!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:12",
   "offset": 1048,
   "jp": "昔、タヅマ将軍を見た事あるんですが、$n見ているだけで緊張しました。",
-  "en": "",
+  "en": "I saw General Tazma once, a long time ago. Just looking at him made me nervous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:13",
   "offset": 1114,
   "jp": "他人に威圧感を与えるのも、才能のひとつですね。",
-  "en": "",
+  "en": "Making other people feel intimidated is a kind of talent, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:14",
   "offset": 1160,
   "jp": "ガルートのために戦っている人とはいえ…$nでも、嫌なのは嫌なんです。",
-  "en": "",
+  "en": "I know he's a man who fights for Garute... But I can't stand him, and that's that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:15",
   "offset": 1226,
   "jp": "多くの人々はこの戦争ですべてを失ったけど、$nそれでも戦争は終わろうとしない。",
-  "en": "",
+  "en": "So many people have lost everything in this war, and still it shows no sign of ending.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:16",
   "offset": 1302,
   "jp": "私には、人間もヤソンも最初の目的を忘れて$nしまっているように見えるの。",
-  "en": "",
+  "en": "To me, it looks like both the humans and the Yason have forgotten what they were fighting for in the first place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:17",
   "offset": 1372,
   "jp": "この暴走を止めるには、$n強力な何かが必要なのかもしれないわね。",
-  "en": "",
+  "en": "Maybe it'll take something truly powerful to stop this madness, you know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:18",
   "offset": 1434,
   "jp": "いらっしゃいませ。$n何がご入用ですか？",
-  "en": "",
+  "en": "Welcome. What do you require?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:19",
   "offset": 1472,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:20",
   "offset": 1532,
   "jp": "紅の旋風の行商人",
-  "en": "",
+  "en": "Tears of Blood Peddler",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:21",
   "offset": 1548,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:22",
   "offset": 1576,
   "jp": "戦闘に関してわからない事がありましたら$nなんでも聞いてみて下さい。",
-  "en": "",
+  "en": "If there is anything you don't understand about combat, please feel free to ask.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14899:23",
   "offset": 1642,
   "jp": "また、わからない事がありましたら、$nいつでも聞きに来てください。",
-  "en": "",
+  "en": "And if there is anything else you don't understand, please come and ask at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

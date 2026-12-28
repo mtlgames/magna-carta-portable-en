@@ -3,18 +3,18 @@
   "id": "7265@20",
   "offset": 20,
   "jp": "大祈願祭の事は、頼んだぞ。",
-  "en": "",
+  "en": "I'm leaving the Great Prayer Festival in your hands.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7265@9756",
   "offset": 9756,
   "jp": "大祈願祭の事は、頼んだぞ。",
-  "en": "",
+  "en": "I'm leaving the Great Prayer Festival in your hands.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

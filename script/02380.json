@@ -3,81 +3,81 @@
   "id": "2380@12",
   "offset": 12,
   "jp": "仲間を選んでください。",
-  "en": "",
+  "en": "Please choose a companion.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2380@272",
   "offset": 272,
   "jp": "キャラクターセレクト",
-  "en": "",
+  "en": "Character Select",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2380@532",
   "offset": 532,
   "jp": "これ、プレゼント。",
-  "en": "",
+  "en": "Here, a present for you.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2380@792",
   "offset": 792,
   "jp": "わ～、ありがとう。欲しかったんだ。",
-  "en": "",
+  "en": "Wow, thank you! I've been wanting one.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2380@1052",
   "offset": 1052,
   "jp": "ぼくもそう思う。",
-  "en": "",
+  "en": "I think so, too.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2380@1312",
   "offset": 1312,
   "jp": "仲間のカゲグチを言うのは、やめろ！",
-  "en": "",
+  "en": "Stop talking behind your friends' backs!",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2380@1572",
   "offset": 1572,
   "jp": "ひょっとしたら、リースがスパイかも…",
-  "en": "",
+  "en": "Maybe... Reith is a spy...",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2380@1832",
   "offset": 1832,
   "jp": "の友好度が上がりました。",
-  "en": "",
+  "en": "'s Friendship rose.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2380@2092",
   "offset": 2092,
   "jp": "の友好度が下がりました。",
-  "en": "",
+  "en": "'s Friendship fell.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  }
 ]

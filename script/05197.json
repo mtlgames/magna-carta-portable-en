@@ -3,56 +3,56 @@
   "id": "5197:0",
   "offset": 92,
   "jp": "あれ…あの妙なものは、なんでしょう？",
-  "en": "",
+  "en": "Oh... What is that strange thing over there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5197:1",
   "offset": 128,
   "jp": "『灯篭（とうろう）』だが…$n知らねえのか？",
-  "en": "",
+  "en": "That's a 'Lantern'... What, ya don't know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5197:2",
   "offset": 170,
   "jp": "あれは、カンの結晶体のようなもので、$n周辺のカンのエネルギーが充満しているの。$n$nこのあたりは「山」のカンが強いから、$nたぶん「山」の属性の灯篭ね。",
-  "en": "",
+  "en": "It's something like a crystal of Chi, filled to the brim with the energy of the Chi around it.$n$n\"Mountain\" Chi is strong around here, so that Lantern probably has the \"Mountain\" attribute, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5197:3",
   "offset": 318,
   "jp": "へえ…",
-  "en": "",
+  "en": "Oh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5197:4",
   "offset": 324,
   "jp": "この灯篭ってやつはな、呪符を使う事により$n属性を変えられるんだ。$n$nだけどな、『相反（そうはん）』の$n属性の呪符を使ったりすると$n灯篭が爆発するから気をつけろよ！",
-  "en": "",
+  "en": "These Lanterns, see, ya can change their attribute by usin' a Talisman.$n$nBut watch it! Use a Talisman of an 'opposing' attribute and the damn thing'll blow up on ya!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5197:5",
   "offset": 486,
   "jp": "灯篭の属性を私がよく使う$n「火」の属性に変えておけば、$n私は強くなるってわけ。一石二鳥ね。$nあ、でも、モンスターと一緒の属性に$n変えてしまうとモンスターが強くなっちゃう$nから気をつけてね。",
-  "en": "",
+  "en": "Change a Lantern's attribute to \"Fire\", the one I use most, and I'll be stronger. Two birds with one stone, right?$n$nOh, but be careful. If you change it to match a monster's attribute, you'll make the monster stronger, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5197:7",
   "offset": 674,
   "jp": "俺が使う『風月流』に有利にするためには、$n灯篭を「風」の属性に変えておけばいいって$nわけだ。",
-  "en": "",
+  "en": "So if I want to give my 'Fuget' style an advantage, all I have to do is change the Lantern's attribute to \"Wind\".",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

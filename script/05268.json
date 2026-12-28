@@ -3,18 +3,18 @@
   "id": "5268@20",
   "offset": 20,
   "jp": "エントレス砂漠といえば…プノセン図書館という$n伝説の図書館があるところじゃないか？$n$nえっ？　ホントにあったんですか？$nデタラメだと思ってましたよ。",
-  "en": "",
+  "en": "The Entress Desert... Isn't that where that legendary library is? Pnosen Library, was it?$n$nHuh? It really existed? I thought somebody made it up.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5268@9756",
   "offset": 9756,
   "jp": "砂漠に図書館をたてるなんて、$n何を考えてるんでしょうね？",
-  "en": "",
+  "en": "Building a library in a desert... What were they thinking?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

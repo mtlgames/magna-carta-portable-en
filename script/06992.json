@@ -3,96 +3,96 @@
   "id": "6992:0",
   "offset": 152,
   "jp": "陛下、もはや手をこまねいている事はできません。$n紅の旋風が、どの程度救援の光を探し出したのかも$n不明です。$n確かなのは、彼らが救援の光を完成すれば、$nヤソンに残される道は破滅のみ、という事実です。",
-  "en": "",
+  "en": "Your Majesty, we can no longer stand by and do nothing. We do not know how much of the Light of Salvation the Tears of Blood has found. What is certain is that if they complete the Light of Salvation, the only path left to the Yason is ruin.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:1",
   "offset": 348,
   "jp": "貴官の目的は、本当にそれだけなのか？",
-  "en": "",
+  "en": "Is that truly your only purpose?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:2",
   "offset": 384,
   "jp": "何をおっしゃるのですか？",
-  "en": "",
+  "en": "What do you mean, Your Majesty?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:3",
   "offset": 408,
   "jp": "最後まで本音を見せないんだな。",
-  "en": "",
+  "en": "So you intend to keep your true motives from me to the very end.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:4",
   "offset": 438,
   "jp": "望みどおりにすればいいだろう？$n私は所詮、貴官の操り人形に過ぎないのだからな。",
-  "en": "",
+  "en": "Why not simply do as you wish? I am nothing more than your puppet, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:5",
   "offset": 516,
   "jp": "陛下は現在、ヤソンロベンの君主であられます。$n私が気になっているのは、$nキャリアンとアサドの動きです。$n何かよからぬ計画を企てている恐れがあります。",
-  "en": "",
+  "en": "Your Majesty is at present the sovereign of Yason-Roven. What concerns me is what Carian and Azhadi are doing. I fear they may be plotting something sinister.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:6",
   "offset": 664,
   "jp": "心配しすぎると、疲れるだろう。",
-  "en": "",
+  "en": "Worry too much, and you will tire yourself out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:7",
   "offset": 694,
   "jp": "彼らが何かを企てているなどと…私の目には、$n貴官よりは何倍も忠誠心のある家臣に見えるが？",
-  "en": "",
+  "en": "You suspect them of plotting against me... Yet they seem many times more loyal to me than you do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:8",
   "offset": 782,
   "jp": "お言葉ですが、陛下…",
-  "en": "",
+  "en": "With all due respect, Your Majesty...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:9",
   "offset": 802,
   "jp": "もうよい！　どうせ…$n私の命令など、なんとも思っていないのだろう。$n貴官の望むままにすればよい。",
-  "en": "",
+  "en": "Enough! You... think nothing of my orders anyway. Do whatever you please.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:10",
   "offset": 898,
   "jp": "ご命令通り、紅の旋風を討ちます。$n私のいない間、御身を大切に。それから、$n先ほど申し上げた二人にはお気をつけ下さい。",
-  "en": "",
+  "en": "As you command, I will strike down the Tears of Blood. Please take good care of yourself while I am away. And please be wary of the two I spoke of.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6992:11",
   "offset": 1014,
   "jp": "もうよいと言ったはずだ。",
-  "en": "",
+  "en": "I believe I said that is enough.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

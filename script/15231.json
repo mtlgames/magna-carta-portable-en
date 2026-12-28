@@ -3,176 +3,176 @@
   "id": "15231:0",
   "offset": 272,
   "jp": "最後の一人になるまで戦うぞ！",
-  "en": "",
+  "en": "We'll fight down to the last man!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:1",
   "offset": 300,
   "jp": "俺達の分裂は、敵が望んでいる$n結果を招くだけです。",
-  "en": "",
+  "en": "If we turn against each other, we'll be giving the enemy exactly what they want.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:2",
   "offset": 350,
   "jp": "戦おう！　戦わないと！",
-  "en": "",
+  "en": "Let's fight! We have to fight!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:3",
   "offset": 372,
   "jp": "悲劇というのは一人で$n生み出すものではありません。",
-  "en": "",
+  "en": "A tragedy isn't something you create all by yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:4",
   "offset": 422,
   "jp": "相手がいてこそ生まれるのが悲劇です。",
-  "en": "",
+  "en": "It takes two people to make a tragedy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:5",
   "offset": 458,
   "jp": "復讐に生きる俺の言う事では$nありませんけど。",
-  "en": "",
+  "en": "Not that a man like me, who lives for revenge, has any business saying so.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:6",
   "offset": 502,
   "jp": "連合軍との連係無しでは自滅するだけです。",
-  "en": "",
+  "en": "Without coordinating with the Alliance, we'll only destroy ourselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:7",
   "offset": 542,
   "jp": "みんなそれを忘れてはいけません。",
-  "en": "",
+  "en": "None of us should forget that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:8",
   "offset": 574,
   "jp": "みんなのために何がいい事なのか$n考えてほしいですね。",
-  "en": "",
+  "en": "I'd like people to think about what's good for everyone.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:9",
   "offset": 626,
   "jp": "平凡な生活に戻るのは$nもう不可能なのでしょうか？",
-  "en": "",
+  "en": "Is it impossible now to go back to an ordinary life?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:10",
   "offset": 674,
   "jp": "普通の人と結婚して、畑仕事をしながら$n暮らして行く、そんな人生です。",
-  "en": "",
+  "en": "Marry someone ordinary, work the fields and make a living... That kind of life.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:11",
   "offset": 742,
   "jp": "高望みしてるんでしょうか？",
-  "en": "",
+  "en": "Is that too much to ask for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:12",
   "offset": 768,
   "jp": "夢を見ました。怖い夢です。",
-  "en": "",
+  "en": "I had a dream. A frightening one.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:13",
   "offset": 794,
   "jp": "人間が化け物に変わって行く、$nそんな夢でした。",
-  "en": "",
+  "en": "In the dream, humans were turning into monsters.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:14",
   "offset": 840,
   "jp": "いまだに体が震えています。",
-  "en": "",
+  "en": "I still can't stop trembling.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:15",
   "offset": 866,
   "jp": "ヤソン達は諦める事を知らない$n種族らしいです。",
-  "en": "",
+  "en": "They say the Yason are a race that doesn't know how to give up.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:16",
   "offset": 912,
   "jp": "何でしつこく私達人間を$n苦しめるのでしょうか？",
-  "en": "",
+  "en": "Why must they keep on tormenting us humans?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:17",
   "offset": 958,
   "jp": "ヤソンなんてもううんざりです。",
-  "en": "",
+  "en": "I'm sick and tired of the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:18",
   "offset": 988,
   "jp": "ドロシー",
-  "en": "",
+  "en": "Dorothy",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:19",
   "offset": 996,
   "jp": "お父様の腕には及びませんが、$n頑張っていい武器を作りますわ。",
-  "en": "",
+  "en": "My skill is no match for my father's, but I shall do my best to make you a fine weapon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:20",
   "offset": 1056,
   "jp": "いつでもいらして下さい。$n次はもっと腕を上げてすごい武器を$n作ってみせますから。",
-  "en": "",
+  "en": "Do come by whenever you like. Next time I shall have improved even more, and I will make you a truly amazing weapon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15231:21",
   "offset": 1136,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

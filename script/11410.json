@@ -3,56 +3,56 @@
   "id": "11410:0",
   "offset": 92,
   "jp": "ごめんください。 ",
-  "en": "",
+  "en": "Pardon the intrusion. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11410:1",
   "offset": 109,
   "jp": "あら？　ブロンクスさん？",
-  "en": "",
+  "en": "Oh? Bronx-san?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11410:2",
   "offset": 133,
   "jp": "おや、ブロンクスの知り合いかね？$n私は、ブロンクスの兄のアレックスだが。",
-  "en": "",
+  "en": "Well now, do you know Bronx? I'm his older brother, Alex.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11410:3",
   "offset": 205,
   "jp": "ホントにそっくりですね。 ",
-  "en": "",
+  "en": "You really do look exactly alike. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11410:4",
   "offset": 230,
   "jp": "みんな驚くんだよ。$n私達は双子なんだ。",
-  "en": "",
+  "en": "Everyone is surprised. We're twins, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11410:5",
   "offset": 268,
   "jp": "ブロンクス様の紹介で、おうかがいしました。$n巫女のジャスティーナと申します。",
-  "en": "",
+  "en": "We have come on Bronx-sama's introduction. I am Justina, a priestess.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11410:6",
   "offset": 344,
   "jp": "あぁ、手紙は読んだよ。$nさあ、奥へどうぞ。",
-  "en": "",
+  "en": "Ah, yes, I read the letter. Come, right this way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,57 +3,57 @@
   "id": "5666:0",
   "offset": 296,
   "jp": "気がついた？　良かった…",
-  "en": "",
+  "en": "You awake? Thank goodness...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:1",
   "offset": 320,
   "jp": "リアンナ…",
-  "en": "",
+  "en": "Rianna...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:2",
   "offset": 330,
   "jp": "大丈夫。$n手当ても終わったし、もう痛くないわよ。",
-  "en": "",
+  "en": "It's okay. They've finished treating you, so it won't hurt anymore.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:3",
   "offset": 378,
   "jp": "リース？",
-  "en": "",
+  "en": "Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:4",
   "offset": 386,
   "jp": "うっ…ううっ…うっ…",
-  "en": "",
+  "en": "Ngh... Hhhn... Ngh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:5",
   "offset": 406,
   "jp": "うん…うん、思い切り泣きな。",
-  "en": "",
+  "en": "There... There, hon, cry all you want.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:6",
   "offset": 434,
   "jp": "あたしはさ、あんたがヤソンを助けた事、$n悪い事じゃないと思う。ビビッて見て見ぬフリする$n輩達よりよっぽどマシさ。$nそれに、スデイを助けたのはあんただけじゃない。$nあたしやジャスティーナも一緒にいただろ。$n$nリースひとりで罪の意識を背負う必要、$nないんだよ。",
-  "en": "",
+  "en": "You know, I don't think you did anything wrong helping a Yason. You've got a lot more guts than those folks who get scared and look the other way. Besides, you weren't the only one who helped Sdei. Justina and I were right there with you, weren't we?$n$nYou don't have to carry all that guilt alone, Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:7",
@@ -68,128 +68,128 @@
   "id": "5666:8",
   "offset": 691,
   "jp": "うん。",
-  "en": "",
+  "en": "Okay.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:9",
   "offset": 697,
   "jp": "でさ、あのね。",
-  "en": "",
+  "en": "So, um, listen.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:10",
   "offset": 711,
   "jp": "ん？",
-  "en": "",
+  "en": "Hm?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:11",
   "offset": 715,
   "jp": "うちのダンナ、$n放浪癖があって失踪したって前に話しただろ？$n…あれ、嘘なんだ。",
-  "en": "",
+  "en": "I told you before that my husband had a habit of wandering off and disappeared, right? ...Well, that was a lie.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:12",
   "offset": 793,
   "jp": "えっ？",
-  "en": "",
+  "en": "Huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:13",
   "offset": 799,
   "jp": "実は、出て行く前に…置き手紙があったの。$n$n$nもうあたしとは一緒に住みたくない、$n初めのころの気持ちがなくなったから$n別れよう。って書いてあった。",
-  "en": "",
+  "en": "The truth is, before he walked out... he left me a letter.$n$nIt said he didn't want to live with me anymore. That he didn't feel the way he had at the beginning, so we should split up.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:14",
   "offset": 945,
   "jp": "リアンナ…",
-  "en": "",
+  "en": "Rianna...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:15",
   "offset": 955,
   "jp": "でも、あたしは納得いかなかった。$nだから彼を捜しているんだ。$n捜し出して、ちゃんと話を聞きたいの。",
-  "en": "",
+  "en": "But I couldn't accept that. That's why I'm looking for him. I want to find him and hear what he has to say for himself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:16",
   "offset": 1053,
   "jp": "なんでなのか…",
-  "en": "",
+  "en": "I want to know why...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:17",
   "offset": 1067,
   "jp": "リアンナにも、そんな事情があったのね。",
-  "en": "",
+  "en": "So you've been going through something like that too, Rianna.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:18",
   "offset": 1105,
   "jp": "うん。$nそれにね、彼はヤソンなんだ。",
-  "en": "",
+  "en": "Yeah. And another thing. He's a Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:19",
   "offset": 1141,
   "jp": "えぇ？",
-  "en": "",
+  "en": "Whaaat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:20",
   "offset": 1147,
   "jp": "ビンディがあったの。$nそれがビンディだってのは一目でわかった。$nあの人は多分ハーフヤソンだと思う。",
-  "en": "",
+  "en": "He had a Vindhi. One look and I knew that's what it was. I think he's probably half-Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:21",
   "offset": 1245,
   "jp": "その事を知っても…$nあたしは、あの人が嫌いにならなかった。$n$nリースの気持ちもわかるような気がするんだよね。$n人間だろうがヤソンだろうが関係ないって気持ち。",
-  "en": "",
+  "en": "Even after I found out... I still loved him.$n$nSo I think I understand you, Reith. Whether someone's human or Yason doesn't matter to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:22",
   "offset": 1401,
   "jp": "なんかセンチな事ばかり、話しちゃったね。",
-  "en": "",
+  "en": "Listen to me, going on about nothing but sentimental stuff.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5666:23",
   "offset": 1441,
   "jp": "ううん、話してくれてありがとう。$nわたしも、もっと元気をださなくちゃ。$nもちろん、リアンナもね！",
-  "en": "",
+  "en": "No, thank you for telling me. I have to cheer up, too. And so do you, Rianna, of course!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

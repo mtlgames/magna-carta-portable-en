@@ -3,48 +3,48 @@
   "id": "7358:0",
   "offset": 80,
   "jp": "セリナ様、そろそろお休みになっては…",
-  "en": "",
+  "en": "Serina-sama, perhaps you should get some rest...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7358:1",
   "offset": 116,
   "jp": "あ、うん、なんか眠れなくて。",
-  "en": "",
+  "en": "Oh, yeah. I just can't seem to sleep.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7358:2",
   "offset": 144,
   "jp": "彼のことが気になりますか？",
-  "en": "",
+  "en": "Is he on your mind?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7358:3",
   "offset": 170,
   "jp": "お前にまで嘘つくつもりはないから…実はそうなの。$n気になる。",
-  "en": "",
+  "en": "I'm not going to lie to you, of all people, so... yes, he is. I can't stop thinking about him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7358:4",
   "offset": 230,
   "jp": "おかしいな。さっきからずっと…",
-  "en": "",
+  "en": "That's strange. For a while now, I've been...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7358:5",
   "offset": 260,
   "jp": "連合軍がこの近くまで来ているようですわ。$n早く逃げましょう。",
-  "en": "",
+  "en": "It seems the Alliance has come quite close to us, my lady. Let us flee, quickly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

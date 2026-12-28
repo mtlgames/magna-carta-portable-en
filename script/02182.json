@@ -3,24 +3,24 @@
   "id": "2182:0",
   "offset": 44,
   "jp": "ラドリンヌ様…",
-  "en": "",
+  "en": "Ladrinne-sama...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2182:1",
   "offset": 58,
   "jp": "まず、彼女の治療をしましょう。$n心配しないで、待っていなさい。",
-  "en": "",
+  "en": "First, let us see to her treatment. Do not worry. Wait here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2182:2",
   "offset": 120,
   "jp": "わかりました。",
-  "en": "",
+  "en": "I understand.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,16 +3,16 @@
   "id": "11092:0",
   "offset": 32,
   "jp": "江の欠片ですね。",
-  "en": "",
+  "en": "That's the Ice Fragment, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11092:1",
   "offset": 48,
   "jp": "お前を持ち出すにふさわしい者かどうか、$n試すつもりか？",
-  "en": "",
+  "en": "Do you mean to test me? To see if I'm worthy of taking you out of here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

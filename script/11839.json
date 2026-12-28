@@ -3,8 +3,8 @@
   "id": "11839:0",
   "offset": 20,
   "jp": "ガルートに行っても、追われる身では$n危険なだけだ。いまの目的地はセルトン山脈だ。",
-  "en": "",
+  "en": "Going to Garute would only be dangerous while we're wanted. Right now, we're headed for Mt. Selton.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

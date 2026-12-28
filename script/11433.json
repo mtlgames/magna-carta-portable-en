@@ -3,64 +3,64 @@
   "id": "11433:0",
   "offset": 104,
   "jp": "奇襲をかける事が読まれてたのか。",
-  "en": "",
+  "en": "So they saw our surprise attack coming.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11433:1",
   "offset": 136,
   "jp": "隊長。敵の数が多すぎませんか？",
-  "en": "",
+  "en": "Captain, aren't there too many of them?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11433:2",
   "offset": 166,
   "jp": "何が秘密結社だ！$nこれじゃまるで軍隊だぜ。",
-  "en": "",
+  "en": "Secret society, my ass! This is a damn army!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11433:3",
   "offset": 208,
   "jp": "お前達が来ることは、わかっていた。",
-  "en": "",
+  "en": "We knew that you were coming.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11433:4",
   "offset": 242,
   "jp": "俺達の動きを、監視していたのか？",
-  "en": "",
+  "en": "Were you watching our movements?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11433:5",
   "offset": 274,
   "jp": "当たり前だろう？$nすべて、我々の監視下にあるのだ。",
-  "en": "",
+  "en": "But of course. Everything is under our surveillance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11433:6",
   "offset": 324,
   "jp": "一つだけ聞かせてくれ。$nお前らを倒して中に入れば、$nネイカンとかいう奴に会えるのか？",
-  "en": "",
+  "en": "Just tell me one thing. If we take you down and go inside, will I get to meet this Neikan?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11433:7",
   "offset": 408,
   "jp": "自信があるなら確かめてみろ。",
-  "en": "",
+  "en": "If you are so confident, see for yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

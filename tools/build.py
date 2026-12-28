@@ -5,6 +5,7 @@ from collections import Counter
 from pathlib import Path
 
 import check_rom
+import eboot
 import iso9660
 import msg
 import smpf
@@ -66,7 +67,8 @@ def build(output, tables=None):
 
         # Both SHIP paths contain the same archive. The whole-image comparison tests both copies.
         ship = rebuild_ship(f, files[SHIP][0], tables)
-        replacements = {SHIP: ship, SHIP1: ship, EBOOT: read(EBOOT)}
+        replacements = {SHIP: ship, SHIP1: ship,
+                        EBOOT: read(EBOOT) if tables is None else eboot.patch(read(EBOOT))}
         for path in PRELOADS:
             blob = smpf.inflate(read(path))
             if tables is not None:
@@ -103,7 +105,9 @@ if __name__ == "__main__":
     if args.marker:
         import marker
         build(OUTPUT, marker.tables())
-    else:
+    elif args.identity:
         build(OUTPUT)
-    if args.identity:
         verify_identity(ISO, OUTPUT)
+    else:
+        import insert
+        build(OUTPUT, insert.tables())

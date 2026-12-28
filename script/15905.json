@@ -3,16 +3,16 @@
   "id": "15905:0",
   "offset": 32,
   "jp": "【フロンティアの時代】$n…前述のように最初から人間とヤソンが$n対立したわけではない。$n人間は夢を持った時代であった。$n彼らは新天地で自分達の居場所を確保するために、$n一生懸命汗を流した。$nそしてこのような努力の裏側には",
-  "en": "",
+  "en": "'The Frontier Era'$n...As stated earlier, humans and Yason were initially at peace. It was a time of great hope for humanity. The settlers worked tirelessly to carve out a place for themselves in their new homeland. Behind all their efforts",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15905:1",
   "offset": 250,
   "jp": "ヤソンの協力がなければ不可能であった。$nいわゆるフロンティアの時代であったこの時期は、$n唯一人間とヤソンが一緒に共存した時代であった。$nつまり人間とヤソンが共存して生きるのは$n不可能ではないという意味なのである。$nそれにも関わらず、現実は遺憾なことだけで…",
-  "en": "",
+  "en": "lay the indispensable support of the Yason. The Frontier Era was the only period in which humans and Yason lived side by side in peace. It proves that the two peoples can coexist. And yet, how bitterly disappointing the reality is today...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

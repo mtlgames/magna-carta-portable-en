@@ -3,48 +3,48 @@
   "id": "14375:0",
   "offset": 80,
   "jp": "あら、誰かと思ったら。$n紅の旋風の、素敵なカリンツ様じゃない。",
-  "en": "",
+  "en": "Oh my, look who it is. If it isn't the dashing Calintz-sama of the Tears of Blood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14375:1",
   "offset": 142,
   "jp": "お前か…今度は何をほざくつもりだ？",
-  "en": "",
+  "en": "You again... What garbage are you going to spout this time?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14375:2",
   "offset": 176,
   "jp": "あら、私が何か？$nふふ、気が立っているみたいね。$nなんで怒ってるの？$nみんな、お前がやった事でしょ、違う？",
-  "en": "",
+  "en": "Oh? Did I do something? Hehe, you seem to be on edge. Whatever are you angry about? You did all of this yourself, didn't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14375:3",
   "offset": 282,
   "jp": "くそ…消えろ。",
-  "en": "",
+  "en": "Damn it... Get lost.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14375:4",
   "offset": 296,
   "jp": "ふふふ、ほんとは嫌悪感を抱きながら$n生きてきたんでしょ？$n恨みと復讐、血にまみれた汚い人生…$nそれが、お前という人間のすべてなのよ。",
-  "en": "",
+  "en": "Hehehe, the truth is you've been disgusted with yourself all your life, haven't you? A filthy life, smeared with grudges and vengeance and blood... That is all there is to the man called Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14375:5",
   "offset": 428,
   "jp": "消えちまえ！",
-  "en": "",
+  "en": "Get out of my sight!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,128 +3,128 @@
   "id": "11449:0",
   "offset": 200,
   "jp": "うわっ！$nなんだこりゃ！？",
-  "en": "",
+  "en": "Whoa! What the heck is this!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:1",
   "offset": 226,
   "jp": "これが…ウワサのアミュート病なの？",
-  "en": "",
+  "en": "Is this... the Amyut Disease we've heard about?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:2",
   "offset": 260,
   "jp": "し、信じられない…　こんなのってないよ。",
-  "en": "",
+  "en": "I-I can't believe it... This is just too awful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:3",
   "offset": 300,
   "jp": "心配しないで。$nあなた達に、悪い事はしないから。",
-  "en": "",
+  "en": "Don't worry. We won't do anything bad to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:4",
   "offset": 348,
   "jp": "こいつら、なんでこうなっちゃったの？",
-  "en": "",
+  "en": "How did they end up like this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:5",
   "offset": 384,
   "jp": "年々ひどくなっているな…",
-  "en": "",
+  "en": "It gets worse every year...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:6",
   "offset": 408,
   "jp": "しっかり見ておけ。$n命の源である、カンの供給が途絶えた$nヤソン達の悲惨さを。",
-  "en": "",
+  "en": "Take a good look. See what the Yason suffer when they're cut off from Chi, the very source of their lives.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:7",
   "offset": 484,
   "jp": "我々八英雄が…この俺が封印した、$n救援の光のせいで生じた災厄だ。",
-  "en": "",
+  "en": "This disaster came from the Light of Salvation, which we Eight Heroes... which I sealed away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:8",
   "offset": 548,
   "jp": "お前達が恋焦がれてる、$nマグナカルタが引き起こした奇跡の終末を…$nその目で目撃する気分はどうだ？",
-  "en": "",
+  "en": "How does it feel to see with your own eyes... how the miracle wrought by that Magna Carta you all long for ends?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:9",
   "offset": 644,
   "jp": "ヤソン達は死にかけている。$nなのに人間達は、より大きな力でヤソン達の存在に$n終止符を打とうとしている。",
-  "en": "",
+  "en": "The Yason are dying. And still, the humans want to use an even greater power to put an end to them for good.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:10",
   "offset": 746,
   "jp": "そんな人間達の醜い欲望のせいで、俺たち八英雄が$n一生をかけて隠したあのクソッタレどもが、$n世の中に流れ出てしまった。",
-  "en": "",
+  "en": "It's because of that ugly human greed that those damn things, the ones we Eight Heroes spent our whole lives hiding, have gotten out into the world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:11",
   "offset": 862,
   "jp": "ひどすぎるわ。こんなのって…",
-  "en": "",
+  "en": "This is too cruel. How could anything like this...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:12",
   "offset": 890,
   "jp": "うぅ…き、記憶が…",
-  "en": "",
+  "en": "Ngh... M-my memory...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:13",
   "offset": 908,
   "jp": "また、記憶が戻ってきたのか？$n大丈夫？",
-  "en": "",
+  "en": "Is your memory coming back again? Are you okay?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:14",
   "offset": 946,
   "jp": "よくなったわ。もう、大丈夫。",
-  "en": "",
+  "en": "It's better now. I'm all right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11449:15",
   "offset": 974,
   "jp": "早くここを出よう。$n俺達の存在は、この哀れなヤソン達を $n余計に苦しめるだけだ。",
-  "en": "",
+  "en": "Let's get out of here, quick. Just having us around only makes these poor Yason suffer more.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

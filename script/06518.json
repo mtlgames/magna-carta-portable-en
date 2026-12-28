@@ -3,88 +3,88 @@
   "id": "6518:0",
   "offset": 140,
   "jp": "ここで初めてあいつと出会った。$nアマバトからレミエへ向かってた途中、$n道に迷ってエレスティンまで来ちまって。$nあいつ、すごい方向音痴だったんだ。",
-  "en": "",
+  "en": "This is where I first met her. She was headin' from Amabat to Remie, got herself lost, and wound up all the way out here in Erestine. That girl couldn't find her way anywhere.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:1",
   "offset": 284,
   "jp": "フェリシアが残したものを探してみよう。",
-  "en": "",
+  "en": "Let's look for what Felicia left behind.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:2",
   "offset": 322,
   "jp": "これか…",
-  "en": "",
+  "en": "This must be it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:3",
   "offset": 330,
   "jp": "はたしてあなたは今日、約束を守って$n先に来てこれを探し出せたでしょうか。$n$nもしこの手紙を見ているのなら、$n守ってくれた事になるわね。$nあなたも、やっぱりやる時はやりますね。",
-  "en": "",
+  "en": "Well, did you keep your promise today? Did you get here before me and find this?$n$nIf you're reading this letter, I suppose you did. You really do come through when it counts, don't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:4",
   "offset": 504,
   "jp": "ここで初めて出会いましたね。$n私ってば本当に方向感覚がめちゃくちゃで…$n$n迷っている私をあなたが親切に$nレミエまで送ってくれた時は驚きました。",
-  "en": "",
+  "en": "This is where we first met, isn't it? My sense of direction really is hopeless...$n$nI was lost, and I was so surprised when you were kind enough to see me all the way to Remie.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:5",
   "offset": 646,
   "jp": "でも最初は、たしか「面倒くさい。でも放っておいて$nあとから死体で発見されたら気持ち悪いから」と$n言いましたね。$n最初は驚いたけどあなたは元々表現するのが$n苦手なだけなんだと、すぐわかりました。",
-  "en": "",
+  "en": "Though at first, I believe what you said was, \"What a pain. But if I leave ya here and they find your corpse later, it'll creep me out.\" I was shocked at first, but I soon realized that you're just not good at expressing yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:6",
   "offset": 838,
   "jp": "すごい雨でとても寒かったのに、$nマントまで貸してくれて…$n本当にありがとう。$nつまらないものだけど、これはあの時のお礼です。$n４年も経ってしまったあとで、いまさらって$n感じなんだけど。",
-  "en": "",
+  "en": "It was pouring rain and freezing cold, and you even lent me your cloak... Thank you so much. It's nothing special, but I made this to thank you for what you did that day. I suppose it's a little late now, after four whole years.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:7",
   "offset": 1022,
   "jp": "不器用なので作るのに苦労しました。$nだから大切にして下さい。$nもうすぐ２年後の私がやってくると思います。$nそしたら「ありがとう」って絶対に言わせるから。$n恥かしいとか言って逃げたら許さないわよ？",
-  "en": "",
+  "en": "I'm all thumbs, so I had a hard time making it. Please take good care of it. I imagine my future self will be along any minute now, two years after I wrote this. And when I get there, I'm going to make you say \"thank you\"! Don't you dare run away and tell me you're too embarrassed, or I'll never forgive you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:8",
   "offset": 1216,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:9",
   "offset": 1220,
   "jp": "先に行く。もう少しここにいてもいいぞ。",
-  "en": "",
+  "en": "I'll go on ahead. You can stay here a little longer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6518:10",
   "offset": 1258,
   "jp": "…いや、行こう。もう意味のないところだ。$nこんなところまで来なくても、あいつの事を$n忘れるなんてありえないから。",
-  "en": "",
+  "en": "...Nah, let's go. This place don't mean anything anymore. I don't gotta come all the way out here. There ain't no way I'd ever forget her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

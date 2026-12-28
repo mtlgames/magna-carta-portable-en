@@ -3,80 +3,80 @@
   "id": "1608:0",
   "offset": 128,
   "jp": "むにゃ…むう。",
-  "en": "",
+  "en": "Mmm... mmgh.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608:1",
   "offset": 142,
   "jp": "こんな事だと思った。$n相変わらずだなぁ、この人は。",
-  "en": "",
+  "en": "I figured as much. This man never changes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608:2",
   "offset": 192,
   "jp": "あらん～ロステイン様ってば、ほんとにステキ！$nねえねえ…今夜はこのアンジェラのそばに$nいてくださるんでしょ～？",
-  "en": "",
+  "en": "Oooh, Rostein-sama, you're just so dreamy! Say, say... you will stay by your Angela's side tonight, won't youuu?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608:3",
   "offset": 302,
   "jp": "おお～アンジェラ！！$nもうはなさんぞ、むちゅ～！$n…と？　うおお！？",
-  "en": "",
+  "en": "Ohhh, Angela!! I'll never let you go! Mwaaah! ...Huh? Wh-whoa!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608:4",
   "offset": 370,
   "jp": "ちょっとは目が覚めました？$n俺です、俺。",
-  "en": "",
+  "en": "Are you a little more awake now? It's me. Me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608:5",
   "offset": 410,
   "jp": "せっかくいい夢を見とったのに、起こしおって。$nアンジェラがやっとワシに告白したというのに…",
-  "en": "",
+  "en": "And I was having such a fine dream, too, till you went and woke me. Angela had finally confessed her love to me, dammit...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608:6",
   "offset": 500,
   "jp": "はっ、夢だと思ってた？$n年甲斐もなくいまだに女のケツばっかり$n追っかけてるんですか？",
-  "en": "",
+  "en": "Hah! You thought that was a dream? Aren't you a little old to still be chasing skirts?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608:7",
   "offset": 584,
   "jp": "お前の兄さんが死んでからは$nそんな元気も失せたよ。",
-  "en": "",
+  "en": "Haven't had the spirit even for that, not since your brother died.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608:8",
   "offset": 634,
   "jp": "草葉の陰で母さんがさぞかし喜んでいるでしょうね。$n父さんの浮気性のおかげで$nオチオチ成仏できなかったんだから。",
-  "en": "",
+  "en": "Mother must be simply delighted, over there in her grave. Your philandering is what kept her from ever resting in peace, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1608:9",
   "offset": 744,
   "jp": "ヤソンへの…恨みのせいだろうが。",
-  "en": "",
+  "en": "It was... her hatred for the Yason that did that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

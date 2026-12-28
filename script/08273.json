@@ -3,32 +3,32 @@
   "id": "8273:0",
   "offset": 56,
   "jp": "来たか。カリンツ…面倒をかける。",
-  "en": "",
+  "en": "You've come, Calintz... Sorry to put you to this trouble.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8273:1",
   "offset": 88,
   "jp": "アマバトまで、よろしく頼む。",
-  "en": "",
+  "en": "I'm counting on you to get me to Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8273:2",
   "offset": 116,
   "jp": "はい、畏まりました。アレックス殿。",
-  "en": "",
+  "en": "Yes, sir. Leave it to us, Alex-dono.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8273:3",
   "offset": 150,
   "jp": "では、早くアマバト大寺院に向かおう。",
-  "en": "",
+  "en": "Then let's head for Amabat's Great Temple right away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

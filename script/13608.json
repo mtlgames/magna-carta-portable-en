@@ -3,104 +3,104 @@
   "id": "13608:0",
   "offset": 164,
   "jp": "これから、マグナカルタでも起こすつもりか？",
-  "en": "",
+  "en": "Do you mean to bring about the Magna Carta now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:1",
   "offset": 206,
   "jp": "わかりません。マグナカルタを起こす目的は、$nもうずっと以前に失いましたから。",
-  "en": "",
+  "en": "I don't know. I lost my reason for bringing about the Magna Carta a long time ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:2",
   "offset": 282,
   "jp": "マグナカルタは$n全知全能の力だと騒がれているが、$n神器に満ちている強力なカンと、$n周辺のカンを再構成する作業に過ぎない。$n人間からみれば、 それだけでも$nじゅうぶん奇跡かもしれないが。",
-  "en": "",
+  "en": "People claim the Magna Carta grants all knowledge and all power. In truth, it merely rearranges the powerful Chi within the Sacred Relics and the Chi around them. To humans, even that may seem a miracle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:3",
   "offset": 465,
   "jp": "リースは、俺達を守るために$n大魔法を防御して消えました。$nいまならわかります。$nあの時、リースは$n自分を構成するカンをすべて使って、$n最後にマグナカルタを起こしたのです。",
-  "en": "",
+  "en": "Reith blocked the great magic to protect us, and she vanished. Now I understand. In that moment, Reith used all of the Chi that made up her own being, and at the very end she brought about the Magna Carta.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:4",
   "offset": 635,
   "jp": "彼女の目的はなんだ？$n救援の光で、光の樹を$n甦らせようとしたのか？",
-  "en": "",
+  "en": "What was her purpose? Did she mean to revive the Tree of Light with the Light of Salvation?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:5",
   "offset": 701,
   "jp": "いえ、破壊するつもりだったそうです。$n$n$n『ヤソンが生き残るための唯一の方法だ』$nと言っていたと…オルハから聞きました。$nまったくおかしな話ですが。",
-  "en": "",
+  "en": "No, I'm told she meant to destroy it.$n$nOrha told me... that she called it 'the only way for the Yason to survive.' It doesn't make any sense, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:6",
   "offset": 849,
   "jp": "おかしくはない。光の樹を甦らせる事は、$n一時的な救援に過ぎないのだ。",
-  "en": "",
+  "en": "It makes perfect sense. Reviving the Tree of Light would be no more than a temporary salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:7",
   "offset": 917,
   "jp": "しかし、光の樹を破壊すれば、ヤソンは…$nヤソンにカンを供給するものがなくなるのでは？",
-  "en": "",
+  "en": "But if the Tree of Light is destroyed, the Yason... What will supply them with Chi?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:8",
   "offset": 1001,
   "jp": "救援の光を手に入れた後、$n我々は真実を知った。$n$n救援の光にとって、$n光の樹が安息の地である事を。$n$n救援の光が、$nいかに恐ろしい存在かという事を。",
-  "en": "",
+  "en": "After we obtained the Light of Salvation, we learned the truth.$n$nWe learned that the Tree of Light is where the Light of Salvation rests.$n$nAnd we learned just how terrible the Light of Salvation truly is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:9",
   "offset": 1149,
   "jp": "カリンツ、エペンタードへ行け。$n$n$nそして、その目で確かめるがいい。$n光の樹をとりまくカンの流れを。$nビンディがヤソンに何をもたらしているかを。$n…おそらく、アミラは既に悟っていたのだろうな。",
-  "en": "",
+  "en": "Calintz, go to Epentar.$n$nAnd see it with your own eyes. The flow of Chi that surrounds the Tree of Light. What it is that the Vindhi brings upon the Yason. ...I expect that Amila had already realized it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:10",
   "offset": 1341,
   "jp": "お師匠様…一体、どういう事でしょうか？",
-  "en": "",
+  "en": "Master... What does all this mean?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:11",
   "offset": 1379,
   "jp": "もはや話す必要はあるまい。$nすべてはお前次第だ。$n勝利すれば、救援の光はお前の元へ集う。$nそれをどうするかは…お前次第だ。",
-  "en": "",
+  "en": "There is no need to say more. Everything depends on you. If you prevail, the Light of Salvation will come together in your hands. What you do with it then... is up to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13608:13",
   "offset": 1501,
   "jp": "『真・風月流』を習得しました。",
-  "en": "",
+  "en": "Learned 'True Fuget' style.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

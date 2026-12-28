@@ -3,96 +3,96 @@
   "id": "15914:0",
   "offset": 152,
   "jp": "なんじゃこりゃ？ ",
-  "en": "",
+  "en": "What in the world is this? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:1",
   "offset": 169,
   "jp": "ペンダントじゃないか。高そうだなぁ。 ",
-  "en": "",
+  "en": "Why, it's a pendant. It looks expensive. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:2",
   "offset": 206,
   "jp": "あ、違うんだよ、マヤ。$nそんな軽蔑のまなざしで俺を見ないでおくれ。$nこれは元のところへ置いてくよ。$nでも、これってどう見ても純金だよな。$nやっぱ売った方がいいんじゃないかな？",
-  "en": "",
+  "en": "Ah, no, you've got it wrong, Maya. Please don't look at me with such contempt. I'll put this back where it was.$nBut any way you look at it, this is pure gold, isn't it? Maybe it would be better to sell it after all?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:3",
   "offset": 380,
   "jp": "どっちなんだよ、てめえは。",
-  "en": "",
+  "en": "Make up your damn mind, will ya?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:4",
   "offset": 406,
   "jp": "あれ？　何か書いてある。$nエルジェノル・ロイド・リチャード・$nサー・クラノフ…$n長い名前だな。んーと…$nセバスチャン・オンゴル・プノセン。",
-  "en": "",
+  "en": "Huh? There's something written on it. Elgenor Lloyd Richard Sir Kranoff... My, what a long name. Let's see... Sebastian Ongol Pnosen.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:5",
   "offset": 544,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:6",
   "offset": 548,
   "jp": "プノセン？ もしかして、あの？",
-  "en": "",
+  "en": "Pnosen? You don't mean that Pnosen?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:7",
   "offset": 577,
   "jp": "だろうな。$nやっぱ砂漠でくたばっちまったのかな。$nかわいそうに。 ",
-  "en": "",
+  "en": "Gotta be. Guess he dropped dead in the desert after all. Poor guy. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:8",
   "offset": 642,
   "jp": "それ、アモンさんに持っていってあげましょう。  ",
-  "en": "",
+  "en": "Let's take that to Amon-san, shall we? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:9",
   "offset": 688,
   "jp": "そうだな、そうしよう。$nでもちょっと、もったいなくない？  ",
-  "en": "",
+  "en": "You're right, let's do that. But isn't it just a bit of a waste? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:10",
   "offset": 746,
   "jp": "いやん、マヤってば、$nそんな冷たい目で見ないでおくれ。$nこんな灼熱砂漠でも、俺の心臓が凍っちまうぜ。 ",
-  "en": "",
+  "en": "Oh no, Maya, please don't look at me with such cold eyes. Even in this scorching desert, you'll freeze my poor heart solid. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15914:11",
   "offset": 847,
   "jp": "…よく言うよ。",
-  "en": "",
+  "en": "...Oh, give me a break.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

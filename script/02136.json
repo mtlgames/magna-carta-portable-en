@@ -3,64 +3,64 @@
   "id": "2136:0",
   "offset": 104,
   "jp": "隊長！ $nちょうど呼びに行こうと思ってた$nところなんです。",
-  "en": "",
+  "en": "Captain! I was just about to go and get you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2136:1",
   "offset": 161,
   "jp": "何かあったのか？",
-  "en": "",
+  "en": "Did something happen?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2136:2",
   "offset": 177,
   "jp": "あのお嬢さんがさらわれた。$nこの間レスターの入り口で会った$nヤソンの仕業らしい。",
-  "en": "",
+  "en": "That young lady's been carried off. Looks like the work of that Yason we ran into at the entrance to Lester the other day.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2136:3",
   "offset": 257,
   "jp": "どういう事だ？",
-  "en": "",
+  "en": "What do you mean?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2136:4",
   "offset": 271,
   "jp": "ごめんなさい、私のせいだわ。$n同じ部屋だったのに、リースが出て行ったのに$n気づかなくて…",
-  "en": "",
+  "en": "I'm sorry, this is my fault. We were in the same room, and I didn't even notice Reith leave...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2136:5",
   "offset": 359,
   "jp": "きっと大丈夫ですよ、隊長。$nヤソンが逃げ込むところなんて決まってますから。",
-  "en": "",
+  "en": "I'm sure she'll be all right, Captain. There are only so many places a Yason could run to.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2136:6",
   "offset": 433,
   "jp": "どうせ、フラフラと外に遊びにでも$nいったんだろ？　まったく、面倒な奴だぜ。",
-  "en": "",
+  "en": "Bet she just went wanderin' off to play somewhere. Damn, what a pain she is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2136:7",
   "offset": 507,
   "jp": "そこまで言う事ないでしょう？$n隊長の命の恩人なんですよ？$nさあ、早く助けに行きましょう！",
-  "en": "",
+  "en": "You don't have to go that far, do you? She saved the captain's life, remember? Come on, let's hurry and rescue her!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

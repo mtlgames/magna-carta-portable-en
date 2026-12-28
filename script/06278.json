@@ -3,24 +3,24 @@
   "id": "6278:0",
   "offset": 44,
   "jp": "カリンツ！",
-  "en": "",
+  "en": "Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6278:1",
   "offset": 54,
   "jp": "あれ？　リース？",
-  "en": "",
+  "en": "Huh? Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6278:2",
   "offset": 70,
   "jp": "ちっ！　もう追いついたのか。",
-  "en": "",
+  "en": "Tch! They caught up with us already?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

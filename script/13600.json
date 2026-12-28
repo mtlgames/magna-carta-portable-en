@@ -3,152 +3,152 @@
   "id": "13600:0",
   "offset": 236,
   "jp": "本気か？$nあの女を受け入れるだって？",
-  "en": "",
+  "en": "You serious? You're gonna let that woman in with us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:1",
   "offset": 272,
   "jp": "ヤソンからも濡れ衣を着せられて$n追われている身だ。もう女王じゃない。",
-  "en": "",
+  "en": "The Yason have framed her too, and she's on the run from them. She isn't their queen anymore.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:2",
   "offset": 340,
   "jp": "でも、やはりヤソンの女王であった$n過去は変わらないわ。$n$nリースの事でショックを受けたのは$n理解できるけど…",
-  "en": "",
+  "en": "But it doesn't change the past, you know. She was still the queen of the Yason.$n$nI do understand what a shock it was for you to lose Reith, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:3",
   "offset": 448,
   "jp": "理解できると言っても、$nヤソンを受け入れる訳にはいきません。$n$n彼女の命令で、どれほど多くの人達が$n命を失ったと思うのです？",
-  "en": "",
+  "en": "We may understand that, but we can't accept a Yason among us.$n$nHow many people do you think lost their lives on her orders?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:4",
   "offset": 572,
   "jp": "彼女も犠牲者だ。$n利用されっぱなしで、結局捨てられたんだ。$n俺が…ヒューゴに利用されたように。",
-  "en": "",
+  "en": "She's a victim, too. They used her the whole time, and in the end they threw her away. Just like... Hugo used me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:5",
   "offset": 666,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:6",
   "offset": 670,
   "jp": "受け入れよう。",
-  "en": "",
+  "en": "Let's take her in.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:7",
   "offset": 684,
   "jp": "はい？",
-  "en": "",
+  "en": "Excuse me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:8",
   "offset": 690,
   "jp": "彼女はリースの妹だ。$nリースは女王である前は俺達の$n仲間だったんだぜ。$n俺達が知っているのは…アミラではなく、$nただのリースだ。$n$nもしリースが生きていたら何をしてでも、$n一人しかいない自分の妹を助けようとするだろう…$n俺はそう思うんだが。",
-  "en": "",
+  "en": "She's Reith's little sister. Before we knew Reith was a queen, she was one of us. The girl we knew wasn't Amila... She was just Reith.$n$nIf Reith were alive, she'd do whatever it took to save her only sister... That's what I think, anyway.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:9",
   "offset": 930,
   "jp": "…そう。アスタルもヤソンではあったけど…$nあたしにはただのアスタルなの。$nそれ以上でも、それ以下でもないの。$nだから、そんな気持ちで…$n彼女をリースの妹として受け入れたい。",
-  "en": "",
+  "en": "...Yeah. Astal was a Yason too, but... to me, he's just Astal. Nothing more, nothing less. So that's how I feel about this... I want to accept her as Reith's little sister.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:10",
   "offset": 1102,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:11",
   "offset": 1106,
   "jp": "みんな、わたしの事なんか嫌ってるんでしょう。$nどうせわたしを受け入れてくれるところなんて、$nどこにもないんだから。",
-  "en": "",
+  "en": "You all hate me, don't you? It's not like there's anywhere that would take me in anyway.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:12",
   "offset": 1220,
   "jp": "いまさら何をしても、いままでお前が$nやってきた事を消したりはできない。",
-  "en": "",
+  "en": "Whatever you do now, it won't erase the things you've done.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:13",
   "offset": 1290,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:14",
   "offset": 1294,
   "jp": "でも俺達がやってきた事も、$n同じく消せないだろう。$n$n俺はリースがアミラだったと知った時、$n真実から顔を背けたかった。",
-  "en": "",
+  "en": "But the things we've done can't be erased either.$n$nWhen I learned that Reith was Amila, I wanted to turn away from the truth.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:15",
   "offset": 1412,
   "jp": "でもリースは…$nそんな耐え難い真実の前でも、$n結局俺達を守ってくれるために犠牲になった。$n俺は今でも…$nリースが消えていく姿を忘れられない。",
-  "en": "",
+  "en": "But Reith... Even faced with a truth that painful, she still gave her life to protect us. Even now... I can't forget the sight of her fading away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:16",
   "offset": 1552,
   "jp": "俺はリースのように、$n誰かを救ったりする事はできない。$n$nでもリースに救われたように、$n俺も誰かを救えるのなら、そうしたいと思う。",
-  "en": "",
+  "en": "I can't save people the way Reith could.$n$nBut if I can save someone too, the way she saved me, then I want to do it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:17",
   "offset": 1682,
   "jp": "それって…同情なの？",
-  "en": "",
+  "en": "Is that... pity?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13600:18",
   "offset": 1702,
   "jp": "そんなんじゃない。$nただ…俺も現実を直視して、$n自分にできる事をやるべきだと思っただけだ。$nお前も、いつか他の人に自分が$nもらった分を返せばいいんだ。$n$n俺はリースにそれを教えてもらったから…",
-  "en": "",
+  "en": "It's nothing like that. I just thought... I ought to face reality, too, and do what I can. One day, you can give back to someone else what you were given.$n$nThat's what Reith taught me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

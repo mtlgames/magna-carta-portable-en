@@ -3,24 +3,24 @@
   "id": "6457:0",
   "offset": 44,
   "jp": "こっちに行くとどこにつながってるのか、$nよくわからないの。道に迷う事になるから、$nいまはやめておきましょ。",
-  "en": "",
+  "en": "I'm not really sure where this way leads, you know. We'd only get lost, so let's not go there for now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6457:1",
   "offset": 150,
   "jp": "いまは、こっちに行ってる場合じゃないな。",
-  "en": "",
+  "en": "This isn't the time to be going that way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6457:2",
   "offset": 190,
   "jp": "状況はかなり悪いな。リース達のところへ急ぐぞ！$nいま紅の旋風本部に戻っている時間はない！",
-  "en": "",
+  "en": "Things look pretty bad. Hurry! We have to get to Reith and the others! There's no time to go back to Tears of Blood HQ now!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,80 +3,80 @@
   "id": "2122:0",
   "offset": 128,
   "jp": "まだ生きていたのか。",
-  "en": "",
+  "en": "So you're still alive.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122:1",
   "offset": 148,
   "jp": "どうやら俺は運がいいらしい。",
-  "en": "",
+  "en": "Looks like I'm a lucky man.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122:2",
   "offset": 176,
   "jp": "お前だけは、この手で始末したかったからな。",
-  "en": "",
+  "en": "If there's one man I've wanted to kill with my own hands, it's you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122:3",
   "offset": 218,
   "jp": "リース。$n戦いが始まったら、何も考えずに走れ。",
-  "en": "",
+  "en": "Reith. When the fighting starts, don't think about anything. Just run.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122:4",
   "offset": 264,
   "jp": "どうして？",
-  "en": "",
+  "en": "Why?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122:5",
   "offset": 274,
   "jp": "俺達に勝ち目はない。$n少しでも早く、ここから逃げるんだ。",
-  "en": "",
+  "en": "We can't win this. Get away from here, as fast as you can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122:6",
   "offset": 330,
   "jp": "でも、あなたは…？",
-  "en": "",
+  "en": "But what about you...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122:7",
   "offset": 348,
   "jp": "大丈夫だ。すぐに追いかける。",
-  "en": "",
+  "en": "I'll be fine. I'll be right behind you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122:8",
   "offset": 376,
   "jp": "絶対よ、絶対来てね？",
-  "en": "",
+  "en": "Promise? Promise me you'll come?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2122:9",
   "offset": 396,
   "jp": "わかった。",
-  "en": "",
+  "en": "I promise.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

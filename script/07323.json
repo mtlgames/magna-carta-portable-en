@@ -3,32 +3,32 @@
   "id": "7323:0",
   "offset": 56,
   "jp": "無事を祈るわ、セリナ。$nカリンツに会ったら、必ず私達の事を伝えて。$n心配しないで…ってね。",
-  "en": "",
+  "en": "I'll pray for your safety, Serina. If you see Calintz, be sure to tell him about us. Tell him... not to worry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7323:1",
   "offset": 146,
   "jp": "ええ、アスティネ湖でまた会いましょう。$nきっとよ。",
-  "en": "",
+  "en": "Yes, let's meet again at Lake Astine. I'm sure we will.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7323:2",
   "offset": 196,
   "jp": "行きましょう、セリナ様。",
-  "en": "",
+  "en": "Let us be going, Serina-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7323:3",
   "offset": 220,
   "jp": "うん。",
-  "en": "",
+  "en": "Okay.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

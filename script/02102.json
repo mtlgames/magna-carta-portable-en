@@ -3,64 +3,64 @@
   "id": "2102:0",
   "offset": 104,
   "jp": "風月林は、ヤソンの襲撃で滅んだそうだよ。$n…１０年前に。",
-  "en": "",
+  "en": "They say Fuget Woods was destroyed in a Yason raid. ...Ten years ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2102:1",
   "offset": 160,
   "jp": "パパ、わたしここに住みたい。",
-  "en": "",
+  "en": "Papa, I wanna live here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2102:2",
   "offset": 188,
   "jp": "ダメ？　わたしもあの子たちと遊びたいの。",
-  "en": "",
+  "en": "Can't I? I wanna play with those kids, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2102:3",
   "offset": 228,
   "jp": "リースさん、大丈夫？",
-  "en": "",
+  "en": "Reith-san, are you all right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2102:4",
   "offset": 248,
   "jp": "うん…",
-  "en": "",
+  "en": "Yes...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2102:5",
   "offset": 254,
   "jp": "ここには、来てないみたいだな。",
-  "en": "",
+  "en": "Doesn't look like he's been here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2102:6",
   "offset": 284,
   "jp": "ご主人？",
-  "en": "",
+  "en": "Your husband?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2102:7",
   "offset": 292,
   "jp": "うん。どこかでバッタリ会えるんじゃないかって…$nつい、期待しちまうんだ。$nそんなこと…ありえないのにね。",
-  "en": "",
+  "en": "Yeah. I can't help hoping... that I'll just bump into him somewhere. Even though... that could never happen.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

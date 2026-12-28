@@ -3,96 +3,96 @@
   "id": "10278:0",
   "offset": 152,
   "jp": "闇のヤソンについて、報告を聞こう。",
-  "en": "",
+  "en": "Let me hear your report on the Dark Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:1",
   "offset": 186,
   "jp": "彼らはイフェリアに逃げ、そこで$n自分達の隠れ家を作って、活動を始めました。$n$n外見が人間に似ているため、$n問題はなかったようです。",
-  "en": "",
+  "en": "They fled to Efferia, established their own hideouts there, and began operating in secret.$n$nThey apparently had little trouble, given their resemblance to humans.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:2",
   "offset": 316,
   "jp": "闇のヤソンの長は「ネイカン」という者です。$n連合軍と通じて情報を得ていたと思われます。$n$n残念ながらヤソン内部にも…$nネイカンと通じていた者がいるようです。",
-  "en": "",
+  "en": "The leader of the Dark Yason is a man called \"Neikan.\" We believe he obtained information through contacts in the Alliance.$n$nI regret to report that even among our own people... there appear to be some who were working with Neikan.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:3",
   "offset": 472,
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:4",
   "offset": 480,
   "jp": "この赤い紋章は？",
-  "en": "",
+  "en": "What is this red crest?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:5",
   "offset": 496,
   "jp": "闇のヤソンの紋章です。$n彼らの血の恨みを象徴しているという事です。",
-  "en": "",
+  "en": "It is the crest of the Dark Yason. It is said to symbolize their desire to avenge the blood of their people.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:6",
   "offset": 562,
   "jp": "…オルハ。",
-  "en": "",
+  "en": "...Orha.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:7",
   "offset": 572,
   "jp": "はい、陛下。",
-  "en": "",
+  "en": "Yes, Your Majesty.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:8",
   "offset": 584,
   "jp": "大巫女ラドリンヌについて、$n詳しく調べてくれないか？$n彼女のこれまでの生い立ちについて…",
-  "en": "",
+  "en": "Will you look closely into the Grand Priestess, Ladrinne? I wish to know about her life up to now...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:9",
   "offset": 672,
   "jp": "陛下、恐れ入りますが…",
-  "en": "",
+  "en": "Your Majesty, with all due respect...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:10",
   "offset": 694,
   "jp": "何も聞かずに、可能な限りの事を調べてくれ。",
-  "en": "",
+  "en": "Ask me nothing, and find out all that you can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10278:11",
   "offset": 736,
   "jp": "しかと承りました、陛下。",
-  "en": "",
+  "en": "As you command, Your Majesty.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

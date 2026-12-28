@@ -3,16 +3,16 @@
   "id": "1977:0",
   "offset": 32,
   "jp": "ここは…$n誰かが暮らしていたようだが…",
-  "en": "",
+  "en": "This place... Looks like someone used to live here...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1977:1",
   "offset": 70,
   "jp": "ここにあった服を借りたの。$nわたしの服は、やぶれちゃったから…",
-  "en": "",
+  "en": "I borrowed some clothes I found here. Mine got torn, so...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

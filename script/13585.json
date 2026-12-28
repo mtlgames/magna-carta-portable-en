@@ -3,128 +3,128 @@
   "id": "13585:11",
   "offset": 200,
   "jp": "何ですって？$n女王がそう言ったって…あんた、$nどうやってそんな事まで調べたの？",
-  "en": "",
+  "en": "What did you say? The queen said that...? You... How did you manage to find out even that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:12",
   "offset": 278,
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:13",
   "offset": 280,
   "jp": "ふふ、もうこれ以上、$nあたし達を信じないってわけね。$n$nでも、知ってた？$nこっちは、あんたの正体まで気づいてるのよ。",
-  "en": "",
+  "en": "Heh heh... So that's as far as you trust us.$n$nBut did you know, dear? We've already figured out who you really are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:14",
   "offset": 396,
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:15",
   "offset": 398,
   "jp": "安心しろ、これからもずっと$n知らないフリをしてやる。$n事を進めるのはあんたにまかせる。",
-  "en": "",
+  "en": "Rest easy. We will go on pretending we know nothing. I leave it to you to carry things forward.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:16",
   "offset": 484,
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:17",
   "offset": 486,
   "jp": "これからも、あいつを信じて大丈夫なのか？",
-  "en": "",
+  "en": "Is it really all right to go on trusting him?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:18",
   "offset": 526,
   "jp": "信じる？$nあたし達はただ取引をしてるだけよ。",
-  "en": "",
+  "en": "Trust? We are simply doing business.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:19",
   "offset": 570,
   "jp": "そう。ヤソンロベンを売って、$n取引をしているんだな。",
-  "en": "",
+  "en": "I see. And to make that deal, you are selling out Yason-Roven.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:20",
   "offset": 622,
   "jp": "この顔を、覚えているか？",
-  "en": "",
+  "en": "Do you remember this face?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:21",
   "offset": 646,
   "jp": "まさか…",
-  "en": "",
+  "en": "It can't be...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:22",
   "offset": 654,
   "jp": "その節は世話になったな。$nスデイ、と言ったか…$n私を暗殺しようとしたのは。$nセリナが…あの子がそんな事を$n命じるはずがない。",
-  "en": "",
+  "en": "I have yet to thank you for that little favor. Sdei... Was that the name of the man who tried to assassinate me? Serina... That child would never have given such an order.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:23",
   "offset": 778,
   "jp": "あんた…純粋なヤソンじゃなかったのね。",
-  "en": "",
+  "en": "You... So you're not a full-blooded Yason after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:24",
   "offset": 816,
   "jp": "ゆえに、仮面をつけていたのだ。$n妹は人目につかぬよう、$n幽閉せざるを得なかった。",
-  "en": "",
+  "en": "That is why I wore a mask. I had no choice but to confine my sister, so that no one would see her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:26",
   "offset": 896,
   "jp": "…陛下",
-  "en": "",
+  "en": "...Your Majesty.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13585:27",
   "offset": 902,
   "jp": "オルハ、この者達をみな、反逆罪で逮捕せよ。$n事が終わった後、処刑する。",
-  "en": "",
+  "en": "Orha, arrest all of these people for high treason. When this is over, they will be executed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

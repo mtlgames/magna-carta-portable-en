@@ -3,24 +3,24 @@
   "id": "2832:0",
   "offset": 44,
   "jp": "活火山か…危険そうね。",
-  "en": "",
+  "en": "An active volcano... That sounds dangerous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2832:1",
   "offset": 66,
   "jp": "あの熱気をどうやって潜り抜けるかが難題だな。$nかなり過酷な任務になる。$n覚悟しておいた方がいいぞ。",
-  "en": "",
+  "en": "The hard part will be getting through that heat. This is going to be a tough mission. You'd better be ready.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2832:2",
   "offset": 164,
   "jp": "じゃあ、とりあえず、熱をできるだけ防げるよう、$n準備しておいた方がいいですね。",
-  "en": "",
+  "en": "Then I suppose we should start by finding ways to protect ourselves from the heat as best we can.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

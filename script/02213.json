@@ -3,56 +3,56 @@
   "id": "2213:0",
   "offset": 92,
   "jp": "大魔法は恐ろしい威力を持っていた。$nエペンタードがふき飛ばされるんじゃないかって$n本気で思ったわ。",
-  "en": "",
+  "en": "That great magic had terrifying power. I honestly thought it was going to blow Epentar off the map.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2213:1",
   "offset": 190,
   "jp": "…",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2213:2",
   "offset": 192,
   "jp": "さすがは女王様ってとこね。$nマグナカルタで、大魔法を防ぐとは…$n$nでも、その女王ですら、アミュート病には$n勝てなかったのね。",
-  "en": "",
+  "en": "That's our queen for you, I suppose. To think she stopped the great magic with the Magna Carta...$n$nBut even she was no match for Amyut Disease.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2213:3",
   "offset": 316,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2213:4",
   "offset": 320,
   "jp": "あんたは、なにをお望みかしら？",
-  "en": "",
+  "en": "And what is it that you desire, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2213:5",
   "offset": 350,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2213:6",
   "offset": 354,
   "jp": "…事実だったのね。$n部下に調べさせてみるけど…$n$nおそらく、オルハの差し金でしょうよ。$nあの女狐は、オルハの命令には逆らえないからね。",
-  "en": "",
+  "en": "...So it was true. I'll have my people look into it, but...$n$nIt's most likely Orha's doing. That vixen can't go against Orha's orders, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

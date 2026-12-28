@@ -3,80 +3,80 @@
   "id": "13786:0",
   "offset": 128,
   "jp": "救援の光を壊すと仰せになりましたか？$n申し上げにくいのですが陛下、それは…",
-  "en": "",
+  "en": "Did you say that you will destroy the Light of Salvation? This is difficult to say, Your Majesty, but that is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13786:1",
   "offset": 202,
   "jp": "案ずるな、私は正気だ。$n私はイフェリアで過ごした間に、$n多くの事を見聞きした。$nお前達は、救援の光が消え、$n光の樹が枯れる事は、$nヤソンの滅びを意味すると思っているのだろう？",
-  "en": "",
+  "en": "Do not be alarmed. I am in my right mind. During my time in Efferia, I saw and heard a great many things. You believe that if the Light of Salvation is lost and the Tree of Light withers, it will mean the end of the Yason, do you not?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13786:2",
   "offset": 376,
   "jp": "しかし、ヤソンは再び蘇る。$n次の世代にはビンディに支配されない$nヤソンが生まれてくるだろう。",
-  "en": "",
+  "en": "However, the Yason will rise again. In the next generation, Yason who are not ruled by the Vindhi will be born.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13786:3",
   "offset": 468,
   "jp": "でも、私は…私どもはどうなるのですか？$nブラストワームの中にもアミュート病が$n発生し始めております。$n今すぐ光の樹を蘇らせないと、ヤソンは…",
-  "en": "",
+  "en": "But what of me... what of us? The Amyut Disease has begun to appear even among the Blast Worms. If we do not revive the Tree of Light now, the Yason will...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13786:4",
   "offset": 608,
   "jp": "救援の光を悪用しようとする者達がいる。$n彼らの野望を防ぐためにも、この方法が$n最善なのだ。$nそれに、すでにアミュート病に$n耐性を持ったヤソンが現れ始めているだろう？",
-  "en": "",
+  "en": "There are those who seek to misuse the Light of Salvation. This is the best way to thwart their ambitions as well. Besides, Yason who can resist the Amyut Disease have already begun to appear, have they not?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13786:5",
   "offset": 772,
   "jp": "私を信じてほしい。ヤソンロベンは、$n必ず以前のような緑の楽園になる。",
-  "en": "",
+  "en": "I want you to believe in me. Yason-Roven will surely become the green paradise it once was.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13786:6",
   "offset": 840,
   "jp": "お言葉ですが、陛下。$n我々がある程度の余裕を持っている時にのみ$n有効な方法かと存じます。$nもし光の樹が消えたあと、$n人間が攻めて来たら、いかがしますか。",
-  "en": "",
+  "en": "If I may, Your Majesty. I believe that would only work while we have some strength to spare. If the humans attack after the Tree of Light is gone, what do you intend to do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13786:7",
   "offset": 992,
   "jp": "私もオルハに同意します。$n陛下、あまりにも危険な方法です。",
-  "en": "",
+  "en": "I agree with Orha. Your Majesty, this is far too dangerous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13786:8",
   "offset": 1050,
   "jp": "貴官らの理解を待つ余裕などない。$n救援の光は、一刻も早く取り戻さねばならないのだ。$nそれを最優先にしてほしい。",
-  "en": "",
+  "en": "There is no time to wait for your understanding. The Light of Salvation must be recovered as quickly as possible. I want you to make that your first priority.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13786:9",
   "offset": 1160,
   "jp": "…確かにこの中にいる。$n裏切り者は、一体誰だろうか…",
-  "en": "",
+  "en": "...There is no doubt. One of them is here among us. Who could the traitor be...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

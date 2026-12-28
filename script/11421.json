@@ -3,96 +3,96 @@
   "id": "11421:0",
   "offset": 152,
   "jp": "そうじゃな、私も知っておるよ…$n積もり積もった恨みは一日で消えるものではない。$nしかし、解決法を探し続けるつもりだよ。",
-  "en": "",
+  "en": "Aye, I know it too... Grudges that have piled up for so long don't vanish in a day. But I mean to keep searching for a solution.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:1",
   "offset": 270,
   "jp": "そのために、アマバトの大巫女に会いたいのだ。$n大巫女は、人間社会に大きな影響力を$n持っているからな。",
-  "en": "",
+  "en": "That is why I wish to meet the Grand Priestess of Amabat. She has great influence over human society, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:2",
   "offset": 370,
   "jp": "わたしが行きます。$nラドリンヌ様とはお会いした事もありますし。",
-  "en": "",
+  "en": "I'll go. I've met Ladrinne-sama before, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:3",
   "offset": 432,
   "jp": "むりだよ！$nあたし達はエリュネドから指名手配されてる。$nなのに、そのお膝元にもぐりこむって？",
-  "en": "",
+  "en": "You can't! The Elyuned Order has us on its wanted list. And you want to sneak in right under their noses?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:4",
   "offset": 524,
   "jp": "その前に始末されるのがオチだよ！",
-  "en": "",
+  "en": "They'd do away with us before we even got there!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:5",
   "offset": 556,
   "jp": "うむ。無理はしない方がいい。",
-  "en": "",
+  "en": "Mm. You had best not push yourselves too hard.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:6",
   "offset": 584,
   "jp": "イバラの道だということは、目に見えておる。$n多くの人々が反対するだろう。",
-  "en": "",
+  "en": "It is plain to see that this is a path of thorns. Many people will oppose it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:7",
   "offset": 656,
   "jp": "わたしが行って、話を伝えます。$nやらせてください。$n終わりのない戦争を、少しでも変えられるなら…",
-  "en": "",
+  "en": "I'll go and give them your message. Please let me do it. If I can change this endless war, even just a little...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:8",
   "offset": 752,
   "jp": "…これ以上、アスタルみたいな人が出ないように、$n変えたいんです。",
-  "en": "",
+  "en": "...I want to change things, so that no one else ends up like Astal.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:9",
   "offset": 816,
   "jp": "…そう言ってくれるのなら、$n私は君に頼みたい。$n本当に、手伝ってくれるのかね？",
-  "en": "",
+  "en": "...Well, if you're willing, I would be grateful for your help. Will you truly do this for me, my dear?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:10",
   "offset": 894,
   "jp": "はい。やります。",
-  "en": "",
+  "en": "Yes. I will.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11421:11",
   "offset": 910,
   "jp": "リース…",
-  "en": "",
+  "en": "Reith...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

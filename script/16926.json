@@ -3,18 +3,18 @@
   "id": "16926@20",
   "offset": 20,
   "jp": "「火・燃え上がる心」と「風・傷は消える」を$n合成すると「風・悲しき咆吼」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Fire: Blazing Heart\" with \"Wind: Fading Scars\" makes \"Wind: Sad Howl\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16926@9756",
   "offset": 9756,
   "jp": "「風・傷は消える」と「火・燃え上がる心」を$n合成すると「火・あばかれた力」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Wind: Fading Scars\" with \"Fire: Blazing Heart\" makes \"Fire: Bared Power\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

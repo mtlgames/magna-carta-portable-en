@@ -3,24 +3,24 @@
   "id": "6435:1",
   "offset": 44,
   "jp": "苦しい。毎晩『光の樹』が私の前に現れ、$n変な耳鳴りが私を捕らえる。$nなぜ十年間なにもなかったのに、急に今になって$nこれほどまでに私を苦しめるのだろうか。$nこの忌々（いまいま）しい石ころが、今になって$n目覚めたのだろうか？",
-  "en": "",
+  "en": "It hurts. Every night the 'Tree of Light' appears before me, and a strange ringing in my ears takes hold of me.$nNothing happened for ten years, so why does it torment me like this now, all of a sudden? Has this accursed lump of rock awakened, after all this time?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6435:3",
   "offset": 264,
   "jp": "ビリュウが悪夢で苦しんでいた事を思い出した。$n壊そうとしても砕けやしない。$nどこかに捨ててしまいたくても、知らない人の手に$n渡ってしまったらとんでもない事が起きるだろう。$n怖い。こいつは生きている悪魔だ。$n私にどうしろというのだろうか。",
-  "en": "",
+  "en": "I remembered how Biryu suffered from his nightmares. I try to destroy it, but it will not break.$nI would like to just throw it away somewhere, but if it fell into the hands of a stranger, something terrible would happen. I am afraid. This thing is a living devil. What does it want me to do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6435:2",
   "offset": 500,
   "jp": "最近は生きたまま燃やされる夢を見る。$n私の身体中を炎が駆け巡る苦痛が、夢であるにも$n関わらず実際の出来事のように鮮明だ。$n私は毎晩、悲鳴をあげながら目を覚ます。$n眠るのが怖い。恐ろしい。これをもってきたのは、$nやはり間違っていたのだろうか。",
-  "en": "",
+  "en": "Lately I dream that I am being burned alive. The pain of the flames racing through my whole body is as vivid as if it were really happening, even though it is a dream. Every night I wake up screaming.$nI am afraid to sleep. It terrifies me. Was it a mistake, after all, to bring this back with me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

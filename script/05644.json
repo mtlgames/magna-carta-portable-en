@@ -3,24 +3,24 @@
   "id": "5644:0",
   "offset": 44,
   "jp": "途中、水の属性のキーパーが立っている。",
-  "en": "",
+  "en": "A Keeper of the Water element stands in the way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5644:1",
   "offset": 82,
   "jp": "なんだこりゃ？",
-  "en": "",
+  "en": "What on earth is this thing?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5644:2",
   "offset": 96,
   "jp": "招かれざる客を始末するためのものだろう。$n一戦交えなくてはならないようだ。",
-  "en": "",
+  "en": "It's probably here to dispose of uninvited guests. Looks like we'll have to fight it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

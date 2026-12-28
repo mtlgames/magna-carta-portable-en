@@ -3,89 +3,89 @@
   "id": "15212:0",
   "offset": 500,
   "jp": "はい、こんにちは。",
-  "en": "",
+  "en": "Yes, hello.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:1",
   "offset": 518,
   "jp": "はい、元気ですけど…何か？",
-  "en": "",
+  "en": "Yes, I'm fine... Did you want something?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:2",
   "offset": 544,
   "jp": "…だから、元気ですってば！",
-  "en": "",
+  "en": "...I told you, I'm fine!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:3",
   "offset": 570,
   "jp": "もう飛行艇なんて作らん！$nロステインがいる限りは絶対にな！",
-  "en": "",
+  "en": "I'm through building airships! Never again, as long as Rostein's around!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:4",
   "offset": 628,
   "jp": "悔しいがあの飲んだくれ親父の$n飛行艇を作る技術だけはたいしたもんだよ。",
-  "en": "",
+  "en": "I hate to say it, but when it comes to building airships, that old drunk's got real skill.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:5",
   "offset": 698,
   "jp": "だから奴の飛行艇と比べられても$n困るんだよなぁ。",
-  "en": "",
+  "en": "That's why it's no fun having mine compared to his.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:6",
   "offset": 746,
   "jp": "ここも、いつヤソンに襲われるかと$n考えると本当に不安なんです。",
-  "en": "",
+  "en": "When I think that the Yason could attack us here at any time, I'm truly worried.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:7",
   "offset": 808,
   "jp": "ここがヤソンの手に落ちたら$n我々はどこへ行けばいいんでしょうか？",
-  "en": "",
+  "en": "If this place falls into the hands of the Yason, where are we supposed to go?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:8",
   "offset": 872,
   "jp": "まさかこのまま極寒の北氷原まで$n追い出されるんじゃないでしょうね？",
-  "en": "",
+  "en": "Surely we won't be driven all the way to the freezing cold of the North Icefield, will we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:27",
   "offset": 938,
   "jp": "すべての地域には固有のカンがあると$n聞いております。",
-  "en": "",
+  "en": "I have heard that every region has its own particular Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:28",
   "offset": 990,
   "jp": "火のカンが強い地域で水のカンを使うのは$nバカな事でしょうね。",
-  "en": "",
+  "en": "Using Water Chi in a region where Fire Chi is strong would be a foolish thing to do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:29",
@@ -100,153 +100,153 @@
   "id": "15212:30",
   "offset": 1051,
   "jp": "いい男に出会って幸せになりたいわ～。",
-  "en": "",
+  "en": "I wanna meet a good man and be haaappy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:31",
   "offset": 1087,
   "jp": "…ヤソンのいない世界でね。",
-  "en": "",
+  "en": "...In a world without any Yason, that is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:32",
   "offset": 1113,
   "jp": "ヤソンなんて一人残らず死んじゃえばいいのよ。",
-  "en": "",
+  "en": "I wish the Yason would just die, every last one of them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:33",
   "offset": 1157,
   "jp": "昔はあんなにもたくさんの英雄達がいたのに…",
-  "en": "",
+  "en": "There used to be so many heroes in the old days...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:34",
   "offset": 1199,
   "jp": "なぜいまは英雄がいないんでしょうか？",
-  "en": "",
+  "en": "Why aren't there any heroes now, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:35",
   "offset": 1235,
   "jp": "ヤソンを滅ぼして人間だけの世界を作り出す$n英雄を待ってます。",
-  "en": "",
+  "en": "I'm waiting for a hero who will destroy the Yason and create a world for humans alone.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:9",
   "offset": 1295,
   "jp": "八英雄か……",
-  "en": "",
+  "en": "The Eight Heroes, eh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:10",
   "offset": 1307,
   "jp": "いま時は八英雄が誰なのかさえ知らない者も$nおるんじゃろうな。",
-  "en": "",
+  "en": "I suppose there are folk nowadays who don't even know who the Eight Heroes were, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:11",
   "offset": 1367,
   "jp": "彼らに関する記録さえ残せないほど$n人間の文化は衰えてしまったんじゃ。",
-  "en": "",
+  "en": "Human culture's declined so far that we can't even preserve the records of their deeds.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:12",
   "offset": 1435,
   "jp": "忘れられた歴史について知っておるか。",
-  "en": "",
+  "en": "Do you know about the forgotten history?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:13",
   "offset": 1471,
   "jp": "人間達がこの大陸に初めてやって来た時代に$n関する記録の事じゃ。",
-  "en": "",
+  "en": "I'm talking about records from the age when humans first came to this continent, y'see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:14",
   "offset": 1533,
   "jp": "どうして人間は移住して来たのか？　$nその前に住んでいた所では何があったのか？$n気になるじゃろう？",
-  "en": "",
+  "en": "Why did humans migrate here? What happened in the place where they lived before? Makes you curious, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:15",
   "offset": 1629,
   "jp": "将軍達の間で権力争いが広がっている模様です。",
-  "en": "",
+  "en": "It appears that a power struggle is spreading among the generals.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:16",
   "offset": 1673,
   "jp": "ヤソンに襲われて危険な状態の民間人を見ても$n見てないふりをするクズみたいな将軍まで$nいるらしいのです。",
-  "en": "",
+  "en": "I hear some generals are such scum that when they see the Yason attacking civilians, they simply look the other way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:17",
   "offset": 1775,
   "jp": "そんな奴が将軍だなんて自分は認めません。",
-  "en": "",
+  "en": "I refuse to accept a man like that as a general.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:18",
   "offset": 1815,
   "jp": "ヤソンの捕虜に対する同情は禁物です。",
-  "en": "",
+  "en": "You mustn't show sympathy for Yason prisoners.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:19",
   "offset": 1851,
   "jp": "ヤソンへの敵対感情はそれほどに$n危険な状態なのです。",
-  "en": "",
+  "en": "That's how dangerous the hostility toward the Yason has become.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:20",
   "offset": 1903,
   "jp": "それに我々がヤソンの捕虜に優しくしたところで、$nヤソンが人間の捕虜に優しくしてくれるという$n保証はありませんしね。",
-  "en": "",
+  "en": "Besides, even if we were kind to Yason prisoners, there's no guarantee that the Yason would be kind to human prisoners.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:21",
   "offset": 2017,
   "jp": "べ～っだ！",
-  "en": "",
+  "en": "Nyaaah!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:22",
@@ -270,64 +270,64 @@
   "id": "15212:24",
   "offset": 2029,
   "jp": "昨日夢を見たの。",
-  "en": "",
+  "en": "I had a dream yesterday.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:25",
   "offset": 2045,
   "jp": "大きな樹から光が出てて……",
-  "en": "",
+  "en": "There was a big tree with light shining out of it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:26",
   "offset": 2071,
   "jp": "その光がみんなを幸せにする夢だったの。",
-  "en": "",
+  "en": "In my dream, the light made everybody happy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:36",
   "offset": 2109,
   "jp": "エフォートの占い屋",
-  "en": "",
+  "en": "Efor Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:37",
   "offset": 2127,
   "jp": "あなた方の未来について占って$n差し上げましょうか。",
-  "en": "",
+  "en": "Shall I tell you what your future holds?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:38",
   "offset": 2177,
   "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
-  "en": "",
+  "en": "I pray that good fortune will be with you on the journey ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:39",
   "offset": 2239,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15212:40",
   "offset": 2257,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,168 +3,168 @@
   "id": "5421:0",
   "offset": 260,
   "jp": "ブラストワームの動向が、気になります。",
-  "en": "",
+  "en": "I'm worried about what the Blast Worms are up to.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:1",
   "offset": 298,
   "jp": "いつの間にか、どんどん侵入してきてるらしい…",
-  "en": "",
+  "en": "Apparently, they've been pushing farther and farther into our territory without anyone noticing...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:2",
   "offset": 342,
   "jp": "このままだと、ガルートやアマバトまで$n戦場になるんじゃないでしょうか？",
-  "en": "",
+  "en": "At this rate, won't even Garute and Amabat turn into battlefields?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:3",
   "offset": 412,
   "jp": "モンスターにヤソン、$nそして復讐に燃えるマラカット解放戦線…$nエフォートは呪われた村だよ。",
-  "en": "",
+  "en": "Monsters, the Yason, and the Maracatte Liberation Front, burning for revenge... Efor is a cursed village, I tell you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:4",
   "offset": 502,
   "jp": "いまじゃ連合軍だって、信じられない状況だし。",
-  "en": "",
+  "en": "The way things are now, you can't even trust the Alliance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:5",
   "offset": 546,
   "jp": "生きてるうちは人間同士の戦いなんて見たくもない。$nヤソンとの戦争だけで十分だ…",
-  "en": "",
+  "en": "I never want to see humans fighting each other, not as long as I live. The war with the Yason is more than enough...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:6",
   "offset": 624,
   "jp": "僕は連合軍の兵士だけど、$n人間とヤソンが共存する世界を$n作りだすべきだと信じてます。",
-  "en": "",
+  "en": "I may be an Alliance soldier, but I believe we should create a world where humans and Yason live side by side.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:7",
   "offset": 708,
   "jp": "そう、光の園エモンがそのいい例でしょう！",
-  "en": "",
+  "en": "Yes, just look at Emon, Garden of Light!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:8",
   "offset": 748,
   "jp": "光の園エモンでは、人間とヤソンが$n共存してるじゃないですか？私達だって$nヤソンと共存できないはずはありません。",
-  "en": "",
+  "en": "In Emon, Garden of Light, humans and Yason live side by side, don't they? There's no reason we can't live with the Yason, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:9",
   "offset": 858,
   "jp": "飛行艇でもっとも重要なのは、$nコアという部品なんだ。",
-  "en": "",
+  "en": "The most important thing on an airship is a part called the core.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:10",
   "offset": 910,
   "jp": "そのコアをなんで作るかによって、$n性質がいろいろ変わるんだ。",
-  "en": "",
+  "en": "Its properties change in all sorts of ways, depending on what you make that core from.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:11",
   "offset": 970,
   "jp": "同じ性質を持つコアなんて、この世に存在しない。$n同じコアは絶対に作れないんだ。",
-  "en": "",
+  "en": "No two cores in this world have the same properties. You can never make the same core twice.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:12",
   "offset": 1048,
   "jp": "ヤソンとモンスターの襲撃がなければ、$nエフォートは世界で一番進んだ飛行艇製作技術を$n持っていたでしょう。",
-  "en": "",
+  "en": "If it weren't for the attacks by the Yason and the monsters, Efor would have had the most advanced airship-building technology in the world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:13",
   "offset": 1152,
   "jp": "エフォートの問題は、その才能がたかが$nモンスターと、無能な味方のせいで$n日の目を見れないってこと。",
-  "en": "",
+  "en": "Efor's problem is that all that talent never sees the light of day, thanks to some lousy monsters and our own incompetent allies.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:14",
   "offset": 1250,
   "jp": "無能でヤソンを怖れる者達が、$n優れた者達のお荷物になってるのが現実よ。",
-  "en": "",
+  "en": "The fact is, the incompetents who fear the Yason are nothing but dead weight to the people with real ability.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:15",
   "offset": 1320,
   "jp": "ある行商人から話を聞いたんだけど、$n夢のような伝説だった。",
-  "en": "",
+  "en": "A peddler told me a legend the other day. It was like something out of a dream.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:16",
   "offset": 1378,
   "jp": "歴史のかなたに消えた八英雄が残した遺産を$n集めれば、この世の支配者になれるそうよ。",
-  "en": "",
+  "en": "The Eight Heroes vanished into the mists of history, but they say that if you gather the legacies they left behind, you can become the ruler of the world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:17",
   "offset": 1460,
   "jp": "その八つの遺産を集めれば、『マグナカルタ』を$n起こすことができるから、それを怖れて$n世界のあちこちに散らばっているそうよ。",
-  "en": "",
+  "en": "If you gather all eight legacies, you can invoke the 'Magna Carta'. They say people feared that, so the legacies were scattered all over the world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:18",
   "offset": 1582,
   "jp": "ヤソンの四天王って、本当にそんなに怖い存在なの？",
-  "en": "",
+  "en": "Are the Yason's Four Warriors really that terrifying?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:19",
   "offset": 1630,
   "jp": "矢でも剣でも死なないだけじゃなくて、$n人間をつかまえて喰らう怪物だって聞いたわ。",
-  "en": "",
+  "en": "I heard they're monsters. No sword or arrow can kill them, and they even catch humans and eat them!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5421:20",
   "offset": 1710,
   "jp": "そんな奴らと、どうやって戦おうというのかしら。",
-  "en": "",
+  "en": "How do they expect to fight things like that, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

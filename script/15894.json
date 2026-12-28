@@ -3,32 +3,32 @@
   "id": "15894:0",
   "offset": 56,
   "jp": "【光の樹、そしてヤソン】$n我らが称え続ける八英雄が、$n命懸けでヤソンロベンに入り込み、$n光の樹を封印したことは周知の事実である。$nその結果、ヤソンはビンディを通じて$n光の樹からカンの供給を受けることができなくなり、$n力を失ったのは勿論のこと、",
-  "en": "",
+  "en": "'The Tree of Light and the Yason'$nIt is common knowledge that the Eight Heroes, whose praises we never cease to sing, risked their lives to enter Yason-Roven and seal the Tree of Light. The Yason could no longer draw Chi from the Tree of Light through their Vindhi. They lost their power, of course,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15894:1",
   "offset": 298,
   "jp": "命すら脅かされる羽目になったのである。$nアミュート病というこの病は、$nヤソンという存在に対して脅威であった。$n我ら人間はこのヤソンロベンに忍び込んだ$n八人の人間を、八英雄と名づけ、称えるのである。$nしかし良心を持つ者として、",
-  "en": "",
+  "en": "but their very lives came under threat. The illness known as Amyut Disease was a menace to the existence of the Yason. We humans call the eight who stole into Yason-Roven the Eight Heroes, and we sing their praises. However, as people of conscience, we must ask:",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15894:2",
   "offset": 522,
   "jp": "一つの種族が他の種族をこんなに悪意的なやり方で$n滅ぼさんとすることが許されるのであろうか。$nいや、八英雄と称えられる八人の人間が一体、$nどういう意図を持ってヤソンロベンまで入り、$n光の樹をどういう方法で封印したのか、$nまずはその点から疑問を抱くべきである。$nなぜなら、イフェリアへ戻ってきた後の",
-  "en": "",
+  "en": "can it be permitted for one race to try to destroy another by such malicious means? No, we should begin by questioning just what intentions these eight humans hailed as the Eight Heroes had in going all the way into Yason-Roven, and by what method they sealed the Tree of Light. For after their return to Efferia,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15894:3",
   "offset": 816,
   "jp": "八英雄の行き先が謎に包まれているからである。$n沈黙と隠遁という手段で$n表舞台から姿を消した八英雄の行動は、$n疑問点が多く残るのである。",
-  "en": "",
+  "en": "the whereabouts of the Eight Heroes are shrouded in mystery. They vanished from the public stage by way of silence and seclusion, and their conduct leaves many questions unanswered.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

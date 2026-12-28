@@ -3,18 +3,18 @@
   "id": "5265@20",
   "offset": 20,
   "jp": "兄者には会えたかな？　$nどうだい、私とそっくりだったろう？　$nははは、私達は双子なんだよ。$nその上、二人とも神力を持っていたから、$nそろって治癒巫者になったんだ。$n不思議だろ？",
-  "en": "",
+  "en": "Did you get to meet my elder brother? Well? He looked just like me, didn't he? Ha ha ha, we're twins, you see. And since we both had divine power, we both became healing priests. Curious, isn't it?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5265@9756",
   "offset": 9756,
   "jp": "兄者には会えたかな？",
-  "en": "",
+  "en": "Did you get to meet my elder brother?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

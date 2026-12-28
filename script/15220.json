@@ -3,17 +3,17 @@
   "id": "15220:0",
   "offset": 680,
   "jp": "寛容というものは、俺達が先に見せなくちゃ。",
-  "en": "",
+  "en": "When it comes to tolerance, we're the ones who have to show it first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:1",
   "offset": 722,
   "jp": "ヤソンが悪いから報復すべきだと言う前にね。",
-  "en": "",
+  "en": "Before we go blaming the Yason and saying we ought to get even, you know?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:2",
@@ -28,137 +28,137 @@
   "id": "15220:3",
   "offset": 765,
   "jp": "ある女性に関するウワサ話を聞いたが…$nなんだったっけ？",
-  "en": "",
+  "en": "I heard a rumor about some woman... Now, what was it again?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:4",
   "offset": 819,
   "jp": "ああ、旦那がヤソンのスパイだったらしいよ。",
-  "en": "",
+  "en": "Oh, right. They say her husband turned out to be a Yason spy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:5",
   "offset": 861,
   "jp": "しかし俺が思うに、その事実を知らなかった$nその女性には、なんの罪もないんじゃないかな？",
-  "en": "",
+  "en": "But the way I see it, she didn't know anything about it, so she hasn't done anything wrong, has she?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:6",
   "offset": 947,
   "jp": "キャリアンは幻術が得意だってこと、$n知ってるかい？",
-  "en": "",
+  "en": "Did you know that Carian is a master of illusions?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:7",
   "offset": 997,
   "jp": "なんだ？　もうみんな知ってる事なのか？",
-  "en": "",
+  "en": "What? You mean everybody knows that already?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:8",
   "offset": 1035,
   "jp": "チェッ！　$n情報料をもらおうと思ったのによ。",
-  "en": "",
+  "en": "Tch! And here I was hoping to get paid for the tip.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:9",
   "offset": 1079,
   "jp": "バイエルは不思議なところだと聞いたんですが…",
-  "en": "",
+  "en": "I hear Bayer is a mysterious place...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:10",
   "offset": 1123,
   "jp": "行ったことありますか？",
-  "en": "",
+  "en": "Have you ever been there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:11",
   "offset": 1145,
   "jp": "私はいつ頃になったら行けるでしょうかね？",
-  "en": "",
+  "en": "I wonder when I'll get the chance to go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:12",
   "offset": 1185,
   "jp": "いい人はいつも先に逝ってしまうわ。",
-  "en": "",
+  "en": "The good ones are always the first to go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:13",
   "offset": 1219,
   "jp": "そして生き残った者は、みんな卑怯者ばかり。",
-  "en": "",
+  "en": "And the ones left alive are nothing but cowards.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:14",
   "offset": 1261,
   "jp": "いつもそうだったわ。そして多分これからもね。",
-  "en": "",
+  "en": "It's always been that way. And I suppose it always will be.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:15",
   "offset": 1305,
   "jp": "君達、何かを探してるみたいだが…",
-  "en": "",
+  "en": "You folks look like you're searching for something...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:16",
   "offset": 1337,
   "jp": "この歳になると、一目でわかるよ。",
-  "en": "",
+  "en": "When you get to be my age, you can tell at a glance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:17",
   "offset": 1369,
   "jp": "前途ある若者に一つ忠告しておこう。$nいままで真実だと思ってた事が$n本当の真実とは限らぬ、と。",
-  "en": "",
+  "en": "You've got your whole lives ahead of you, youngsters, so let me give you a word of advice. What you've always taken for the truth may turn out to be false.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:18",
   "offset": 1461,
   "jp": "真実は嘘の裏側にある、とはよく言うじゃろ。",
-  "en": "",
+  "en": "The truth lies on the other side of a lie, as they say, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:19",
   "offset": 1503,
   "jp": "この言葉を理解するのが、お主達には$n必要なのじゃよ。",
-  "en": "",
+  "en": "You lot need to understand what those words mean, you do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:20",
@@ -173,17 +173,17 @@
   "id": "15220:21",
   "offset": 1556,
   "jp": "アグレイアン様は、最近変わってしまいました。",
-  "en": "",
+  "en": "Agreian-sama has changed lately.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:22",
   "offset": 1600,
   "jp": "どうやら大きな悩み事がある様子です。",
-  "en": "",
+  "en": "It seems that something is weighing heavily on his mind.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:23",
@@ -198,17 +198,17 @@
   "id": "15220:24",
   "offset": 1637,
   "jp": "大巫女様が決断なさると言われますが、$n何の事でしょう？",
-  "en": "",
+  "en": "They say the Grand Priestess is about to make a decision. What could it be about?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:25",
   "offset": 1691,
   "jp": "あのお方が考えてらっしゃる事なんて、$nしょせん私ごときじゃわかりませんよね。",
-  "en": "",
+  "en": "But then, the likes of me could never understand what someone like her is thinking.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:26",
@@ -223,9 +223,9 @@
   "id": "15220:30",
   "offset": 1768,
   "jp": "おなかへったな～。",
-  "en": "",
+  "en": "I'm huuungry...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:31",
@@ -249,208 +249,208 @@
   "id": "15220:33",
   "offset": 1788,
   "jp": "オレは八英雄に会ったんだぜ！",
-  "en": "",
+  "en": "I met the Eight Heroes, I did!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:34",
   "offset": 1816,
   "jp": "ウソじゃないよ！",
-  "en": "",
+  "en": "I'm not lying!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:35",
   "offset": 1832,
   "jp": "本当だってば！",
-  "en": "",
+  "en": "It's true, I tell ya!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:36",
   "offset": 1846,
   "jp": "レミエへようこそ！$nどんな道具をお探しですか？",
-  "en": "",
+  "en": "Welcome to Remie! What sort of items are you looking for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:37",
   "offset": 1892,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:38",
   "offset": 1952,
   "jp": "レミエの道具屋",
-  "en": "",
+  "en": "Remie Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:39",
   "offset": 1966,
   "jp": "マラカットのレミエの$n道具屋",
-  "en": "",
+  "en": "Item Shop of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:40",
   "offset": 1994,
   "jp": "いらっしゃいませ。$nレミエの装備屋でございます。",
-  "en": "",
+  "en": "Welcome. This is the equipment shop of Remie.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:41",
   "offset": 2042,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:42",
   "offset": 2068,
   "jp": "レミエの装備屋",
-  "en": "",
+  "en": "Remie Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:43",
   "offset": 2082,
   "jp": "マラカットのレミエの$n装備屋",
-  "en": "",
+  "en": "Equipment Shop of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:44",
   "offset": 2110,
   "jp": "私の占いはよく当たると評判ですよ。",
-  "en": "",
+  "en": "My fortunes are known for coming true, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:45",
   "offset": 2144,
   "jp": "神の御加護をお祈りいたします。",
-  "en": "",
+  "en": "I pray for the divine protection of the gods upon you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:46",
   "offset": 2174,
   "jp": "レミエの占い屋",
-  "en": "",
+  "en": "Remie Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:47",
   "offset": 2188,
   "jp": "ワシがレミエの工房の主人じゃ。$nどんな装備がほしいんだ？",
-  "en": "",
+  "en": "I'm the owner of the Remie workshop, I am. What kind of equipment are ya after, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:48",
   "offset": 2244,
   "jp": "強力な装備が必要なら、いつでも来な。",
-  "en": "",
+  "en": "If you need powerful equipment, come by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:49",
   "offset": 2280,
   "jp": "レミエの工房",
-  "en": "",
+  "en": "Remie Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:50",
   "offset": 2292,
   "jp": "マラカットのレミエの$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:51",
   "offset": 2324,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:52",
   "offset": 2342,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:53",
   "offset": 2366,
   "jp": "私には八英雄の気持ちが理解できるの。",
-  "en": "",
+  "en": "I understand how the Eight Heroes felt.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:54",
   "offset": 2402,
   "jp": "強大な力を手に入れたけど、$nその力の真相がわかってしまったら…",
-  "en": "",
+  "en": "If I gained that much power and then found out what it really was...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:55",
   "offset": 2464,
   "jp": "私だって世の中から離れて、隠れちゃうもん。",
-  "en": "",
+  "en": "I'd run off and hide from everybody, too!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:56",
   "offset": 2506,
   "jp": "グランジュ宝石商でございます。",
-  "en": "",
+  "en": "This is Grange Jewelers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:57",
   "offset": 2536,
   "jp": "当店ではおもに宝石を扱っております。",
-  "en": "",
+  "en": "Our shop deals mainly in jewels.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15220:58",
   "offset": 2572,
   "jp": "どうぞ、ごゆっくりなさってください。",
-  "en": "",
+  "en": "Please, take your time and look around.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

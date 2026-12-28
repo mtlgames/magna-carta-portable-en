@@ -3,72 +3,72 @@
   "id": "1983:0",
   "offset": 116,
   "jp": "リースと言ったかしら。$n彼女の治療に行ったにしては、$nずいぶん遅かったわね。",
-  "en": "",
+  "en": "Reith, was it? You certainly took your time, considering you only went to have her treated.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1983:1",
   "offset": 192,
   "jp": "その間に、将軍から報酬が送られてきたんだけど、$n何の報酬？　私の記憶にはない仕事ね。",
-  "en": "",
+  "en": "Meanwhile, a payment arrived from the general. What is it for? I have no record of any such job.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1983:2",
   "offset": 276,
   "jp": "…これからも、$n将軍から報酬が送られてくるだろう。$nだが、何も聞かないでほしい。",
-  "en": "",
+  "en": "...The general will be sending us more payments from now on. But I'd like you not to ask about them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1983:3",
   "offset": 356,
   "jp": "どういう意味？",
-  "en": "",
+  "en": "What do you mean by that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1983:4",
   "offset": 370,
   "jp": "実は俺達、すっごく重要でトクベツな秘密任務を$nまかされちゃってさ。かなーり危険だから、$n麗しきレハス嬢を巻き込みたくないんだ。 ",
-  "en": "",
+  "en": "The truth is, we've been entrusted with a terribly important, very special secret mission. It's aaawfully dangerous, so we don't want to drag the fair Miss Lehas into it. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1983:5",
   "offset": 497,
   "jp": "私には言えない事なの？$n一緒に戦えない人間は、$n紅の旋風の一員とは認められないってわけね。 ",
-  "en": "",
+  "en": "So it's something you can't tell me? I see. Anyone who can't fight alongside you doesn't count as a member of the Tears of Blood. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1983:6",
   "offset": 588,
   "jp": "なんでそーなるの？$nそんなんじゃないってば。",
-  "en": "",
+  "en": "How'd you get that idea? I'm telling you, it's nothing like that!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1983:7",
   "offset": 632,
   "jp": "レハス、ごめんなさい。",
-  "en": "",
+  "en": "Lehas, I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1983:8",
   "offset": 654,
   "jp": "もういいわ。よくわかった。$n私が外の事まで干渉する事ないのよね。",
-  "en": "",
+  "en": "That's enough. I understand perfectly. It's not my place to meddle in what you do out in the field.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

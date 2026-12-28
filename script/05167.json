@@ -3,152 +3,152 @@
   "id": "5167:0",
   "offset": 236,
   "jp": "グランジュ宝石店へ、$nようこそいらっしゃいました。$nどのようなものを、お探しですか？",
-  "en": "",
+  "en": "Welcome to the Grange jewelry shop. What sort of piece are you looking for today?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:1",
   "offset": 320,
   "jp": "ちょっと聞きたいことがあって…$n以前持っていた腕輪に、ここの紋章が$n刻まれていたんだが…",
-  "en": "",
+  "en": "There's something I want to ask... I used to have a bracelet, and it had this shop's crest engraved on it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:2",
   "offset": 408,
   "jp": "何か問題でもございましたか？$n壊れたのでしたら、直させて頂きますよ。",
-  "en": "",
+  "en": "Was there some problem with it, sir? If it is broken, we would be glad to repair it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:3",
   "offset": 476,
   "jp": "いや、実は…$n俺は自分の生まれを知らないんだ。$n本当の名前さえも。$nその腕輪だけが、両親を探す手がかりなんだ。$nもっとも、無二の親友に渡したので、$n今は手元にないんだが…",
-  "en": "",
+  "en": "No, the thing is... I don't know anything about my origins. Not even my real name.$nThat bracelet's my only clue to finding my parents. I gave it to my closest friend, though, so I don't have it anymore...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:4",
   "offset": 646,
   "jp": "ほう、そうでございましたか。$n腕輪の特徴など、詳しく教えて頂けますか？$n当店では、ご注文に応じて作っておりますので、",
-  "en": "",
+  "en": "Ah, is that so? Might I ask you to tell me about the bracelet's features in detail? At our shop, every piece is made to order,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:5",
   "offset": 762,
   "jp": "特徴がわかれば、注文されたお客様と日付くらいは、$nお調べできると思います。",
-  "en": "",
+  "en": "so if I know its features, I believe I can at least look up the customer who ordered it, and the date.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:6",
   "offset": 836,
   "jp": "ほう、これなら資料を見るまでもありません。$n私の父が作ったものですが、$n特別なものだったので、よく覚えていますよ。",
-  "en": "",
+  "en": "Oh, for this one, I need not even look at the records. My father was the one who made it, but it was a special piece, so I remember it well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:7",
   "offset": 950,
   "jp": "え？",
-  "en": "",
+  "en": "What?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:8",
   "offset": 954,
   "jp": "マラカットのシード・エスタロット将軍が、$n恋人に贈るために一対で注文された腕輪です。$n$n将軍は、父の親友でした。ですから…$n父はそれはそれは丁寧に作っておりました。",
-  "en": "",
+  "en": "It is one of a pair of bracelets, ordered by General Cid Estarot of Maracatte as a gift for the woman he loved.$n$nThe general was a close friend of my father's. And so... Father made them with the very greatest care.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:9",
   "offset": 1118,
   "jp": "シード・エスタロット将軍…？",
-  "en": "",
+  "en": "General Cid Estarot...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:10",
   "offset": 1146,
   "jp": "はい、そうです。$nこの腕輪をあなた様がお持ちでしたら、$n将軍のご子息なのかもしれませんね。$nあのお方は、ガルート出身の恋人と結婚するために$nエスタロットの名を捨てたと伺っております。",
-  "en": "",
+  "en": "Yes, that is right. If you were the one who had this bracelet, sir, then you may well be the general's son. I have heard that he gave up the Estarot name in order to marry the woman he loved, who came from Garute.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:11",
   "offset": 1328,
   "jp": "マラカットの名家では、他国の人間との結婚は$n決して許される事ではなかったですからねえ。",
-  "en": "",
+  "en": "Among the great families of Maracatte, you see, marriage to someone from another country was never permitted.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:12",
   "offset": 1414,
   "jp": "それで、エスタロット家は…？",
-  "en": "",
+  "en": "And the Estarot family...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:13",
   "offset": 1442,
   "jp": "残念ながら…ほとんどの名家は、$nヤソンとの戦いで絶えてしまいました。$n$nエスタロット家の領地も、$nヤソンロベンの地になって久しいのです。",
-  "en": "",
+  "en": "I regret to say... most of the great families died out in the fighting with the Yason.$n$nThe lands of the Estarot family, too, have been part of Yason-Roven for a long time now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:14",
   "offset": 1578,
   "jp": "…そうか。",
-  "en": "",
+  "en": "...I see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:15",
   "offset": 1588,
   "jp": "それにしても、こんな巡り合わせがあるなんて…$n将軍とは…腕輪を取りにいらした後、$n一度もお目にかかっておりません。",
-  "en": "",
+  "en": "Still, to think that fate would bring about such a meeting... As for the general... I never saw him again after he came to collect the bracelets.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:16",
   "offset": 1702,
   "jp": "では、その恋人は？",
-  "en": "",
+  "en": "Then what about the woman he loved?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:17",
   "offset": 1720,
   "jp": "残念ながら…$nなにぶん私にとっても幼い頃の事なので。$nお役に立てなくてすみません。",
-  "en": "",
+  "en": "I regret to say... it was when I was very young myself, you see. I am sorry I cannot be of more help.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5167:18",
   "offset": 1802,
   "jp": "とんでもない。$n…ありがとう。",
-  "en": "",
+  "en": "Not at all. ...Thank you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

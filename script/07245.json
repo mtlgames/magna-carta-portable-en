@@ -3,18 +3,18 @@
   "id": "7245@20",
   "offset": 20,
   "jp": "これからは気楽にすごしましょ。",
-  "en": "",
+  "en": "Let's take it easy from now on, okay?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7245@9756",
   "offset": 9756,
   "jp": "これからは気楽にすごしましょ。",
-  "en": "",
+  "en": "Let's take it easy from now on, okay?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

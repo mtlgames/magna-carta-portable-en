@@ -3,176 +3,176 @@
   "id": "2175:0",
   "offset": 272,
   "jp": "あの時のように、油断はしないわ。",
-  "en": "",
+  "en": "I won't let my guard down. Not like that time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:1",
   "offset": 304,
   "jp": "…マラカットのエッセンド地方を知っているか？",
-  "en": "",
+  "en": "...Ya know the Essend region of Maracatte?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:2",
   "offset": 348,
   "jp": "あそこはマラカットなんかじゃない。$n我がヤソンの地。",
-  "en": "",
+  "en": "That's not Maracatte. That land belongs to the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:3",
   "offset": 400,
   "jp": "そこで、貴様はスチール・ハートを召喚し、$n人間を手当たり次第に殺した。$n…覚えているか？",
-  "en": "",
+  "en": "That's where ya summoned Steel Heart and slaughtered every human ya could get your hands on. ...Remember?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:4",
   "offset": 488,
   "jp": "あなたは、殺したヤソンをすべて覚えているの？",
-  "en": "",
+  "en": "Do you remember every Yason you've killed?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:5",
   "offset": 532,
   "jp": "…あの時…フェリシアが死んだ。$nスチール・ハートから村人を守ろうとして。",
-  "en": "",
+  "en": "...That day... Felicia died. Tryin' to protect the villagers from Steel Heart.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:6",
   "offset": 604,
   "jp": "俺は…彼女の片腕しか見つけられなかった…",
-  "en": "",
+  "en": "All I... all I ever found of her was one arm...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:7",
   "offset": 644,
   "jp": "あなた達がしてきた事も、$nそれほど変らないはずだけど。",
-  "en": "",
+  "en": "What you people have done is not so different.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:8",
   "offset": 698,
   "jp": "黙れぇ！！",
-  "en": "",
+  "en": "Shut your damn mouth!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:9",
   "offset": 708,
   "jp": "ハレン待って！　リースの様子が…",
-  "en": "",
+  "en": "Haren, wait! Something's wrong with Reith...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:10",
   "offset": 740,
   "jp": "うっ…うう…っ。",
-  "en": "",
+  "en": "Ngh... nngh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:11",
   "offset": 756,
   "jp": "…毒に冒されているのよ。",
-  "en": "",
+  "en": "...She's been poisoned.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:12",
   "offset": 780,
   "jp": "解毒剤を出せ。早くしろ！",
-  "en": "",
+  "en": "Hand over the antidote. Now, dammit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:13",
   "offset": 804,
   "jp": "敵を殺すための毒に、解毒剤を作ると思う？$nこの毒は、ヤソンには効かない。$nだから解毒剤はないの。",
-  "en": "",
+  "en": "Who makes an antidote for a poison meant to kill the enemy? This poison does not work on Yason. So there is no antidote.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:14",
   "offset": 900,
   "jp": "カリンツ…やめて…",
-  "en": "",
+  "en": "Calintz... stop...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:15",
   "offset": 918,
   "jp": "モンスター！？",
-  "en": "",
+  "en": "A monster!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:16",
   "offset": 932,
   "jp": "（これは…普通のモンスターじゃない…！$n　私の力では、従える事はできない…危険だわ）",
-  "en": "",
+  "en": "(This is... no ordinary monster...! I'm not powerful enough to control it... It's dangerous.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:17",
   "offset": 1016,
   "jp": "こいつ…いったいどこから…！？",
-  "en": "",
+  "en": "Where the hell... did this thing come from...!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:18",
   "offset": 1046,
   "jp": "…仕方ないわ。",
-  "en": "",
+  "en": "...No choice, then.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:19",
   "offset": 1060,
   "jp": "くっ、逃げるのか！",
-  "en": "",
+  "en": "Tch! Runnin' away, are ya!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:22",
   "offset": 1078,
   "jp": "＊＊このイベントは３Dが入るイベントですが、リソースの準備などの問題で制作が終わってないため、２D会話ウィンドウに臨時代替しておきました。",
-  "en": "",
+  "en": "**This event is meant to include 3D, but production is not finished due to resource preparation and other issues, so it has been temporarily replaced with 2D conversation windows.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2175:44",
   "offset": 1214,
   "jp": "……！！",
-  "en": "",
+  "en": "...!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

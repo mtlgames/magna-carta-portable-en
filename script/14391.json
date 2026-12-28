@@ -3,16 +3,16 @@
   "id": "14391:0",
   "offset": 32,
   "jp": "本気で戦え！　$n俺をバカにしているのか！",
-  "en": "",
+  "en": "Fight me for real! Are you making a fool of me!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14391:1",
   "offset": 72,
   "jp": "私は…そうか…$nそれなら、全力でお相手しよう。",
-  "en": "",
+  "en": "I... I see... In that case, I shall face you with all my strength.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,16 +3,16 @@
   "id": "16959:0",
   "offset": 32,
   "jp": "カリンツさんが何をしているのか知りたいのならば$nアグレイアン将軍に聞いた方が早いですよね。$n$nいまラエデ山の方に行く必要はないでしょう。",
-  "en": "",
+  "en": "If you want to know what Calintz-san is doing, it would be quicker to ask General Agreian, would it not?$n$nThere is no need to go toward Mt. Rhyde right now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16959:1",
   "offset": 168,
   "jp": "（アグレイアン将軍に会って、$n　カリンツがいまどうしてるのか聞きたい…）",
-  "en": "",
+  "en": "(I want to see General Agreian and ask him how Calintz is doing now...)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

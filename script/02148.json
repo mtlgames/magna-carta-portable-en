@@ -3,64 +3,64 @@
   "id": "2148:0",
   "offset": 104,
   "jp": "開けっ放しね、$nちょっと失礼していい？",
-  "en": "",
+  "en": "You left the door wide open, you know. Mind if I come in for a bit?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2148:1",
   "offset": 142,
   "jp": "あらカリンツ。$nなんだかいつもと違うわね。$nリースも目がはれてるし。",
-  "en": "",
+  "en": "Why, Calintz. You don't quite seem yourself, somehow. And Reith's eyes are all swollen, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2148:2",
   "offset": 210,
   "jp": "カリンツを誤解しないで。$nあなたを助けるために、力を尽くしたんだから。",
-  "en": "",
+  "en": "Don't get the wrong idea about Calintz. He did everything he could to save you, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2148:3",
   "offset": 280,
   "jp": "どうして…$n自分が殺したなんて嘘を…",
-  "en": "",
+  "en": "Why would he... lie and say he was the one who killed them...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2148:4",
   "offset": 316,
   "jp": "あなたに一日も早く$n現実に目を向けて欲しかったんじゃないかしら。$nもっと傷つく前に。$n大抵みんな、ヤソンに恨みがあるから。",
-  "en": "",
+  "en": "I wonder if he wanted you to face reality, and as soon as possible. Before you get hurt even more. Most of us here have some grudge against the Yason, you see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2148:5",
   "offset": 438,
   "jp": "わたしも…ヤソンのせいで傷付いたら…$n恨むようになるのかな？",
-  "en": "",
+  "en": "If I got hurt because of the Yason... would I start to hate them, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2148:6",
   "offset": 498,
   "jp": "リースにはそんな事が起こらないで欲しいわ。$nこんな思いをするのは、私達だけで十分。$n$nみんなの恨みが積み重なって…$nもうこの戦争は、$n話し合いでは止められなくなってしまった…",
-  "en": "",
+  "en": "I hope nothing like that ever happens to you, Reith. It's enough that we have to feel this way.$n$nThere's been so much hatred building up on both sides... We've reached the point where we can't end this war just by talking anymore...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2148:7",
   "offset": 672,
   "jp": "でも私は、いつかはこの戦いが$n終わると信じているわ。たとえ私にできる事が$nヤソンと戦う事しかないとしてもね。",
-  "en": "",
+  "en": "But I do believe this fighting will end someday. Even if the only thing I can do is fight the Yason, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

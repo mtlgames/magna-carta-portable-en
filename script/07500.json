@@ -3,90 +3,90 @@
   "id": "7500@40",
   "offset": 40,
   "jp": "紅の旋風の本部へ早く戻ろうぜ。",
-  "en": "",
+  "en": "Let's hurry on back to the Tears of Blood HQ.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7500@588",
   "offset": 588,
   "jp": "レハスの機嫌、悪くなきゃいいが…$n急いで会議室に行ってみよう。",
-  "en": "",
+  "en": "I just hope Lehas isn't in a bad mood... Let's hurry to the meeting room.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7500@1136",
   "offset": 1136,
   "jp": "ラエデ山南部には雷の遺跡もあり危険だ。$n急ごう。",
-  "en": "",
+  "en": "The south side of Mt. Rhyde is dangerous. The Lightning Ruins are there, too. Let's hurry.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7500@1684",
   "offset": 1684,
   "jp": "きっとリースさんは、$n雷の遺跡のどこかにいると思いますよ。$n早く探してみましょう。",
-  "en": "",
+  "en": "I'm sure Reith-san is somewhere in the Lightning Ruins. Let's hurry and look for her.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7500@2232",
   "offset": 2232,
   "jp": "リースの治療のために、$nアマバトに行かなければならないわ。",
-  "en": "",
+  "en": "We have to go to Amabat to get Reith treated.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7500@2780",
   "offset": 2780,
   "jp": "大巫女様にリースの事はお願いしたから、$n心配しないで大寺院の中でも$n見回ってみようか。",
-  "en": "",
+  "en": "We've left Reith in the Grand Priestess's care, so why don't we stop worrying and take a look around the Great Temple?",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7500@3328",
   "offset": 3328,
   "jp": "リースの治療が終わったみたいだから、$n早く病室に行ってみましょう。",
-  "en": "",
+  "en": "It looks like Reith's treatment is over, so let's hurry to the sickroom.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7500@3876",
   "offset": 3876,
   "jp": "アグレイアン将軍の部屋は$nアマバト大寺院の２階にあるわ。$n早く行ってみて。",
-  "en": "",
+  "en": "General Agreian's room is on the second floor of the Great Temple of Amabat. Hurry and go see him.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7500@4424",
   "offset": 4424,
   "jp": "早く２階にいるラドリンヌ様に会いに行こう。",
-  "en": "",
+  "en": "Let's hurry and go see Ladrinne-sama on the second floor.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7500@4972",
   "offset": 4972,
   "jp": "レハスに通信機でいまの状況を$n報告しておかないとな。",
-  "en": "",
+  "en": "We'd better report our situation to Lehas over the communicator.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

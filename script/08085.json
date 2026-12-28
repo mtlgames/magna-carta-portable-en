@@ -3,40 +3,40 @@
   "id": "8085:0",
   "offset": 68,
   "jp": "あ、それはね。$n森のあちこちにある結界を保つためのものだよ。",
-  "en": "",
+  "en": "Oh, that? That's what keeps up the barriers all over the woods.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8085:1",
   "offset": 128,
   "jp": "へぇ、そうなんだ。不思議だな。$nぜんぶ、同じ道に見えるのか。",
-  "en": "",
+  "en": "Huh, is that right? That's weird. So it makes all the paths look the same?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8085:2",
   "offset": 188,
   "jp": "これのおかげで、風月林には敵が入って$nこれないんだ。",
-  "en": "",
+  "en": "Thanks to this, enemies can't get into Fuget Woods.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8085:3",
   "offset": 240,
   "jp": "じゃあ、その神器が盗まれたりしないように、$n守らなくちゃな。",
-  "en": "",
+  "en": "Then you've got to protect that Sacred Relic, so nobody steals it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8085:4",
   "offset": 300,
   "jp": "当たり前じゃないか。$nだから、みんな交代で守ってるんだ。",
-  "en": "",
+  "en": "Well, of course. That's why we all take turns guarding it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

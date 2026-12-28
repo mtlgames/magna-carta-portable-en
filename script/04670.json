@@ -3,18 +3,18 @@
   "id": "4670@12",
   "offset": 12,
   "jp": "流星道場・初伝",
-  "en": "",
+  "en": "Ryusei Dojo: Beginner",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "4670@316",
   "offset": 316,
   "jp": "流星道場、初伝のクリア条件は$n道場の師範代に勝つ事です。$n流星一光流・改は剣術ですので$n剣術を使うキャラクターだけ$n選択可能になります。",
-  "en": "",
+  "en": "To clear the Beginner rank of the Ryusei Dojo, you must defeat the dojo's assistant instructor. Ryusei Ikko Kai is a sword style, so only characters who use swords can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

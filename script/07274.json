@@ -3,18 +3,18 @@
   "id": "7274@20",
   "offset": 20,
   "jp": "元気かね？",
-  "en": "",
+  "en": "Keeping well, are you?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7274@9756",
   "offset": 9756,
   "jp": "元気かね？",
-  "en": "",
+  "en": "Keeping well, are you?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

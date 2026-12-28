@@ -3,48 +3,48 @@
   "id": "2130:0",
   "offset": 80,
   "jp": "紅の旋風か。$nちょうどいい、頼みたい事がある。",
-  "en": "",
+  "en": "The Tears of Blood, is it? Good timing. There is something I want to ask of you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2130:1",
   "offset": 126,
   "jp": "何か？",
-  "en": "",
+  "en": "What is it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2130:2",
   "offset": 132,
   "jp": "兵士の治療のため、アマバトから$n腕のいい巫者を送ったというのだが、$n到着がかなり遅れているのだ。$n森で化け物にでも出くわして、$nてこずっているのかもしれん。",
-  "en": "",
+  "en": "Amabat says it has sent a skilled Priest to treat our soldiers, but he is very late in arriving. He may have run into some beast in the woods and be having a hard time of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2130:3",
   "offset": 288,
   "jp": "あのカンの嵐以来、$nモンスターが各地で暴れていると聞いて、$nなにやら胸騒ぎがしてな。",
-  "en": "",
+  "en": "Since that Chi storm, I hear monsters have been running wild all over. I have a bad feeling about this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2130:4",
   "offset": 372,
   "jp": "では、レスターの森へ$n巫者をお迎えに行けばよろしいのでしょうか？",
-  "en": "",
+  "en": "Then you'd like us to go to Lester Woods and meet the Priest?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2130:5",
   "offset": 436,
   "jp": "すまないが、頼む。 ",
-  "en": "",
+  "en": "Sorry to trouble you, but please do. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

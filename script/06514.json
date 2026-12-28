@@ -3,64 +3,64 @@
   "id": "6514:0",
   "offset": 104,
   "jp": "…だから、マグナカルタは、$nその力に相応しい者だけが、持つべきなんだ。",
-  "en": "",
+  "en": "...And that is why only one who is worthy of its power should hold the Magna Carta.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6514:1",
   "offset": 174,
   "jp": "使いようによっては、世界を滅ぼして$nしまうほどの、すさまじい力だからな。$n$n言わば、救援の光にも、$n破壊の闇にもなれるんだよ。",
-  "en": "",
+  "en": "You see, the Magna Carta is so powerful that, depending on how it's used, it could destroy the whole world.$n$nYou might say it can become either the Light of Salvation or the Darkness of Destruction.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6514:2",
   "offset": 300,
   "jp": "マグナカルタって、どんな形ですか？",
-  "en": "",
+  "en": "What does the Magna Carta look like?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6514:3",
   "offset": 334,
   "jp": "はは、私も見た事がないから、よくわからんな。 ",
-  "en": "",
+  "en": "Ha ha, I've never seen it myself, so I couldn't rightly say. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6514:4",
   "offset": 379,
   "jp": "マグナカルタさえあれば、$nこの村を守れるのになぁ。",
-  "en": "",
+  "en": "If only we had the Magna Carta, we could protect this village.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6514:5",
   "offset": 429,
   "jp": "はは、偉いな。 そう、私達の大切な村を、$n守ろうとするその心を、$nいつまでも忘れないでおくれ。",
-  "en": "",
+  "en": "Ha ha, good for you. Yes, that wish to protect this precious village of ours... I hope you'll never, ever forget it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6514:6",
   "offset": 522,
   "jp": "さぁさぁ、お前達はもう家に帰りなさい。",
-  "en": "",
+  "en": "Now, now, it's time you children all went home.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6514:7",
   "offset": 560,
   "jp": "さて…君達は、$nこの老いぼれに何の用かね？",
-  "en": "",
+  "en": "Well now... what might you folks want with an old codger like me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

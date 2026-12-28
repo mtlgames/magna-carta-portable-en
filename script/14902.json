@@ -3,328 +3,328 @@
   "id": "14902:0",
   "offset": 500,
   "jp": "アジャ・ウィングは速いし便利だとは聞くけど、$n俺みたいな人間はどうせ乗る事も$nないだろうから確認しようがないね…",
-  "en": "",
+  "en": "They say flying with Aja Wing is fast and convenient, but a guy like me will probably never get the chance to find out...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:1",
   "offset": 612,
   "jp": "実は料金が高すぎるもんだから、$n近くで見た事さえなかったんだ。",
-  "en": "",
+  "en": "Truth is, the fares are so high I've never even seen one up close.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:2",
   "offset": 674,
   "jp": "俺らみたいな庶民で、$nアジャ・ウィングに乗ったやつぁ、いないだろうな。",
-  "en": "",
+  "en": "I bet there ain't a single one of us common folk who's ever ridden Aja Wing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:3",
   "offset": 744,
   "jp": "アジャ・ウィングの奴ら、態度がデカイんだよ。",
-  "en": "",
+  "en": "Those Aja Wing people sure are full of themselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:4",
   "offset": 788,
   "jp": "金がない人には横柄で、$n聞く耳持たないって態度なんだから。",
-  "en": "",
+  "en": "If you've got no money, they look down their noses at you and won't hear a word you say.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:6",
   "offset": 846,
   "jp": "傭兵の仕事を探してんなら、$n「赤い月の傭兵隊」を探してみたら？",
-  "en": "",
+  "en": "If you're after mercenary work, why not look for the 'Red Moon mercenaries'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:7",
   "offset": 908,
   "jp": "でも、性悪な人ばかりだから、$n後悔しないようにね。",
-  "en": "",
+  "en": "They're a nasty bunch, though, so don't come crying to me later.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:8",
   "offset": 958,
   "jp": "人間がどこまで悪くなれるかは、$nあいつらを見ればわかるよ。",
-  "en": "",
+  "en": "If you want to know how rotten people can get, just look at them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:9",
   "offset": 1016,
   "jp": "夫がこの前、バイエルに行ってきたんですが、$nすごい村だってはしゃいでました。",
-  "en": "",
+  "en": "My husband went to Bayer the other day, and he came home all excited about what an amazing village it is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:10",
   "offset": 1092,
   "jp": "えぇ、バイエルでは$n村全体が空に浮いているんですって。$nうちの主人がウソついてるんじゃないですよね？",
-  "en": "",
+  "en": "Yes, he says that in Bayer the whole village floats in the sky. My husband isn't telling me fibs, is he?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:11",
   "offset": 1192,
   "jp": "とにかく、主人が言うには、空いっぱいに$n浮いた村に、雪が降っている光景が、$nとても幻想的だったそうです。",
-  "en": "",
+  "en": "Anyway, according to him, the sight of snow falling on a village floating in that wide-open sky was simply magical.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:12",
   "offset": 1296,
   "jp": "あなたは、$nタヅマ将軍と一緒に戦った事ありますか？",
-  "en": "",
+  "en": "Have you ever fought alongside General Tazma?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:13",
   "offset": 1346,
   "jp": "うちの弟が、タヅマ将軍のもとにいるんです。$nタヅマ将軍はここノティアの出身ですから、$nここの人達はあの方の下で戦いたがるんです。",
-  "en": "",
+  "en": "My little brother serves under General Tazma. The general comes from right here in Notia, so people here all want to fight under him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:14",
   "offset": 1474,
   "jp": "タヅマ将軍、ちょっときびしすぎたりしませんか？$n弟が苦労してなければいいんだけど…",
-  "en": "",
+  "en": "Isn't General Tazma a little too strict? I just hope my brother isn't having a hard time of it...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:15",
   "offset": 1556,
   "jp": "うちのじいちゃんがね、$n年寄りのくせに傭兵に行くって騒いでんのよ。",
-  "en": "",
+  "en": "You know, my grandpa's making a fuss about going off to be a mercenary, at his age!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:16",
   "offset": 1622,
   "jp": "じいちゃんがバカな真似できないようにしなくちゃ。$nあんたらみたいな元気な若者もバタバタ死んでく$nご時世なのに、なに考えてんのかしら。",
-  "en": "",
+  "en": "I've got to stop Grandpa before he does something stupid. Healthy young people like you are dropping like flies these days, so what is he thinking?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:17",
   "offset": 1754,
   "jp": "このごろの傭兵隊のする仕事って$n危険すぎるでしょ？　ヤソンだけじゃなくて、$nモンスターまで相手にして…",
-  "en": "",
+  "en": "The work mercenaries do these days is way too dangerous, right? It's not just the Yason, they even have to fight monsters...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:18",
   "offset": 1856,
   "jp": "ワシが若い頃はアジャ・ウィングも$nあんなに多くなかったんじゃ。",
-  "en": "",
+  "en": "Back when I was young, there weren't nearly so many of those Aja Wing ships, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:19",
   "offset": 1918,
   "jp": "あったとすれば１隻や２隻ぐらい$nだったんじゃがのう。",
-  "en": "",
+  "en": "If there were any at all, it was just one or two of 'em, y'see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:20",
   "offset": 1970,
   "jp": "戦争で稼いでいるんじゃよ。 $nこの物騒な世の中じゃ旅行はあまりにも$n危なくて乗る輩も少ないからのぅ。",
-  "en": "",
+  "en": "They're making their money off the war, they are. Traveling's far too dangerous these days, so precious few folks take to the skies.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:21",
   "offset": 2069,
   "jp": "砂漠にあるという図書館のウワサは知っておるか？",
-  "en": "",
+  "en": "Have you heard the rumor about the library that's supposed to be in the desert?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:22",
   "offset": 2115,
   "jp": "砂漠なんぞに図書館なんてありはせんと$n思うのじゃが、なぜかそういうウワサが$nあるんじゃ。",
-  "en": "",
+  "en": "I don't believe there'd be a library out in the desert, of all places, but for some reason that's the rumor, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:23",
   "offset": 2203,
   "jp": "誰かが図書館の事を隱しているんだと$nワシはにらんでおる。",
-  "en": "",
+  "en": "I reckon somebody's hiding the truth about that library.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:24",
   "offset": 2259,
   "jp": "アグレイアン将軍の人柄は誰もが認めています。",
-  "en": "",
+  "en": "Everyone acknowledges General Agreian's fine character.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:25",
   "offset": 2303,
   "jp": "アマバト大寺院の中でもとっても有名なんです。",
-  "en": "",
+  "en": "He is very well known even within the Great Temple of Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:26",
   "offset": 2347,
   "jp": "本当に素晴らしい方ですわ。",
-  "en": "",
+  "en": "He truly is a wonderful man.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:27",
   "offset": 2373,
   "jp": "大巫女様は何かすごい計画を立てている$nそうですわ。",
-  "en": "",
+  "en": "They say the Grand Priestess has something extraordinary planned.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:28",
   "offset": 2423,
   "jp": "それが何かは誰も存じておりません。",
-  "en": "",
+  "en": "No one knows what it might be.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:29",
   "offset": 2457,
   "jp": "でも、私達には知らされるようです。$n一体なんなのでしょう？",
-  "en": "",
+  "en": "But it seems we are going to be told. Whatever could it be, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:30",
   "offset": 2515,
   "jp": "飛行艇にのりたーい！",
-  "en": "",
+  "en": "I wanna ride an airshiiip!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:31",
   "offset": 2535,
   "jp": "ボクは飛行艇のパイロットになるんだ。",
-  "en": "",
+  "en": "I'm gonna be an airship pilot.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:32",
   "offset": 2571,
   "jp": "そして世界の果てまで飛んでみたいんだ！　$nねぇねぇ、世界の果てってどうなってると思う？",
-  "en": "",
+  "en": "And I wanna fly all the way to the end of the world! Hey, hey, what do you think it's like at the end of the world?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:33",
   "offset": 2657,
   "jp": "おかあさんが知らない人とは$n話しちゃいけないって！",
-  "en": "",
+  "en": "Mommy says I'm not supposed to talk to strangers!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:34",
   "offset": 2707,
   "jp": "だからボク何もいわないんだ。",
-  "en": "",
+  "en": "So I'm not gonna say anything.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:35",
   "offset": 2735,
   "jp": "ワシがここノティアの工房の主人だ。",
-  "en": "",
+  "en": "I'm the one who runs this workshop here in Notia, m'boy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:36",
   "offset": 2769,
   "jp": "強力な装備が必要ならいつでも来な！",
-  "en": "",
+  "en": "If you need powerful equipment, come by anytime!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:37",
   "offset": 2803,
   "jp": "ノティアの工房",
-  "en": "",
+  "en": "Notia Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:38",
   "offset": 2817,
   "jp": "ガルートの首都$nノティアの工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Notia, the capital of Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:39",
   "offset": 2853,
   "jp": "あなた方の未来について占って$n差し上げましょうか。",
-  "en": "",
+  "en": "Shall I tell you what your future holds?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:40",
   "offset": 2903,
   "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
-  "en": "",
+  "en": "I pray that good fortune will be with you on the journey ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14902:41",
   "offset": 2965,
   "jp": "ノティアの占い屋",
-  "en": "",
+  "en": "Notia Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,432 +3,432 @@
   "id": "14901:0",
   "offset": 656,
   "jp": "ブロンクスさんは、わがレミエの誇りだよ。",
-  "en": "",
+  "en": "Bronx-san is the pride of our Remie.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:1",
   "offset": 696,
   "jp": "アマバトでも認められた優れた医者だ。",
-  "en": "",
+  "en": "He's a fine doctor, recognized even in Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:2",
   "offset": 732,
   "jp": "そういやたしか兄弟がいたはず。$nあれれ、双子だったかな？",
-  "en": "",
+  "en": "Come to think of it, I'm pretty sure he had a brother. Wait, were they twins?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:3",
   "offset": 788,
   "jp": "マラカット解放戦線は、$n光の園エモンを攻撃するチャンスをねらってるよ。",
-  "en": "",
+  "en": "The Maracatte Liberation Front is waiting for a chance to attack Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:4",
   "offset": 858,
   "jp": "国をうばわれたんだ。$nくやしい気持ちはよくわかるよ。",
-  "en": "",
+  "en": "They had their country stolen from them. I know all too well how bitter that must be.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:5",
   "offset": 910,
   "jp": "でも、憎んだところで問題は解決しないのに…",
-  "en": "",
+  "en": "But hating them won't solve anything...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:6",
   "offset": 952,
   "jp": "マラカット解放戦線の敵はヤソンのはずなのに、$nどうして光の園エモンを苦しめるんだろう…",
-  "en": "",
+  "en": "The Maracatte Liberation Front's enemy is supposed to be the Yason, so why do they torment Emon, Garden of Light...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:7",
   "offset": 1038,
   "jp": "解放戦線の奴らは、ひどいと思う。",
-  "en": "",
+  "en": "I think those Liberation Front people are awful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:8",
   "offset": 1070,
   "jp": "ヤソンと闘う勇気がないから、$n平和に暮らしてる奴らをいじめてるってわけさ。",
-  "en": "",
+  "en": "They don't have the guts to fight the Yason, so they pick on folks who are living in peace. That's all it is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:9",
   "offset": 1144,
   "jp": "ブロンクスさんは、$n本当に慈愛に満ちあふれた方です！",
-  "en": "",
+  "en": "Bronx-san is truly a man overflowing with compassion!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:10",
   "offset": 1196,
   "jp": "心から人々をなぐさめ、$n誠意を持って治療してくださる方です。",
-  "en": "",
+  "en": "He takes the time to comfort his patients and gives each one his very best care.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:11",
   "offset": 1256,
   "jp": "あの方のご兄弟も医者らしいのですが、$n同じく腕が立つと評判らしいですよ。",
-  "en": "",
+  "en": "I hear his brother is a doctor too, and that he's said to be just as skilled.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:12",
   "offset": 1328,
   "jp": "グランジュ商会について知ってますか？$n宝飾店なんですが…レミエの女の子達には$n楽園のような店ですよ。",
-  "en": "",
+  "en": "Do you know about the Grange Company? It's a jewelry shop... For the girls of Remie, it's like paradise.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:13",
   "offset": 1428,
   "jp": "だけど値段をみると一転して地獄になります。",
-  "en": "",
+  "en": "But one look at the prices, and it turns straight into hell.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:14",
   "offset": 1470,
   "jp": "美しい宝石細工品は、とほうもない値段で$n取引されてるんです。女の子がおこづかいで$n買えるような値段ではないのですよ。",
-  "en": "",
+  "en": "Beautiful jeweled pieces change hands there for outrageous prices. They're not the kind of prices a girl can pay with her allowance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:15",
   "offset": 1586,
   "jp": "この戦争で、もっとも被害を受けたのは、$nここマラカットです。",
-  "en": "",
+  "en": "It is here in Maracatte that this war has done the most damage.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:16",
   "offset": 1646,
   "jp": "私達は、たくさんの土地を失ったんですから。",
-  "en": "",
+  "en": "After all, we have lost so much of our land.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:17",
   "offset": 1688,
   "jp": "戦争はマラカットの領地内で起こってます。$nガルートもバイエルも、$nよその土地で戦争しているんです。",
-  "en": "",
+  "en": "The war is being fought inside Maracatte's territory. Garute and Bayer are both waging war on someone else's land.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:18",
   "offset": 1786,
   "jp": "マラカット解放戦線は、ひたすらヤソンと$n戦うために集まった人々なんだ。",
-  "en": "",
+  "en": "The Maracatte Liberation Front is made up of people who came together purely to fight the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:19",
   "offset": 1856,
   "jp": "しかし同じ人間だといっても、ヤソンの$n肩を持つと彼らの敵と見なされるから$n気を付けろ。",
-  "en": "",
+  "en": "But even if you're a fellow human, they'll count you as an enemy if you side with the Yason, so be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:20",
   "offset": 1942,
   "jp": "ある意味、光の園エモンこそ$n戦争に疲れ切ったこの大陸の中で、$n真の理想郷と言えるのではないだろうか？",
-  "en": "",
+  "en": "In a way, couldn't you say that Emon, Garden of Light is the one true utopia on this war-weary continent?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:21",
   "offset": 2042,
   "jp": "ワシはたまに思うんだ。$n光の園エモンこそが人間もヤソンも$n見習わなくてはいけない姿だと。",
-  "en": "",
+  "en": "Sometimes I think we could all learn a thing or two from Emon, Garden of Light. Humans and Yason alike, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:22",
   "offset": 2130,
   "jp": "人間とヤソンが共存する世界は本当に$n実現不可能な空想なんだろうか？",
-  "en": "",
+  "en": "Is a world where humans and Yason live side by side really just a fantasy that can never come true?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:23",
   "offset": 2196,
   "jp": "この戦争で勝利すれば、$n私達が夢見た世界が訪れるでしょうか？",
-  "en": "",
+  "en": "If we win this war, will the world we've dreamed of finally come?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:24",
   "offset": 2256,
   "jp": "平和で、それぞれ自分の場所があって…$nそういう世の中になって欲しいわ。",
-  "en": "",
+  "en": "A peaceful world, where everyone has a place of their own... I do hope it turns out that way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:26",
   "offset": 2326,
   "jp": "神器があれば、たくさんのカンを集める事も$n可能になるでしょう。",
-  "en": "",
+  "en": "With a Sacred Relic, it should be possible to gather a great deal of Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:27",
   "offset": 2388,
   "jp": "強力なカンをあやつれるようになるので、$nもっと強力な魔法や神力を修得する事も$nできるのです。",
-  "en": "",
+  "en": "Once you can control such powerful Chi, you can master even stronger magic and divine power.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:28",
   "offset": 2480,
   "jp": "人々が血まなこになって、$n神器を探す理由はそこにあるんです。",
-  "en": "",
+  "en": "That is the reason people search so frantically for Sacred Relics.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:29",
   "offset": 2540,
   "jp": "ブロンクスじいちゃんがボクのことを$n治してくれたんだ！",
-  "en": "",
+  "en": "Grandpa Bronx made me all better!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:30",
   "offset": 2594,
   "jp": "友達と遊んでる時にケガしたんだけどすぐに治してくれたんだ。",
-  "en": "",
+  "en": "I got hurt playing with my friends, but he fixed me up right away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:34",
   "offset": 2652,
   "jp": "ブロンクスじいちゃんはどんな人でも治すことが$nできるんだって！　すごいよね！！",
-  "en": "",
+  "en": "They say Grandpa Bronx can make anybody better! Isn't that amazing!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:31",
   "offset": 2730,
   "jp": "森で変なおじさん達をみたんだ。",
-  "en": "",
+  "en": "I saw some weird men in the woods.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:32",
   "offset": 2760,
   "jp": "からだに変な絵がかいてあったんだけど…",
-  "en": "",
+  "en": "They had weird pictures drawn on their bodies...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:33",
   "offset": 2798,
   "jp": "わるいひとかな？",
-  "en": "",
+  "en": "Are they bad people?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:35",
   "offset": 2814,
   "jp": "グランジュ宝石商でございます。",
-  "en": "",
+  "en": "This is Grange Jewelers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:36",
   "offset": 2844,
   "jp": "当店ではおもに宝石を扱っております。",
-  "en": "",
+  "en": "Our shop deals mainly in jewels.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:37",
   "offset": 2880,
   "jp": "どうぞ、ごゆっくりなさって下さい。",
-  "en": "",
+  "en": "Please, take your time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:38",
   "offset": 2914,
   "jp": "レミエへようこそ！$nどんな道具をお求めですか？",
-  "en": "",
+  "en": "Welcome to Remie! What sort of items are you looking for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:39",
   "offset": 2960,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:40",
   "offset": 3020,
   "jp": "いらっしゃいませ。$n自分がマラカットのレミエの装備屋です。",
-  "en": "",
+  "en": "Welcome. I run the equipment shop of Remie, in Maracatte.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:41",
   "offset": 3078,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:44",
   "offset": 3104,
   "jp": "あなた方の行く末を、占ってさしあげます。",
-  "en": "",
+  "en": "I shall tell you what lies ahead of you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:45",
   "offset": 3144,
   "jp": "強力な装備が欲しければ、いつでも来な。",
-  "en": "",
+  "en": "If you want powerful equipment, come by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:46",
   "offset": 3182,
   "jp": "ワシがレミエの工房の主人じゃ。$nどんな装備がほしいんだ？",
-  "en": "",
+  "en": "I'm the owner of the Remie workshop, I am. What kind of equipment are ya after, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:47",
   "offset": 3238,
   "jp": "神の加護をお祈りします。",
-  "en": "",
+  "en": "I pray that the gods will protect you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:50",
   "offset": 3262,
   "jp": "マラカットのレミエの道具屋",
-  "en": "",
+  "en": "Item Shop of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:51",
   "offset": 3288,
   "jp": "レミエの道具屋",
-  "en": "",
+  "en": "Remie Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:52",
   "offset": 3302,
   "jp": "マラカットのレミエの装備屋",
-  "en": "",
+  "en": "Equipment Shop of Remie in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:53",
   "offset": 3328,
   "jp": "レミエの装備屋",
-  "en": "",
+  "en": "Remie Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:54",
   "offset": 3342,
   "jp": "レミエの占い屋",
-  "en": "",
+  "en": "Remie Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:55",
   "offset": 3356,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:56",
   "offset": 3374,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:57",
   "offset": 3398,
   "jp": "レミエの工房",
-  "en": "",
+  "en": "Remie Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14901:58",
   "offset": 3410,
   "jp": "レミエの工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Remie",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

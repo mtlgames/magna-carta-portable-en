@@ -3,88 +3,88 @@
   "id": "5615:0",
   "offset": 140,
   "jp": "北氷原か…八英雄の遠征時代までさかのぼって$n気候や地形の変化について調べているところだが、$nあの辺りで急激な変化があったようだ。",
-  "en": "",
+  "en": "The North Icefield... I have been looking into changes in its climate and terrain, going back to the days of the Eight Heroes' expedition. It seems that area went through some sudden change.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:1",
   "offset": 268,
   "jp": "回顧録にも同じような内容があったから、$n間違いないだろう。",
-  "en": "",
+  "en": "The memoir said much the same thing. There's no doubt about it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:2",
   "offset": 326,
   "jp": "そうか。北氷原へ行くとなると、$nアジャ・ウィングも利用できないぞ。$n天候が悪すぎるんだ。万全の準備を整えてほしい。",
-  "en": "",
+  "en": "I see. If you are going to the North Icefield, you won't be able to use Aja Wing, either. The weather is far too bad. I want you to be fully prepared.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:3",
   "offset": 440,
   "jp": "わかった。また連絡する。",
-  "en": "",
+  "en": "Got it. I'll contact you again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:4",
   "offset": 464,
   "jp": "しかし、時期が悪いな。$n君達には、連合軍から、$n大祈願祭の護衛命令が出るかもしれない。",
-  "en": "",
+  "en": "The timing is bad, though. The Alliance may order you to serve as escorts for the Great Prayer Festival.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:5",
   "offset": 550,
   "jp": "大祈願祭があるのか？ $nこんな時に？",
-  "en": "",
+  "en": "They're holding the Great Prayer Festival? At a time like this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:6",
   "offset": 585,
   "jp": "母上が強く望んでおられるのでな…$n私としてもどうする事もできない。$n何事もなければいいのだが。",
-  "en": "",
+  "en": "Mother has her heart set on it... Even I cannot dissuade her. I only hope all goes well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:7",
   "offset": 679,
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:8",
   "offset": 687,
   "jp": "君は、山の欠片を探し出す事を優先してくれ。$n連合軍には、私から連絡しておこう。",
-  "en": "",
+  "en": "Please make finding the Mountain Fragment your priority. I will let the Alliance know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:9",
   "offset": 765,
   "jp": "わかった。",
-  "en": "",
+  "en": "Got it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5615:10",
   "offset": 775,
   "jp": "では、幸運を祈る。",
-  "en": "",
+  "en": "Then I wish you good luck.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,56 +3,56 @@
   "id": "8272:0",
   "offset": 92,
   "jp": "さて、飛行艇での旅も終わったし、$nそろそろアレックスのじいちゃんを$nお連れしに行こうか？",
-  "en": "",
+  "en": "Well, that's our airship ride done. Whaddya say we go pick up ol' Gramps Alex?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8272:1",
   "offset": 180,
   "jp": "はっは、ハレンがそう言うと、$nなぜかアレックスさんを$n誘拐しようっていう風に聞こえるな。",
-  "en": "",
+  "en": "Ha ha, when you say it, Haren, for some reason it sounds like we're off to kidnap Alex-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8272:2",
   "offset": 268,
   "jp": "クリス、このヤロウ！",
-  "en": "",
+  "en": "Chris, you bastard!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8272:3",
   "offset": 288,
   "jp": "ハハ、冗談だよ。怒るなって。",
-  "en": "",
+  "en": "Ha ha, I'm only joking. Don't get angry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8272:4",
   "offset": 316,
   "jp": "てめえ、覚えてろよ。",
-  "en": "",
+  "en": "You're gonna pay for that, ya bastard!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8272:5",
   "offset": 336,
   "jp": "はいはい、その辺でやめなさい。$n$n$n私達の任務は、あくまでアレックスさんを$nアマバトまでお連れし、その間警護すること。$n$nケンカするためにノティアまで$n来たんじゃないでしょ。",
-  "en": "",
+  "en": "All right, you two, that's enough.$n$nOur mission is simply to escort Alex-san to Amabat and keep him safe on the way.$n$nWe didn't come all the way to Notia to fight with each other, now did we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8272:6",
   "offset": 510,
   "jp": "アレックスさんの所へ急ごう。",
-  "en": "",
+  "en": "Let's hurry to Alex-san's place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

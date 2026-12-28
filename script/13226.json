@@ -3,112 +3,112 @@
   "id": "13226:0",
   "offset": 176,
   "jp": "光の樹…",
-  "en": "",
+  "en": "The Tree of Light...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:1",
   "offset": 184,
   "jp": "なんなんだ、あれは…！？",
-  "en": "",
+  "en": "What... What is that thing!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:2",
   "offset": 208,
   "jp": "光の樹が、ビンディを介して$nヤソンからカンを吸収している。$nこれが…これが光の樹の正体だったのか。$n救援の光は遠い昔から、$nヤソンを糧にしてきたのか…！？　",
-  "en": "",
+  "en": "The Tree of Light is draining Chi from the Yason through their Vindhi. So this... this is what the Tree of Light really is. All this time, since the distant past, the Light of Salvation has been feeding on the Yason...!? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:3",
   "offset": 364,
   "jp": "そうか、リース…それでお前は…",
-  "en": "",
+  "en": "I see, Reith... So that's why you...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:4",
   "offset": 394,
   "jp": "お願い…わたしの代わりに$n…光の樹を…壊して…",
-  "en": "",
+  "en": "Please... Take my place... Destroy... the Tree of Light...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:6",
   "offset": 440,
   "jp": "ここは敵の本拠地だ。$n敵を全滅させても他の箇所を行き来したら、$n奴らいくらでも沸いてくるぜ。",
-  "en": "",
+  "en": "This is the enemy's home base. Even if we wipe them all out, they'll just keep swarming back if we go running around to other places.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:7",
   "offset": 532,
   "jp": "片っ端からぶっ飛ばせばいいんでしょ？$nやってやろうじゃん！",
-  "en": "",
+  "en": "So we just have to send every last one of 'em flying, right? Let's do it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:8",
   "offset": 590,
   "jp": "わかってると思うけど、$nここで最後の身支度を済ませないと、$n後から気づいた時にはもう手遅れよ。",
-  "en": "",
+  "en": "I'm sure you know this, but we need to make our final preparations here. If we realize later that we've forgotten something, it'll be too late.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:9",
   "offset": 684,
   "jp": "やだなぁ、最後の身支度なんて…$nまるで死に装束みたいだよ。",
-  "en": "",
+  "en": "Our final preparations...? Oh, come now. You make it sound like we're dressing for our own funerals.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:10",
   "offset": 742,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:11",
   "offset": 746,
   "jp": "今回だけは変なこと言わないで。$nほら、マヤも怒ってるじゃないの。",
-  "en": "",
+  "en": "No weird jokes, just this once. Look, you've even made Maya mad.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:12",
   "offset": 810,
   "jp": "そうですよ、クリスさん。$nさあ、行きましょう！",
-  "en": "",
+  "en": "She's right, Chris-san. Now, let's go!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:13",
   "offset": 856,
   "jp": "行こう。カリンツ。",
-  "en": "",
+  "en": "Let's go, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13226:14",
   "offset": 874,
   "jp": "ああ。待ってろよ…ヒューゴ！",
-  "en": "",
+  "en": "Yeah. Just you wait... Hugo!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

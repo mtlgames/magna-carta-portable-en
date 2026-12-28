@@ -21,40 +21,40 @@
   "id": "11099:2",
   "offset": 94,
   "jp": "こいつ…まともじゃないな？",
-  "en": "",
+  "en": "This guy... He's not right in the head, is he?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11099:3",
   "offset": 120,
   "jp": "ふん…死んじまったら、まともも何も関係ないさ。",
-  "en": "",
+  "en": "Hmph... Once you're dead, being right in the head doesn't matter one bit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11099:4",
   "offset": 166,
   "jp": "な、なんだ？",
-  "en": "",
+  "en": "Wh-what's that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11099:5",
   "offset": 178,
   "jp": "ま、まさか…信じられん！",
-  "en": "",
+  "en": "N-no way... I can't believe it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11099:6",
   "offset": 202,
   "jp": "フェ、フェニックス！",
-  "en": "",
+  "en": "A Ph-Phoenix!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

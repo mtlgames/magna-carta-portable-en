@@ -3,120 +3,120 @@
   "id": "13606:0",
   "offset": 188,
   "jp": "アグレイアンが差し向けたのでしょう。$n大寺院から逃げた時、$n尾行されたのかもしれません。 ",
-  "en": "",
+  "en": "Agreian must have sent them. Perhaps we were followed when we fled the Great Temple. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:1",
   "offset": 277,
   "jp": "力ずくで突破するかい？",
-  "en": "",
+  "en": "So, do we force our way through?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:2",
   "offset": 299,
   "jp": "当たり前だ。",
-  "en": "",
+  "en": "Damn right we do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:3",
   "offset": 311,
   "jp": "待って。$n私達に注意を引きつけておかないと。$nエモンの人達に被害が出てはいけないわ。",
-  "en": "",
+  "en": "Wait. We need to keep their attention on us. We can't let any harm come to the people of Emon, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:4",
   "offset": 395,
   "jp": "じゃあ、先に数人が大巫女と共に裏門から脱出だ。$n残りがおとりになって、連合軍をおびき寄せ、$n始末する。この作戦しかねぇだろ。",
-  "en": "",
+  "en": "Then a few of us bust out the back gate first, with the Grand Priestess. The rest play decoy, lure the Alliance in and finish 'em off. Ain't no other way to do it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:5",
   "offset": 519,
   "jp": "同感。アゼル、ジャスティーナ、エオニス、$nそれにマヤは、$nラドリンヌ様を連れて先に脱出しろ。",
-  "en": "",
+  "en": "I'm with you there. Azel, Justina, Eonis, and Maya too. You take Ladrinne-sama and get out first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:6",
   "offset": 611,
   "jp": "俺とハレン、リアンナで、$n連合軍の注意をひきつけておく。",
-  "en": "",
+  "en": "Haren, Rianna and I will keep the Alliance's attention on us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:7",
   "offset": 667,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:8",
   "offset": 671,
   "jp": "そんな可愛い目でにらんでもダメだよ、お姫様。$n危険すぎるからね。$n無事に脱出できたら、アスティネ湖で会おうな。",
-  "en": "",
+  "en": "Glaring at me with those adorable eyes won't work, princess. It's far too dangerous. Once we've all made it out safely, let's meet at Lake Astine, hmm?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:9",
   "offset": 781,
   "jp": "じゃあ、わたしは？",
-  "en": "",
+  "en": "Then what about me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:10",
   "offset": 799,
   "jp": "お嬢さんは、この戦いとは関係ない。$n勝手にすれば？",
-  "en": "",
+  "en": "This battle has nothing to do with you, young lady. Why not do as you like?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:11",
   "offset": 849,
   "jp": "どうして！？　",
-  "en": "",
+  "en": "Why!? ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:12",
   "offset": 863,
   "jp": "勝手にやってよ、手伝いでもなんでもさ。$nたとえば、カリンツに俺達の事を伝えるとか。$nここに帰ってきたら、つかまっちまうだろ？",
-  "en": "",
+  "en": "I mean do whatever you like. Lend a hand, or anything else. You could go and tell Calintz about us, for instance. If he comes back here, he'll get himself caught, won't he?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:13",
   "offset": 987,
   "jp": "わかった。必ず伝えるわ。",
-  "en": "",
+  "en": "Okay. I'll tell him, I promise.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13606:14",
   "offset": 1011,
   "jp": "じゃあ、出発しましょう。",
-  "en": "",
+  "en": "Well then, let's be off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

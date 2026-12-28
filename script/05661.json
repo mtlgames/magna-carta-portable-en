@@ -3,16 +3,16 @@
   "id": "5661:0",
   "offset": 32,
   "jp": "リースが飛び出してったけど、何かあったの？",
-  "en": "",
+  "en": "Reith just went running out of here. Did something happen?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5661:1",
   "offset": 74,
   "jp": "あとで説明します。$nとにかく、リースさんを探しましょう！",
-  "en": "",
+  "en": "I'll explain later. Right now, we have to find Reith-san!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

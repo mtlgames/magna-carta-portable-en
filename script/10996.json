@@ -3,24 +3,24 @@
   "id": "10996:0",
   "offset": 44,
   "jp": "『カリンツパーティー』と『リースパーティー』の、$nどちらでプレイを続けますか？",
-  "en": "",
+  "en": "Which party will you continue with, 'Calintz's Party' or 'Reith's Party'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10996:1",
   "offset": 122,
   "jp": "カリンツパーティー",
-  "en": "",
+  "en": "Calintz's Party",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10996:2",
   "offset": 140,
   "jp": "リースパーティー",
-  "en": "",
+  "en": "Reith's Party",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

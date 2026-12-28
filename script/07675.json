@@ -3,40 +3,40 @@
   "id": "7675:0",
   "offset": 68,
   "jp": "アグレイアン将軍からご命令頂きました。$nアジャ・ウィングのパイロットです。$nバイルックスまで、お供いたします。",
-  "en": "",
+  "en": "I have orders from General Agreian. I am your Aja Wing pilot. I will be taking you as far as Bairux.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7675:1",
   "offset": 178,
   "jp": "やっぱ権力っていいね～。$nあのバカ高いアジャ・ウィングに$nタダで乗れるとはな～。",
-  "en": "",
+  "en": "Power really is a wonderful thing. To think we get to ride that ridiculously expensive Aja Wing for free.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7675:2",
   "offset": 258,
   "jp": "まぁ、やはりアジャ・ウィングの方が$nロスティ２８号よりは安全じゃねえかな。$n高い分の価値はあるだろう。",
-  "en": "",
+  "en": "Well, I guess the Aja Wing's gotta be safer than the Rosti 28. You get what ya pay for.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7675:3",
   "offset": 360,
   "jp": "何だと！　ロスティ２８号はあの険しい$nエントレス砂漠と北氷原も通過したぜ！$nアジャ・ウィングなんかに負けるもんか！",
-  "en": "",
+  "en": "What was that!? The Rosti 28 has made it across the harsh Entress Desert and the North Icefield, too! It'll never lose to some Aja Wing!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7675:4",
   "offset": 474,
   "jp": "さあ、落ち着いて。$n早くアジャ・ウィングに乗って、$n浮遊城まで行きましょう。",
-  "en": "",
+  "en": "Now, now, please calm down. Let's hurry aboard the Aja Wing and go to the Floating Castle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

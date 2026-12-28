@@ -3,104 +3,104 @@
   "id": "1973:0",
   "offset": 164,
   "jp": "うう…$nや、やはりウワサどおり…強い…な。",
-  "en": "",
+  "en": "Ughh... S-so the rumors were true... You are... strong...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:1",
   "offset": 206,
   "jp": "待って！　手当てしなきゃ…！$n死んじゃう！",
-  "en": "",
+  "en": "Wait! We have to treat his wounds...! He'll die!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:2",
   "offset": 248,
   "jp": "やめろ！$nこいつらはヤソンだ。敵を助けようなんて…$n何のために、戦ったと思っているんだ？",
-  "en": "",
+  "en": "Stop! They're Yason. Trying to save the enemy... What do you think we fought them for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:3",
   "offset": 336,
   "jp": "カリンツ…",
-  "en": "",
+  "en": "Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:4",
   "offset": 346,
   "jp": "君が記憶を失ったのだって、$nこいつらに襲われたからだろ？$nそれでも、まだそんな事を言っているのか？",
-  "en": "",
+  "en": "They're the ones who attacked you. That's how you lost your memories, isn't it? And you can still say that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:5",
   "offset": 444,
   "jp": "でも…",
-  "en": "",
+  "en": "But...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:6",
   "offset": 450,
   "jp": "クッ…薄汚い人間の同情など…$nこっちから願い下げだ…ううっ…",
-  "en": "",
+  "en": "Ngh... The pity of filthy humans... is the last thing I want... Urgh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:7",
   "offset": 510,
   "jp": "聞いたか！$n奴らだって望んでなんかいない。",
-  "en": "",
+  "en": "Hear that!? They don't want it either.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:8",
   "offset": 552,
   "jp": "…ごめん。",
-  "en": "",
+  "en": "...I'm sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:9",
   "offset": 562,
   "jp": "記憶を失って混乱してるからだろうが…いいか？$nヤソンだけは信じるな！",
-  "en": "",
+  "en": "I know you're confused from losing your memories, but... listen. Whatever you do, never trust a Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:10",
   "offset": 630,
   "jp": "俺は…$n俺はそれで、死ぬほど後悔したんだ。",
-  "en": "",
+  "en": "I... I trusted one once. I've never regretted anything more in my life.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:11",
   "offset": 672,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1973:12",
   "offset": 676,
   "jp": "いまは理解できないかもしれない。$nだが、記憶を取り戻せば、$n君にもすぐわかるだろう。",
-  "en": "",
+  "en": "You may not understand it now. But once you get your memories back, you'll see it soon enough.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

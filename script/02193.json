@@ -3,136 +3,136 @@
   "id": "2193:0",
   "offset": 212,
   "jp": "ラドリンヌ様。",
-  "en": "",
+  "en": "Ladrinne-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:1",
   "offset": 226,
   "jp": "お嬢さんは無事ですよ。$nたいしたケガではなかったわ。",
-  "en": "",
+  "en": "The young lady is safe. Her injuries were nothing serious.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:2",
   "offset": 278,
   "jp": "そう…ですか？$n毒にやられて、危険な状態だったのですが。",
-  "en": "",
+  "en": "Is... that so? She'd been poisoned. She was in real danger.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:3",
   "offset": 334,
   "jp": "おかしいですね。$n体にはまったく、毒気がありませんでしたよ。",
-  "en": "",
+  "en": "How strange. There was no trace of poison in her body at all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:4",
   "offset": 394,
   "jp": "しかし、間違いなく…",
-  "en": "",
+  "en": "But I'm certain she was...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:5",
   "offset": 414,
   "jp": "まれに、自らの神力で治癒する例があります。$n彼女もそうでしょう。一般人にしては、$n驚くほど強い神力の持ち主ですから。",
-  "en": "",
+  "en": "There are rare cases of people healing themselves with their own divine power. It must be so with her as well. For an ordinary person, she possesses astonishingly strong divine power.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:6",
   "offset": 530,
   "jp": "えっ！？　…彼女は巫女ではないのですか？$n記憶を失ってはいましたが、$n神力で私を治癒してくれたのです。$nてっきり、大魔法作戦に参加した巫女だとばかり…",
-  "en": "",
+  "en": "What!? ...She isn't a priestess? She'd lost her memory, but she healed me with divine power. I was sure she was one of the priestesses who took part in the great magic operation...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:7",
   "offset": 680,
   "jp": "では、ヤソンロベンで出会ったのですね？$nあの作戦に参加した巫女や巫者の事なら、$nすべて覚えています。私が直接選んだのですから。",
-  "en": "",
+  "en": "Then you met her in Yason-Roven, did you? I remember every priestess and priest who took part in that operation. I chose them myself, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:8",
   "offset": 806,
   "jp": "でも、あのお嬢さんは初めて見る顔よ。$nアマバトの巫女ではありませんね。",
-  "en": "",
+  "en": "But I have never seen that young lady's face before. She is not a priestess of Amabat.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:9",
   "offset": 876,
   "jp": "そうですか…$nでは、彼女は一体…？",
-  "en": "",
+  "en": "I see... Then who is she...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:10",
   "offset": 910,
   "jp": "答えは、彼女の失った記憶の中にあります。$n治療すればわかるはずですよ。",
-  "en": "",
+  "en": "The answer lies within the memories she has lost. We should learn it once she is treated.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:11",
   "offset": 980,
   "jp": "治せるのですか？",
-  "en": "",
+  "en": "Can she be cured?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:12",
   "offset": 996,
   "jp": "もちろんです。ただ…$n記憶の治療は私の専門ではないの。$n腕のいい専門の巫者を紹介しましょう。$nくわしい話は後にして…$n早くお嬢さんに会っておあげなさい。$nもう目覚めているから。",
-  "en": "",
+  "en": "Of course. However... treating memory loss is not my specialty. I shall introduce you to a skilled Priest who specializes in it. We can discuss the details later... Now, go and see the young lady. She is already awake.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:13",
   "offset": 1172,
   "jp": "色々と、ありがとうございます。 ",
-  "en": "",
+  "en": "Thank you for everything. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:14",
   "offset": 1203,
   "jp": "そんな気遣い、なんだかあなたらしくないわ。$nあのお嬢さんの事、ずいぶんお気に召したようね。",
-  "en": "",
+  "en": "It is rather unlike you to fuss over someone like this. You seem to have grown quite fond of that young lady.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:15",
   "offset": 1293,
   "jp": "いえ…命の恩人というだけで、$n他意はありません。",
-  "en": "",
+  "en": "No... She saved my life, that's all. There's nothing more to it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2193:16",
   "offset": 1341,
   "jp": "ふふ、そうなのね。",
-  "en": "",
+  "en": "Heh... Is that so?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

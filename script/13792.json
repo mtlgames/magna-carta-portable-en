@@ -3,120 +3,120 @@
   "id": "13792:0",
   "offset": 188,
   "jp": "全ての戦線で、連合軍が勝利を収めております。",
-  "en": "",
+  "en": "The Alliance is winning on every front, sir.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:1",
   "offset": 232,
   "jp": "有力なヤソンの族長のほとんどが、$n前線を離れているようです。$n$n指揮官のいない軍隊など、$n烏合の衆に過ぎません。",
-  "en": "",
+  "en": "It appears that most of the powerful Yason chiefs have left the front lines.$n$nAn army without commanders is nothing but a disorderly mob.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:2",
   "offset": 344,
   "jp": "族長が、前線を離れたか…",
-  "en": "",
+  "en": "The chiefs have left the front, you say...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:4",
   "offset": 368,
   "jp": "はい、そうです。 ",
-  "en": "",
+  "en": "Yes, sir. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:5",
   "offset": 385,
   "jp": "未確認の情報ですが…$nヤソンの首都内部で、権力闘争が$n起きたという事であります。",
-  "en": "",
+  "en": "This is unconfirmed, but... we have word that a power struggle has broken out inside the Yason capital.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:6",
   "offset": 465,
   "jp": "ふっ、キャリアンも期待以上だな。",
-  "en": "",
+  "en": "Heh. Carian has done even better than I expected.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:7",
   "offset": 497,
   "jp": "は？　何とおっしゃいましたか？",
-  "en": "",
+  "en": "Sir? What did you say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:8",
   "offset": 527,
   "jp": "教えてやってもよいが… $nそのかわりに、お前は命を差し出す事になるぞ。$n聞くべきもののみ、聞くんだな。",
-  "en": "",
+  "en": "I wouldn't mind telling you... but in exchange, you would have to give up your life. Listen only to what you are meant to hear.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:9",
   "offset": 628,
   "jp": "は、はい。分かりました。",
-  "en": "",
+  "en": "Y-yes, sir. Understood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:10",
   "offset": 652,
   "jp": "兵士達も疲れているだろう。$n全軍の機動を中止する。$n$n現時点で、部隊別に、$n機動中止及び戦術警戒を命じる。",
-  "en": "",
+  "en": "The soldiers must be tired as well. All forces will halt their advance.$n$nAs of now, I order every unit to cease movement and stand on tactical alert.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:11",
   "offset": 758,
   "jp": "は？　しかし、$nあと一歩で勝利がつかめる状況です。$n兵士達の士気も高く、まだ十分…",
-  "en": "",
+  "en": "Sir? But victory is only one step away. The soldiers' morale is high, and we can still...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:12",
   "offset": 840,
   "jp": "うわわあっ！！",
-  "en": "",
+  "en": "Uwaaagh!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:13",
   "offset": 854,
   "jp": "全軍に命じる。機動中止及び戦術警戒。",
-  "en": "",
+  "en": "This is an order to all forces. Cease movement and stand on tactical alert.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:14",
   "offset": 890,
   "jp": "は、はいっ！　わかりました！",
-  "en": "",
+  "en": "Y-yes, sir! Understood!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13792:15",
   "offset": 918,
   "jp": "今回の勝利は…俺の立場を固めるだけで十分だ。$nヤソンには、まだまだやってもらう事があるからな。$nふふっ…",
-  "en": "",
+  "en": "As for this victory... it's enough if it secures my position. There is still a great deal I need the Yason to do for me, after all. Heh heh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

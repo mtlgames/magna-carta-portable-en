@@ -3,88 +3,88 @@
   "id": "5632:0",
   "offset": 140,
   "jp": "母上、ご無事ですか？",
-  "en": "",
+  "en": "Mother, are you unharmed?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:1",
   "offset": 160,
   "jp": "ええ。$n紅の旋風のみなさんが守ってくれたのよ。",
-  "en": "",
+  "en": "Yes. Everyone in the Tears of Blood protected me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:2",
   "offset": 206,
   "jp": "良かった…$nみんな、ご苦労だった。礼を言う。",
-  "en": "",
+  "en": "Thank goodness... Well done, all of you. You have my thanks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:3",
   "offset": 250,
   "jp": "それよりも、将軍、キャリアンは本物の$n大巫女様がここに向かう事を知っていました。$n私達でさえ知らなかった情報を。",
-  "en": "",
+  "en": "More importantly, General, Carian knew that the real Grand Priestess was on her way here. Not even we had been told that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:4",
   "offset": 362,
   "jp": "やはり…連合軍の中に内通者がいるのは、$n間違いないようですね。",
-  "en": "",
+  "en": "So it is as I thought... There can be no doubt that there is an informant within the Alliance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:5",
   "offset": 424,
   "jp": "現在、調査中です。$n必ず正体を暴いてみせますよ。",
-  "en": "",
+  "en": "We are investigating at this very moment. I will unmask the culprit without fail.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:6",
   "offset": 472,
   "jp": "みなさん、ありがとう。$n私の命を救ってくれたのは、みなさんです。",
-  "en": "",
+  "en": "Thank you, everyone. It was you who saved my life.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:7",
   "offset": 536,
   "jp": "ご無事で、本当になによりです。",
-  "en": "",
+  "en": "I am truly glad, above all else, that you are safe.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:8",
   "offset": 566,
   "jp": "大祈願祭を開くのに、$nこれほど大変な事になるなんて…",
-  "en": "",
+  "en": "To think that merely holding the Great Prayer Festival would become such an ordeal...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:9",
   "offset": 618,
   "jp": "連合軍がこの周辺を守ります。",
-  "en": "",
+  "en": "The Alliance will guard this area.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5632:10",
   "offset": 646,
   "jp": "大変でしょうけど、お願いしますね。$n私を信じてここまでついてきて頂いて、$n本当に感謝しています。",
-  "en": "",
+  "en": "I know that it will be hard, but I ask this of you. I am truly grateful to you all for trusting me and coming with me this far.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

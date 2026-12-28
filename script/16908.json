@@ -3,18 +3,18 @@
   "id": "16908@20",
   "offset": 20,
   "jp": "「天・気分は上々」と「天・動いてごらん」を$n合成すると「風・大脱走」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Celestial: Upbeat\" with \"Celestial: Move It\" makes \"Wind: Mass Escape\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16908@9756",
   "offset": 9756,
   "jp": "「天・気分は上々」と「天・動いてごらん」を$n合成すると「風・大脱走」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "",
+  "en": "Combining \"Celestial: Upbeat\" with \"Celestial: Move It\" makes \"Wind: Mass Escape\". If you have these Talismans, please try combining them.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

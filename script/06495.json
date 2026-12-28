@@ -3,168 +3,168 @@
   "id": "6495:0",
   "offset": 260,
   "jp": "ハレン、あなた宛に手紙が届いたんだけど…",
-  "en": "",
+  "en": "Haren, a letter came for you, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:1",
   "offset": 300,
   "jp": "手紙？　俺に？",
-  "en": "",
+  "en": "A letter? For me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:2",
   "offset": 314,
   "jp": "でも…その…差出人が…",
-  "en": "",
+  "en": "But... um... the sender is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:3",
   "offset": 336,
   "jp": "差出人が何だと？",
-  "en": "",
+  "en": "What about the sender?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:4",
   "offset": 352,
   "jp": "…フェリシアなの。",
-  "en": "",
+  "en": "...It's Felicia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:5",
   "offset": 370,
   "jp": "なにぃ！？",
-  "en": "",
+  "en": "What the hell!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:6",
   "offset": 380,
   "jp": "この手紙、無事あなたの元へ届きましたか？$nそれなら私達の仲は、まだ昔のままである証拠です。$n$nそして、あなたにこの手紙が届くのは$nきっと私達が出会ってから４年目になる日でしょう。",
-  "en": "",
+  "en": "Did this letter reach you safely? If so, it's proof that things between us are still just the way they used to be.$n$nAnd the day this letter reaches you should be the fourth anniversary of the day we met.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:7",
   "offset": 558,
   "jp": "あなたはガルートに、私はマラカットに、$n今はお互い忙しすぎて会う事もままならないけど…$n$nこの手紙が届く頃には$n一緒にいるかも知れませんね。$n$nそしたらこの手紙を見た私は、恥ずかしくて$n笑ってしまうかも知れないわ。",
-  "en": "",
+  "en": "You're in Garute and I'm in Maracatte, and right now we're both too busy to even see each other, but...$n$nBy the time this letter arrives, maybe we'll be together.$n$nIf we are, I might see this letter and laugh from embarrassment.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:8",
   "offset": 772,
   "jp": "でもあいかわらず離れ離れになっていて、$n自分の生活で忙しいかも知れませんね。$n$nそんな時に備えて未来のあなたに、$nこの手紙をお送りします。",
-  "en": "",
+  "en": "Or maybe we'll still be apart, each of us busy with our own lives.$n$nJust in case, I'm writing this letter to your future self.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:9",
   "offset": 910,
   "jp": "出会って４年目を記念して、私達が初めて出会った$nエレスティンでデートでもしませんか？$n$n実はそこに、私が隠しておいた$nプレゼントがあるの。$n$nあなたは面倒な事は嫌いだから、$n私より先に着いてプレゼントを探したりしないでしょうね。",
-  "en": "",
+  "en": "To celebrate four years since we met, why don't we go on a date in Erestine, where we first met?$n$nThe truth is, there's a present I've hidden there.$n$nYou hate anything that's a bother, so I don't suppose you'd get there before me and go looking for it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:10",
   "offset": 1138,
   "jp": "でも今度だけは私より先に来て下さい。$nあなたは約束の時間にはいつも遅れてくるけど、$n今度だけは遅れたら怒るからね。",
-  "en": "",
+  "en": "But just this once, please get there before me. You're always late for our dates, but if you're late this time, I'll be mad at you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:11",
   "offset": 1252,
   "jp": "聞いた事あるわ…ずっと前に。",
-  "en": "",
+  "en": "I heard about this... a long time ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:12",
   "offset": 1280,
   "jp": "フェリシアが、２年後のハレンに$n手紙を書いて送ったって。$n$n冗談にしか思わなかったけど…$nまさか本当に届くとは。",
-  "en": "",
+  "en": "Felicia told me she'd written a letter to the Haren of two years from now and sent it off.$n$nI thought she was joking, but... I never imagined it would actually arrive.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:13",
   "offset": 1392,
   "jp": "ふふ…あきれた話だぜ。$n自分がこの手紙を書いた数ヶ月後に死ぬとは、$n想像もできなかっただろう。",
-  "en": "",
+  "en": "Heh... Can ya believe it? Bet she never dreamed she'd be dead just a few months after writin' this letter.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:14",
   "offset": 1486,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:15",
   "offset": 1490,
   "jp": "エレスティンか…ドレン遺跡の近くだったな。$n…行ってみようか。",
-  "en": "",
+  "en": "Erestine... That's near the Dren Ruins. ...Want to go there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:16",
   "offset": 1552,
   "jp": "行ってどうするんだ？$n隠しといたプレゼントでも探しだすのか？$nムダな事だ。",
-  "en": "",
+  "en": "And do what? Dig up some present she hid? There ain't no point.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:17",
   "offset": 1626,
   "jp": "ねぇハレン、聞いて。",
-  "en": "",
+  "en": "Haren, listen to me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:18",
   "offset": 1646,
   "jp": "もう…この世にいない人の願いよ。$nそれも…最後の願い。$n聞いてあげてもいいんじゃない。",
-  "en": "",
+  "en": "She's... gone now, Haren. And this was her wish... her very last wish. Don't you think you could grant it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:19",
   "offset": 1732,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6495:20",
   "offset": 1736,
   "jp": "いってらっしゃい。",
-  "en": "",
+  "en": "Go on. We'll see you when you get back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

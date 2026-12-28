@@ -3,16 +3,16 @@
   "id": "7653:0",
   "offset": 32,
   "jp": "このままでは勝てないな。$n$n$n通信機でレハスに連絡をとるぞ！$n「氷の世界」が必要だ。",
-  "en": "",
+  "en": "We can't win like this.$n$nWe'll contact Lehas on the communicator! We need the \"World of Ice.\"",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7653:1",
   "offset": 116,
   "jp": "レハスさんが接続していないんです！",
-  "en": "",
+  "en": "Lehas-san isn't connected!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

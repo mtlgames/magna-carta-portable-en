@@ -3,24 +3,24 @@
   "id": "5351:0",
   "offset": 44,
   "jp": "ついに見つけましたね。",
-  "en": "",
+  "en": "We've found it at last.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5351:1",
   "offset": 66,
   "jp": "でもなんか、$nいや～な雰囲気になってきたぞ。",
-  "en": "",
+  "en": "But I'm getting a baaad feeling about this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5351:2",
   "offset": 110,
   "jp": "ふん、予想通りだな。",
-  "en": "",
+  "en": "Hmph. Just like I figured.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

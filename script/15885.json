@@ -3,16 +3,16 @@
   "id": "15885:0",
   "offset": 32,
   "jp": "【神学の不在について】$nなぜイフェリア大陸には神学の概念がないのか。$nそれにはいくつかの仮説が存在するが、$n確かな事は明らかにされていない。$nアマバトにだけ神学の影が薄く残っているが、$nこの大陸には本格的に神の存在を信じ、$n研究しようとする動きはないのである。",
-  "en": "",
+  "en": "'On the Absence of Theology'$nWhy is there no concept of theology on the continent of Efferia? Several hypotheses have been proposed, but no definitive answer has been found.$n$nAlthough faint traces of theology survive in Amabat alone, there is no serious movement anywhere on this continent to affirm the existence of gods and study them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15885:1",
   "offset": 292,
   "jp": "これは大移住時代の中で人間が失ってしまった、$n数多くの文化の中に含まれるものだと考えられる。$nあの深き暗い時の中で沈んでしまったのは、$n移民船と人間だけではなかったのである。$n信仰も他の文明の遺産と一緒に深淵の中へ沈み、$n歴史の彼方へと消えてしまったのである。$n実に残念な事である。",
-  "en": "",
+  "en": "Theology is thought to be one of the many aspects of human culture lost during the Age of the Great Migration. In those dark days, more than ships and their passengers sank beneath the waves.$n$nFaith, too, sank into the abyss alongside the other legacies of civilization and vanished into the distant past. A great loss indeed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

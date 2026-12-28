@@ -3,24 +3,24 @@
   "id": "5665:0",
   "offset": 44,
   "jp": "まあ、そんなことが…",
-  "en": "",
+  "en": "Oh, my... How terrible...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5665:1",
   "offset": 64,
   "jp": "ラドリンヌ様、$nリースさんの治療をお願いいたします。",
-  "en": "",
+  "en": "Ladrinne-sama, I ask that you please treat Reith-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5665:2",
   "offset": 116,
   "jp": "ええ。すぐに始めましょう。",
-  "en": "",
+  "en": "Of course. Let us begin right away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

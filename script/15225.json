@@ -3,17 +3,17 @@
   "id": "15225:0",
   "offset": 584,
   "jp": "光の園エモンと紅の旋風については、$nなんだか変なウワサばかりだ。",
-  "en": "",
+  "en": "All you hear about Emon, Garden of Light, and the Tears of Blood is one odd rumor after another.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:1",
   "offset": 648,
   "jp": "何者かがわざと$n変なウワサを流してるって気がするね。",
-  "en": "",
+  "en": "I get the feeling somebody's spreading odd rumors on purpose.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:2",
@@ -28,161 +28,161 @@
   "id": "15225:3",
   "offset": 701,
   "jp": "テュルボという存在についてのウワサを$n聞いたんだ。",
-  "en": "",
+  "en": "I heard a rumor about something called Turvo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:4",
   "offset": 751,
   "jp": "人間とヤソンの中に間者がいるとか。",
-  "en": "",
+  "en": "They say it has secret agents among both the humans and the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:5",
   "offset": 785,
   "jp": "はたして、テュルボはどっちの味方なんだろうな？",
-  "en": "",
+  "en": "So whose side is Turvo really on, then?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:6",
   "offset": 831,
   "jp": "なんか、ますますおかしくなってるな。",
-  "en": "",
+  "en": "Things just keep getting stranger and stranger.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:7",
   "offset": 867,
   "jp": "紅の旋風も裏切ったとすれば、$n一体誰を信じればいい？",
-  "en": "",
+  "en": "If even the Tears of Blood has turned traitor, who on earth can we trust?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:8",
   "offset": 919,
   "jp": "え、どういう話かって？　$n聞いたことないのか？",
-  "en": "",
+  "en": "Huh? What am I talking about? You mean you haven't heard?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:9",
   "offset": 965,
   "jp": "なんだか変ね。$nいつからか、怪しいウワサが流れてるわ。",
-  "en": "",
+  "en": "There's something strange going on. At some point these suspicious rumors started going around.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:10",
   "offset": 1019,
   "jp": "アグレイアン将軍が$n裏切り者を助けてらっしゃるって。",
-  "en": "",
+  "en": "They say General Agreian is helping the traitors.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:11",
   "offset": 1071,
   "jp": "本当のことなんでしょうか？",
-  "en": "",
+  "en": "Do you think it's really true?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:12",
   "offset": 1097,
   "jp": "戦争を終わらせたければ、$nマグナカルタを使うしかないって？",
-  "en": "",
+  "en": "They're saying the only way to end the war is to use the Magna Carta?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:13",
   "offset": 1155,
   "jp": "それほどの武器だったら、間違って私達まで$n巻き込まれるんじゃないの？",
-  "en": "",
+  "en": "If it's that powerful a weapon, couldn't something go wrong and get us caught up in it, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:14",
   "offset": 1223,
   "jp": "まだ誰もその武器を使ったこと、ないんでしょう？",
-  "en": "",
+  "en": "Nobody has ever actually used that weapon yet, have they?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:15",
   "offset": 1269,
   "jp": "四天王側に何か問題でも起きたのかな？",
-  "en": "",
+  "en": "I wonder if something's gone wrong on the Four Warriors' side.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:16",
   "offset": 1305,
   "jp": "最近の前線からのウワサによれば、$n四天王は前線から身を引いたって話よ。",
-  "en": "",
+  "en": "According to the latest rumors from the front, the Four Warriors have pulled back from the fighting.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:17",
   "offset": 1375,
   "jp": "他の作戦を実行してるか、地位を失って$n追い出されてるかも知れないって。",
-  "en": "",
+  "en": "They say the four may be carrying out some other operation, or they may have lost their positions and been driven out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:18",
   "offset": 1445,
   "jp": "連合軍から見捨てられた傭兵隊が$nどれくらいあるか、知ってるかい？",
-  "en": "",
+  "en": "You know how many mercenary units the Alliance has hung out to dry?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:19",
   "offset": 1509,
   "jp": "利用価値がなくなったら、即クビになるさ…$n紅の旋風もこれからそうなると思うぜ。",
-  "en": "",
+  "en": "Once you're no more use to 'em, you're out on your ear... I'd bet the Tears of Blood's headed the same way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:20",
   "offset": 1587,
   "jp": "連合軍は自らの首を絞めてる事に$n気づいてないのさ。",
-  "en": "",
+  "en": "The Alliance ain't noticed it's just tightening the noose around its own neck.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:21",
   "offset": 1637,
   "jp": "わしゃ、もうそんなに長くはない。",
-  "en": "",
+  "en": "I'm not long for this world anymore.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:22",
   "offset": 1669,
   "jp": "何事にもかかわりたくないんじゃ。",
-  "en": "",
+  "en": "I'd just as soon stay out of it all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:23",
@@ -197,17 +197,17 @@
   "id": "15225:24",
   "offset": 1702,
   "jp": "重大な命令が下ったそうだ。",
-  "en": "",
+  "en": "I hear some major order's been handed down.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:25",
   "offset": 1728,
   "jp": "何か、知らないのか？",
-  "en": "",
+  "en": "You don't know anything about it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:26",
@@ -222,17 +222,17 @@
   "id": "15225:27",
   "offset": 1749,
   "jp": "指揮系統に乱れが生じているらしい。",
-  "en": "",
+  "en": "Seems the chain of command is in disarray.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:28",
   "offset": 1783,
   "jp": "手配者の情報くらい、$nちゃんと伝えてくれってんだ！　くそ！",
-  "en": "",
+  "en": "The least they could do is give us proper information on the fugitives! Damn it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:29",
@@ -247,17 +247,17 @@
   "id": "15225:30",
   "offset": 1842,
   "jp": "紅の旋風はわるもの？",
-  "en": "",
+  "en": "Is the Tears of Blood a bunch of bad guys?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:31",
   "offset": 1862,
   "jp": "もしかして、味方？",
-  "en": "",
+  "en": "Or are you on our side?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:32",
@@ -272,120 +272,120 @@
   "id": "15225:33",
   "offset": 1881,
   "jp": "ボクのパパがね、$n世の中はウラギリモンで一杯だって。",
-  "en": "",
+  "en": "My papa says the world is full of traitors.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:34",
   "offset": 1933,
   "jp": "で、ウラギリモンってなに？",
-  "en": "",
+  "en": "So, what's a traitor?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:35",
   "offset": 1959,
   "jp": "ワルイヤツってこと？",
-  "en": "",
+  "en": "Is it a bad guy?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:36",
   "offset": 1979,
   "jp": "いらっしゃいませ。$nうちは品揃えには自信がありますよ。",
-  "en": "",
+  "en": "Welcome. We're proud of our wide selection here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:37",
   "offset": 2033,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:38",
   "offset": 2059,
   "jp": "エフォートの道具屋",
-  "en": "",
+  "en": "Efor Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:39",
   "offset": 2077,
   "jp": "マラカットのエフォートの$n道具屋",
-  "en": "",
+  "en": "Item Shop of Efor in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:40",
   "offset": 2109,
   "jp": "いらっしゃいませ。$nどのような装備をお求めでしょうか？",
-  "en": "",
+  "en": "Welcome. What sort of equipment are you looking for?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:41",
   "offset": 2163,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:42",
   "offset": 2223,
   "jp": "エフォートの装備屋",
-  "en": "",
+  "en": "Efor Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:43",
   "offset": 2241,
   "jp": "マラカットのエフォートの$n装備屋",
-  "en": "",
+  "en": "Equipment Shop of Efor in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:44",
   "offset": 2273,
   "jp": "ワシがエフォートの工房の主人だ。$nアップグレードならワシに任せろ！",
-  "en": "",
+  "en": "I'm the owner of the Efor workshop. If it's upgrades you want, leave it to me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:45",
   "offset": 2339,
   "jp": "強力な装備が必要なら、いつでも来な。",
-  "en": "",
+  "en": "If you need powerful equipment, come by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:46",
   "offset": 2375,
   "jp": "エフォートの工房",
-  "en": "",
+  "en": "Efor Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15225:47",
   "offset": 2391,
   "jp": "マラカットのエフォートの$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Efor in Maracatte",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

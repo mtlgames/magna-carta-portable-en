@@ -3,72 +3,72 @@
   "id": "7453:0",
   "offset": 116,
   "jp": "やはり、お前達が追ってきたか。",
-  "en": "",
+  "en": "So you were the ones who came after us, just as I thought.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7453:1",
   "offset": 146,
   "jp": "そんなに命を縮めたいのか？",
-  "en": "",
+  "en": "Are you that eager to cut your lives short?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7453:2",
   "offset": 172,
   "jp": "その台詞、そっくり返そう。",
-  "en": "",
+  "en": "I'll throw those words right back at you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7453:3",
   "offset": 198,
   "jp": "罪の代償を支払わせてやる。",
-  "en": "",
+  "en": "We'll make you pay for your crimes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7453:4",
   "offset": 224,
   "jp": "罪の代償？",
-  "en": "",
+  "en": "Pay for our crimes?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7453:5",
   "offset": 234,
   "jp": "虐げられ、生きる場所を奪われた者達には、$n誰が支払ってくれるんだ？",
-  "en": "",
+  "en": "And who's going to pay those who were oppressed and driven from their homes?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7453:6",
   "offset": 300,
   "jp": "何が言いたいんだ？",
-  "en": "",
+  "en": "What are you trying to say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7453:7",
   "offset": 318,
   "jp": "どうせわからんだろう。$n存在さえ闇に葬られた者達の悲しみなど…$nお前達は知ろうともしない。",
-  "en": "",
+  "en": "You would never understand the grief of those whose very existence was erased... You have never even tried.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7453:8",
   "offset": 408,
   "jp": "墓場で反省するんだな！",
-  "en": "",
+  "en": "You can think about what you've done in your grave!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

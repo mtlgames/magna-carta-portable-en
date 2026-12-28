@@ -3,18 +3,18 @@
   "id": "13280@20",
   "offset": 20,
   "jp": "では、頼む。",
-  "en": "",
+  "en": "I leave it to you, then.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "13280@9756",
   "offset": 9756,
   "jp": "では、頼む。",
-  "en": "",
+  "en": "I leave it to you, then.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

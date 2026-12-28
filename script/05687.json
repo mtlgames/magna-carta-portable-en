@@ -3,128 +3,128 @@
   "id": "5687:0",
   "offset": 200,
   "jp": "カリンツ。",
-  "en": "",
+  "en": "Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:1",
   "offset": 210,
   "jp": "なぜ…お前が？",
-  "en": "",
+  "en": "Why... are you here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:2",
   "offset": 224,
   "jp": "大巫女様とお話したら、$nカリンツには罪はないから、$n出してあげなさいって。",
-  "en": "",
+  "en": "I talked with the Grand Priestess, and she said you've done nothing wrong, Calintz, so I should let you out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:3",
   "offset": 298,
   "jp": "アグレイアン将軍が$n大巫女様を説得してくださったのよ。",
-  "en": "",
+  "en": "General Agreian talked the Grand Priestess into it for you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:4",
   "offset": 352,
   "jp": "そうか、ヒューゴが…",
-  "en": "",
+  "en": "I see. So Hugo did...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:5",
   "offset": 372,
   "jp": "大丈夫？　ケガはない？",
-  "en": "",
+  "en": "Are you all right? You're not hurt?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:6",
   "offset": 394,
   "jp": "ああ。それほどひどい扱いでは$nなかったからな。",
-  "en": "",
+  "en": "No. They didn't treat me that badly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:7",
   "offset": 440,
   "jp": "うん…よかった。",
-  "en": "",
+  "en": "Mm... I'm glad.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:8",
   "offset": 456,
   "jp": "リースの方こそ、$nヤソンに襲われて負傷したと聞いたが。",
-  "en": "",
+  "en": "What about you, Reith? I heard the Yason attacked you and you got hurt.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:9",
   "offset": 510,
   "jp": "あ…そんなのもう治っちゃった。$nラドリンヌ様のおかげよ。",
-  "en": "",
+  "en": "Oh... That's all healed already. Thanks to Ladrinne-sama.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:10",
   "offset": 566,
   "jp": "記憶は？　少しは取り戻せたのか？",
-  "en": "",
+  "en": "And your memory? Has any of it come back?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:11",
   "offset": 598,
   "jp": "うん。$n…カリンツにはまだ話してなかったよね。$nいつも忙しそうだったし。$n実は、風月林に行って、思い出した事があったの。",
-  "en": "",
+  "en": "Mm-hm. ...I haven't told you yet, have I, Calintz? You always seemed so busy. The truth is, I went to Fuget Woods, and I remembered something there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:12",
   "offset": 718,
   "jp": "それで、浮遊城にも行ったのよ。$nおかしいよね。あんなに遠いところなのに、$nどっちにも行った事があるなんて…",
-  "en": "",
+  "en": "So then I went to the Floating Castle, too. It's strange, isn't it? They're both so far away, and yet I've been to both of them before...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:13",
   "offset": 824,
   "jp": "それで、自分の事も、わかったのか？",
-  "en": "",
+  "en": "Then did you find out who you are, too?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:14",
   "offset": 858,
   "jp": "ううん、それはまだ。$nでもあとちょっとで思い出せそうなの。$nそしたら…$nカリンツはもう、$nわたしの面倒を見なくてもよくなるわ。",
-  "en": "",
+  "en": "No, not yet. But I feel like I'm just a little bit away from remembering. And then... you won't have to look after me anymore, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5687:15",
   "offset": 984,
   "jp": "あ、早く本部に戻らなくちゃね。$nみんな心配してるわ。",
-  "en": "",
+  "en": "Oh, we should hurry back to HQ. Everyone's worried about you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

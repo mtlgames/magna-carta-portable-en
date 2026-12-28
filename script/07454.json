@@ -3,88 +3,88 @@
   "id": "7454:0",
   "offset": 140,
   "jp": "困ったな。",
-  "en": "",
+  "en": "Well, this is a problem.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:1",
   "offset": 150,
   "jp": "デートの約束があるんだ。$nそろそろ、帰らせてもらってもいいかな？",
-  "en": "",
+  "en": "I've got a date, you see. Mind if I head home about now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:2",
   "offset": 214,
   "jp": "あっはっははは…本当に困ったな。$nあははははっ…！",
-  "en": "",
+  "en": "Ah ha ha ha ha... Now this really is a problem. Aha ha ha ha ha...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:3",
   "offset": 264,
   "jp": "……………",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:4",
   "offset": 274,
   "jp": "そうさ、壊れちまった。",
-  "en": "",
+  "en": "That's right. I'm broken.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:5",
   "offset": 296,
   "jp": "完全に。",
-  "en": "",
+  "en": "Completely.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:6",
   "offset": 304,
   "jp": "弟子ってのは、師匠に似るもんだな。",
-  "en": "",
+  "en": "Pupils really do take after their masters.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:7",
   "offset": 338,
   "jp": "あきらめればよいものを、自分の死に場所さえ$nわからないまま突っ走るんだからな。",
-  "en": "",
+  "en": "You should've just given up. But here you are, charging ahead without even knowing where to make your last stand.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:8",
   "offset": 416,
   "jp": "その汚い口で、師匠の事を口にするな。",
-  "en": "",
+  "en": "Don't you speak of my master with that filthy mouth.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:9",
   "offset": 452,
   "jp": "ふ…あの女、最後の最後に命乞いをしていたよ。$n涙ながらに、俺の足にすがりついてな。",
-  "en": "",
+  "en": "Heh... That woman begged for her life at the very end. Clinging to my leg, in tears.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7454:10",
   "offset": 534,
   "jp": "黙れ！！",
-  "en": "",
+  "en": "Shut up!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

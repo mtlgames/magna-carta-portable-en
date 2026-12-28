@@ -3,209 +3,209 @@
   "id": "15227:0",
   "offset": 512,
   "jp": "モンスターが凶暴化して人間の領域まで$n襲い始めているし…",
-  "en": "",
+  "en": "The monsters have turned savage, and they're even starting to attack human territory...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:1",
   "offset": 568,
   "jp": "カンが乱れたせいで、力を使えなくなった$n巫者や巫女がいるそうだよ。",
-  "en": "",
+  "en": "And I hear some Priests and Priestesses can't use their powers anymore because Chi is out of balance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:2",
   "offset": 634,
   "jp": "一体、何が起こっているのか…？",
-  "en": "",
+  "en": "What in the world is happening...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:3",
   "offset": 664,
   "jp": "すぐ諦める人は、何も得られないよ。",
-  "en": "",
+  "en": "People who give up easily never gain a thing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:4",
   "offset": 698,
   "jp": "何かを得るには自分の一番大切なものまで、$n迷わず犠牲にする覚悟が必要なのではないか？",
-  "en": "",
+  "en": "To gain something, don't you have to be ready to sacrifice even what you treasure most, without hesitation?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:5",
   "offset": 782,
   "jp": "そこまでして何を得たいのかは$n俺にはわからないがね…",
-  "en": "",
+  "en": "What anyone could want badly enough to go that far, I couldn't tell you...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:6",
   "offset": 834,
   "jp": "目標に到達するためには色々な方法がある。",
-  "en": "",
+  "en": "There are many different ways to reach a goal.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:7",
   "offset": 874,
   "jp": "時には、自分は何か間違った方法を$n選んだのではないかと自問自答して$nみるといい。",
-  "en": "",
+  "en": "Now and then, you'd do well to ask yourself whether you've chosen the wrong one.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:8",
   "offset": 954,
   "jp": "何か新しい発見があるはずさ。$nま、年をとってから行っても構わない$nだろうがね。",
-  "en": "",
+  "en": "You're bound to discover something new. Well, I suppose you could wait until you're older to ask yourself that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:9",
   "offset": 1032,
   "jp": "アグレイアン将軍が変になったってウワサは$n本当なんですか？",
-  "en": "",
+  "en": "Is it true what they say about General Agreian acting strange lately?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:10",
   "offset": 1090,
   "jp": "いきなり何かに魅入られたように$nすごい能力を見せてるらしいですよ。",
-  "en": "",
+  "en": "They say he's suddenly showing incredible powers, as if something had possessed him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:11",
   "offset": 1156,
   "jp": "何をやったらそんなに人が$n変わるんでしょうかね。",
-  "en": "",
+  "en": "What could he have done to change that much, I wonder?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:12",
   "offset": 1204,
   "jp": "マグナカルタの危険性を$n指摘する人がいないのはなんででしょう？",
-  "en": "",
+  "en": "Why isn't there anyone who points out how dangerous the Magna Carta is?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:13",
   "offset": 1266,
   "jp": "ヤソンではなくこの世を滅亡させる力の$n可能性もあるでしょうに…",
-  "en": "",
+  "en": "What if it destroys the whole world instead of just the Yason...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:14",
   "offset": 1328,
   "jp": "私はまだ死にたくないのよ。",
-  "en": "",
+  "en": "I don't want to die yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:15",
   "offset": 1354,
   "jp": "ヤソンのスパイはどうなったんですか？",
-  "en": "",
+  "en": "What became of the Yason spies?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:16",
   "offset": 1390,
   "jp": "みんな逃げたんですか？$nそれともまだ捕まってないんですか？",
-  "en": "",
+  "en": "Did they all run away? Or haven't they been caught yet?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:17",
   "offset": 1448,
   "jp": "不安で不安で…もうたまりません。",
-  "en": "",
+  "en": "I'm so worried, so worried... I just can't take it anymore.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:18",
   "offset": 1480,
   "jp": "北氷原の賢者のウワサなら聞いた事がある。",
-  "en": "",
+  "en": "I've heard the rumors about the sage of the North Icefield.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:19",
   "offset": 1520,
   "jp": "変わった男らしいぞ。",
-  "en": "",
+  "en": "A strange man, by all accounts.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:20",
   "offset": 1540,
   "jp": "モンスター達が恐れて近づけない$n存在であるとも聞くが…",
-  "en": "",
+  "en": "I also hear that the monsters fear him too much to go near him...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:21",
   "offset": 1594,
   "jp": "四天王達が戦線に姿を現していない$nという話は本当か？",
-  "en": "",
+  "en": "Is it true that the Four Warriors aren't showing themselves on the battle lines, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:22",
   "offset": 1646,
   "jp": "じゃが、四天王が戦線の先頭で$n指揮をとっているとの話も聞いておる。",
-  "en": "",
+  "en": "But then, I've also heard tell the Four Warriors are commanding from the very front of the lines.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:23",
   "offset": 1712,
   "jp": "一体、どちらが本当の話なんじゃろうか？",
-  "en": "",
+  "en": "So which of the two is the true story, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:24",
   "offset": 1750,
   "jp": "万歳！！　永遠なる勝利のために！",
-  "en": "",
+  "en": "Hurrah!! To everlasting victory!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:25",
   "offset": 1782,
   "jp": "我々人間が勝利するように！！",
-  "en": "",
+  "en": "May we humans be victorious!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:26",
@@ -220,120 +220,120 @@
   "id": "15227:27",
   "offset": 1811,
   "jp": "アグレイアン将軍は人間ではありません。",
-  "en": "",
+  "en": "General Agreian is no mere human.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:28",
   "offset": 1849,
   "jp": "我々は将軍を人間を超えた英雄と$n称えるべきです。",
-  "en": "",
+  "en": "We ought to praise the General as a hero who has surpassed humankind.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:29",
   "offset": 1897,
   "jp": "それが我々にできる最大の恩返しです。",
-  "en": "",
+  "en": "That's the best we can do to repay him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:30",
   "offset": 1933,
   "jp": "早く大人になりたいです！",
-  "en": "",
+  "en": "I want to grow up quick!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:31",
   "offset": 1957,
   "jp": "僕は遺跡の探査員になるつもりです。",
-  "en": "",
+  "en": "I'm going to be a ruins explorer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:32",
   "offset": 1991,
   "jp": "それで、忘れられた古代の記録を$n探し出すんだ！",
-  "en": "",
+  "en": "And then I'll track down the forgotten records of ancient times!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:33",
   "offset": 2037,
   "jp": "僕にかまわないでください。",
-  "en": "",
+  "en": "Please leave me alone.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:34",
   "offset": 2063,
   "jp": "特に何も話すことなんてありません。",
-  "en": "",
+  "en": "I have nothing in particular to talk about.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:39",
   "offset": 2097,
   "jp": "レスターの占い屋",
-  "en": "",
+  "en": "Lester Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:40",
   "offset": 2113,
   "jp": "あなたの未来をお教えいたしますよ。$nどうです？　占ってみませんか。",
-  "en": "",
+  "en": "I shall tell you your future. How about it? Won't you have your fortune told?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:41",
   "offset": 2179,
   "jp": "神の御加護をお祈りいたします。",
-  "en": "",
+  "en": "I pray for the divine protection of the gods upon you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:42",
   "offset": 2209,
   "jp": "レスターの工房",
-  "en": "",
+  "en": "Lester Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:43",
   "offset": 2223,
   "jp": "ガルート南部の最大の工房。$nワシがそこの主人だ。",
-  "en": "",
+  "en": "The biggest workshop in southern Garute. And I'm the master here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:44",
   "offset": 2271,
   "jp": "強力な装備が必要ならいつでも来な。",
-  "en": "",
+  "en": "If ya need powerful equipment, come on by anytime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15227:45",
   "offset": 2305,
   "jp": "ガルート南部の最大の都市$nレスターの工房の主人",
-  "en": "",
+  "en": "Workshop Owner of Lester, the largest city in southern Garute",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

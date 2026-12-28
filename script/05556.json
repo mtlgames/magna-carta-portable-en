@@ -3,56 +3,56 @@
   "id": "5556:0",
   "offset": 92,
   "jp": "人間がこんなところに何の用だ？$nひょっとして、フェイセン火山へ山登りか？",
-  "en": "",
+  "en": "What business do humans have in a place like this? Don't tell me you're here for a little hike up Mt. Feissen.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5556:1",
   "offset": 164,
   "jp": "四天王のアサド…！？",
-  "en": "",
+  "en": "Azhadi, of the Four Warriors...!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5556:2",
   "offset": 184,
   "jp": "ここが我らの領地だという事は承知の上か？",
-  "en": "",
+  "en": "You do know that this is our territory, don't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5556:3",
   "offset": 224,
   "jp": "知ってたらどうだってんだ？",
-  "en": "",
+  "en": "And what if we do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5556:4",
   "offset": 250,
   "jp": "その度胸だけは認めてやろう。$n俺は人間をこの上なく憎んでいるんだが…$nそれでもいいか？",
-  "en": "",
+  "en": "I'll give you credit for your nerve, if nothing else. You see, I hate humans more than anything in the world... Is that all right with you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5556:5",
   "offset": 336,
   "jp": "俺も、お前の傲慢な面を見ただけで$nはらわたが煮えくりかえるんだが…$nそれでもいいか？",
-  "en": "",
+  "en": "And just the sight of that arrogant face of yours makes my blood boil... Is that all right with you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5556:6",
   "offset": 420,
   "jp": "ハッ、自信がおありのようで。",
-  "en": "",
+  "en": "Hah! Aren't we sure of ourselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

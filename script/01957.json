@@ -3,16 +3,16 @@
   "id": "1957:0",
   "offset": 32,
   "jp": "お待ちしておりました。$n護衛の件、よろしくお願いいたします。",
-  "en": "",
+  "en": "We have been expecting you. We are counting on you to see us safely through.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1957:1",
   "offset": 92,
   "jp": "お任せを。",
-  "en": "",
+  "en": "Leave it to us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

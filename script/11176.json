@@ -3,27 +3,27 @@
   "id": "11176@40",
   "offset": 40,
   "jp": "雷の遺跡にリアンナのダンナさんの痕跡を$n探しに行きましょう。",
-  "en": "",
+  "en": "Let's go to the Lightning Ruins and look for traces of Rianna's husband.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11176@588",
   "offset": 588,
   "jp": "私達もアマバト大寺院に戻るわよ。",
-  "en": "",
+  "en": "We're going back to the Great Temple of Amabat, too.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11176@1136",
   "offset": 1136,
   "jp": "アスティネ湖に行ってみましょう。$nリアンナのご主人に会えると思います。",
-  "en": "",
+  "en": "Let's go to Lake Astine. I think we'll be able to meet Rianna's husband there.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

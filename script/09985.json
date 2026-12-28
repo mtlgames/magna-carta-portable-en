@@ -3,104 +3,104 @@
   "id": "9985:0",
   "offset": 164,
   "jp": "あ、ここよ。ここがこの洞窟の行き止まりなのよ。",
-  "en": "",
+  "en": "Oh, it's here. This is the very end of the cave.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:1",
   "offset": 210,
   "jp": "ヤソンにさらわれた時、$nわたしはここに監禁されていたの。$n$nカリンツ達がわたしを探しにきたけど、$nわたしはロッシィって人の攻撃を防ごうとして$n倒れたの。",
-  "en": "",
+  "en": "When the Yason kidnapped me, this is where they locked me up.$n$nCalintz and the others came looking for me, but I tried to block an attack from someone named Roxy, and I collapsed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:2",
   "offset": 362,
   "jp": "雷の神器なんて、$n何処にも見当たらないけど？",
-  "en": "",
+  "en": "Well, I don't see any Sacred Relic of Lightning anywhere.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:3",
   "offset": 406,
   "jp": "う～ん…倒れていた時、なにかカリンツ達が$nで～っかいモンスターと戦うのを$nちらっと見たような気がするけど…",
-  "en": "",
+  "en": "Hmm... When I was lying there, I think I caught a glimpse of Calintz and the others fighting some greeeat big monster...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:4",
   "offset": 512,
   "jp": "多分それは雷の神器を守る神獣だ。$nもうすでにカリンツ達は雷の神器を$n持っていったようだな。",
-  "en": "",
+  "en": "That was probably the Guardian of the Sacred Relic of Lightning. Looks like Calintz and the others have already taken the Sacred Relic of Lightning with them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:5",
   "offset": 602,
   "jp": "あんた、どうして神器の事$nそんなに詳しく知ってるのよ？$n神器を守る神獣？$nあたしは神器研究家のダンナからも$n聞いたことないのよ。",
-  "en": "",
+  "en": "Hey, how do you know so much about Sacred Relics? A Guardian that protects them? I've never even heard that from my husband, and he studies the things.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:6",
   "offset": 730,
   "jp": "あ…それが…こうみえても俺は世界中の$nあらゆる箇所を転々としたんだぜ。$n$nこのラウル様にわからない事なぞ、$nこの世の中には殆ど存在しないのさ。ふふふ…",
-  "en": "",
+  "en": "Ah... well, you see... I may not look it, buddy, but I've drifted through every last corner of this world.$n$nThere's next to nothing under the sun that the great Raul-sama doesn't know. Heh heh heh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:7",
   "offset": 880,
   "jp": "ウサン臭いよねぇ？$n何か隠しているような感じがするんだけど。$nま、害はなさそうだから深くは聞かないけどさ…",
-  "en": "",
+  "en": "Smells fishy, doesn't it? I get the feeling you're hiding something. Well, you seem harmless enough, so I won't pry too deep...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:8",
   "offset": 986,
   "jp": "あんまり人を疑うんじゃないぞ。$nこの俺はリースに認めてもらってるんだぞぉ！",
-  "en": "",
+  "en": "Now, now, you shouldn't go doubting people so much. I've got Reith's own seal of approval, I'll have you know!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:9",
   "offset": 1060,
   "jp": "そうよ。ラウルさんは疑わなくても良いと思う。",
-  "en": "",
+  "en": "That's right. I don't think we need to doubt Raul-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:10",
   "offset": 1104,
   "jp": "うわ～ん、ただのカンよカン。それはそうとして、$nここでもダンナの行方はつかめなかったわね。$nまあ、簡単に探せるとは思わなかったけど。",
-  "en": "",
+  "en": "Waaah, it was only a hunch, hon, just my Chi tingling! Anyway, we didn't find any trace of my husband here, either. Well, I didn't think he'd be easy to find.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:11",
   "offset": 1236,
   "jp": "あたし達もこのへんで、$nアマバト大寺院に戻ろうか？",
-  "en": "",
+  "en": "What do you say we call it a day, too, and head back to the Great Temple of Amabat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9985:12",
   "offset": 1286,
   "jp": "そうしましょうリアンナ。$nアマバト大寺院に出発！",
-  "en": "",
+  "en": "Let's do that, Rianna. Off to the Great Temple of Amabat!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

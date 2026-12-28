@@ -3,27 +3,27 @@
   "id": "7253@20",
   "offset": 20,
   "jp": "ワシは「ロスティ運送会社」社長の$nロステインだ。$n$nアジャ・ウィング以上の$n運送会社に急成長するから、$n期待してくれたまえ。",
-  "en": "",
+  "en": "I am Rostein, president of the Rosti Transport Company!$n$nWe'll grow by leaps and bounds and surpass Aja Wing before you know it. Expect great things from us!",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7253@532",
   "offset": 532,
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7253@9756",
   "offset": 9756,
   "jp": "ワシは「ロスティ運送会社」社長の$nロステインだ。",
-  "en": "",
+  "en": "I am Rostein, president of the Rosti Transport Company!",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

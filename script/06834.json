@@ -3,24 +3,24 @@
   "id": "6834:0",
   "offset": 44,
   "jp": "いまのお前の心は、$nさまざまな感情でよどんでいる。$n$n無形剣は、一切の乱れの無い精神。$n静かなる心のみで得られるものだ。",
-  "en": "",
+  "en": "Your heart is clouded by countless emotions.$n$nTo attain the Formless Sword, your mind must be free of all turmoil. Your heart must be still.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6834:1",
   "offset": 164,
   "jp": "お前の心を空っぽにしろ。$nいままで積みかさねてきた、$nお前を構成するすべての過去を振り払え。$nいまのお前からは、絶えず波紋が広がっている。$nそれはお前と関係する、$n数え切れない縁（えにし）が編み出したもの。$nしかし、そのすべてを克服し、$nお前自身を浄化させるのだ。",
-  "en": "",
+  "en": "Empty your heart. Cast aside everything in your past that has made you who you are. Even now, ripples spread from you without cease. They spring from the countless bonds that tie you to others. You must overcome them all and purify yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6834:2",
   "offset": 428,
   "jp": "用意はできたか？",
-  "en": "",
+  "en": "Are you ready?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

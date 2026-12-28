@@ -3,176 +3,176 @@
   "id": "13602:0",
   "offset": 272,
   "jp": "どうしても、アグレイアンと$n決着をつけるってのか？",
-  "en": "",
+  "en": "So you're dead set on settling things with Agreian?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:1",
   "offset": 322,
   "jp": "奴を放っておけば、$n次はイフェリアが危ない。",
-  "en": "",
+  "en": "If we leave him be, Efferia will be the next one in danger.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:2",
   "offset": 366,
   "jp": "無理だ。",
-  "en": "",
+  "en": "You can't do it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:3",
   "offset": 374,
   "jp": "あんたが敵わない相手だから、$n俺達にはとうてい無理だと？",
-  "en": "",
+  "en": "You're no match for him, so there's no way we could be? Is that it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:4",
   "offset": 430,
   "jp": "残念だが、そういう意味だ。",
-  "en": "",
+  "en": "Sorry to say, but that's exactly it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:5",
   "offset": 456,
   "jp": "勝手に決めるなよ。$nやってみなきゃわからねえだろうが。",
-  "en": "",
+  "en": "Don't go decidin' that for us. We won't know till we try, dammit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:6",
   "offset": 510,
   "jp": "意気込みだけの連中の、決まり文句だな。$nわかった時には、命がなくなってるぜ？",
-  "en": "",
+  "en": "That's what everyone with more guts than sense says. By the time you find out, you'll be dead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:7",
   "offset": 586,
   "jp": "くそっ！$nだからって、だまって見てろってのか？$nほかに何か、手があるってのかよ！",
-  "en": "",
+  "en": "Dammit! So what, we're supposed to shut up and watch? You sayin' there's some other way!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:8",
   "offset": 666,
   "jp": "ラウル…あんたの言うとおり、$n俺達が勝てる可能性は、ほとんどない。$n$nだが、ヒューゴがああなる$n手助けをしてしまったのは俺だ。",
-  "en": "",
+  "en": "Raul... You're right. We've got almost no chance of winning.$n$nBut I'm the one who helped Hugo become what he is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:9",
   "offset": 792,
   "jp": "どんな結果になろうとも、$n戦うしかない。",
-  "en": "",
+  "en": "However it turns out, we have to fight.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:10",
   "offset": 832,
   "jp": "もう少し…待ってくれないか？",
-  "en": "",
+  "en": "Couldn't you wait... just a little longer?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:11",
   "offset": 860,
   "jp": "あんたの体が回復するまで、$n待てというのか？$nもう時間がないんだ。$nそれに、あんたも$nもう無理しない方がいいだろう。",
-  "en": "",
+  "en": "Wait until your body heals, you mean? There's no time left. Besides, you shouldn't push yourself anymore either.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:12",
   "offset": 976,
   "jp": "ありがたいな。$nご親切に、老体の心配まで$nしてくれるのか。",
-  "en": "",
+  "en": "Well, I'm touched. You're even kind enough to worry about these old bones of mine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:13",
   "offset": 1034,
   "jp": "そんなに戦いたいのなら、$n一度、試してみればいいだろう。$n戻ってこられないのを覚悟でな。",
-  "en": "",
+  "en": "If you want to fight that badly, why not go and give it a try? Just be ready not to come back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:14",
   "offset": 1122,
   "jp": "なんだよ、その言い草は！？$nあたし達は、戦いたい訳じゃないんだよ。$n$n命をかけりゃ人間を救えるなんて、$n思いあがってもいない。",
-  "en": "",
+  "en": "What the hell's that supposed to mean!? You think we want to fight?$n$nWe're not so full of ourselves that we think we can save humanity just by risking our necks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:15",
   "offset": 1248,
   "jp": "お前達がしようとしてるのは、$nただの自殺行為だ。$n$nたとえ死んでも、アグレイアンをとめるために$n全力を尽くしたんだと、自己満足するつもりか？",
-  "en": "",
+  "en": "What you're planning is suicide, plain and simple.$n$nWill you die happy as long as you can tell yourselves you did everything you could to stop Agreian?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:16",
   "offset": 1388,
   "jp": "笑わせるな。$nそんなに犬死にしたいのか？",
-  "en": "",
+  "en": "Don't make me laugh. Are you that eager to throw your lives away?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:17",
   "offset": 1428,
   "jp": "黙って聞いてりゃ、しゃあしゃあと！",
-  "en": "",
+  "en": "I keep my mouth shut and listen, and ya just keep runnin' yours!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:18",
   "offset": 1462,
   "jp": "やるつもりか？　ボロボロの体でも、$nお前さんひとりブッ飛ばすくらい、$n造作もない。",
-  "en": "",
+  "en": "You want to take me on? Even banged up like this, I could send you flying without breaking a sweat, buddy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:19",
   "offset": 1544,
   "jp": "やめろ、ハレン。",
-  "en": "",
+  "en": "Stop it, Haren.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:20",
   "offset": 1560,
   "jp": "俺達が犬死にしようが、あんたには関係ない。$n俺達は勝手にする。これでいいか？",
-  "en": "",
+  "en": "Whether we throw our lives away is none of your business. We'll do as we please. Is that good enough?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13602:22",
   "offset": 1636,
   "jp": "ああ、勝手にしろ。$n痛い目に合わなきゃわからん奴らには、$n言うだけムダだぜ。",
-  "en": "",
+  "en": "Yeah, do as you please. Talking's a waste of breath with folks who won't learn till they get hurt.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

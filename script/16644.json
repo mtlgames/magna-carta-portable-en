@@ -3,18 +3,18 @@
   "id": "16644@20",
   "offset": 20,
   "jp": "さあ、どこに連れて行ってあげようか。",
-  "en": "",
+  "en": "Now then, where shall I take you?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "16644@9756",
   "offset": 9756,
   "jp": "さあ、どこに連れて行ってあげようか。",
-  "en": "",
+  "en": "Now then, where shall I take you?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

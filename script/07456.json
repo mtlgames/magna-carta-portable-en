@@ -3,48 +3,48 @@
   "id": "7456:0",
   "offset": 80,
   "jp": "隊長！　大丈夫ですか！？",
-  "en": "",
+  "en": "Captain! Are you all right!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7456:1",
   "offset": 104,
   "jp": "これからどうするの？",
-  "en": "",
+  "en": "What are we going to do now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7456:2",
   "offset": 124,
   "jp": "後を追うに決まっている！",
-  "en": "",
+  "en": "Go after him, of course!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7456:3",
   "offset": 148,
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thank you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7456:4",
   "offset": 160,
   "jp": "貴様の行く先なら…$n地獄までも追いかけてやる。",
-  "en": "",
+  "en": "Wherever you go... I'll chase you all the way to hell.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7456:5",
   "offset": 206,
   "jp": "追跡する。",
-  "en": "",
+  "en": "We're going after him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

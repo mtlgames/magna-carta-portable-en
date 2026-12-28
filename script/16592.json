@@ -3,96 +3,96 @@
   "id": "16592:0",
   "offset": 152,
   "jp": "ほお…こいつらは！",
-  "en": "",
+  "en": "Well, well... It's these bastards!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:1",
   "offset": 170,
   "jp": "ハレンさんのお知り合いですか？",
-  "en": "",
+  "en": "Do you know them, Haren-san?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:2",
   "offset": 200,
   "jp": "こいつらは破邪道場の奴らで、$n乱火翔烈流を使うんだ。",
-  "en": "",
+  "en": "They're from the Haja Dojo. They use Ranka Shoretsu.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:3",
   "offset": 252,
   "jp": "乱火翔烈流は確か、あなたの使う$n撃掌震山流とライバル関係にある流派よね。",
-  "en": "",
+  "en": "If I remember right, Ranka Shoretsu is the rival of the Gekisho Shinzan style you use, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:4",
   "offset": 324,
   "jp": "昔からこいつらには一度お仕置きが$n必要だと思ってたんだが、まさかこんなところで$n道場をやっているとはな…",
-  "en": "",
+  "en": "I've always figured these guys needed to be taught a lesson, but I never thought they'd be runnin' a dojo in a place like this...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:5",
   "offset": 428,
   "jp": "最近は流派を伝授してくれる道場が$n各地に増えているらしいな。",
-  "en": "",
+  "en": "I hear dojos that teach their styles have been popping up all over lately.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:6",
   "offset": 488,
   "jp": "戦闘技術を売るのがお金儲けになる$n時代だからよね。",
-  "en": "",
+  "en": "That's because we live in an age when there's money to be made selling fighting skills, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:7",
   "offset": 538,
   "jp": "へえ…$n道場で修練すれば流派を修得できるんですか？",
-  "en": "",
+  "en": "Wow... So you can learn a style if you train at a dojo?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:8",
   "offset": 588,
   "jp": "各段階の師範を順に倒していくと、$n流派継承の試練に挑戦が出来るのよ。$n$nそして最高師範を倒し試練を乗り越えれば、$nその流派の秘伝書を手に入れる事ができるわ。",
-  "en": "",
+  "en": "Once you've defeated the instructors of each rank in order, you can attempt the Master trial.$n$nIf you defeat the head instructor and pass the trial, you'll receive the Scroll for that style.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:9",
   "offset": 744,
   "jp": "失敗したら…$nまぁ、金の無駄使いで終わるんだろう。",
-  "en": "",
+  "en": "And if you fail... Well, it's just a waste of money.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:10",
   "offset": 794,
   "jp": "さあ、ものはついでだ。$nこの機会に破邪道場の奴らをぶっ飛ばして、$n秘伝書を頂くとするか！",
-  "en": "",
+  "en": "All right, might as well, while we're here. Let's take this chance to beat the crap outta these Haja Dojo guys and help ourselves to their Scroll!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16592:11",
   "offset": 882,
   "jp": "…負けて恥かかないようにな。",
-  "en": "",
+  "en": "...Just don't lose and make a fool of yourself.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,176 +3,176 @@
   "id": "2820:0",
   "offset": 272,
   "jp": "いい加減、お縄につけ！$nこの野郎、よく体力が持つな？",
-  "en": "",
+  "en": "Give yourself up already! How the hell have you still got the strength to run, you bastard?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:1",
   "offset": 324,
   "jp": "ここまでついて来た君達も、たいしたもんだよ。",
-  "en": "",
+  "en": "You fellows are quite something yourselves, following me all the way out here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:2",
   "offset": 368,
   "jp": "どんな事をしてでも、必ずお前を捕まえてやる！$nこっちは生け捕りじゃなくてもかまわないんだぜ。",
-  "en": "",
+  "en": "I'll catch you, whatever it takes! And it ain't like we gotta take you alive, y'know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:3",
   "offset": 460,
   "jp": "おい…",
-  "en": "",
+  "en": "Hey...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:4",
   "offset": 466,
   "jp": "あーあ、また変な事になりそうだわ。",
-  "en": "",
+  "en": "Oh dear... Here we go again. Looks like we're in for more trouble.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:5",
   "offset": 500,
   "jp": "お嬢さん、何かご用でも？",
-  "en": "",
+  "en": "Can we help you with something, young lady?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:6",
   "offset": 524,
   "jp": "どうしてその人を追いたてるの？$nそれもふたりがかりでなんて卑怯よ。",
-  "en": "",
+  "en": "Why are you chasing that man? And two against one, too. That's not fair!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:7",
   "offset": 590,
   "jp": "…やっぱり。",
-  "en": "",
+  "en": "...I knew it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:8",
   "offset": 602,
   "jp": "いやぁ、ありがとう。どうも私の事を$nヤソンだと疑ってるみたいなんですよ。$n一体どうすればいいんだか…",
-  "en": "",
+  "en": "Oh, thank you so much. It would seem they suspect me of being a Yason, you see. I'm at a loss as to what to do...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:9",
   "offset": 702,
   "jp": "こ、この薄汚いハーフヤソンめ！",
-  "en": "",
+  "en": "Y-you filthy half-Yason!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:10",
   "offset": 732,
   "jp": "なんですって？　私は罪のない人間ですよ。$nハーフヤソンだと言うのなら、この体のどこに$nビンディがあるのか、教えてくださいよ。",
-  "en": "",
+  "en": "I beg your pardon? I am an innocent human being, you know. If you say I'm a half-Yason, then do tell me where on this body you see a Vindhi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:11",
   "offset": 856,
   "jp": "この野郎！$nよくもそんな嘘をしゃあしゃあと！",
-  "en": "",
+  "en": "You bastard! How can you tell a lie like that with a straight face!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:12",
   "offset": 900,
   "jp": "お嬢さん、だまされちゃいけないよ。$nあいつは、ヤソンロベンから来たスパイなんだ。$n狡猾に、ビンディも消してあるんだろう。",
-  "en": "",
+  "en": "Don't let him fool you, young lady. He's a spy from Yason-Roven. He's a sly one. He must've gotten rid of his Vindhi, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:13",
   "offset": 1020,
   "jp": "その証拠がありますか？",
-  "en": "",
+  "en": "Do you have any proof of that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:14",
   "offset": 1042,
   "jp": "そ、それは…とにかく、とっ捕まえて拷問す…$n…い、いや、尋問すればわかるはずです。",
-  "en": "",
+  "en": "W-well... Anyway, once we nab him and tortu-- ...I-I mean, once we question him, we'll know for sure.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:15",
   "offset": 1124,
   "jp": "拷問…ですって？",
-  "en": "",
+  "en": "Did you say... torture?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:16",
   "offset": 1140,
   "jp": "おーこわいこわい。$nそんな事されたら無実の人間だって$nありもしないことを言っちゃいますよ。ねえ？",
-  "en": "",
+  "en": "Oh my, how very scary. Do something like that, and even an innocent man will confess to things that never happened. Don't you agree?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:17",
   "offset": 1236,
   "jp": "マラカット解放戦線の方々とお見受けしますが$n度が過ぎていらっしゃるようですわね？",
-  "en": "",
+  "en": "I take it you gentlemen are from the Maracatte Liberation Front. Do you not think you are going too far?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:18",
   "offset": 1316,
   "jp": "これはこれは巫女様、そのお美しい声は$nお祈り用にとっといてくださいよ。$n$n慈悲と奉仕の象徴だからって、$n余計な首を突っ込まれても困りますな。",
-  "en": "",
+  "en": "Well, well, Priestess, why don't you save that beautiful voice of yours for your prayers?$n$nYou may be a symbol of mercy and service, but we can't have you stickin' your nose in where it's not wanted.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:19",
   "offset": 1456,
   "jp": "…ったく、聞いてるうちにムカついてきたぞ。",
-  "en": "",
+  "en": "...Damn, just listening to this is starting to tick me off.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:20",
   "offset": 1498,
   "jp": "なんだお前は？",
-  "en": "",
+  "en": "And who the hell are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2820:21",
   "offset": 1512,
   "jp": "あんまりグダグダぬかしてると$nこの拳が黙っちゃいないよ！　",
-  "en": "",
+  "en": "Keep flappin' your gums like that and I'll let my fist do the talking! ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,64 +3,64 @@
   "id": "5630:0",
   "offset": 104,
   "jp": "どうしてあなたが…？",
-  "en": "",
+  "en": "Why are you here...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5630:1",
   "offset": 124,
   "jp": "やっとお出ましね、大巫女様ご一行。$n待ちくたびれて帰っちゃおうかと思ってたのよぉ。",
-  "en": "",
+  "en": "So you've finally shown yourselves, Grand Priestess and company. I was so tired of waiting, I was thinking of going hooome.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5630:2",
   "offset": 206,
   "jp": "機密情報だったはずなのに…よくわかったわね。",
-  "en": "",
+  "en": "It was supposed to be classified information... How did you find out?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5630:3",
   "offset": 250,
   "jp": "あんた達の作戦、悪くないわ。$nだけどこっちも、本物とニセ物の$n区別くらいつくのよ。$n見くびらないで欲しいわね。",
-  "en": "",
+  "en": "That plan of yours isn't bad. But we can at least tell the real thing from a fake, you know. I do wish you wouldn't underestimate us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5630:4",
   "offset": 360,
   "jp": "本物だと、誰かに教えてもらったんじゃなくて？",
-  "en": "",
+  "en": "Are you sure that someone did not tell you she was the real one?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5630:5",
   "offset": 404,
   "jp": "うふふっ。",
-  "en": "",
+  "en": "Hee hee.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5630:6",
   "offset": 414,
   "jp": "笑っていられるのもいまのうちさ。$n本当の大巫女様はレスターにいらっしゃる。$nあんた達はハズレくじをひいたんだよ。",
-  "en": "",
+  "en": "Laugh while you still can. The real Grand Priestess is in Lester. Looks like you picked the wrong one!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5630:7",
   "offset": 526,
   "jp": "あっははははっ、$nその自信、いつまでもつかしら？",
-  "en": "",
+  "en": "Ahh-hahahaha! I wonder how long that confidence of yours will last?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

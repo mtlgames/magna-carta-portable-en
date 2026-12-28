@@ -3,72 +3,72 @@
   "id": "16053:0",
   "offset": 116,
   "jp": "リースさん。では私達はアレックス様に$n会いに行きましょうか。",
-  "en": "",
+  "en": "Now then, Reith-san. Shall we go and see Alex-sama?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16053:1",
   "offset": 176,
   "jp": "うん、わかったわ。",
-  "en": "",
+  "en": "Yes, all right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16053:2",
   "offset": 194,
   "jp": "あ、それからリースさんに忠告を$nしておかなければ、ならない事があります。",
-  "en": "",
+  "en": "Oh, and there is something I must caution you about, Reith-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16053:3",
   "offset": 266,
   "jp": "え？",
-  "en": "",
+  "en": "Huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16053:4",
   "offset": 270,
   "jp": "いままではカリンツさん達が助けてくれましたが、$nこれからは二人きりになるので、$nちゃんと考えて行動しなければなりません。",
-  "en": "",
+  "en": "Until now, Calintz-san and the others have helped us, but from here on it will be just the two of us. We must think carefully before we act.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16053:5",
   "offset": 390,
   "jp": "うん…",
-  "en": "",
+  "en": "Okay...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16053:6",
   "offset": 396,
   "jp": "特に我々二人は同じ青術を使用します。$nそのため、同じ周辺のカンを使用する事が$n多くなってしまいます。$nこれからは灯籠の変更をこまめに行わないと、$nすぐにカンが尽きて、戦闘が苦しくなる$nでしょうから、気をつけて下さい。",
-  "en": "",
+  "en": "We both use Blue Magic, so we will often draw on the same Chi in our surroundings. Unless we change the Lanterns frequently, we will soon run out of Chi, making battles much more difficult. Please keep that in mind.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16053:7",
   "offset": 612,
   "jp": "わかったわ、ジャスティーナ。$nだから道にある灯籠を全部「水」か「江」の$n属性にしちゃえばいいんだよね？",
-  "en": "",
+  "en": "I understand, Justina. So we should just set every Lantern along the road to \"Water\" or \"Ice,\" right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16053:8",
   "offset": 714,
   "jp": "…やはり私がしっかりしなきゃ駄目のようね。",
-  "en": "",
+  "en": "...It seems I really will have to be the reliable one.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

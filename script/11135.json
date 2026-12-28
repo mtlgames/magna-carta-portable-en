@@ -3,16 +3,16 @@
   "id": "11135:0",
   "offset": 32,
   "jp": "俺ら…いま光の園エモンに向かって$nるんじゃないのか？　こっちに行くと、$nエモンどころかマラカットにも行けないぞ。",
-  "en": "",
+  "en": "Aren't we... headed for Emon, Garden of Light, right now? If we go this way, we won't even get to Maracatte, never mind Emon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11135:1",
   "offset": 144,
   "jp": "（風月林は後にしよう。いまは、$nリースを追いかけていくのが先だ）",
-  "en": "",
+  "en": "(Fuget Woods can wait. Going after Reith comes first.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

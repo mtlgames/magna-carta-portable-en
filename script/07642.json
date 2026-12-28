@@ -3,72 +3,72 @@
   "id": "7642:0",
   "offset": 116,
   "jp": "ふう、寿命が１０年は縮んだぜぇ。$n四天王のうち３人も出てくるとはね。",
-  "en": "",
+  "en": "Whew, that took ten years off my life. I never thought three of the Four Warriors would show up.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7642:1",
   "offset": 184,
   "jp": "何があったんだ？",
-  "en": "",
+  "en": "What happened?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7642:2",
   "offset": 200,
   "jp": "わかりません。$n私達のあとをつけてきたか、$nそれとも偶然なのか… ",
-  "en": "",
+  "en": "I do not know. Either they were following us, or it was mere coincidence... ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7642:3",
   "offset": 265,
   "jp": "ハッ！　どうせまた、$nリースを追ってきたんだろうよ。",
-  "en": "",
+  "en": "Hah! They were probably chasin' after Reith again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7642:4",
   "offset": 317,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7642:5",
   "offset": 321,
   "jp": "ああ、そんな感じだったね。 ",
-  "en": "",
+  "en": "Yeah, it did kinda look that way. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7642:6",
   "offset": 348,
   "jp": "やっぱりそうか。",
-  "en": "",
+  "en": "I knew it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7642:7",
   "offset": 364,
   "jp": "また始まった。$n変な憶測はやめてちょうだい。",
-  "en": "",
+  "en": "Here we go again. Would you please stop with the wild guesses?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7642:8",
   "offset": 408,
   "jp": "とりあえず本部へ戻った方がいいと思います。$n追ってきたら厄介な事になりますから。",
-  "en": "",
+  "en": "I think we should return to HQ for now. We'll be in trouble if they come after us.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

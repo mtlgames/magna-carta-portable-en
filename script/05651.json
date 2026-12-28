@@ -3,80 +3,80 @@
   "id": "5651:0",
   "offset": 128,
   "jp": "そんな事があったのか…$n最後に会ったのは、ミルナだった。$nあの時は驚いたよ。$nレハスが剣を使えるとは知らなかったからな。",
-  "en": "",
+  "en": "So that's what happened... The last time I saw her was in Mirna. She gave me quite a surprise. I had no idea Lehas could wield a sword.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5651:1",
   "offset": 248,
   "jp": "…レハスが、ミルナに？",
-  "en": "",
+  "en": "...Lehas was in Mirna?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5651:2",
   "offset": 270,
   "jp": "レハスは何も言わなかったのか？$n紅の旋風の隊員を数名率いていた。$n$n君達の代わりにミルナを守ろうと$n頑張ってくれたのだ。",
-  "en": "",
+  "en": "Did Lehas say nothing to you? She was leading a few members of the Tears of Blood.$n$nShe did her very best to protect Mirna in your place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5651:3",
   "offset": 390,
   "jp": "私が腹を立てた時も、$n君のせいじゃないと一生懸命弁護していた。",
-  "en": "",
+  "en": "Even when I lost my temper, she defended you with all her might and said it was not your fault.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5651:4",
   "offset": 452,
   "jp": "全然…知らなかった。$n俺はレハスの事を…$n何ひとつ知ろうとしなかったんだな。",
-  "en": "",
+  "en": "I had... no idea. I never tried to learn... a single thing about Lehas.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5651:5",
   "offset": 528,
   "jp": "本当に残念だ…まさか、$nいきなり攻めてくるとは、思ってもみなかった。$nヤソンには、もっと気をつけた方がいいぞ。 ",
-  "en": "",
+  "en": "It is truly a great loss... I never imagined that they would attack so suddenly. You had better be more careful of the Yason. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5651:6",
   "offset": 639,
   "jp": "リースについても、$nあらためて調べてみる必要があるな。",
-  "en": "",
+  "en": "We'll need to look into Reith again, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5651:7",
   "offset": 693,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5651:8",
   "offset": 697,
   "jp": "彼女が善人なのは、私もよくわかっている。$nだが、失った過去に何があったのかは誰も知らない。",
-  "en": "",
+  "en": "I know as well as you do that she's a good person. But none of us knows what happened in the years she can't remember.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5651:9",
   "offset": 787,
   "jp": "わかっている。$nそれは…よくわかっている。",
-  "en": "",
+  "en": "I know. I know that... all too well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

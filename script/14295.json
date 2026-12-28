@@ -3,16 +3,16 @@
   "id": "14295:0",
   "offset": 32,
   "jp": "誰の命令だ？　$nお前の後ろにいるのは誰だ？",
-  "en": "",
+  "en": "Who gave you the order? Who's behind you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14295:1",
   "offset": 74,
   "jp": "言う訳ないじゃないですか？　$nリースさんが死んだらそれで十分なんですよ。",
-  "en": "",
+  "en": "Now, why would I tell you that? As long as Reith-san dies, that's all that matters.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,144 +3,144 @@
   "id": "7536:0",
   "offset": 224,
   "jp": "こ、これはプノセン様の…！",
-  "en": "",
+  "en": "Th-this is Pnosen-sama's...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:1",
   "offset": 250,
   "jp": "やっぱり、そうだったんだ。",
-  "en": "",
+  "en": "So it really was his.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:2",
   "offset": 276,
   "jp": "これをどこで？　砂漠か？$n他には…？　他に、何かなかったのか？",
-  "en": "",
+  "en": "Where did you find this? In the desert, was it? Was there anything else...? Wasn't there anything else, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:3",
   "offset": 338,
   "jp": "……そばに…遺骨が…",
-  "en": "",
+  "en": "...Beside it... there were remains...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:4",
   "offset": 358,
   "jp": "そうか…$nプノセン様は奥様を亡くされて、$nすっかりふさぎこまれて…$nこんなところに図書館を作ったのも、$nひとり静かに奥様がこよなく愛した本と共に$n暮らすためだったのじゃ。",
-  "en": "",
+  "en": "I see... After Pnosen-sama lost his wife, he shut himself away in his sorrow, y'see...$nThe reason he built a library in a place like this was to live quietly, all alone, with the books his wife had loved so dearly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:5",
   "offset": 528,
   "jp": "じゃが、そんな生活にも耐えられなくなったのか、$n旅に出るとおっしゃられてな。$n生きる気力を失っている…そんな感じじゃった。",
-  "en": "",
+  "en": "But perhaps he couldn't bear even that life any longer, for he told me he was setting out on a journey, y'see. As if he'd lost the will to live... That's how he seemed to me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:6",
   "offset": 650,
   "jp": "わしには見送る事しかできんかった…",
-  "en": "",
+  "en": "All these old hands could do was see him off...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:7",
   "offset": 684,
   "jp": "そうだったんですか…$nあら？　でも、それは３００年前の話では？$n館長さんがどうして…？",
-  "en": "",
+  "en": "So that's what happened... Wait, wasn't that three hundred years ago? Then how could you possibly have been there...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:8",
   "offset": 770,
   "jp": "…旦那様のお帰りをひたすら待っておったが、$nわずかな望みも…砂漠の塵と消えたか。$n 戻ってきたのが、これだけとは…$nこれは、奥様がプノセン様に贈られた物なんじゃ。$nどうして、この老いぼれを置いて、$n先に逝ってしまわれたのか…",
-  "en": "",
+  "en": "...All this while I've been waiting for my master to come home, but now even that slim hope... has gone to dust in the desert, eh? To think that this is all that came back...$nThis was a gift to Pnosen-sama from his wife, y'see. Why did he have to go on ahead, and leave this old man behind...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:9",
   "offset": 993,
   "jp": "このペンダントを受け取ってもらえんか？",
-  "en": "",
+  "en": "Won't you take this pendant for me, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:10",
   "offset": 1031,
   "jp": "そんな大事なものを、頂くわけには…",
-  "en": "",
+  "en": "We could not possibly accept something so precious...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:11",
   "offset": 1065,
   "jp": "いいんじゃ。$n旦那様はとうに亡くなり、プノセン家も絶えた。$nそのペンダントには、もう何の意味もない。$nお主らが見つけたのも、何かの縁じゃろうて。",
-  "en": "",
+  "en": "It's all right. My master died long ago, and the Pnosen family line has ended, too. There's no meaning left in that pendant now. That you folk were the ones to find it must be some kind of fate, I'd say, eh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:12",
   "offset": 1209,
   "jp": "そうですかぁ？$nそれじゃ、ありがたく頂きます！",
-  "en": "",
+  "en": "Oh, are you sure? Well then, we'll gladly accept it! Thank you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:13",
   "offset": 1255,
   "jp": "………",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:14",
   "offset": 1261,
   "jp": "ありがとう。 ",
-  "en": "",
+  "en": "Thank you. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:15",
   "offset": 1274,
   "jp": "あっ！？　じいさん！？",
-  "en": "",
+  "en": "Ah!? Old man!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:16",
   "offset": 1296,
   "jp": "やっぱり…$n死んでからもずっと、図書館を守っていたのね。",
-  "en": "",
+  "en": "I thought so... Even after he died, he was protecting the library all this time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7536:17",
   "offset": 1352,
   "jp": "立派な方ですね。",
-  "en": "",
+  "en": "He was a fine man.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

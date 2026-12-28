@@ -3,136 +3,136 @@
   "id": "13143:0",
   "offset": 212,
   "jp": "カリンツ…",
-  "en": "",
+  "en": "Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:1",
   "offset": 222,
   "jp": "待ちかねたぞ。$nいつまでもこうしてはいられないからな。",
-  "en": "",
+  "en": "I've been waiting for you. We can't go on like this forever.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:2",
   "offset": 276,
   "jp": "おそらく、リースは生きているだろう。$n…だが、あれほど執拗にリースを探していた$n連中の事を考えると…$n彼女は人間ではないのかもしれん。",
-  "en": "",
+  "en": "Reith is probably alive. ...But when I think of how doggedly those people were searching for her... Maybe she isn't human.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:3",
   "offset": 410,
   "jp": "…ヤソンだと言いたいのか？",
-  "en": "",
+  "en": "...Are you saying she's a Yason?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:4",
   "offset": 436,
   "jp": "しかも四天王が探すくらいだから、$n重要な人物だろうな。",
-  "en": "",
+  "en": "And if even the Four Warriors were out looking for her, she must be somebody important.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:5",
   "offset": 490,
   "jp": "ヤソンだと？",
-  "en": "",
+  "en": "A Yason?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:6",
   "offset": 502,
   "jp": "それでもリースを探すつもりなのか？",
-  "en": "",
+  "en": "And you still want to look for Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:7",
   "offset": 536,
   "jp": "隊長…",
-  "en": "",
+  "en": "Captain...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:8",
   "offset": 542,
   "jp": "じゃあ、まずは疑惑を晴らそう。$n闇のヤソンの黒幕ネイカンを探すんだ。",
-  "en": "",
+  "en": "Then first, let's clear up the suspicion. We'll look for Neikan, the one pulling the strings behind the Dark Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:9",
   "offset": 610,
   "jp": "闇のヤソンは、我々八英雄に復讐を$n果たすだけではあきたらず…$n$nヤソンロベンとイフェリアを、$n破滅に追い込もうとしているようだ。",
-  "en": "",
+  "en": "It looks like the Dark Yason won't be satisfied with just taking revenge on us Eight Heroes...$n$nThey mean to drive both Yason-Roven and Efferia to ruin.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:10",
   "offset": 738,
   "jp": "あの地下洞窟を、もう一度徹底的に調べようぜ。$n奪われた救援の光があるかもしれん。",
-  "en": "",
+  "en": "Let's search that underground cave again, from top to bottom. The stolen Light of Salvation might be there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:11",
   "offset": 818,
   "jp": "それなんだが…救援の光を集めるのはやめろ。$nアグレイアン将軍が、どれほど正義感あふれる$n御仁でも、救援の光の支配からは逃れられない。",
-  "en": "",
+  "en": "About that... Stop gathering the Light of Salvation. No matter how righteous a fellow General Agreian is, he can't escape its control.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:12",
   "offset": 950,
   "jp": "救援の光が精神を支配するというのは$n本当なのですか？",
-  "en": "",
+  "en": "Is it true that the Light of Salvation controls the mind?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:13",
   "offset": 1002,
   "jp": "ふう…救援の光は様々な悪夢を見せながら$n自分達を一つに集めるよう誘惑するんだ。$n俺はその悪夢を克服するために、欠片を遠ざけた。$nイレインは、すごい女だよ…$n何十年もの間ひとりで欠片を守りながら$n耐えしのんできたんだからな。",
-  "en": "",
+  "en": "Whew... The Light of Salvation plagues you with all sorts of nightmares, tempting you to bring the Fragments together. I had to put my Fragment far out of reach to escape those nightmares. Elaine was one incredible woman... She put up with all that for decades, guarding her Fragment all alone.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:14",
   "offset": 1224,
   "jp": "あの聖者ジョシュアでさえ、$n救援の光の誘惑に負けたといったら信じられるか？$n$n欲望にとらわれ欠片を奪うために、俺を襲った。$n穏やかさで名高い聖者が、$n一番最初に忍耐の限界を迎えたんだ。",
-  "en": "",
+  "en": "Would you believe me if I told you that even Saint Joshua gave in to the temptation of the Light of Salvation?$n$nGreed took hold of him, and he attacked me to steal my Fragment. A saint renowned for his gentleness... and he was the very first to break.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:15",
   "offset": 1408,
   "jp": "このまま救援の光を集め続ければ$nお前達もアグレイアンの変わり果てた姿を$n見ることになるだろう。その時はもう手遅れだ。$n急げ、 カリンツ。",
-  "en": "",
+  "en": "If you keep on gathering the Light of Salvation, you'll see Agreian changed beyond recognition, too. And by then, it'll be too late. Hurry, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13143:16",
   "offset": 1543,
   "jp": "俺は天の欠片を探しに行くぞ。$nすべて終わったらオルボンの森で会おう。",
-  "en": "",
+  "en": "I'm going to look for the Celestial Fragment. When it's all over, let's meet in Orbonne Woods.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

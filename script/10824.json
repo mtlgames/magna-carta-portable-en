@@ -3,216 +3,216 @@
   "id": "10824:0",
   "offset": 332,
   "jp": "あたしを探してるって？",
-  "en": "",
+  "en": "You were looking for me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:1",
   "offset": 354,
   "jp": "何とか間に合ったようだな。",
-  "en": "",
+  "en": "Looks like I made it in time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:2",
   "offset": 380,
   "jp": "間に合うって…どういう事？",
-  "en": "",
+  "en": "In time...? In time for what?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:3",
   "offset": 406,
   "jp": "エリュネドを知っているか？",
-  "en": "",
+  "en": "Do you know the Elyuned Order?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:4",
   "offset": 432,
   "jp": "ああ、知ってるよ。",
-  "en": "",
+  "en": "Yeah, I know them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:5",
   "offset": 450,
   "jp": "アスタルの件で、$n大々的なスパイ洗い出しが行われている。",
-  "en": "",
+  "en": "They're carrying out a massive spy hunt over the Astal affair.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:6",
   "offset": 506,
   "jp": "その一環として、お前に対する$n逮捕命令が下された。",
-  "en": "",
+  "en": "As part of that, they've issued an order for your arrest.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:7",
   "offset": 556,
   "jp": "えっ、あたしに！？",
-  "en": "",
+  "en": "What, for me!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:8",
   "offset": 574,
   "jp": "ああ。お前を逮捕しろと言われた。$nだから、早く…",
-  "en": "",
+  "en": "Yeah. I was told to arrest you. So hurry and...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:9",
   "offset": 622,
   "jp": "スパイを見つけたぞ！",
-  "en": "",
+  "en": "We've found the spy!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:10",
   "offset": 642,
   "jp": "アグレイアン様からの命令は受けていますよね？",
-  "en": "",
+  "en": "You have received your orders from Agreian-sama, have you not?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:11",
   "offset": 686,
   "jp": "なんの事だ？",
-  "en": "",
+  "en": "What are you talking about?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:12",
   "offset": 698,
   "jp": "カリンツ！　お前にはがっかりだ！$nアグレイアンの飼い犬だったのかよ！？",
-  "en": "",
+  "en": "Calintz! I'm damn disappointed in you! You were just Agreian's lapdog!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:13",
   "offset": 768,
   "jp": "カリンツが？$n本当にリアンナ逮捕に同意したの？",
-  "en": "",
+  "en": "Calintz did? Did he really agree to have Rianna arrested?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:14",
   "offset": 814,
   "jp": "その証拠にこいつらを連れてきたんだろ？$n血も涙もないその性格が、変わるはずもないか。",
-  "en": "",
+  "en": "Well, he brought these guys along, didn't he? There's your proof. He's always been a heartless bastard. Why would that change now?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:15",
   "offset": 898,
   "jp": "それが、俺に対する評価か。$n肝に銘じておくよ。",
-  "en": "",
+  "en": "So that's what you think of me. I'll be sure to remember it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:16",
   "offset": 944,
   "jp": "カリンツ…あなたが信じるのは$nアグレイアンの言葉だけなの…？",
-  "en": "",
+  "en": "Calintz... Is Agreian the only one whose word you'll believe...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:17",
   "offset": 1004,
   "jp": "今度会ったらぶっ殺してやる！$n覚えとけ！",
-  "en": "",
+  "en": "Next time I see you, I'm gonna kill you! Don't you forget it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:18",
   "offset": 1044,
   "jp": "見損なったわ、カリンツ！　$nリアンナ！　待って！",
-  "en": "",
+  "en": "I thought better of you, Calintz! Rianna! Wait!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:19",
   "offset": 1092,
   "jp": "ただ者じゃない！　後を追え！",
-  "en": "",
+  "en": "She's no ordinary woman! After her!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:20",
   "offset": 1120,
   "jp": "カリンツ隊長、$nあなたも命令を受けているんだろう？$nぼんやり見てないで、手を貸せ！",
-  "en": "",
+  "en": "Captain Calintz, you have your orders too, don't you? Don't just stand there watching! Give us a hand!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:21",
   "offset": 1202,
   "jp": "これで功績をつくらないと…$n（カリンツの攻撃に気づき）はっ！",
-  "en": "",
+  "en": "If we don't get some credit for this, we'll...$n(notices Calintz attacking) Huh!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:22",
   "offset": 1262,
   "jp": "誤解されたかな？",
-  "en": "",
+  "en": "Did I give you the wrong idea?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:23",
   "offset": 1278,
   "jp": "面白いものを見せてやろうか？",
-  "en": "",
+  "en": "Want me to show you something interesting?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:24",
   "offset": 1306,
   "jp": "ま、待て！",
-  "en": "",
+  "en": "W-wait!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:25",
   "offset": 1316,
   "jp": "ま、待て！　お、俺達は味方だろう！？",
-  "en": "",
+  "en": "W-wait! W-we're on the same side, aren't we!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10824:26",
   "offset": 1352,
   "jp": "味方？　実に美しい言葉だ。$n感動的だな…",
-  "en": "",
+  "en": "The same side? What a truly beautiful phrase. I'm touched...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

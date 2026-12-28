@@ -3,24 +3,24 @@
   "id": "5216:0",
   "offset": 44,
   "jp": "ようこそ！$nあなた方の挑戦、いつでも歓迎しますよ。",
-  "en": "",
+  "en": "Welcome! We are always glad to take on your challenge.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5216:1",
   "offset": 94,
   "jp": "ごくろうさま。$n次は、もうすこし腕をみがいてから来てください。",
-  "en": "",
+  "en": "Thank you for your efforts. Please polish your skills a little more before you come next time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5216:2",
   "offset": 156,
   "jp": "あなたはすでに、わが流派をマスターしました。$n他に、何かご用でも？",
-  "en": "",
+  "en": "You have already mastered our style. Was there something else you needed?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

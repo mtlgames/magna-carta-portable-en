@@ -3,120 +3,120 @@
   "id": "11865:0",
   "offset": 188,
   "jp": "トホホホ…このまま何もできないで死ぬのかよ。",
-  "en": "",
+  "en": "Oh, woe is me... Am I really going to die here without getting to do a thing?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:1",
   "offset": 232,
   "jp": "クッソ…",
-  "en": "",
+  "en": "Shit...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:2",
   "offset": 240,
   "jp": "ジャスティーナは無事に脱出できたかな？$nカリンツはどうなったんだろう。",
-  "en": "",
+  "en": "I wonder if Justina made it out safely. And what's become of Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:3",
   "offset": 310,
   "jp": "出ろ。",
-  "en": "",
+  "en": "Get out here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:4",
   "offset": 316,
   "jp": "お前らは絞首刑だ。",
-  "en": "",
+  "en": "You lot are going to hang.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:5",
   "offset": 334,
   "jp": "チッ！　なんで俺達が！？",
-  "en": "",
+  "en": "Tch! Why the hell us!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:6",
   "offset": 358,
   "jp": "お前らの罪を知らないとでも？$nアグレイアン将軍の命令だ。",
-  "en": "",
+  "en": "Did you think we don't know your crimes? This is an order from General Agreian.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:7",
   "offset": 414,
   "jp": "あの野郎…",
-  "en": "",
+  "en": "That bastard...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:8",
   "offset": 424,
   "jp": "観衆の前で、派手な葬式を挙げてやる。",
-  "en": "",
+  "en": "We'll give you a nice, showy funeral in front of an audience.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:9",
   "offset": 460,
   "jp": "久しぶりの見物だな。",
-  "en": "",
+  "en": "Haven't had a show like this in a while.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:10",
   "offset": 480,
   "jp": "ウッ！！",
-  "en": "",
+  "en": "Urk!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:11",
   "offset": 488,
   "jp": "な、なんの真似だ！？",
-  "en": "",
+  "en": "Wh-what do you think you're doing!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:12",
   "offset": 508,
   "jp": "カリンツ！",
-  "en": "",
+  "en": "Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:13",
   "offset": 518,
   "jp": "お前って奴は…",
-  "en": "",
+  "en": "Man, you really are somethin'...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11865:14",
   "offset": 532,
   "jp": "遅くなってすまない。",
-  "en": "",
+  "en": "Sorry I'm late.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

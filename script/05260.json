@@ -3,63 +3,63 @@
   "id": "5260@20",
   "offset": 20,
   "jp": "秘密任務って何なの？",
-  "en": "",
+  "en": "What is this secret mission?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5260@532",
   "offset": 532,
   "jp": "君にはまだ話せない。$n将軍直々の命令なんだ。",
-  "en": "",
+  "en": "I can't tell you yet. The order came straight from the general.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5260@1044",
   "offset": 1044,
   "jp": "最近いつもそう…相当危険な事なのね。",
-  "en": "",
+  "en": "It's always like that lately... It must be quite dangerous.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5260@1556",
   "offset": 1556,
   "jp": "そんな事はない。$n君が気にするほどの事じゃないんだ。",
-  "en": "",
+  "en": "It isn't. It's nothing you need to worry about.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5260@2068",
   "offset": 2068,
   "jp": "そう…悪かったわね、部外者が首をつっこんで。",
-  "en": "",
+  "en": "I see... Well, excuse me for sticking my nose in, outsider that I am.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5260@2580",
   "offset": 2580,
   "jp": "ふう…",
-  "en": "",
+  "en": "Haaah...",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5260@9756",
   "offset": 9756,
   "jp": "(オフライン)",
-  "en": "",
+  "en": "(Offline)",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

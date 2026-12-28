@@ -3,64 +3,64 @@
   "id": "13892:0",
   "offset": 104,
   "jp": "さっきはわたしを受け入れてくれて$nありがとう、カリンツ。$n…でも、やっぱりアマバトに帰るね。",
-  "en": "",
+  "en": "Thank you for accepting me earlier, Calintz. ...But I'm going back to Amabat after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13892:1",
   "offset": 196,
   "jp": "どうして…？",
-  "en": "",
+  "en": "Why...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13892:2",
   "offset": 208,
   "jp": "レハスの死は、わたしの責任なの…$nいまのままじゃ、みんなに合わせる顔がなくって…",
-  "en": "",
+  "en": "I'm responsible for Lehas's death... The way things are now, I can't face everyone...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13892:3",
   "offset": 288,
   "jp": "俺のせいなら、謝る。$nあの時は言いすぎだった。",
-  "en": "",
+  "en": "If it's because of me, I'm sorry. I went too far back there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13892:4",
   "offset": 334,
   "jp": "ううん、大丈夫。あんな状況では、$n誰だって同じだと思うの。$nカリンツのせいじゃないから…誤解しないで。$nただ…わたし、いつまでも紅の旋風の$nお世話になりっぱなしでは、いたくなかったの。$nただ…それだけ。",
-  "en": "",
+  "en": "No, it's all right. I think anyone would have done the same in that situation. It isn't your fault, Calintz... so please don't misunderstand. I just... didn't want to go on depending on the Tears of Blood forever. That's... all it is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13892:5",
   "offset": 536,
   "jp": "リース…",
-  "en": "",
+  "en": "Reith...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13892:6",
   "offset": 544,
   "jp": "でもっ…！　ときどき遊びに来てもいいよねっ？$n紅の旋風を離れても…　わたしたち、仲間だよねっ！$n$nこんなわたしでも、$nまた歓迎して迎えてくれるかな……",
-  "en": "",
+  "en": "But...! I can still come visit sometimes, can't I? Even if I leave the Tears of Blood... we're still friends, right!?$n$nDo you think you'd all still welcome me back... even after everything I've done...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13892:7",
   "offset": 694,
   "jp": "リース…いつでも戻って来いよ。$n待ってるぞ。",
-  "en": "",
+  "en": "Reith... Come back anytime. I'll be waiting.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

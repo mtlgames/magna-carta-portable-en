@@ -3,40 +3,40 @@
   "id": "11747:0",
   "offset": 68,
   "jp": "人間？　なぜ、こんなところから？",
-  "en": "",
+  "en": "Humans? Why are they coming from a place like this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11747:1",
   "offset": 100,
   "jp": "人間めぇ、$n新しい進入路を見つけ出したのか？",
-  "en": "",
+  "en": "Damn humans, have you found a new way in?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11747:2",
   "offset": 144,
   "jp": "到着するなり、$n盛大な歓迎式があるとはな！",
-  "en": "",
+  "en": "We've only just arrived, and already they're giving us a grand welcoming ceremony!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11747:3",
   "offset": 186,
   "jp": "われらは正義を守護する無敵軍団であーる！$n道をあけーい！",
-  "en": "",
+  "en": "We are the invincible legion that defends justice! Make waaay!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11747:4",
   "offset": 242,
   "jp": "あんた、どっかおかしいんじゃない？$nこんな状況で、よく冗談が言えるな。",
-  "en": "",
+  "en": "Are you sure you're right in the head? How can you crack jokes at a time like this?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

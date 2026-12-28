@@ -3,16 +3,16 @@
   "id": "5668:0",
   "offset": 32,
   "jp": "わたしの記憶…$n必ず取り戻すわ。",
-  "en": "",
+  "en": "My memories... I'll get them back, no matter what.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5668:1",
   "offset": 64,
   "jp": "（カリンツ…$n　紅の旋風のみんなは、どこにいるんだろう。$n　無事かな？　誰か知ってる人はいないかな…）",
-  "en": "",
+  "en": "(Calintz... I wonder where everyone in the Tears of Blood is. Are they safe? Isn't there anyone who knows...?)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

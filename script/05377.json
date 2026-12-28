@@ -3,64 +3,64 @@
   "id": "5377:0",
   "offset": 104,
   "jp": "…やはり、ブロンクスの言うとおりだな。",
-  "en": "",
+  "en": "...It is just as Bronx said.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5377:1",
   "offset": 142,
   "jp": "リースさんを構成しているカンが、$n不足しているという事ですか？",
-  "en": "",
+  "en": "You mean that Reith-san is lacking in the Chi that makes up her being?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5377:2",
   "offset": 204,
   "jp": "そうだ。 本当にめずらしい症状としか$n言いようがない。",
-  "en": "",
+  "en": "That's right. All I can say is that it is a truly rare condition.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5377:3",
   "offset": 257,
   "jp": "治療は可能ですか？",
-  "en": "",
+  "en": "Can it be treated?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5377:4",
   "offset": 275,
   "jp": "記憶を失っているだけなら、絡まったカンを$n解いてやればいいだけの事だ。$nそうすれば、一、二ヶ月もすれば記憶が戻るよ。 ",
-  "en": "",
+  "en": "If she had only lost her memory, it would simply be a matter of untangling the knotted Chi. Do that, and her memory would come back within a month or two. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5377:5",
   "offset": 392,
   "jp": "しかし、カンが不足している場合は、$n手の施しようがない。$n自然に治るのを待つしかないんだ。",
-  "en": "",
+  "en": "But when the Chi itself is lacking, there is nothing that can be done. All we can do is wait for it to heal naturally.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5377:6",
   "offset": 482,
   "jp": "そうですか…",
-  "en": "",
+  "en": "I see...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5377:7",
   "offset": 494,
   "jp": "いま、残っているカンから、$nこの子の中にある記憶を復元しているところだよ。",
-  "en": "",
+  "en": "Right now, I am restoring the memories within this child from the Chi that remains.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

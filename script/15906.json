@@ -3,48 +3,48 @@
   "id": "15906:0",
   "offset": 80,
   "jp": "【エモンの歴史】$n結局エモンの存在は、$n人間とヤソンが長い戦争を繰り返す過程で生じた$n不幸の証である。$n両者の長きにわたる戦いは数多くの憎悪と嫌悪、$nそして暴力を生み、$n必然的に犠牲になる者を量産してきた。",
-  "en": "",
+  "en": "'The History of Emon'$nEmon's very existence bears witness to the suffering inflicted by centuries of war between humans and Yason. Their prolonged struggle bred untold hatred, loathing and violence, claiming countless victims along the way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15906:1",
   "offset": 286,
   "jp": "悪意的に繰り返す報復は、$nより大きい報復を生み、それは真に破滅へと導く$n連鎖とも言えるものであった。$nエモンはその両方から捨てられた者たちの$n集合体である。$n初めは一種の遊牧民のようであった。$n草を探して草原を放浪する遊牧民のように、",
-  "en": "",
+  "en": "Each act of vengeance provoked an even greater reprisal, creating a chain of violence that could only lead to ruin. The people of Emon were outcasts rejected by both sides. At first, they lived as nomads. Just as nomads roam the plains in search of pasture,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15906:2",
   "offset": 520,
   "jp": "彼らは戦争がなく、また差別のない世を求め、$n流浪した。$n冷酷な現実がそうであるように、$nそのような場所はこの世には存在しない。$n結局彼らは自分達だけの世の中を夢見て定住する。$n皮肉なことは、彼らが定住した地が$nもっとも平和とは離れた場所であることだった。",
-  "en": "",
+  "en": "they wandered in search of a world without war and without discrimination. As cruel reality would have it, no such place exists in this world. In the end, they settled down, dreaming of a world all their own. The irony is that the land where they settled was the place farthest removed from peace.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15906:3",
   "offset": 774,
   "jp": "人間とヤソンが激しく争う戦場、$nずばり国境線に位置していたのである。$nさらに喜劇的な事実は、$nこのような地理的な位置のお陰で$nエモンは今まで存続できたということであった。$nかなり微妙な場所に存在するため、$n人間もヤソンも下手にエモンを",
-  "en": "",
+  "en": "It lay on the battlefield where humans and Yason clashed fiercely, right on the very border. What is more comical still is that Emon has been able to survive to this day thanks to this geographical position. Because it lies in such a delicate spot, neither humans nor Yason",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15906:4",
   "offset": 1008,
   "jp": "攻撃することは出来なかった。$nまさに因縁関係の二人が$nお互いの首の前に刀を向けている状況の中、$nその足元にいるようなものである。$nどちらかが自分の足元に座ってる$nエモンを斬るためには、$n自分の首を狙う相手の刀を",
-  "en": "",
+  "en": "could risk attacking Emon. Imagine two sworn enemies holding their swords to each other's throats, with Emon crouched at their feet. Before either could strike down Emon, he would first have to find a way",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15906:5",
   "offset": 1218,
   "jp": "どうにかして払う必要があった。$nこの状況で自分の刀の向きを変えられるのか？$nエモンはまさにこんな状況で生活してるのだ。",
-  "en": "",
+  "en": "to deflect the blade at his own throat. Could either man afford to turn his sword away from his enemy? Such is the precarious balance that keeps Emon alive.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

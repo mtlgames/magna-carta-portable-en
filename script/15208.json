@@ -3,304 +3,304 @@
   "id": "15208:0",
   "offset": 464,
   "jp": "ヤソンの女王が使った力は、$nやはりマグナカルタなのでしょうか？",
-  "en": "",
+  "en": "The power that the queen of the Yason used... Was it the Magna Carta after all?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:1",
   "offset": 526,
   "jp": "そうであれば人間には、$nもはや未来も希望もありません。",
-  "en": "",
+  "en": "If it was, then there's no future for humanity. No hope at all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:2",
   "offset": 580,
   "jp": "しかし、なぜヤソンの女王は$nその力で連合軍を攻撃しないのでしょうか？",
-  "en": "",
+  "en": "But why doesn't the queen of the Yason use that power to attack the Alliance?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:3",
   "offset": 648,
   "jp": "エリュネド聖会とアグレイアン様との不仲は、$nとても残念な事です。",
-  "en": "",
+  "en": "It is a great pity that the Elyuned Order and Agreian-sama are on such bad terms.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:4",
   "offset": 712,
   "jp": "どちらもアマバト、$nゆくゆくは人間の理想のために戦う存在なのに…",
-  "en": "",
+  "en": "Both of them fight for Amabat, and in the end, for the ideals of all humanity...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:5",
   "offset": 776,
   "jp": "どうしてひとつになれないのでしょうか？",
-  "en": "",
+  "en": "Why can't they stand together?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:6",
   "offset": 814,
   "jp": "大魔法作戦の時、僕もそこにいました。",
-  "en": "",
+  "en": "I was there too, during the great magic operation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:7",
   "offset": 850,
   "jp": "そこで、四天王のロッシィという女を、$n初めて目撃しました。",
-  "en": "",
+  "en": "That's where I first laid eyes on that woman Roxy, one of the Four Warriors.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:8",
   "offset": 908,
   "jp": "スチール・ハートとかいうファミリアも$nさることながら、ロッシィの$nすさまじい戦闘力にびびってしまいました。",
-  "en": "",
+  "en": "That Familiar, Steel Heart or whatever it's called, was bad enough, but Roxy's incredible fighting strength had me shaking in my boots.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:9",
   "offset": 1014,
   "jp": "四天王のひとりアサドは、$n闇のヤソンの末裔だという情報を得ました。$nまだ確認されたわけではありませんが。",
-  "en": "",
+  "en": "I've received information that Azhadi, one of the Four Warriors, is a descendant of the Dark Yason. It hasn't been confirmed yet, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:10",
   "offset": 1118,
   "jp": "闇のヤソンは、光の樹が封じられた責任を負って$n追放されましたが、生き残った闇のヤソンは$nアミラ女王によってその罪を許されたそうです。",
-  "en": "",
+  "en": "The Dark Yason were banished, held responsible for the sealing of the Tree of Light, but they say Queen Amila pardoned the survivors for that crime.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:11",
   "offset": 1250,
   "jp": "この時、許された闇のヤソンは、$nアミラ女王に忠誠を誓う兵士になったんですが、$nその闇のヤソンの族長がアサドだそうです。",
-  "en": "",
+  "en": "The Dark Yason who were pardoned then became soldiers sworn to Queen Amila, and they say the chief of those Dark Yason is Azhadi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:12",
   "offset": 1368,
   "jp": "大祈願祭をこの目で見れるなんて驚きですわ。 ",
-  "en": "",
+  "en": "I can hardly believe I'll get to see the Great Prayer Festival with my own eyes! ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:13",
   "offset": 1411,
   "jp": "たくさんの巫者や巫女達が大祈願祭を$n見たがっています。",
-  "en": "",
+  "en": "So many Priests and Priestesses long to see the Great Prayer Festival.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:14",
   "offset": 1465,
   "jp": "大祈願祭は、そう簡単に行われる行事では$nないのです。 ",
-  "en": "",
+  "en": "The Great Prayer Festival is no small undertaking. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:15",
   "offset": 1518,
   "jp": "いまの私達には大祈願祭が必要なんです。 ",
-  "en": "",
+  "en": "What we need right now is the Great Prayer Festival. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:16",
   "offset": 1557,
   "jp": "なので、死力をつくしてラドリンヌ様が$n無事大祈願祭を終えられるよう、$nお護りしなくてはなりません。",
-  "en": "",
+  "en": "That is why we must protect Ladrinne-sama with all our might, so that she can see the Great Prayer Festival safely through to the end.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:17",
   "offset": 1655,
   "jp": "アグレイアン将軍様が、$n護衛の指揮をされるそうです。 ",
-  "en": "",
+  "en": "They say General Agreian-sama will personally command the guard. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:18",
   "offset": 1708,
   "jp": "アマバト大寺院の装備屋",
-  "en": "",
+  "en": "Great Temple of Amabat Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:19",
   "offset": 1730,
   "jp": "聖なるアマバト大寺院は身を守るための$n護身具も販売しております。",
-  "en": "",
+  "en": "The holy Great Temple of Amabat also sells protective gear, so that you may defend yourselves.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:20",
   "offset": 1794,
   "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
-  "en": "",
+  "en": "Should you need anything, please come again at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:21",
   "offset": 1854,
   "jp": "聖なるアマバト大寺院の装備屋",
-  "en": "",
+  "en": "Holy Great Temple of Amabat Equipment Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:22",
   "offset": 1882,
   "jp": "アマバト大寺院の道具屋",
-  "en": "",
+  "en": "Great Temple of Amabat Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:23",
   "offset": 1904,
   "jp": "聖なるアマバト大寺院はあなた方を歓迎します。$n何がご入用ですか？",
-  "en": "",
+  "en": "The holy Great Temple of Amabat welcomes you. What do you require?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:24",
   "offset": 1968,
   "jp": "ぜひまたお越し下さいませ。",
-  "en": "",
+  "en": "Please do come again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:25",
   "offset": 1994,
   "jp": "聖なるアマバト大寺院の道具屋",
-  "en": "",
+  "en": "Holy Great Temple of Amabat Item Shop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:26",
   "offset": 2022,
   "jp": "アマバト大寺院の占い屋",
-  "en": "",
+  "en": "Great Temple of Amabat Fortune Teller",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:27",
   "offset": 2044,
   "jp": "あなた方の未来について占って$n差し上げましょうか。",
-  "en": "",
+  "en": "Shall I tell you what your future holds?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:28",
   "offset": 2094,
   "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
-  "en": "",
+  "en": "I pray that good fortune will be with you on the journey ahead.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:29",
   "offset": 2156,
   "jp": "アマバト大寺院の工房",
-  "en": "",
+  "en": "Great Temple of Amabat Workshop",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:30",
   "offset": 2176,
   "jp": "危険な任務を行う巫女様達のために$n装備を作らせて頂いております。",
-  "en": "",
+  "en": "We have the honor of making equipment for the Priestesses who undertake dangerous missions.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:31",
   "offset": 2240,
   "jp": "より強力な装備がご入用でしたら、いつでもお越し下さい。",
-  "en": "",
+  "en": "Should you need stronger equipment, please come at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:32",
   "offset": 2294,
   "jp": "聖なるアマバト大寺院の$n工房の主人",
-  "en": "",
+  "en": "Workshop Owner of the Holy Great Temple of Amabat",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:33",
   "offset": 2328,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:34",
   "offset": 2346,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:35",
   "offset": 2370,
   "jp": "この門は一度も、$n開けられた事がないそうです。",
-  "en": "",
+  "en": "They say this gate has never once been opened.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:36",
   "offset": 2416,
   "jp": "中に何があるのか、私も気にはなりますが…",
-  "en": "",
+  "en": "I'm curious about what's inside myself, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15208:37",
   "offset": 2456,
   "jp": "ラドリンヌ様のご命令で、$n許可なしには誰も入れません。",
-  "en": "",
+  "en": "By order of Ladrinne-sama, no one may enter without permission.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

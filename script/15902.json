@@ -3,16 +3,16 @@
   "id": "15902:0",
   "offset": 32,
   "jp": "【ヤソン統一王国】$nフロンティアの時代が終わる頃、$n人間は順次にイフェリア大陸の$n全域に向け居住し始め、爆発的に人口が増え始めた。$nこのような人間の急速な膨張に追い風となったのは$n領地守護主義のような過激で排他的な名分であって、$nヤソンは南側へと追われる形となった。",
-  "en": "",
+  "en": "'The Unified Yason Kingdom'$nAs the Frontier Era drew to a close, humans spread across Efferia, and their population grew at an astonishing rate. Radical, exclusionary doctrines such as Territorial Protectionism encouraged their rapid expansion, driving the Yason southward.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15902:1",
   "offset": 298,
   "jp": "この過程の中で$nヤソンは部族中心から群集を成してゆき、$n人間に対抗しようとする意識が芽生え始めた。$nその結果、有力な部族の合意の下で、$nヤソン統一王国が出現する。",
-  "en": "",
+  "en": "In the course of this, the Yason, who had centered on their separate tribes, came to band together, and a will to stand against the humans began to take root. As a result, with the agreement of the leading tribes, the Unified Yason Kingdom came into being.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

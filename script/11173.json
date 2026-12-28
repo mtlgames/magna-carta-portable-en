@@ -3,36 +3,36 @@
   "id": "11173@40",
   "offset": 40,
   "jp": "カリンツの事を一番よく知っているのは$nアグレイアン将軍ではないでしょうか？",
-  "en": "",
+  "en": "Wouldn't General Agreian know Calintz best?",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11173@588",
   "offset": 588,
   "jp": "浮遊城に行くために、ロステインさんの$nロスティでバイエルまで連れてって$nくれるよう、お願いしてみようよ。",
-  "en": "",
+  "en": "To get to the Floating Castle, let's ask Rostein-san to take us to Bayer on his Rosti.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11173@1136",
   "offset": 1136,
   "jp": "それじゃあ、浮遊城に行くとするか！",
-  "en": "",
+  "en": "All right, off to the Floating Castle we go!",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "11173@1684",
   "offset": 1684,
   "jp": "浮遊城の中心に行ってみましょう。$nなぜか…何かあるような気がします。",
-  "en": "",
+  "en": "Let's go to the center of the Floating Castle. I don't know why... but I feel like there's something there.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

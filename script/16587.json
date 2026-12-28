@@ -3,88 +3,88 @@
   "id": "16587:0",
   "offset": 140,
   "jp": "これは秘伝書…どうしてこんなところに…",
-  "en": "",
+  "en": "This is a Scroll... What's it doing in a place like this...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:1",
   "offset": 178,
   "jp": "秘伝書って…なに？",
-  "en": "",
+  "en": "What's... a Scroll?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:2",
   "offset": 196,
   "jp": "流派の精髄を集めておいた巻物の事だ。$nこの秘伝書を使うと、該当する流派を$n修得する事ができるんだ。",
-  "en": "",
+  "en": "It's a scroll containing the essence of a fighting style. Use it and you can learn the style it describes.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:3",
   "offset": 294,
   "jp": "じゃあ、秘伝書だけ手に入れれば$nすぐに強くなれるんだよね？",
-  "en": "",
+  "en": "So if you just get a Scroll, you can become strong right away?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:4",
   "offset": 352,
   "jp": "いや、たとえ流派を得たとしても、$n最初に使用できるのはその流派の初級技の$n一つだけだ。$n残りの技は、その流派を使い続けながら$nどんどん悟っていかなければならない。",
-  "en": "",
+  "en": "No. Even after you learn a style, you can only use one of its basic skills at first. Keep using that style and you'll learn the rest one by one through Insight.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:5",
   "offset": 514,
   "jp": "へえ…",
-  "en": "",
+  "en": "Oh...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:6",
   "offset": 520,
   "jp": "これは「青術」の秘伝書だな。$nどうせ俺は青術を使えないから、$n君が使った方がいいと思う。$nアマバトの巫女なら、青術を使えるだろう。",
-  "en": "",
+  "en": "This is a \"Blue Magic\" Scroll. I can't use Blue Magic anyway, so I think you should be the one to use it. A Priestess of Amabat should be able to use Blue Magic.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:7",
   "offset": 650,
   "jp": "ただし戦闘で使える流派は４個以上には$nできないんだ。だからメインメニューに$n「流派」という項目があるだろ？",
-  "en": "",
+  "en": "Just know that you can't have four or more styles for use in battle. You see the \"Style\" item on the main menu?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:8",
   "offset": 756,
   "jp": "うん。",
-  "en": "",
+  "en": "Uh-huh.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:9",
   "offset": 762,
   "jp": "そこで、戦闘で使う流派の選択ができる。$n現在選択されている流派は青く表示されるから、$n戦闘に入る前に使いたい流派を選ぶようにしろ。$nもちろんいまは「青雲流」を学んでも、$n使える流派が２個だけなんで選択する$n必要はないがな。",
-  "en": "",
+  "en": "That's where you choose the styles to use in battle. The ones selected now are shown in blue, so make sure to pick the styles you want before you go into battle.$n$nOf course, even if you learn \"Sei'un\" now, you'll only have two styles to use, so there's no need to choose yet.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16587:10",
   "offset": 984,
   "jp": "うん！　わかった、カリンツ。",
-  "en": "",
+  "en": "Okay! I've got it, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

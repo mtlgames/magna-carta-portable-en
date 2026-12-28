@@ -3,152 +3,152 @@
   "id": "2127:0",
   "offset": 236,
   "jp": "あなたときたら、$nどこまで人をびっくりさせるつもり？",
-  "en": "",
+  "en": "Honestly, Calintz... How many more scares are you going to give us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:1",
   "offset": 288,
   "jp": "すまない。$nでも、みんな無事だったんだから、いいじゃないか。",
-  "en": "",
+  "en": "Sorry. But everyone's safe, so what's the harm?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:2",
   "offset": 348,
   "jp": "てめえはよぉ！！",
-  "en": "",
+  "en": "Why, you son of a...!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:3",
   "offset": 364,
   "jp": "あらあら。",
-  "en": "",
+  "en": "Oh my, my.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:4",
   "offset": 374,
   "jp": "無事に帰って来たのに、$nなぜ殴られなきゃならないんだ？",
-  "en": "",
+  "en": "I came back in one piece. Why do I have to get punched for it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:5",
   "offset": 428,
   "jp": "バカな真似しやがって…死ぬ気か！？",
-  "en": "",
+  "en": "Pullin' a dumbass stunt like that... Ya tryin' to get yourself killed!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:6",
   "offset": 462,
   "jp": "あの状況では、他に方法がなかった。",
-  "en": "",
+  "en": "In that situation, there was no other way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:7",
   "offset": 496,
   "jp": "まったく、お前って奴は。",
-  "en": "",
+  "en": "Dammit, you're really somethin' else.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:8",
   "offset": 520,
   "jp": "あら、可愛いお嬢さんを連れて来たのね。",
-  "en": "",
+  "en": "Oh, I see you've brought a cute young lady with you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:9",
   "offset": 558,
   "jp": "隊長の命の恩人で、$nアマバトの巫女さんらしいんです。$n記憶をなくしちゃったそうですけど。",
-  "en": "",
+  "en": "She saved the captain's life, and it seems she's a Priestess-san from Amabat. They say she's lost her memories, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:10",
   "offset": 646,
   "jp": "わたし、リース。",
-  "en": "",
+  "en": "I'm Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:11",
   "offset": 662,
   "jp": "私はエオニスよ。$nリース、カリンツを助けてくれてありがとう。",
-  "en": "",
+  "en": "I'm Eonis. Thank you for saving Calintz, Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:12",
   "offset": 722,
   "jp": "わたし、リース。",
-  "en": "",
+  "en": "I'm Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:13",
   "offset": 738,
   "jp": "わたし、リース。",
-  "en": "",
+  "en": "I'm Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:14",
   "offset": 754,
   "jp": "なんなんだ、こいつは？",
-  "en": "",
+  "en": "What the hell's with her?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:15",
   "offset": 776,
   "jp": "わたし、リース。",
-  "en": "",
+  "en": "I'm Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:16",
   "offset": 792,
   "jp": "あ～もう、わかったよ。$n俺ぁ、ハレンだ。",
-  "en": "",
+  "en": "Aagh, all right, I get it already. I'm Haren.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:17",
   "offset": 832,
   "jp": "記憶をなくしているせい…？",
-  "en": "",
+  "en": "Is it because she's lost her memories...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2127:18",
   "offset": 858,
   "jp": "だろうな。アマバトでも$n行方不明になった巫女を捜しているかも知れない。$nアマバト領まで連れて行ってやろうと思っている。",
-  "en": "",
+  "en": "Probably. Amabat may be looking for a missing Priestess too. I'm thinking of taking her as far as Amabat's territory.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

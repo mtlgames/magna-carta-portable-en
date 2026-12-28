@@ -3,18 +3,18 @@
   "id": "13354@12",
   "offset": 12,
   "jp": "拍周道場・流派継承",
-  "en": "",
+  "en": "Hakushu Dojo: Master",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13354@316",
   "offset": 316,
   "jp": "流派継承の試練をクリア$nするためには、１回の攻撃で$n巨大な岩を撃破しなければ$nなりません。$n大地脈動流は拳術ですので、$n拳術の使える$nキャラクターのみ選べます。",
-  "en": "",
+  "en": "To pass the Master trial and inherit the style, you must destroy a giant boulder with a single attack. Daichi Myakudo is a fist style, so only characters who can use fist arts can be selected.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

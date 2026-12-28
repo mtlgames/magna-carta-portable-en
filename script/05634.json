@@ -3,136 +3,136 @@
   "id": "5634:0",
   "offset": 212,
   "jp": "お帰りなさい。話は聞いたわ。$n大変だったんですってね？",
-  "en": "",
+  "en": "Welcome back. I heard what happened. Sounds like you had a rough time of it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:1",
   "offset": 266,
   "jp": "どうにか無事終わったから、それで満足よ。",
-  "en": "",
+  "en": "We got through it in one piece somehow, so I'm happy with that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:2",
   "offset": 306,
   "jp": "…見慣れない顔ね。",
-  "en": "",
+  "en": "...I don't recognize that face.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:3",
   "offset": 324,
   "jp": "ハハ、目ざといお嬢さんだ。$n私は新しく仲間になったラウルだ。",
-  "en": "",
+  "en": "Ha ha, you've got sharp eyes, young lady. I'm Raul, your newest comrade.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:4",
   "offset": 384,
   "jp": "仲間？$nそんな事聞いてないぞ。",
-  "en": "",
+  "en": "Comrade? I haven't heard anything about that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:5",
   "offset": 414,
   "jp": "こちらのお嬢さんから、許可はもらったよ。",
-  "en": "",
+  "en": "I got permission from this young lady here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:6",
   "offset": 454,
   "jp": "何者なんだ？",
-  "en": "",
+  "en": "Who are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:7",
   "offset": 466,
   "jp": "流浪の剣士、とでも言っておこうか。",
-  "en": "",
+  "en": "Let's just say... a wandering swordsman.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:8",
   "offset": 500,
   "jp": "言っとくけどこんな奴、疑うだけ無駄だよ。$n腹ペコで死にそうなところを助けてやったら、$nお礼に用心棒になるって言い出してさ。$n好きにさせとけばいいのよ。",
-  "en": "",
+  "en": "Look, there's no point being suspicious of this guy. We saved him when he was about to drop dead of hunger, and he up and offered to be our bodyguard to pay us back. Just let him do as he pleases.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:9",
   "offset": 650,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:10",
   "offset": 654,
   "jp": "あの、怪しい人じゃないわ、ラウルさんは。",
-  "en": "",
+  "en": "Um, there's nothing suspicious about him. Raul-san, I mean.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:11",
   "offset": 694,
   "jp": "何を根拠にそう言い切れるんだ？",
-  "en": "",
+  "en": "What makes you so sure?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:12",
   "offset": 724,
   "jp": "それは………$nでも、ラウルさんは信じてもいいと思う。",
-  "en": "",
+  "en": "Well... I... But I do think we can trust Raul-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:13",
   "offset": 776,
   "jp": "そういう事にしとこうぜ。$n女の第六感は、何よりも鋭い。そうだろ？",
-  "en": "",
+  "en": "Let's leave it at that, shall we? Nothing's sharper than a woman's sixth sense. Am I right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:14",
   "offset": 840,
   "jp": "妙な事をすれば、命取りになりますよ。$nご存知かとは思いますが、紅の旋風は、$nアグレイアン将軍の特殊遊撃部隊でもあります。",
-  "en": "",
+  "en": "If you try anything strange, it will cost you your life. I'm sure you already know this, but the Tears of Blood is also General Agreian's special strike force.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:15",
   "offset": 960,
   "jp": "もちろん知ってるよ。$nどうしても俺を信じられないなら、$n２４時間監視をつけてもらっても結構だが？",
-  "en": "",
+  "en": "Of course I know. If you just can't bring yourselves to trust me, I don't mind being watched twenty-four hours a day.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5634:16",
   "offset": 1056,
   "jp": "……紅の旋風へ、ようこそ。",
-  "en": "",
+  "en": "...Welcome to the Tears of Blood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

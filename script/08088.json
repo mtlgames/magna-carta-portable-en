@@ -3,40 +3,40 @@
   "id": "8088:0",
   "offset": 68,
   "jp": "どうしたんだ？",
-  "en": "",
+  "en": "What's wrong?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8088:1",
   "offset": 82,
   "jp": "先に行って。僕は戻らなくちゃ。",
-  "en": "",
+  "en": "You go on ahead. I have to go back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8088:2",
   "offset": 112,
   "jp": "死にたいのか？　戻ってどうするっていうんだ！",
-  "en": "",
+  "en": "Do you want to die? What are you gonna do if you go back!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8088:3",
   "offset": 156,
   "jp": "僕のせいなんだ！　みんな僕のせいだから…$nこのまま逃げるのは卑怯だよ！",
-  "en": "",
+  "en": "It's my fault! It's all my fault, so... It'd be cowardly to just run away!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8088:4",
   "offset": 226,
   "jp": "マノっ！",
-  "en": "",
+  "en": "Mano!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

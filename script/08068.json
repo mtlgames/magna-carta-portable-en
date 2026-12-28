@@ -3,32 +3,32 @@
   "id": "8068:0",
   "offset": 56,
   "jp": "そんな事が…あったのか…",
-  "en": "",
+  "en": "So that's... what happened to you...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8068:1",
   "offset": 80,
   "jp": "でも、俺はこうして生きてる。$n…みんな、あの世にいっちまったけどな。",
-  "en": "",
+  "en": "But I'm still here, aren't I? ...Everyone else is gone, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8068:2",
   "offset": 148,
   "jp": "僕には、先生と友達がいるから平気さ。",
-  "en": "",
+  "en": "I've got my teacher and my friends, so I'm okay.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8068:3",
   "offset": 184,
   "jp": "そうだな。$nお前は幸せモンだよな。",
-  "en": "",
+  "en": "Yeah. You're a lucky guy, you know that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,24 +3,24 @@
   "id": "15901:0",
   "offset": 44,
   "jp": "【領地守護主義の始まり】$nフロンティア時代の末期、$nガルートの鉄血君主、キメルンはガルート領地内に$n住むすべてのヤソンへ追放令を発表する。$n強力な人間の国家を主張する彼のこの政策は、$n国民の熱い支持を受け、武力を重視する文化の$nお陰で強大となった軍事力を背景に、",
-  "en": "",
+  "en": "'The Beginnings of Territorial Protectionism'$nAt the end of the Frontier Era, Kimern, the iron ruler of Garute, issued an edict banishing every Yason living in his territory. His policy of building a powerful human nation won fervent popular support. Backed by a formidable military born of a culture that prized strength of arms,",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15901:1",
   "offset": 306,
   "jp": "ガルートの人達は自国内で居住するヤソン達を$n強制で追い出し、彼らが開拓した農地と鉱山、$n牧場などを奪った。$n当時の人間は知る由も無いが、$nこれはその後、数世紀の間しつこく人間とヤソンを$n苦しませる悪夢の始まりだった。",
-  "en": "",
+  "en": "the people of Garute drove out by force the Yason residing in their country, and seized the farmland, mines, pastures and other holdings the Yason had developed. The humans of the time could not have known it, but this was the beginning of a nightmare that would doggedly torment humans and Yason for centuries afterward.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15901:2",
   "offset": 522,
   "jp": "保守的で排他的な一部階層の領地所有欲は、$n領地守護主義という横暴な名分を立ち上げ、$nそしてその名分はヤソンと人間の長い争いの$n引き金となるのである。",
-  "en": "",
+  "en": "Certain conservative, exclusionary elements of society sought to acquire land for themselves. To justify their ambitions, they devised the oppressive doctrine of Territorial Protectionism. That doctrine would spark the long conflict between Yason and humans.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

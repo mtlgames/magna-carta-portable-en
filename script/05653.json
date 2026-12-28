@@ -3,232 +3,232 @@
   "id": "5653:0",
   "offset": 356,
   "jp": "うわお！$n何これすごいじゃん！",
-  "en": "",
+  "en": "Whoa! What's all this? It's amazing!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:1",
   "offset": 386,
   "jp": "レハスの手作りなの？",
-  "en": "",
+  "en": "Did you make all this yourself, Lehas?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:2",
   "offset": 406,
   "jp": "ええ…その…$nカリンツの…誕生日だから。",
-  "en": "",
+  "en": "Yes... Um... It's... Calintz's birthday, so...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:29",
   "offset": 446,
   "jp": "えっ！　カリンツの誕生日だったの？$n…知らなかった。",
-  "en": "",
+  "en": "What!? It's Calintz's birthday? ...I didn't know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:3",
   "offset": 498,
   "jp": "ん～、うまそうな匂いだ。$n君は美人なだけじゃなくて、$n料理の腕前もすごいんだな。",
-  "en": "",
+  "en": "Mmm, that smells delicious. You're not just beautiful, you're a wonderful cook, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:4",
   "offset": 578,
   "jp": "いいえ…それほどでも…",
-  "en": "",
+  "en": "No... It's nothing special...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:5",
   "offset": 600,
   "jp": "じゃあ、わたしがカリンツを呼んできてあげる！",
-  "en": "",
+  "en": "Then I'll go and get Calintz for you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:6",
   "offset": 644,
   "jp": "あっ、あの、いいの…",
-  "en": "",
+  "en": "Oh, um, that's all right...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:7",
   "offset": 664,
   "jp": "呼ばないの？",
-  "en": "",
+  "en": "You don't want me to get him?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:8",
   "offset": 676,
   "jp": "レハスが呼んでくれば？$nあたし達は驚かせる準備でもしてるから。",
-  "en": "",
+  "en": "Why don't you go get him yourself, Lehas? We'll be getting ready to surprise him.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:9",
   "offset": 738,
   "jp": "行かないのぉ？",
-  "en": "",
+  "en": "Aren't you gonna gooo?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:10",
   "offset": 752,
   "jp": "ううん…",
-  "en": "",
+  "en": "It's not that...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:11",
   "offset": 760,
   "jp": "レハスにも、可愛いとこがあったんだねえ。",
-  "en": "",
+  "en": "So Lehas has got a cute side to her too, huh.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:12",
   "offset": 800,
   "jp": "そうだな。$n氷の国のお姫様だと思ってたのに。",
-  "en": "",
+  "en": "Yeah. And here I thought she was a princess from the land of ice.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:13",
   "offset": 844,
   "jp": "おいしそ～！",
-  "en": "",
+  "en": "Ooh, that looks sooo good!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:14",
   "offset": 856,
   "jp": "だめっ！",
-  "en": "",
+  "en": "No!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:15",
   "offset": 864,
   "jp": "ちょ、ちょっと味見するだけよ。",
-  "en": "",
+  "en": "I-I was just gonna have a little taste.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:16",
   "offset": 894,
   "jp": "だめ。カリンツが先よ。",
-  "en": "",
+  "en": "No. Calintz comes first.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:17",
   "offset": 916,
   "jp": "はいはい、わかりました。$nでもほんとにいいの？$nレハスってカリンツのことが好きなのかもよ？",
-  "en": "",
+  "en": "Okay, okay, I got it. But are you really all right with this, kid? Lehas might be in love with Calintz, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:18",
   "offset": 1006,
   "jp": "そうなの？$nとっても素敵なことじゃない！",
-  "en": "",
+  "en": "Is she? Oh, that's so wonderful!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:19",
   "offset": 1046,
   "jp": "まだまだ、お子ちゃまだな。",
-  "en": "",
+  "en": "Still just a little kid, aren't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:20",
   "offset": 1072,
   "jp": "カリンツは？",
-  "en": "",
+  "en": "Where's Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:21",
   "offset": 1084,
   "jp": "出かけていったわ。$n急ぎの仕事があるって。",
-  "en": "",
+  "en": "He's gone out. He said he had an urgent job.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:22",
   "offset": 1126,
   "jp": "えーっ、$nせっかくパーティーの準備までしたのにぃ。",
-  "en": "",
+  "en": "Awww, and we went and got a party ready and everything.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:23",
   "offset": 1176,
   "jp": "忙しいのはいい事よ。$nしっかり稼いでもらわないと$n維持費もバカにならないんだし。$nもったいないから、みんなで食べましょう。",
-  "en": "",
+  "en": "It's good that he's busy. He needs to bring in some money. Keeping this place running isn't cheap. We shouldn't let the food go to waste, so let's all dig in.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:24",
   "offset": 1298,
   "jp": "ねえ、レハス…$nカリンツが帰るまで待つのは、ダメ？",
-  "en": "",
+  "en": "Hey, Lehas... Couldn't we wait until Calintz comes back?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:25",
   "offset": 1348,
   "jp": "私は食欲がないからいいけど…$nお腹が空いたら、食べてもかまわないわ。$n腐って捨てる事になったら、もったいないから…",
-  "en": "",
+  "en": "I have no appetite, so I don't mind... but if you get hungry, go ahead and eat. It'd be a waste if it spoiled and had to be thrown out...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:26",
   "offset": 1462,
   "jp": "レハス、怒ってたみたい…",
-  "en": "",
+  "en": "Lehas seemed angry...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5653:27",
   "offset": 1486,
   "jp": "当然よ。$nせっかく準備したのに見向きもしないなんて。$nひどいと思わない？",
-  "en": "",
+  "en": "Of course she is. She went to all that trouble, and he didn't even give it a glance. Don't you think that's awful?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

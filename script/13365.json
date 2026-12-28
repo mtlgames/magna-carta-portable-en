@@ -3,18 +3,18 @@
   "id": "13365@12",
   "offset": 12,
   "jp": "晴陰道場・奥伝",
-  "en": "",
+  "en": "Seiin Dojo: Advanced",
   "box": "dojo",
-  "status": "todo",
+  "status": "done",
   "max": 255
  },
  {
   "id": "13365@316",
   "offset": 316,
   "jp": "晴陰道場の奥伝をクリアする$nためには、道場の中級師範に$n勝たなければなりません。$n水連流は青術ですので、$n青術の使えるキャラクターのみ$n選べます。$nなお、師範の５回の攻撃に$n耐えてもクリアとなります。",
-  "en": "",
+  "en": "To clear the Advanced rank of the Seiin Dojo, you must defeat the dojo's intermediate instructor. Suiren is a Blue Magic style, so only characters who can use Blue Magic can be selected. Withstanding 5 of the instructor's attacks also clears it.",
   "box": "dojo_detail",
-  "status": "todo",
+  "status": "done",
   "max": 255
  }
 ]

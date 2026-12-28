@@ -3,8 +3,8 @@
   "id": "16104:0",
   "offset": 20,
   "jp": "本の中に何かがある？",
-  "en": "",
+  "en": "There's something inside the book?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

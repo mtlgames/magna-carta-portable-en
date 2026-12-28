@@ -3,16 +3,16 @@
   "id": "1936:0",
   "offset": 32,
   "jp": "貴様ごときから挨拶される気分ではない。$n（フン…いまいましい小僧めが）",
-  "en": "",
+  "en": "I am in no mood for greetings from the likes of you! (Hmph... Insufferable brat!)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1936:1",
   "offset": 102,
   "jp": "私は君達の働きを信じている。$nだが、危険と判断したら、ただちに撤退してくれ。$n君を失いたくはないのだ。",
-  "en": "",
+  "en": "I have faith in you and your unit. But if you judge it too dangerous, withdraw at once. I do not want to lose you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,16 +3,16 @@
   "id": "11018:0",
   "offset": 32,
   "jp": "（クウッ…いったん、退却しよう…）",
-  "en": "",
+  "en": "(Ngh... I'd better retreat for now...)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11018:1",
   "offset": 66,
   "jp": "この欠片は？",
-  "en": "",
+  "en": "This Fragment is...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

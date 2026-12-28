@@ -3,137 +3,137 @@
   "id": "8210:0",
   "offset": 224,
   "jp": "カリンツ？",
-  "en": "",
+  "en": "Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:1",
   "offset": 234,
   "jp": "ラウルの事、考えてたのね？",
-  "en": "",
+  "en": "You were thinking about Raul, weren't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:2",
   "offset": 260,
   "jp": "はぁ…",
-  "en": "",
+  "en": "Haah...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:3",
   "offset": 266,
   "jp": "こんな時、姉さんなら$nカリンツになんて言ったのかな…？",
-  "en": "",
+  "en": "I wonder what my sister would've said to you at a time like this, Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:4",
   "offset": 320,
   "jp": "なぜ、リースの事を聞くんだ？",
-  "en": "",
+  "en": "Why are you asking about Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:5",
   "offset": 348,
   "jp": "わたしよりずっと…親しかったみたいだし。$n姉さんなら、慰めてあげられたんだろうな。",
-  "en": "",
+  "en": "You seemed so much... closer to her than you are to me. I bet she could've comforted you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:6",
   "offset": 430,
   "jp": "ひょっとして、あいつと比べてるのか？",
-  "en": "",
+  "en": "Are you comparing yourself to her, by any chance?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:7",
   "offset": 466,
   "jp": "仕方ないでしょ？　ここ１０年くらい$n姉さんとしか話してないのよ。$n友達もいなかったし…$nどうしたらいいのか、わからないの。",
-  "en": "",
+  "en": "I can't help it, okay? For the past ten years or so, my sister's the only person I've talked to. I didn't have any friends, either... I don't know what I'm supposed to do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:8",
   "offset": 588,
   "jp": "いいんだよ。$n俺に気をつかわなくても。",
-  "en": "",
+  "en": "It's all right. You don't have to worry about me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:9",
   "offset": 626,
   "jp": "だったら、そんなにつらそうな顔しないで。$n普段は怖い顔してるくせに。",
-  "en": "",
+  "en": "Then don't make such a sad face. You always look so scary the rest of the time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:10",
   "offset": 694,
   "jp": "俺が？",
-  "en": "",
+  "en": "I do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:11",
   "offset": 700,
   "jp": "強がってるんでしょ？　わかるのよ…$n私が姉さんの真似してた時と同じなんだもん。",
-  "en": "",
+  "en": "You're putting on a brave face, aren't you? I can tell... It's just the same as when I was pretending to be my sister.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:12",
   "offset": 778,
   "jp": "そうか。",
-  "en": "",
+  "en": "I see.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:13",
   "offset": 786,
   "jp": "元気だして。$n…わたしが言っても無駄だろうけど。",
-  "en": "",
+  "en": "Cheer up. ...Not that it does any good coming from me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:14",
   "offset": 834,
   "jp": "いや…ありがとう。",
-  "en": "",
+  "en": "No... Thank you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:15",
   "offset": 852,
   "jp": "ラウルが死んだのは、$nヒューゴの言う通り、俺のせいだ。$n悔しいけど、完璧な俺の負けだった。",
-  "en": "",
+  "en": "Hugo was right. Raul died because of me. I hate to admit it, but I lost. It wasn't even close.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:16",
   "offset": 942,
   "jp": "でも、ここまでだ。$nヒューゴとの腐れ縁も、終わりにしてやる。$n次は絶対に、こんなふうには逃げるものか。",
-  "en": "",
+  "en": "But it ends here. I'm cutting ties with Hugo for good. Next time, I won't run away like this.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8210:18",

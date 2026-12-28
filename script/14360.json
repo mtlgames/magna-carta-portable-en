@@ -3,8 +3,8 @@
   "id": "14360:0",
   "offset": 20,
   "jp": "最近あなた達がやっている秘密任務が$nどんなものかは知らないけれど…気をつけてね。",
-  "en": "",
+  "en": "I don't know what sort of secret mission you've all been on lately, but... be careful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

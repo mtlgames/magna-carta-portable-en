@@ -3,18 +3,18 @@
   "id": "7300@20",
   "offset": 20,
   "jp": "四天王は本当に恐ろしい存在です。$n戦場では彼らと出会わない事を祈るばかりです。",
-  "en": "",
+  "en": "The Four Warriors are truly terrifying. All I can do is pray I never meet them on the battlefield.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7300@9756",
   "offset": 9756,
   "jp": "四天王は本当に恐ろしい存在です。$n戦場では彼らと出会わない事を祈るばかりです。",
-  "en": "",
+  "en": "The Four Warriors are truly terrifying. All I can do is pray I never meet them on the battlefield.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

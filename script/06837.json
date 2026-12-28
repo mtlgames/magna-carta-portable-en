@@ -3,8 +3,8 @@
   "id": "6837:0",
   "offset": 20,
   "jp": "みんな会議室で待ってるんだ。$n早く会議室に行ってみな。",
-  "en": "",
+  "en": "Everyone's waiting in the meeting room. Better hurry over there.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

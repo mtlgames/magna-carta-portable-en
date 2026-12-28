@@ -3,9 +3,9 @@
   "id": "11184@40",
   "offset": 40,
   "jp": "まずは隊長を捜すのが先です。$nもう一度アスティネ湖を捜してみませんか。",
-  "en": "",
+  "en": "Finding the captain comes first. Why don't we search Lake Astine one more time?",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

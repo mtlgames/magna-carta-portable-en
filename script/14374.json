@@ -3,64 +3,64 @@
   "id": "14374:0",
   "offset": 104,
   "jp": "闇のヤソンにだまされた、間抜けめ。",
-  "en": "",
+  "en": "Fooled by the Dark Yason, you half-wit.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14374:1",
   "offset": 138,
   "jp": "俺は…",
-  "en": "",
+  "en": "I...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14374:2",
   "offset": 144,
   "jp": "お主さえ来なければ、$n水の欠片は奪われずに済んだ。$n私も死ぬ事はなかった。$n闇のヤソンに騙された馬鹿者が、$n事を台無しにしたのじゃ。",
-  "en": "",
+  "en": "Had you only stayed away, the Water Fragment would never have been stolen. And I would not have died. You let the Dark Yason fool you, you imbecile, and ruined everything!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14374:3",
   "offset": 276,
   "jp": "世界が滅びてしまったら…$nほかの誰でもなく、お主の愚かさのせいだ。",
-  "en": "",
+  "en": "If the world should perish... your foolishness alone will be to blame.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14374:4",
   "offset": 342,
   "jp": "それなら…どうして救援の光を奪ったんだ？$nあんた達、八英雄が持ち込んだのが$n始まりじゃないか！",
-  "en": "",
+  "en": "Then why... did you take the Light of Salvation? You Eight Heroes brought it here. That's what started all this!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14374:5",
   "offset": 436,
   "jp": "はっ、５０年前のヤソンがどれだけ恐ろしい$n存在だったか、知らぬとみえる。$nあのままでは…お前のような者は、$nこの世の光を見る事もできなかったろう。",
-  "en": "",
+  "en": "Hah! I see you know nothing of how terrifying the Yason were fifty years ago. Had things gone on that way... the likes of you would never even have seen the light of this world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14374:6",
   "offset": 582,
   "jp": "５０年もの間…$n悪夢に耐えて救援の光を守ってきたのは、$nなんのためだと思っておる？$nこの愚か者め！$n八英雄が必死で守ってきた世界を$n壊したのは、お主じゃ！",
-  "en": "",
+  "en": "Fifty long years... What do you suppose I endured the nightmares and guarded the Light of Salvation for, eh? You blithering fool! The Eight Heroes gave their all to protect this world, and you're the one who broke it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14374:7",
   "offset": 736,
   "jp": "黙れっ！！",
-  "en": "",
+  "en": "Shut up!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

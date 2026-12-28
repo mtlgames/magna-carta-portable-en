@@ -3,24 +3,24 @@
   "id": "4674:0",
   "offset": 44,
   "jp": "うーん。砂嵐が予想以上にひどいですね。$nこりゃ大変だ、危ない。",
-  "en": "",
+  "en": "Hmm. The sandstorm's worse than I expected. Oh, dear... This could get dangerous.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4674:1",
   "offset": 106,
   "jp": "ああん？",
-  "en": "",
+  "en": "Whaaat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "4674:2",
   "offset": 114,
   "jp": "この飛行艇では無理です。$nいまからでも引き返した方が…あああっ！！",
-  "en": "",
+  "en": "This airship can't handle it. Even now, we'd be better off turning back... Aaaaah!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

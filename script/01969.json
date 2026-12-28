@@ -3,32 +3,32 @@
   "id": "1969:0",
   "offset": 56,
   "jp": "逃がしはしない。",
-  "en": "",
+  "en": "You won't escape.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1969:1",
   "offset": 72,
   "jp": "四天王か！",
-  "en": "",
+  "en": "One of the Four Warriors!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1969:2",
   "offset": 82,
   "jp": "スチール・ハート…！！",
-  "en": "",
+  "en": "Steel Heart...!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1969:3",
   "offset": 104,
   "jp": "（奴の重さで、橋が崩れそうだ…）",
-  "en": "",
+  "en": "(That thing's weight is about to bring down the bridge...)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

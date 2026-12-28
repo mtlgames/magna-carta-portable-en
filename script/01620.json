@@ -3,112 +3,112 @@
   "id": "1620:0",
   "offset": 176,
   "jp": "さぁ、乗ってみろ。",
-  "en": "",
+  "en": "All right, get on and try her.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:1",
   "offset": 194,
   "jp": "父さんが乗ってみたら？",
-  "en": "",
+  "en": "Why don't you try it, Father?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:2",
   "offset": 216,
   "jp": "いや、お前が乗れ。",
-  "en": "",
+  "en": "No, you get on.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:3",
   "offset": 234,
   "jp": "落ちたらどうするんだよ。",
-  "en": "",
+  "en": "And what am I supposed to do if it crashes?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:4",
   "offset": 258,
   "jp": "親が乗れって言うんだから、$nつべこべ言わずに乗れ！$nこれは、絶対に落ちない！",
-  "en": "",
+  "en": "Your father's telling you to get aboard, so quit arguing and get aboard! This one won't crash!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:5",
   "offset": 334,
   "jp": "…じゃあ、自分が乗ればいいじゃん。",
-  "en": "",
+  "en": "...Then why not ride it yourself?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:6",
   "offset": 368,
   "jp": "おーい！　だれか一緒に乗らない？",
-  "en": "",
+  "en": "Heeey! Anybody care to ride along with me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:7",
   "offset": 400,
   "jp": "また、お前と一緒に落ちろってのか？",
-  "en": "",
+  "en": "You tellin' me to go crash with ya again?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:8",
   "offset": 434,
   "jp": "俺が乗ろう。",
-  "en": "",
+  "en": "I'll ride.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:9",
   "offset": 446,
   "jp": "隊長！？　ダメですよ！",
-  "en": "",
+  "en": "Captain!? You can't!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:10",
   "offset": 468,
   "jp": "…アゼル、お前なぁ。",
-  "en": "",
+  "en": "...Oh, come on, Azel.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:11",
   "offset": 488,
   "jp": "私も乗るわ。$n今度のは、ちゃんと飛びそうだし。",
-  "en": "",
+  "en": "I'll ride, too. This one looks like it will actually fly, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:12",
   "offset": 534,
   "jp": "隊長が乗るなら…僕も乗ります。",
-  "en": "",
+  "en": "If the captain's riding... then I'll ride, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1620:13",
   "offset": 564,
   "jp": "なんだよ…$n俺だけ乗らないわけにゃいかないだろ。",
-  "en": "",
+  "en": "What the hell... I can't be the only one who ain't ridin'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

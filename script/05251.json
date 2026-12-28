@@ -3,27 +3,27 @@
   "id": "5251@20",
   "offset": 20,
   "jp": "近頃、ヤソンがたびたび現れます。$n何かを探しているようだというウワサもありますが、$nこの件について調査していた数名が、$n変死体となって発見されました。",
-  "en": "",
+  "en": "Yason have been turning up a lot lately. Rumor has it they're searching for something, but several of the people looking into it have been found dead under strange circumstances.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5251@532",
   "offset": 532,
   "jp": "（ヒューゴの言うとおり、$n連合軍内にスパイがいるのか…）",
-  "en": "",
+  "en": "(So it's as Hugo said... Is there a spy inside the Alliance?)",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "5251@9756",
   "offset": 9756,
   "jp": "最近ヤソンがよく現れます。",
-  "en": "",
+  "en": "Yason have been turning up a lot lately.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

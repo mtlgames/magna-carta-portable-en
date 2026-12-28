@@ -3,96 +3,96 @@
   "id": "14335:0",
   "offset": 152,
   "jp": "どうして、完璧に見抜けるんですか？$n俺はこの１０年間、$nまるで成長していないんでしょうか…？",
-  "en": "",
+  "en": "How can you see through me so completely? Haven't I grown at all in these ten years...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:1",
   "offset": 244,
   "jp": "腕は上がっている。$n$n$nしかし、お前が使おうとする$nカンの流れが見えれば、$nお前がどう出るのか、一目でわかるのだ。",
-  "en": "",
+  "en": "Your skill has improved.$n$nBut if one can see the flow of the Chi you are about to use, one glance is enough to know what you will do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:2",
   "offset": 358,
   "jp": "どうすれば、そんな事ができるのですか？$nヒューゴは、救援の光によって、$nその能力を手に入れたのでしょうか？",
-  "en": "",
+  "en": "How can anyone do something like that? Did Hugo gain that ability from the Light of Salvation?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:3",
   "offset": 464,
   "jp": "同じ流派である上、$nお前の腕を誰よりも知り尽くしていよう。$n看破されたとしても、おかしくはない。$nだが、救援の光を持っているだけで、$nカンの流れが見えるように$nなるわけではないのだ。",
-  "en": "",
+  "en": "You practice the same style, and he must know your abilities better than anyone. It is hardly surprising that he could see through you. But possessing the Light of Salvation alone does not grant the ability to see the flow of Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:4",
   "offset": 646,
   "jp": "私は、極限状態で、ある瞬間ふいに悟った。$nだが…その感覚を説明するのは、不可能だ。",
-  "en": "",
+  "en": "I came to it suddenly, in a single moment, when I had been driven to my very limit. But... it is impossible to explain that sensation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:5",
   "offset": 728,
   "jp": "カンの流れが見えれば、$nカンを自由に操る事ができる。$nそうなれば、流派などには意味がなくなる。",
-  "en": "",
+  "en": "If you can see the flow of Chi, you can command Chi freely. Once you can do that, styles lose their meaning.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:6",
   "offset": 822,
   "jp": "私はこれを「無形剣（むぎょうけん）」$nと呼んでいる。$n$nどんな流派にも属せず、$nカンを自由に組み合わせて繰り出す技なのだ。",
-  "en": "",
+  "en": "I call this the \"Formless Sword.\"$n$nIt belongs to no style. It is a technique born of combining Chi freely.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:7",
   "offset": 944,
   "jp": "教えてください。$n俺には、その力が必要なのです。",
-  "en": "",
+  "en": "Please teach me. I need that power.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:8",
   "offset": 992,
   "jp": "今のお前には無理だ。$nカンの流れを読めなくては、何もできない。",
-  "en": "",
+  "en": "It is beyond you as you are now. If you cannot read the flow of Chi, you can do nothing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:9",
   "offset": 1054,
   "jp": "どうすればいいんですか？",
-  "en": "",
+  "en": "What should I do?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:10",
   "offset": 1078,
   "jp": "まずは、その焦りを消すのがよかろう。$n外に行って食料でも探して来たらどうだ？",
-  "en": "",
+  "en": "First, you would do well to rid yourself of that impatience. Why not go outside and look for some food?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14335:11",
   "offset": 1154,
   "jp": "えっ？",
-  "en": "",
+  "en": "What?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

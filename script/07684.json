@@ -3,48 +3,48 @@
   "id": "7684:0",
   "offset": 80,
   "jp": "カリンツ、紅の旋風の隊員から聞いた話$nなんだけど、八英雄のジョシュアが、年を$nとってからはミルナ街道によく行ってたそうよ。",
-  "en": "",
+  "en": "Calintz, someone from the Tears of Blood told me that Joshua of the Eight Heroes used to visit Mirna Road quite often in his later years.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7684:1",
   "offset": 202,
   "jp": "たぶん、そこに行けば救援の光に$n関する手がかりがあるんじゃないかな？",
-  "en": "",
+  "en": "If we go there, don't you think we might find some clue about the Light of Salvation?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7684:2",
   "offset": 270,
   "jp": "とりあえず八英雄と関係があるところには、$n全部行ってみましょう。どんな情報でも、$n役に立つと思います。",
-  "en": "",
+  "en": "For now, let's go to every place that has something to do with the Eight Heroes. I think any information at all will be useful.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7684:3",
   "offset": 372,
   "jp": "ミルナ街道なら、俺の記憶では$nレスターの北の方にある街道だったと思う…$n$n元々は村だったって。$nいまじゃ人は住んでないらしいけど。",
-  "en": "",
+  "en": "Mirna Road? If I remember right, that's the road up north of Lester...$n$nSupposedly it used to be a village. Sounds like nobody lives there now, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7684:4",
   "offset": 502,
   "jp": "では、まずミルナ街道に行ってジョシュアの$n情報を探してみよう。たぶん救援の光に$n関する情報も得られるだろう。",
-  "en": "",
+  "en": "Then let's go to Mirna Road first and look for information on Joshua. We'll probably learn something about the Light of Salvation, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "7684:5",
   "offset": 610,
   "jp": "ミルナ街道はレスターの北の方にあるから、$nまずはレスターに向かおう！",
-  "en": "",
+  "en": "Mirna Road is to the north of Lester, so let's head for Lester first!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

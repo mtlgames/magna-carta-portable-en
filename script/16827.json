@@ -3,8 +3,8 @@
   "id": "16827:0",
   "offset": 20,
   "jp": "食料は、このくらい集まれば十分だろう…$n師匠のところに戻るとするか。",
-  "en": "",
+  "en": "This much food should be enough... Guess I'll head back to Master.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

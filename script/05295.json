@@ -3,32 +3,32 @@
   "id": "5295:0",
   "offset": 56,
   "jp": "これは、風月林に行く道だわ。$nでもいまは、行く必要がないけど…",
-  "en": "",
+  "en": "This is the way to Fuget Woods. There's no need to go there now, though...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5295:1",
   "offset": 118,
   "jp": "いまはこっちに行っても…",
-  "en": "",
+  "en": "Even if we go this way now...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5295:3",
   "offset": 142,
   "jp": "まだ将軍からの通信が届いてないんだ。$nもう少し待ってみよう。",
-  "en": "",
+  "en": "The message from the general hasn't come in yet. Let's wait a little longer.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5295:4",
   "offset": 202,
   "jp": "おい、いま紅の旋風のアジトに戻ったばかりだぜ。$nなのに、またすぐ出るのかい？",
-  "en": "",
+  "en": "Hey, we only just got back to the Tears of Blood hideout. And you're heading right out again?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

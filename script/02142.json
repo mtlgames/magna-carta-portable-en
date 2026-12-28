@@ -3,24 +3,24 @@
   "id": "2142:0",
   "offset": 44,
   "jp": "くそっ！$nまだ、追ってくるとは…",
-  "en": "",
+  "en": "Damn it! They're still after us...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2142:1",
   "offset": 76,
   "jp": "なぜ、リースをさらおうとしたんだ？",
-  "en": "",
+  "en": "Why did you try to take Reith?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2142:2",
   "offset": 110,
   "jp": "そんな事より、$n自分の命の心配でもしたら？",
-  "en": "",
+  "en": "Shouldn't you be worrying about your own life instead?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

@@ -3,336 +3,336 @@
   "id": "14903:0",
   "offset": 512,
   "jp": "マグナカルタ？　さあ…$nまぁ伝説とか物語とかなら$n「赤い月のカリース」って物語がありますよ。",
-  "en": "",
+  "en": "The Magna Carta? Hmm... Well, if it's legends or stories you want, there's a tale called 'Kalis of the Red Moon'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:1",
   "offset": 604,
   "jp": "「赤い月の傭兵隊」の隊長カリースは、$n昔はたくさんの手下を従えていたんだけど、$nヤソンとの戦いですべてを失っちまったんだ。",
-  "en": "",
+  "en": "Kalis, captain of the \"Red Moon mercenaries,\" once had plenty of men under his command, but he lost everything fighting the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:2",
   "offset": 726,
   "jp": "それで風の剣術を修得したのち、$n彼はまたヤソンとの戦争に参加したそうだ。$nえ？　話の最後？　最後はどうだったかな…",
-  "en": "",
+  "en": "After that he mastered the sword art of the wind, and they say he went back to the war against the Yason. Huh? The end of the story? Now, how did it end again...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:3",
   "offset": 840,
   "jp": "傭兵隊について知りたいなら、$n直接探し出せばいいでしょう？$nそんなこと、ボクに聞かないで下さい。",
-  "en": "",
+  "en": "If you want to know about the mercenaries, why not go and find them yourself? Please don't ask me about that sort of thing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:4",
   "offset": 936,
   "jp": "傭兵隊は神器を使って通信ができるから、$nそっちに直接聞いて下さいよ。",
-  "en": "",
+  "en": "Mercenaries can use Sacred Relics to communicate, so please ask them directly.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:5",
   "offset": 1004,
   "jp": "神器を利用した通信を使えるのは$nすっごく便利なんですが、$nとても費用がかかるんですよね。",
-  "en": "",
+  "en": "Being able to communicate through a Sacred Relic is awfully convenient, but it costs an awful lot, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:6",
   "offset": 1092,
   "jp": "連合軍の将軍で行方不明になった方がいる$nというウワサは本当かい？",
-  "en": "",
+  "en": "Is the rumor true that one of the Alliance generals has gone missing?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:7",
   "offset": 1156,
   "jp": "あんた達、連合軍の所属じゃないのか？$n真実を教えてくれよ。",
-  "en": "",
+  "en": "Aren't you people with the Alliance? Come on, tell me the truth.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:8",
   "offset": 1214,
   "jp": "我々にも知る権利があるんだからさ。",
-  "en": "",
+  "en": "We've got a right to know too, after all.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:9",
   "offset": 1248,
   "jp": "そういえば、ミルナで大魔法師だった人が$n暗殺されたってウワサ、聞きました？",
-  "en": "",
+  "en": "Come to think of it, have you heard the rumor that someone who used to be a great Mage was assassinated in Mirna?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:10",
   "offset": 1322,
   "jp": "リジェットというお婆さんなんだけど、$nすごい魔法師だったそうね。",
-  "en": "",
+  "en": "It was an old woman named Lizette. They say she was an incredible Mage.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:11",
   "offset": 1386,
   "jp": "仮面をした正体不明の奴に襲われたんですって。$nひどい話ね。",
-  "en": "",
+  "en": "I heard she was attacked by some stranger in a mask. What a horrible thing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:12",
   "offset": 1444,
   "jp": "アジャ・ウィングに、$n簡単に乗れる方法がありますよ。",
-  "en": "",
+  "en": "There's an easy way to get a ride with Aja Wing, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:13",
   "offset": 1496,
   "jp": "こっそりワイロをあげると、正規ルートじゃない$n場所にも乗せてくれるんですって。$nパイロットは珍品好きだそうですよ。",
-  "en": "",
+  "en": "Slip them a little bribe, and I hear they'll even take you to places off the regular routes. They say the pilot has a weakness for curios.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:14",
   "offset": 1610,
   "jp": "大魔法作戦の時、あそこにいたのですか？",
-  "en": "",
+  "en": "Were you there, during the great magic operation?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:15",
   "offset": 1648,
   "jp": "もしかしたら主人の事を知りませんか？$nカーズっていう小柄で内気な男なんですけど…",
-  "en": "",
+  "en": "You wouldn't happen to know my husband, would you? His name is Kars. He's a small, shy man...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:16",
   "offset": 1728,
   "jp": "…そうですか、知りませんか。$n残念ですわ…他の方をあたります。$nありがとうございました。",
-  "en": "",
+  "en": "...I see, so you don't know him. That's a pity... I'll ask someone else. Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:17",
   "offset": 1816,
   "jp": "息子夫婦と孫まで亡くしたんだ。",
-  "en": "",
+  "en": "I lost my son and his wife, and even my grandchild.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:18",
   "offset": 1846,
   "jp": "マラカットを襲ったヤソン達の手にかかってな！",
-  "en": "",
+  "en": "At the hands of the Yason who attacked Maracatte!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:19",
   "offset": 1890,
   "jp": "ワシにはもう何も残っておらん。",
-  "en": "",
+  "en": "There's nothing left for an old man like me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:20",
   "offset": 1920,
   "jp": "全てのヤソンが悪いわけではない。",
-  "en": "",
+  "en": "Not all of the Yason are bad.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:21",
   "offset": 1952,
   "jp": "ワシは昔、ヤソンの兵士に命を救われたんじゃ。",
-  "en": "",
+  "en": "Why, a Yason soldier saved my life many years ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:22",
   "offset": 1996,
   "jp": "混乱した戦闘の中でも民間人を救おうとした$nヤソンもおったんじゃ。",
-  "en": "",
+  "en": "Even in the chaos of battle, there were Yason who tried to save civilians, y'know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:23",
   "offset": 2060,
   "jp": "わがガルート盟主が過去、$n「蒼い狐」というあだ名で$nよばれていた事を知っていますか？",
-  "en": "",
+  "en": "Did you know that the leader of our Garute used to go by the nickname 'Blue Fox'?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:24",
   "offset": 2144,
   "jp": "武力を嫌う人で、傭兵だったころも$n巧妙な作戦を立てて、最小限の戦闘だけで$n任務を処理してたそうです。",
-  "en": "",
+  "en": "He dislikes using force. Even in his mercenary days, they say, he'd come up with clever plans and finish his missions with as little fighting as possible.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:25",
   "offset": 2244,
   "jp": "狐のように賢いってことで、$n「蒼い狐」って呼ばれてたんです。",
-  "en": "",
+  "en": "He was as clever as a fox, so they called him the 'Blue Fox'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:26",
   "offset": 2304,
   "jp": "もし飛行艇を大量に作る事ができれば、$n戦争が有利になるんだけどなぁ。",
-  "en": "",
+  "en": "If only we could build lots of airships, we'd have the upper hand in the war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:27",
   "offset": 2372,
   "jp": "でもまだ戦争に使えるほどの、$n飛行艇を作り出せる技術力はないんだ。",
-  "en": "",
+  "en": "But we still don't have the technology to build enough airships to use them in the war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:28",
   "offset": 2438,
   "jp": "いまのところは、村と村の間の連絡網を$n維持するだけでも大変だからね。",
-  "en": "",
+  "en": "Right now, it's all we can do just to keep up the lines of contact between the villages.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:29",
   "offset": 2506,
   "jp": "飛行艇にのりたいよ～。",
-  "en": "",
+  "en": "I wanna ride an airshiiip.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:30",
   "offset": 2528,
   "jp": "空を鳥のように飛んだらどんなに気持ちが$nいいかな？　考えるだけでワクワクするよ！",
-  "en": "",
+  "en": "I bet it'd feel sooo good to fly through the sky like a bird! I get excited just thinking about it!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:31",
   "offset": 2608,
   "jp": "うちのおじい様の話によると、$n八英雄達はまだ生きてるんだって。",
-  "en": "",
+  "en": "My grandfather says that the Eight Heroes are still alive.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:32",
   "offset": 2670,
   "jp": "マグナ…うん、$nマグナという力を得て永遠に生きるんだって。",
-  "en": "",
+  "en": "Magna... Yeah, Magna! Grandfather says they got a power called Magna that'll let them live forever.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:33",
   "offset": 2728,
   "jp": "本当なの！！　おじい様がそういいましたの！$nマグナ…あっ！　マグナカルタ！　$nそれがあれば永遠の命が手に入るんだって。",
-  "en": "",
+  "en": "It's true!! Grandfather said so! Magna... Oh! The Magna Carta! He says if you have that, you can live forever.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:34",
   "offset": 2846,
   "jp": "ああ、面倒くせえ～！　$n次から次へと、もううんざりだから$n帰ってくれたまえ！$nここは俺んちだからよ～。",
-  "en": "",
+  "en": "Aaagh, what a pain in the neck! One after another, I'm sick and tired of it, so kindly go home! This is my place, y'know!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:35",
   "offset": 2948,
   "jp": "まったくよう！　親父もこんな面倒くさい仕事を$nよくも俺に譲ってくれたもんだ！",
-  "en": "",
+  "en": "Sheesh! Pops had some nerve, dumpin' a pain-in-the-neck job like this on me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:36",
   "offset": 3024,
   "jp": "見物するならさっさと見て帰っちまえ！$n俺ぁ酒飲んで寝るんだからよ。",
-  "en": "",
+  "en": "If ya just wanna look, then look and get lost! I'm gonna have a drink and go to bed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:37",
   "offset": 3090,
   "jp": "楽しいご旅行をお望みでしたら、$nぜひともアジャ・ウィングをご利用ください。",
-  "en": "",
+  "en": "If you are looking for a pleasant journey, please be sure to fly with Aja Wing.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:38",
   "offset": 3164,
   "jp": "イフェリア大陸のどこにでも、$nお望みのところへお連れいたします。",
-  "en": "",
+  "en": "We will take you anywhere you wish to go on the continent of Efferia.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:39",
   "offset": 3228,
   "jp": "料金は少々高いと思われるかもしれませんが、$n安全で快適な旅行をお約束します。",
-  "en": "",
+  "en": "You may find our fares a little high, but we promise you a safe and comfortable journey.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:40",
   "offset": 3304,
   "jp": "いらっしゃいませ！",
-  "en": "",
+  "en": "Welcome!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14903:41",
   "offset": 3322,
   "jp": "ありがとうございました。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

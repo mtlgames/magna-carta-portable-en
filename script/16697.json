@@ -3,128 +3,128 @@
   "id": "16697:0",
   "offset": 200,
   "jp": "隊長…ここは一体…",
-  "en": "",
+  "en": "Captain... What is this place...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:1",
   "offset": 218,
   "jp": "どうやら迷路になっているようだな。$n一気に走り抜けるぞ！",
-  "en": "",
+  "en": "Looks like it's a maze. Let's run through it in one go!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:2",
   "offset": 274,
   "jp": "まぁ、待ちなって。$n闇雲に進んでも抜けられるもんじゃないぜ。$n$nそこで、この天才クリス様が発明した新兵器が$n役に立つってもんだ！$n$n名づけて「迷路ヌケヌケ君」！",
-  "en": "",
+  "en": "Now, now, hold your horses. You won't find your way out by charging ahead blindly.$n$nAnd that's where the latest invention of yours truly, the genius Chris-sama, comes in!$n$nI call it... \"Mr. Maze-Out-Out\"!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:3",
   "offset": 434,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:4",
   "offset": 438,
   "jp": "はぁ…",
-  "en": "",
+  "en": "Haaah...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:5",
   "offset": 444,
   "jp": "……(心配そうな表情をしている)",
-  "en": "",
+  "en": "...(She looks worried.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:6",
   "offset": 474,
   "jp": "だ～か～らっ！$n君達は名前で判断しちゃってんのよ。$nあぁっマヤまでなんて表情してるんですか～。$nいいですかーこれを使用するとだな、$n俺達の周囲３６０度がぐるっと見渡せるように$nなるという優れものなんだぜっ！",
-  "en": "",
+  "en": "Oh, come ooon! You people are judging it by its name! Aah, even you, Maya? What kind of a face is that to make? Now listen here. Use this, and you'll be able to look all the way around us, a full 360 degrees. It's a real gem!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:7",
   "offset": 680,
   "jp": "…また、怪しい物つくりやがって。",
-  "en": "",
+  "en": "...So you've gone and made another shady piece of junk.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:8",
   "offset": 712,
   "jp": "そこっ！　無駄口は叩かない！",
-  "en": "",
+  "en": "You there! No idle chatter!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:9",
   "offset": 740,
   "jp": "なっ…！",
-  "en": "",
+  "en": "Wha...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:10",
   "offset": 748,
   "jp": "いいかぁ～よーく聞けよ。$n一度しか言わないからな。操作は簡単だ。$n$nコントローラの右スティックを左右に倒してみな。$n俺達を中心に３６０度見渡せるだろぉ～。",
-  "en": "",
+  "en": "All riiight, listen up! I'm only saying this once. It's easy to use.$n$nTry tilting the controller's right stick left and right. You can see a full 360 degrees around us. Pretty neat, ehhh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:11",
   "offset": 902,
   "jp": "へぇ～あなたの発明も便利なものがあるのね。$n確かにこれなら、見渡しが効くから迷路で$n迷いにくいかもしれないわ。",
-  "en": "",
+  "en": "My, so some of your inventions are useful after all. It's true, if we can see all around us with this, we might not get lost so easily in the maze.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:12",
   "offset": 1012,
   "jp": "お前の発明もようやく役に立つときが来たんだな。",
-  "en": "",
+  "en": "So the day's finally come when one of your inventions is good for somethin'.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:13",
   "offset": 1058,
   "jp": "だろ～…って、おい！$nなんかいま引っかかる言い方したよなっ！",
-  "en": "",
+  "en": "Pretty impressive, ehhh...? Wait a minute! Just what was that supposed to mean!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:14",
   "offset": 1118,
   "jp": "みんな、一気に走り抜けるぞ！",
-  "en": "",
+  "en": "Everyone, let's run through it in one go!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "16697:15",
   "offset": 1146,
   "jp": "だぁ～待てって！　新兵器使ってくれよぉ～！",
-  "en": "",
+  "en": "Aaargh, I said wait! Come on, use my secret weapooon!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

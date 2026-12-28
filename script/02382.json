@@ -3,36 +3,36 @@
   "id": "2382@12",
   "offset": 12,
   "jp": "だれも知らないはずよ。",
-  "en": "",
+  "en": "No one should know that.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2382@272",
   "offset": 272,
   "jp": "無駄なだけです。",
-  "en": "",
+  "en": "It is simply pointless.",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2382@532",
   "offset": 532,
   "jp": "ガルート",
-  "en": "",
+  "en": "Garute",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  },
  {
   "id": "2382@792",
   "offset": 792,
   "jp": "マラカット",
-  "en": "",
+  "en": "Maracatte",
   "box": "ui",
-  "status": "todo",
+  "status": "done",
   "max": 127
  }
 ]

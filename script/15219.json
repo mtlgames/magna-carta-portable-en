@@ -3,176 +3,176 @@
   "id": "15219:0",
   "offset": 272,
   "jp": "みんな動揺してるよ。",
-  "en": "",
+  "en": "Everyone's rattled.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:1",
   "offset": 292,
   "jp": "何かの対策が必要だろうな。",
-  "en": "",
+  "en": "We're going to need some kind of countermeasure.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:2",
   "offset": 318,
   "jp": "いつまでもこんな消耗戦を続けても$nしょうがないのに…",
-  "en": "",
+  "en": "There's no point in dragging out this war of attrition forever...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:3",
   "offset": 370,
   "jp": "以前アグレイアン将軍に$nお助け頂いた事があります。",
-  "en": "",
+  "en": "General Agreian came to my aid once.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:4",
   "offset": 420,
   "jp": "戦場で私の部隊が孤立した時、少数の兵士と一緒に$n私達を救出しに来て下さいました。",
-  "en": "",
+  "en": "When my unit was cut off on the battlefield, he came to rescue us himself, with only a handful of soldiers.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:5",
   "offset": 500,
   "jp": "他の連合軍の将軍とは、格が違うお方です。",
-  "en": "",
+  "en": "He is in a different class from the other Alliance generals.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:6",
   "offset": 540,
   "jp": "偶然、ヤソンの偵察部隊と出会った事があります。",
-  "en": "",
+  "en": "I once ran into a Yason scouting party by chance.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:7",
   "offset": 586,
   "jp": "誰かを探してる様子でした。$n戦闘を仕掛けようとはしてませんでしたね。",
-  "en": "",
+  "en": "They seemed to be searching for someone. They made no move to start a fight.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:8",
   "offset": 654,
   "jp": "ヤソンにとって大事な何者かを、$n我等の領域で見失ったんじゃないでしょうか？　$n$nそうでもなければ、わざわざこんなところまで$n出向く必要はないでしょう。",
-  "en": "",
+  "en": "Perhaps they lost track of someone important to the Yason inside our territory?$n$nOtherwise, they would have no reason to come all the way out here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:9",
   "offset": 804,
   "jp": "前線で戦う人だけが戦争をやってるわけ$nではありません。",
-  "en": "",
+  "en": "The people fighting on the front lines aren't the only ones waging this war.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:10",
   "offset": 858,
   "jp": "後方に残って苦労してる私達の事も$n少しは考えてください。",
-  "en": "",
+  "en": "Please spare a thought for those of us toiling away in the rear, too.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:11",
   "offset": 914,
   "jp": "私達がここで遊んでるように見えますか？",
-  "en": "",
+  "en": "Does it look to you like we're just playing around here?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:12",
   "offset": 952,
   "jp": "レハスは心優しい人です。$n冷たいって誤解されやすいんですが。",
-  "en": "",
+  "en": "Lehas is a kindhearted person, though people often get the wrong idea and think she's cold.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:13",
   "offset": 1012,
   "jp": "彼女、昔に仲間をみんな失ってしまったんです。",
-  "en": "",
+  "en": "She lost all of her comrades, a long time ago.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:14",
   "offset": 1056,
   "jp": "ヤソンに何もかも奪われ何も残ってない人なのよ。$nだから他人に心を明かすのに消極的なの。$nまた大事な人を失いたくないから。",
-  "en": "",
+  "en": "The Yason took everything from her and left her with nothing. That's why she's so slow to open her heart to others. She doesn't want to lose anyone dear to her again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:15",
   "offset": 1176,
   "jp": "私達、紅の旋風も永遠ではないはず。",
-  "en": "",
+  "en": "Even we, the Tears of Blood, can't last forever.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:16",
   "offset": 1210,
   "jp": "形があるモノは必ずいつか消えるように、$n紅の旋風もまたそうでしょう。",
-  "en": "",
+  "en": "Nothing in this world lasts forever. I'm sure the Tears of Blood is no exception.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:17",
   "offset": 1278,
   "jp": "まあ、別に深い意味はないわよ。",
-  "en": "",
+  "en": "Oh, I don't mean anything deep by it, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:18",
   "offset": 1308,
   "jp": "お父様の腕には及びませんが、$n頑張っていい武器を作りますわ。",
-  "en": "",
+  "en": "My skill is no match for my father's, but I shall do my best to make you a fine weapon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:19",
   "offset": 1368,
   "jp": "いつでもいらして下さい。$n次はもっと腕を上げてすごい武器を$n作ってみせますから。",
-  "en": "",
+  "en": "Do come by whenever you like. Next time I shall have improved even more, and I will make you a truly amazing weapon.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:20",
   "offset": 1448,
   "jp": "ドロシー",
-  "en": "",
+  "en": "Dorothy",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15219:21",
   "offset": 1456,
   "jp": "全品目１０％引きのサービス中",
-  "en": "",
+  "en": "Now on sale: 10 percent off everything",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

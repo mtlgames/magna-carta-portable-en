@@ -3,16 +3,16 @@
   "id": "5299:0",
   "offset": 32,
   "jp": "こっちはまるで迷路だ。$n入りたくはねぇな。",
-  "en": "",
+  "en": "It's a regular maze in there. Ain't no way I wanna go in.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5299:1",
   "offset": 74,
   "jp": "あ～疲れた。任務も解決したし、$nレミエに行って将軍に報告したら$n一日くらいゆっくりしようぜ。",
-  "en": "",
+  "en": "Aah, I'm beat. The mission's all wrapped up, so once we've gone to Remie and reported to the general, let's take it easy for a day or so.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

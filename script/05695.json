@@ -3,104 +3,104 @@
   "id": "5695:0",
   "offset": 164,
   "jp": "ご苦労だった。色々と大変だったな。",
-  "en": "",
+  "en": "Well done. You have been through a great deal.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:1",
   "offset": 198,
   "jp": "大巫女様に気づかれてはいないだろうな？",
-  "en": "",
+  "en": "The Grand Priestess hasn't caught on, I trust?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:2",
   "offset": 236,
   "jp": "その心配はなさそうだ。$nだが水の英雄とは以前から知り合いだったらしい。$nまさか水の英雄が生きていたとはな。",
-  "en": "",
+  "en": "I don't think we need to worry about that. But it seems she and the Water Hero had known each other for a long time. I never thought the Water Hero would still be alive.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:3",
   "offset": 342,
   "jp": "しかも、まったく歳をとっていないようだった。$n救援の光の力だという事だが。",
-  "en": "",
+  "en": "On top of that, she didn't seem to have aged at all. She said it was the power of the Light of Salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:4",
   "offset": 416,
   "jp": "それに死ぬ間際に、自分を攻撃したのは$n闇のヤソンだと言い残した。$n$nもしかしたら、あの秘密結社は…$n闇のヤソンが絡んでいるのかもしれない。 ",
-  "en": "",
+  "en": "And with her last breath, she said it was the Dark Yason who attacked her.$n$nThat secret society... The Dark Yason might be mixed up in it. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:5",
   "offset": 555,
   "jp": "闇のヤソンは、救援の光を守れなかった$n責任を問われてヤソンロベンから$n追放されたんじゃなかったか？$n確か、彼らの祖先はハーフヤソンで、$n光の樹に影響を受けないがゆえに$n他のヤソンから迫害されたという話だが…",
-  "en": "",
+  "en": "Weren't the Dark Yason blamed for failing to protect the Light of Salvation, and banished from Yason-Roven? If I remember right, their ancestors were half-Yason, and the other Yason persecuted them because the Tree of Light had no effect on them...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:6",
   "offset": 761,
   "jp": "お前は、どう思う？",
-  "en": "",
+  "en": "What do you think?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:7",
   "offset": 779,
   "jp": "他のヤソン以上に、$n人間への恨みは強いだろう。$n$n大地の英雄を暗殺して$n大地の欠片を取り戻したのも、$n闇のヤソンだという説がある。$n可能性としては、否定できないな。",
-  "en": "",
+  "en": "Their hatred of humans must run even deeper than that of the other Yason.$n$nSome believe the Dark Yason were also the ones who assassinated the Earth Hero and reclaimed the Earth Fragment. I wouldn't rule it out.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:8",
   "offset": 943,
   "jp": "だとしたら、奴らの居所をつきとめて、$n一刻も早く、水の欠片を取り戻さないと…！",
-  "en": "",
+  "en": "Then we have to track them down and get the Water Fragment back as soon as possible...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:9",
   "offset": 1021,
   "jp": "落ち着け。君はしばらくおとなしくしているんだ。$n母上は、君が何のために水の英雄と会ったのかを$n知りたがっている。$nジャスティーナの任務は、大巫女候補の$nリースのお守りだけではないんだぞ。 ",
-  "en": "",
+  "en": "Calm down. I want you to lie low for a while. My mother wants to know why you went to see the Water Hero. Remember, looking after Reith, the Grand Priestess Candidate, isn't Justina's only assignment. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:10",
   "offset": 1208,
   "jp": "しかし、このまま放っておくわけには…",
-  "en": "",
+  "en": "But we can't just leave things like this...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:11",
   "offset": 1244,
   "jp": "いまは、私の言うとおりにして欲しい。$n母上には、最後まで隠し通すつもりだ。$n$nこの事を知ったら、$n母上は私を許さないだろうが…",
-  "en": "",
+  "en": "For now, I'd like you to do as I say. I intend to keep this from my mother to the very end.$n$nThough if she ever learned of it, I doubt she would forgive me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5695:12",
   "offset": 1370,
   "jp": "ヒューゴ…",
-  "en": "",
+  "en": "Hugo...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

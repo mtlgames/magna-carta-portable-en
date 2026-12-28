@@ -3,32 +3,32 @@
   "id": "11066:0",
   "offset": 56,
   "jp": "まさか紅の旋風のアジトに戻ろうと$nしてるんじゃないわよね？　いま行くと$nあたし達、すぐ捕まっちゃうんだよ。",
-  "en": "",
+  "en": "You're not thinking of going back to the Tears of Blood hideout, are you? If we go now, hon, we'll be caught in no time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11066:1",
   "offset": 162,
   "jp": "風月林は後から行ってみてもいい。$nいまは光の園エモンに行かなきゃな。",
-  "en": "",
+  "en": "We can go to Fuget Woods some other time. Right now, we have to go to Emon, Garden of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11066:2",
   "offset": 230,
   "jp": "（風月林に行くのは後にしてもいい。$n早くリースを追いかけて行こう）",
-  "en": "",
+  "en": "(Fuget Woods can wait. I'd better hurry after Reith.)",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11066:3",
   "offset": 296,
   "jp": "いまは、紅の旋風本部に急がないと。",
-  "en": "",
+  "en": "Right now, we have to hurry to the Tears of Blood HQ.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

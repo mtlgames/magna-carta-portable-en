@@ -3,64 +3,64 @@
   "id": "8065:0",
   "offset": 104,
   "jp": "ありがとう。$nおかげで助かった。",
-  "en": "",
+  "en": "Thanks. You really saved me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8065:1",
   "offset": 136,
   "jp": "ヤソンなのに、なんで耳が…$nそんな形なんだ？",
-  "en": "",
+  "en": "You're a Yason, so how come your ears... are like that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8065:2",
   "offset": 180,
   "jp": "ふん…そんな事、$nどうだっていいじゃないか。",
-  "en": "",
+  "en": "Hmph... Who cares about something like that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8065:3",
   "offset": 224,
   "jp": "具合がよくなったら、帰ったほうがいいよ。$nみんなにばれたら…君を殺そうとするから…",
-  "en": "",
+  "en": "You should go home when you feel better. If everybody finds out... they'll try to kill you...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8065:4",
   "offset": 306,
   "jp": "あぁ、わかってるさ。",
-  "en": "",
+  "en": "Yeah, I know that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8065:5",
   "offset": 326,
   "jp": "お前、本当は俺が怖いんだろ？$nヤソンだから。",
-  "en": "",
+  "en": "You're really scared of me, aren't you? 'Cause I'm a Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8065:6",
   "offset": 370,
   "jp": "そんな事ないよ、僕は…",
-  "en": "",
+  "en": "No, I'm not. I...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8065:7",
   "offset": 392,
   "jp": "図星だな？　治ったら、$nすぐ消えてやるから心配するなって。",
-  "en": "",
+  "en": "I knew it. Don't worry, I'll be out of your hair as soon as I'm better.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

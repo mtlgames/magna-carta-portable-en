@@ -3,16 +3,16 @@
   "id": "11068:0",
   "offset": 32,
   "jp": "いま私達はノティアに遊びに行く余裕$nなんかはなさそうですけれども…",
-  "en": "",
+  "en": "It does not seem to me that we can afford to go to Notia for pleasure right now...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11068:1",
   "offset": 98,
   "jp": "おい、カリンツ！　そっちに行くとノティアだよ。$nまさかマラカットの方向を忘れたんじゃないよな？",
-  "en": "",
+  "en": "Hey, Calintz! That's the way to Notia. Don't tell me you've forgotten which way Maracatte is?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

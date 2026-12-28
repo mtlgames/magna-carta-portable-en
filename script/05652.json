@@ -3,232 +3,232 @@
   "id": "5652:0",
   "offset": 356,
   "jp": "俺が大巫女様の護衛をしたなんて、$n身にあまる光栄だぜ。$nこれから毎年この日を記念日にしなくちゃ。",
-  "en": "",
+  "en": "To think I got to guard the Grand Priestess herself! That's more honor than a guy like me deserves. I'll have to celebrate this day every year!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:1",
   "offset": 452,
   "jp": "そうですね。$nあなたもよく頑張ってくれましたから。",
-  "en": "",
+  "en": "Indeed. You worked very hard for us as well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:2",
   "offset": 502,
   "jp": "ねえ、リアンナはどこに行ったの？$n今日は見かけないけど………$nあ、いたわ！",
-  "en": "",
+  "en": "Hey, where did Rianna go? I haven't seen her today... Oh, there she is!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:3",
   "offset": 576,
   "jp": "…リアンナ？　なんて顔してるの？$nすごく疲れてるみたい。",
-  "en": "",
+  "en": "...Rianna? What's that look on your face? You seem so tired.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:4",
   "offset": 632,
   "jp": "あぁ、レスターとその近所を$nちょっと見てきたんだ。$n似たような人を見たって聞いたんでね。$nけど、どこにもいなかったわ。",
-  "en": "",
+  "en": "Yeah, I had a look around Lester and the surrounding area. Heard someone spotted a man who looked like him. No sign of him anywhere, though.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:5",
   "offset": 750,
   "jp": "ダンナを探してたのか。",
-  "en": "",
+  "en": "So you were out looking for your husband.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:6",
   "offset": 772,
   "jp": "くそ、あのバカ！$n帰ってきたら承知しないからな。",
-  "en": "",
+  "en": "Damn it, that idiot! He's gonna get it when he comes home.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:7",
   "offset": 820,
   "jp": "また捜してみようよ？$nいつかきっと会えるわ。",
-  "en": "",
+  "en": "Let's look for him again, okay? I'm sure you'll find him someday.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:8",
   "offset": 864,
   "jp": "うん…そうだね。",
-  "en": "",
+  "en": "Yeah... You're right.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:9",
   "offset": 880,
   "jp": "リースさん、$n何か、新しく思い出した事はありませんか？",
-  "en": "",
+  "en": "Reith-san, have you remembered anything new?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:10",
   "offset": 934,
   "jp": "あ、そうそう！",
-  "en": "",
+  "en": "Oh, that's right!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:11",
   "offset": 948,
   "jp": "何かあったようね。",
-  "en": "",
+  "en": "Sounds like something happened.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:12",
   "offset": 966,
   "jp": "風月林にいった時、$n灰色のお城のようなものを見たの。$nすごく古い感じのお城。",
-  "en": "",
+  "en": "When we went to Fuget Woods, I saw something like a gray castle. A very old-looking castle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:13",
   "offset": 1042,
   "jp": "それだけじゃわかんないな。$n城なんて、どこにでもあるわよ。",
-  "en": "",
+  "en": "That's not much to go on, hon. There are castles all over the place.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:14",
   "offset": 1100,
   "jp": "ふうん…",
-  "en": "",
+  "en": "Hmm...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:15",
   "offset": 1108,
   "jp": "知ってるの？",
-  "en": "",
+  "en": "Do you know it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:16",
   "offset": 1120,
   "jp": "さぁ…",
-  "en": "",
+  "en": "Beats me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:17",
   "offset": 1126,
   "jp": "じゃあ、知ってるみたいな顔しないでよ。$nまぎらわしい！",
-  "en": "",
+  "en": "Then don't make a face like you do. You had me going!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:18",
   "offset": 1180,
   "jp": "うーん、わからないな。$nあたしはそれほどあちこち行ったことないし、$n地理もサッパリなんでね。",
-  "en": "",
+  "en": "Hmm, I've got no idea. I haven't been to all that many places, and I'm hopeless at geography.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:19",
   "offset": 1272,
   "jp": "プノセン図書館に行ってみませんか？$nあそこにはあらゆる資料があるそうですよ。$nその城についての文献があるかもしれません。",
-  "en": "",
+  "en": "Why don't we try going to Pnosen Library? I hear it has materials on every subject. There may be some writings about that castle.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:20",
   "offset": 1392,
   "jp": "ジャスティーナは誰かさんより頭の回転が速いな。",
-  "en": "",
+  "en": "Justina's mind works a lot faster than a certain somebody's.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:21",
   "offset": 1438,
   "jp": "なにぃ？",
-  "en": "",
+  "en": "What was that!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:22",
   "offset": 1446,
   "jp": "早く行きましょう。$n手がかりをつかめるなら、どこでも行くわ。",
-  "en": "",
+  "en": "Let's go right away. If we can find a clue, I'll go anywhere.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:23",
   "offset": 1506,
   "jp": "どうやっていくつもり？$nプノセンは砂漠の、ど真ん中にあるんだよ？",
-  "en": "",
+  "en": "And how do you plan on getting there? Pnosen's smack in the middle of the desert, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:24",
   "offset": 1570,
   "jp": "あのね、クリスが前に言ってたんだけど…$nお父さんが、ロスティって飛行艇を持ってるって。",
-  "en": "",
+  "en": "Well, Chris said something before... He said his father has an airship called Rosti.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:25",
   "offset": 1656,
   "jp": "そうですわ。たしか、エフォートでしたね。$n料金も安いし、どこへでも行ってくれるとか。",
-  "en": "",
+  "en": "That's right. I believe it was in Efor. I hear the fare is low and it will take you anywhere.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:26",
   "offset": 1740,
   "jp": "で、それを使うつもりなの？",
-  "en": "",
+  "en": "So you want to use that?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:27",
   "offset": 1766,
   "jp": "そうしましょう。$nレハスさんに報告しておかなくてはね。",
-  "en": "",
+  "en": "Let's do that. We'll have to let Lehas-san know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5652:29",
   "offset": 1820,
   "jp": "…その少し前の出来事",
-  "en": "",
+  "en": "...A short while before that",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

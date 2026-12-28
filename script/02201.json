@@ -3,64 +3,64 @@
   "id": "2201:0",
   "offset": 104,
   "jp": "貴様は…！",
-  "en": "",
+  "en": "You're the one...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2201:1",
   "offset": 114,
   "jp": "私の同志達と会ったようだな。",
-  "en": "",
+  "en": "So you have met my comrades, it seems.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2201:2",
   "offset": 142,
   "jp": "何者だ？",
-  "en": "",
+  "en": "Who are you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2201:3",
   "offset": 150,
   "jp": "そう簡単に聞き出せると思ったら大間違いだぞ。$nそれより、死ぬ準備でもしておいた方が$nいいのではないか？",
-  "en": "",
+  "en": "You are gravely mistaken if you think I will tell you so easily. Shouldn't you be preparing to die instead?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2201:5",
   "offset": 252,
   "jp": "＊＊このイベントは３Dが入るイベントですが、リソースの準備などの問題で制作が終わってないため、２D会話ウィンドウに臨時代替しておきました。",
-  "en": "",
+  "en": "**This event is meant to include 3D, but production is not finished due to resource preparation and other issues, so it has been temporarily replaced with 2D conversation windows.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2201:11",
   "offset": 388,
   "jp": "誰だ？",
-  "en": "",
+  "en": "Who's there?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2201:12",
   "offset": 394,
   "jp": "わっ…",
-  "en": "",
+  "en": "Wah...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2201:13",
   "offset": 400,
   "jp": "…？",
-  "en": "",
+  "en": "...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

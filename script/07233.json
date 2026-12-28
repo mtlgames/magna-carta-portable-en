@@ -3,18 +3,18 @@
   "id": "7233@20",
   "offset": 20,
   "jp": "こちらは変わりないわ。",
-  "en": "",
+  "en": "Nothing new over here.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7233@9756",
   "offset": 9756,
   "jp": "こちらは変わりないわ。",
-  "en": "",
+  "en": "Nothing new over here.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

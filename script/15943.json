@@ -3,120 +3,120 @@
   "id": "15943:0",
   "offset": 188,
   "jp": "…脱出しろ。",
-  "en": "",
+  "en": "...Escape from here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:1",
   "offset": 200,
   "jp": "なに？",
-  "en": "",
+  "en": "What?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:2",
   "offset": 206,
   "jp": "セリナ様を…頼む。",
-  "en": "",
+  "en": "Take care of Serina-sama... Please.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:3",
   "offset": 224,
   "jp": "敵に、望みすぎじゃないのか？",
-  "en": "",
+  "en": "Isn't that a lot to ask of an enemy?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:4",
   "offset": 252,
   "jp": "陛下の…いや、リース様の唯一の肉親だ。$nだから…頼む。",
-  "en": "",
+  "en": "She is the only family Her Majesty has left... No, Reith-sama's only family. So... I beg you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:5",
   "offset": 306,
   "jp": "リース…",
-  "en": "",
+  "en": "Reith...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:6",
   "offset": 314,
   "jp": "なにを…$nいまさらなにを言っているの！？",
-  "en": "",
+  "en": "What are you... What are you saying, after all this time!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:7",
   "offset": 354,
   "jp": "逃げるつもりか？$nまぁ、できる事ならどうぞ、ご自由に。$nハーッハッハッ！",
-  "en": "",
+  "en": "You think you're getting away? Well, if you can manage it, please, be my guest. Haaa ha ha ha!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:8",
   "offset": 426,
   "jp": "俺の命をかけて頼む。$n陛下は、お前を助けるために犠牲になった…$nその事を忘れるな。",
-  "en": "",
+  "en": "I'm staking my life on this. Her Majesty gave hers to save you... Never forget that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:9",
   "offset": 508,
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:10",
   "offset": 512,
   "jp": "…ついて来い。",
-  "en": "",
+  "en": "...Come with me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:11",
   "offset": 526,
   "jp": "なに？　なんでわたしが？",
-  "en": "",
+  "en": "What? Why should I?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:12",
   "offset": 550,
   "jp": "ついて来いと言っただろう！$nこのままここで死にたいのか！",
-  "en": "",
+  "en": "I said come with me! Do you want to stay here and die!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:13",
   "offset": 606,
   "jp": "セリナ様…御無事で。$n自分も機会を見て脱出いたします。",
-  "en": "",
+  "en": "Serina-sama... Stay safe. I will find my chance and escape as well.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15943:14",
   "offset": 660,
   "jp": "いまの言葉…嘘になったら、許さないから。",
-  "en": "",
+  "en": "If what you just said... turns out to be a lie, I'll never forgive you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

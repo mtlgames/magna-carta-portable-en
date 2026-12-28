@@ -3,64 +3,64 @@
   "id": "2151:0",
   "offset": 104,
   "jp": "みな驚いた事だろう。これが、いまの私の姿だ。$nしかし、私は心からうれしく思う。$n私の民を守る事ができたからだ。 ",
-  "en": "",
+  "en": "You must all be shocked. This is what I am now. Yet I am glad from the bottom of my heart. For I was able to protect my people. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2151:1",
   "offset": 215,
   "jp": "我らが女王もついにアミュート病にかかったか。$n戦場で共に戦う気分は、最高だった。$n二度と、あの勇姿は見られないってわけか。",
-  "en": "",
+  "en": "So our queen's finally caught the Amyut Disease too, has she? Fighting beside her on the battlefield was the best feeling there is. And now we'll never see her in her glory again.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2151:2",
   "offset": 337,
   "jp": "樹皮化の進行があれほど早いところを見ると…$n先は長くないわね。",
-  "en": "",
+  "en": "Judging by how quickly the bark is spreading... she isn't long for this world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2151:3",
   "offset": 399,
   "jp": "うれしそうだな。",
-  "en": "",
+  "en": "You sound pleased.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2151:4",
   "offset": 415,
   "jp": "当たり前よ。やられっぱなしだったからね。$n殺しても死なない女だと思ってたけど、$nまさかアミュート病にかかるなんて…お笑い種ね。",
-  "en": "",
+  "en": "Naturally. She's beaten me at every turn. I thought nothing could kill that woman. And now she comes down with Amyut Disease, of all things... How delicious.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2151:5",
   "offset": 541,
   "jp": "女王がアミュート病だと知って、$n次期国王候補どもは$nいま頃さぞかし興奮してるだろうな。",
-  "en": "",
+  "en": "Now that they know the queen has Amyut Disease, I'll bet every last one of those contenders for the throne is beside himself with excitement.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2151:6",
   "offset": 627,
   "jp": "そしてあたし達に取り入ろうと近付いてくるはず。$nアミュート病がこの世を支配する以上は。",
-  "en": "",
+  "en": "And they will all come crawling to win our favor. For as long as the Amyut Disease rules this world.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2151:9",
   "offset": 713,
   "jp": "フフフ…$nもしもアミラが発病しなかったとしても、$nそう長くはなかっただろうけどね。",
-  "en": "",
+  "en": "Heh heh heh... Though even if Amila had never fallen ill, she wouldn't have lasted long anyway.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

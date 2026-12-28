@@ -3,32 +3,32 @@
   "id": "2171:0",
   "offset": 56,
   "jp": "リースは、この中にいるようだな。",
-  "en": "",
+  "en": "Looks like Reith is in here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2171:1",
   "offset": 88,
   "jp": "何者だっ！？",
-  "en": "",
+  "en": "Who goes there!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2171:3",
   "offset": 100,
   "jp": "女を取り戻しに来た。",
-  "en": "",
+  "en": "We've come to take the woman back.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2171:4",
   "offset": 120,
   "jp": "はっ…うろちょろしてる人間ってのは、$nお前らの事か。",
-  "en": "",
+  "en": "Hah... So you're the humans who have been scurrying around here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

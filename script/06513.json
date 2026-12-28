@@ -3,128 +3,128 @@
   "id": "6513:0",
   "offset": 200,
   "jp": "よかった。ここにあった。",
-  "en": "",
+  "en": "Oh, good. Here it is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:1",
   "offset": 224,
   "jp": "あ、指輪だぁ。$n大切なものなんでしょ？",
-  "en": "",
+  "en": "Oh, a ring! It's important to you, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:2",
   "offset": 262,
   "jp": "うん。まぁ、そうね。",
-  "en": "",
+  "en": "Yeah. Well, I guess it is.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:3",
   "offset": 282,
   "jp": "お忙しいとこ邪魔して悪いんだが、あの小包は？",
-  "en": "",
+  "en": "Sorry to bother you when you're busy, but what about that parcel?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:4",
   "offset": 326,
   "jp": "小包？　誰からだ？",
-  "en": "",
+  "en": "Parcel? Who's it from?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:5",
   "offset": 344,
   "jp": "あ！　まさか…",
-  "en": "",
+  "en": "Oh! Don't tell me...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:6",
   "offset": 358,
   "jp": "やっぱりあいつからの…$nノート？　何かの記録みたいだけど？",
-  "en": "",
+  "en": "It really is from him... A notebook? It looks like some kind of record.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:7",
   "offset": 416,
   "jp": "すまない、リアンナ。驚いただろう。",
-  "en": "",
+  "en": "I am sorry, Rianna. This must have surprised you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:8",
   "offset": 450,
   "jp": "お前がこの手紙を読む頃には、$n俺はもう、この世にはいないだろう。$n時間がないから要点だけ書き残すよ。　",
-  "en": "",
+  "en": "By the time you read this letter, I'll probably be gone. I don't have much time, so I'll keep this brief. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:9",
   "offset": 552,
   "jp": "これは、いままで俺が調べてきた研究資料だ。$nとても重要なものだから、$n信頼できる人に預けてほしい。 ",
-  "en": "",
+  "en": "These are the notes I've gathered over the course of my research. They're very important, so I want you to leave them with someone you trust. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:10",
   "offset": 651,
   "jp": "重要な事は、すべてここに収められている。$nこの内容はすべて事実だ。",
-  "en": "",
+  "en": "Everything that matters is contained in here. All of it is fact.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:11",
   "offset": 717,
   "jp": "信じてくれ。お前を裏切った形に$nなってしまったが、それだけは誓える。$nテュルボのアジトを示した地図も入っている。$n詳しい事が知りたければ、ここを調べるといい。",
-  "en": "",
+  "en": "Believe me. I know I ended up betraying you, but I swear that everything I've written is true. I've also enclosed a map showing Turvo's hideout. If you want to know more, that's where you should look.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:12",
   "offset": 875,
   "jp": "もう行かなければならない。$nこれで本当にお別れだ。$n$nすまない、リアンナ。$n心からお前を愛していたよ。 ",
-  "en": "",
+  "en": "I have to go now. This time it really is goodbye.$n$nI am sorry, Rianna. I loved you with all my heart. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:13",
   "offset": 978,
   "jp": "な、何よ…これって一体…",
-  "en": "",
+  "en": "Wh-what is this...? What in the world is...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:14",
   "offset": 1002,
   "jp": "悪い予感がする。$n他の巫者がいるようだ。",
-  "en": "",
+  "en": "I have a bad feeling about this. It seems there are other priests here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6513:15",
   "offset": 1042,
   "jp": "考えるのは後にして、ここを出よう！",
-  "en": "",
+  "en": "Save the thinking for later. Let's get out of here!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

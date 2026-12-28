@@ -3,32 +3,32 @@
   "id": "13788:0",
   "offset": 56,
   "jp": "僕達は、オルボンの森で$nラウルさん達と合流しました。$n$nでも、イフェリアでは紅の旋風が$n大巫女様を誘拐したというウワサが広まって$n追われる身となりました。$nなんとかエモンに$n辿りつく事ができましたが…",
-  "en": "",
+  "en": "We met up with Raul-san and the others in Orbonne Woods.$n$nBut a rumor had spread across Efferia that the Tears of Blood had kidnapped the Grand Priestess, and we became fugitives. Somehow, we managed to make it to Emon, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13788:1",
   "offset": 256,
   "jp": "ラウルさんのケガは重く、$nラドリンヌ様は大魔法を防ごうとして$n力を使い果たされ、まだ回復されていません。$nいきなり、あんな真実を$n突きつけられたのですから、$n無理もないでしょう。$nリアンナさんとジャスティーナさんも$nリースさんの死を知って、言葉を失っていました。$nその日は一晩中眠れず…$nまるで、リースさんと一緒に$n希望まで死んでしまったような気がしました。",
-  "en": "",
+  "en": "Raul-san is badly injured, and Ladrinne-sama used up all her strength trying to stop the great magic. She still hasn't recovered. After having a truth like that thrust upon her so suddenly, it's no wonder. Rianna-san and Justina-san were lost for words, too, when they learned that Reith-san was dead. I couldn't sleep at all that night... It felt as if our hope had died together with Reith-san.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13788:2",
   "offset": 614,
   "jp": "アグレイアンは救援の光の力で$nエペンタードを攻撃し、イフェリアの人々は$n彼を英雄と呼んで、熱狂しました。そして…",
-  "en": "",
+  "en": "Agreian attacked Epentar with the power of the Light of Salvation, and the people of Efferia went wild and called him a hero. And then...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13788:3",
   "offset": 726,
   "jp": "隊長は、姿を消してしまいました。$nでも、きっとどこかで生きている。$n僕は、そう信じています。",
-  "en": "",
+  "en": "The captain disappeared. But I'm sure he's alive somewhere. That's what I believe.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

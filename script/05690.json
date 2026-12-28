@@ -3,16 +3,16 @@
   "id": "5690:0",
   "offset": 32,
   "jp": "どうだい、上達しただろう？",
-  "en": "",
+  "en": "How about that? I've gotten better, huh?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5690:1",
   "offset": 58,
   "jp": "その程度で、いばらないで。$nまだまだよ。",
-  "en": "",
+  "en": "Don't get cocky just because you've improved a little. You've still got a long way to go.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

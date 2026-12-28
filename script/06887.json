@@ -3,32 +3,32 @@
   "id": "6887:0",
   "offset": 56,
   "jp": "早くアレックスさんのところに行って、$n治療を受けた方がいいと思うわ。",
-  "en": "",
+  "en": "I think you'd better hurry to Alex-san and get treated.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6887:1",
   "offset": 124,
   "jp": "いまアマバトに行く必要はないんじゃねぇの？",
-  "en": "",
+  "en": "We ain't got no need to go to Amabat right now, do we?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6887:2",
   "offset": 166,
   "jp": "まだアマバト大寺院に$n戻る時期ではないと思わない？",
-  "en": "",
+  "en": "Don't you think it's too soon to go back to the Great Temple of Amabat?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "6887:3",
   "offset": 216,
   "jp": "フェルブレン平野…いまの私達の力ではここを$n通るのは難しいんじゃないでしょうか？$n行く理由もないですし…",
-  "en": "",
+  "en": "The Ferbren Plains... With the strength we have now, wouldn't it be difficult to get through here? We don't have any reason to go there, either...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

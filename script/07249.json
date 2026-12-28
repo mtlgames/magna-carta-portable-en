@@ -3,54 +3,54 @@
   "id": "7249@20",
   "offset": 20,
   "jp": "風月林？",
-  "en": "",
+  "en": "Fuget Woods?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7249@532",
   "offset": 532,
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's wrong?",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7249@1044",
   "offset": 1044,
   "jp": "…カリンツの故郷よ。$nもうなくなってしまったけど。",
-  "en": "",
+  "en": "...It's Calintz's home. Though it's gone now.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7249@1556",
   "offset": 1556,
   "jp": "そうなんだ…",
-  "en": "",
+  "en": "I see...",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7249@2068",
   "offset": 2068,
   "jp": "ノティアからなら南に向かって…$n紅の旋風のアジトの近くよ。",
-  "en": "",
+  "en": "From Notia, you head south... It's close to the Tears of Blood hideout.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  },
  {
   "id": "7249@9756",
   "offset": 9756,
   "jp": "風月林はノティアからなら南に向かって…$n紅の旋風のアジトの近くよ。",
-  "en": "",
+  "en": "To get to Fuget Woods from Notia, you head south... It's close to the Tears of Blood hideout.",
   "box": "npc",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

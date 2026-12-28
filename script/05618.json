@@ -3,112 +3,112 @@
   "id": "5618:0",
   "offset": 176,
   "jp": "部下からの情報によりますと、近いうちに$nガルートで大祈願祭が行われるようです。",
-  "en": "",
+  "en": "According to information from my men, the Great Prayer Festival will be held in Garute in the near future.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:1",
   "offset": 254,
   "jp": "予想通りか。大魔法が失敗に終わった以上$n他になすすべもあるまい。",
-  "en": "",
+  "en": "Just as I expected. Now that their great magic has ended in failure, there is little else they can do.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:2",
   "offset": 318,
   "jp": "陛下、大巫女の身柄さえ確保すれば$nかなり有利になると思われますわ。$nことに救援の光を手に入れるためには。",
-  "en": "",
+  "en": "Your Majesty, I believe capturing the Grand Priestess would give us a considerable advantage, particularly in obtaining the Light of Salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:3",
   "offset": 422,
   "jp": "しかし、大巫女をそう簡単に$n手に入れられるだろうか…？",
-  "en": "",
+  "en": "But can the Grand Priestess be captured so easily...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:4",
   "offset": 476,
   "jp": "もし可能であれば、悪くない方法だ。$nキャリアン、提案者の貴官がやってみるか？",
-  "en": "",
+  "en": "If it can be done, it is not a bad plan. Carian, you are the one who proposed it. Will you undertake it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:5",
   "offset": 552,
   "jp": "ありがたき幸せにございますわ、陛下。$nしかし、私には過ぎた大役。$n$nアサド将軍の力を借りる事ができれば$n心強いのですが。",
-  "en": "",
+  "en": "I am most honored, Your Majesty. But it is too great a role for me alone.$n$nIf I might borrow the strength of General Azhadi, I would find it most reassuring.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:6",
   "offset": 672,
   "jp": "アサド、貴官の意向は？",
-  "en": "",
+  "en": "Azhadi, are you willing to join her?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:7",
   "offset": 694,
   "jp": "陛下の仰せのままに。",
-  "en": "",
+  "en": "As Your Majesty commands.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:8",
   "offset": 714,
   "jp": "では、この件はキャリアンとアサドに。$nバイエルの件はロッシィ、貴官に任せよう。",
-  "en": "",
+  "en": "Then I leave this matter to Carian and Azhadi. Roxy, the matter of Bayer I entrust to you.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:9",
   "offset": 792,
   "jp": "はい、陛下。",
-  "en": "",
+  "en": "Yes, Your Majesty.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:10",
   "offset": 804,
   "jp": "ヤソンロベンの民は、苦しみに喘いでいる。$n貴官達は民の救いの光だという事を$n忘れないで欲しい。",
-  "en": "",
+  "en": "The people of Yason-Roven are suffering greatly. Do not forget that you are the light that will save them.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:11",
   "offset": 898,
   "jp": "何か、お気にさわる事でも？",
-  "en": "",
+  "en": "Is something troubling you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:12",
   "offset": 924,
   "jp": "いや…$n貴官はフェイセン火山へ行き$nくまなく内部を調査せよ。$n紅の旋風が何のために入り込んだのか、$n奴らの目的を探り出すのだ。",
-  "en": "",
+  "en": "No... You will go to Mt. Feissen and search every corner of its interior. Find out why the Tears of Blood entered that place, and what they are after.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "5618:13",
   "offset": 1050,
   "jp": "了解しました。",
-  "en": "",
+  "en": "Understood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

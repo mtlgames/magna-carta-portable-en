@@ -3,72 +3,72 @@
   "id": "10913:0",
   "offset": 116,
   "jp": "ほう。やはりあの方の言うとおりだな。",
-  "en": "",
+  "en": "Oh? So it is just as he said.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10913:1",
   "offset": 152,
   "jp": "あの方？　誰のことだ？",
-  "en": "",
+  "en": "\"He\"? Who do you mean?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10913:2",
   "offset": 174,
   "jp": "我らは伝言を伝えに来ただけだ。$nアマバト大寺院に保管されている$n江の欠片を持って、アスティネ湖まで来い。",
-  "en": "",
+  "en": "We are only here to deliver a message. Take the Ice Fragment that is kept in the Great Temple of Amabat, and bring it to Lake Astine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10913:3",
   "offset": 278,
   "jp": "はっ！$n俺達が貴様らの言う事を$n聞くとでも思ってんのか？",
-  "en": "",
+  "en": "Hah! You really think we're gonna do what you bastards tell us?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10913:4",
   "offset": 334,
   "jp": "大巫女の命が、我々の手の内にあるからな。",
-  "en": "",
+  "en": "You will. The Grand Priestess's life is in our hands.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10913:5",
   "offset": 374,
   "jp": "何だと？",
-  "en": "",
+  "en": "What?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10913:6",
   "offset": 382,
   "jp": "選択次第では、大きな代償を支払う事になるぞ。$nラドリンヌ暗殺の罪まで被りたくはないだろう？",
-  "en": "",
+  "en": "Choose wrongly, and you will pay a heavy price. You would not want to take the blame for Ladrinne's assassination as well, would you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10913:7",
   "offset": 472,
   "jp": "なんて奴らだ！",
-  "en": "",
+  "en": "How low can they get!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10913:8",
   "offset": 486,
   "jp": "江の欠片は、大寺院の奥深くにある。$nその扉は、カリンツ…$nお前にしか開けられないだろう。",
-  "en": "",
+  "en": "The Ice Fragment lies deep within the Great Temple. Calintz... I doubt anyone but you can open the door leading to it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

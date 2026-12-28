@@ -3,64 +3,64 @@
   "id": "3479:0",
   "offset": 104,
   "jp": "こっちへ行くとヤソンロベンだ。$nいまは行くつもりはないが。",
-  "en": "",
+  "en": "This way leads to Yason-Roven. I'm not going there right now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3479:1",
   "offset": 162,
   "jp": "いまはそっちへ行く必要はない。",
-  "en": "",
+  "en": "There's no need to go that way now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3479:2",
   "offset": 192,
   "jp": "はやくリースを救いに行こう。",
-  "en": "",
+  "en": "Let's hurry and save Reith.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3479:4",
   "offset": 220,
   "jp": "ようこそ！$nあなた方の挑戦、いつでも歓迎しますよ。",
-  "en": "",
+  "en": "Welcome! We are always glad to take on your challenge.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3479:5",
   "offset": 270,
   "jp": "ごくろうさま。$n次は、もうすこし腕をみがいてから来てください。",
-  "en": "",
+  "en": "Thank you for your efforts. Please practice a little more before returning.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3479:6",
   "offset": 332,
   "jp": "あなたはすでに、我が流派をマスターしました。$n他に、何かご用でも？",
-  "en": "",
+  "en": "You have already mastered our style. Was there something else you needed?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3479:7",
   "offset": 398,
   "jp": "いまは、レスターに帰ったらどう？$nリースもちょっと休んだ方がいいと$n思うんだけど。",
-  "en": "",
+  "en": "Why don't you go back to Lester for now? I think Reith could use a little rest, too, you know.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "3479:8",
   "offset": 480,
   "jp": "いまは、ヤソンロベンの方には$n行きたくないんだ。",
-  "en": "",
+  "en": "I don't want to go toward Yason-Roven right now.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

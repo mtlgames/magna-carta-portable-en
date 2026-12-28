@@ -3,104 +3,104 @@
   "id": "1954:0",
   "offset": 164,
   "jp": "だから、ヤソンは人間とほとんど$n同じなんだけど 耳の形がちょっと違うんだ。$n肌の色も青白いしな。$nあと、奴らの身体にはビンディっていう$n妙な刺青みたいなものもあるらしい。",
-  "en": "",
+  "en": "So like I said, the Yason are pretty much the same as humans, except their ears are shaped a bit different. Their skin's all pale, too. Oh, and they say they've got these weird tattoo things on their bodies, called Vindhi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:1",
   "offset": 333,
   "jp": "へぇ。",
-  "en": "",
+  "en": "Huh.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:2",
   "offset": 339,
   "jp": "そのビンディってのは、タダの刺青じゃないんだ。$nヤソンの奴らは、そのビンディからカンを$n吸収してやがるんだ。",
-  "en": "",
+  "en": "Now, those Vindhi ain't just any old tattoos. Those Yason bastards use 'em to soak up Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:3",
   "offset": 447,
   "jp": "しかも、奴らの首都エペンタードには、$n光の樹がある。",
-  "en": "",
+  "en": "And get this, in their capital, Epentar, they've got the Tree of Light.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:4",
   "offset": 499,
   "jp": "光の樹が景気よくカンをまき散らしてくれるから$nヤソンの力は人間とはケタ違いさ。",
-  "en": "",
+  "en": "The Tree of Light pours out Chi like there's no tomorrow. That's why the Yason are so much stronger than us humans.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:5",
   "offset": 577,
   "jp": "へぇ。",
-  "en": "",
+  "en": "Huh.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:6",
   "offset": 583,
   "jp": "５０年前、ヤソンはその力でモンスターを操って$n人間を攻撃してきたんだ。$nもはや、人間の運命は風前の灯火ってヤツよ…",
-  "en": "",
+  "en": "Fifty years ago, the Yason used that power to control monsters and attack us humans. The fate of humanity was a candle in the wind, I tell ya...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:7",
   "offset": 697,
   "jp": "しかーし！$n我らが偉大なる八英雄が光の樹を封印した！$n$n光の樹からカンが出なくなっちまったんで、$n奴らは妖術を使えなくなったってわけだ。",
-  "en": "",
+  "en": "Buuut! Our great and mighty Eight Heroes sealed the Tree of Light!$n$nNo more Chi comin' out of the Tree of Light, so no more sorcery for those bastards. That's how it went.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:8",
   "offset": 833,
   "jp": "へぇ。 ",
-  "en": "",
+  "en": "Huh. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:9",
   "offset": 840,
   "jp": "[09]ところが、安心するのはまだ早い！$nヤソンにブラストワームという$n突然変異が生まれたんだ。$nこいつらはなんと、$n光の樹がなくても妖術が使えるらしく$nここ最近、あちこちで大暴れしてやがる。",
-  "en": "",
+  "en": "[09]But hold on, it's too soon to relax! A new breed of mutants called the Blast Worms showed up among the Yason. And would ya believe it? They say these bastards can use sorcery even without the Tree of Light. They've been raisin' hell all over the place lately.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:10",
   "offset": 1025,
   "jp": "そこでバイエルの魔法師の出番って訳だ。$n奴らの領土に大魔法をぶちかましてもらって、$n一泡吹かせてやろうってわけよ。",
-  "en": "",
+  "en": "And that's where the Mages of Bayer come in. We'll have 'em unleash the great magic on Yason territory and give those bastards a nasty shock.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:11",
   "offset": 1139,
   "jp": "へぇ。",
-  "en": "",
+  "en": "Huh.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "1954:12",
   "offset": 1145,
   "jp": "ちょっと、あんた…$n「へぇ」しか言えないのかい？",
-  "en": "",
+  "en": "Hey, you... Is \"Huh\" the only thing you know how to say?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

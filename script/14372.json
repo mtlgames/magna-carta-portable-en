@@ -3,40 +3,40 @@
   "id": "14372:0",
   "offset": 68,
   "jp": "あなたの体は、ヤソンの血にまみれている。",
-  "en": "",
+  "en": "Your body is covered in the blood of the Yason.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14372:1",
   "offset": 108,
   "jp": "そう言うお前は！？　人間の血だらけじゃないか。",
-  "en": "",
+  "en": "What about you!? You're soaked in human blood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14372:2",
   "offset": 154,
   "jp": "私は大切なものを守りたいだけ。$nだけど、あなたはただの殺人者。$nヤソンと見れば、誰でも殺そうとする。",
-  "en": "",
+  "en": "I only want to protect what is precious to me. But you are just a murderer. You see a Yason, and you try to kill them, no matter who they are.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14372:3",
   "offset": 254,
   "jp": "奴らは…すべて、敵だ。",
-  "en": "",
+  "en": "They're all... the enemy.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14372:4",
   "offset": 276,
   "jp": "すべて？$n生まれたばかりの赤ん坊も、敵なの？",
-  "en": "",
+  "en": "All of them? Even newborn babies are the enemy?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

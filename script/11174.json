@@ -3,9 +3,9 @@
   "id": "11174@40",
   "offset": 40,
   "jp": "テュルボがいるとはやはりおかしい。$n早く浮遊城の中心部に行ってみよう。",
-  "en": "",
+  "en": "It's strange that Turvo would be here. Let's hurry to the center of the Floating Castle.",
   "box": "advice",
-  "status": "todo",
+  "status": "done",
   "max": 511
  }
 ]

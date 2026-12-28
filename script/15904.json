@@ -3,32 +3,32 @@
   "id": "15904:0",
   "offset": 56,
   "jp": "【忘れられた英雄の悲歌】$n私がここで話したいことは、私達から忘れられ、$n捨てられた英雄のことなのです。$nヤソンとの戦乱が長引く間、$n多くの者が英雄として称えられ、$nまた多くの者が私達の記憶から忘れられて、$n歴史の彼方へと消えていきました。",
-  "en": "",
+  "en": "'Elegy for a Forgotten Hero'$nI wish to tell you of a hero we have forgotten and cast aside. As the war with the Yason dragged on, many were hailed as heroes. Just as many faded from our memories and vanished into history.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15904:1",
   "offset": 294,
   "jp": "私がこの本で語ろうとしております、$nケニス・ルスティガがそんな人物です。$nガルートの平凡な商人の息子として生まれた$nケニス・ルスティガの成長過程は平凡でした。$n彼が歴史の中で名前を残し始めたのは、$n４０才を過ぎてからです。$n英雄としては遅いデビューでした。",
-  "en": "",
+  "en": "Kenneth Lustiga, of whom I mean to tell in this book, is one such person. Born the son of an ordinary merchant in Garute, Kenneth Lustiga had an ordinary upbringing. It was only after he had passed the age of forty that he began to leave his name in history. For a hero, it was a late debut.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15904:2",
   "offset": 550,
   "jp": "圧倒的な身体能力をもち破竹の勢いで進撃してきた$nヤソン軍を阻止できたのは、$n全て彼の功績でありました。$n彼はグレイトン山脈以北へと進撃する$nヤソン軍を阻止するために、地形的な利点を利用し、$n次々と撃破し、ヤソン軍の進軍を弱体化させました。$nしかし彼のそのような功績は認められませんでした。",
-  "en": "",
+  "en": "It was thanks to him alone that the seemingly unstoppable advance of the physically superior Yason army was halted. To prevent the enemy from advancing north of Mt. Grayton, he used the terrain to his advantage, inflicting defeat after defeat upon the Yason and gradually slowing their advance. Yet his achievements went unrecognized.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15904:3",
   "offset": 838,
   "jp": "なぜなら、他でもない八英雄が光の樹を封印して決定的な打撃をヤソン軍に与え撃退させたからです。$nゆえに、誰もがその間ヤソンを阻止してきた$nケニス・ルスティガには興味を持たなかったのです。$n彼は…",
-  "en": "",
+  "en": "That is because it was none other than the Eight Heroes who sealed the Tree of Light, dealt the Yason army a decisive blow, and drove it back. And so no one took any interest in Kenneth Lustiga, who had been holding off the Yason all that while. He...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

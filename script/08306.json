@@ -3,144 +3,144 @@
   "id": "8306:0",
   "offset": 224,
   "jp": "信号弾を見て来ました。$n何があったんですか？",
-  "en": "",
+  "en": "We saw the signal flare and came. What happened?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:1",
   "offset": 268,
   "jp": "カリンツが…オルハに連れて行かれた。",
-  "en": "",
+  "en": "Calintz... Orha took him away.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:2",
   "offset": 304,
   "jp": "カリンツが？　どうして？",
-  "en": "",
+  "en": "Calintz? But why?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:3",
   "offset": 328,
   "jp": "非戦闘員を人質にとられちまってな…$n手出しできなかったんだ。",
-  "en": "",
+  "en": "They took the noncombatants hostage... We couldn't lift a finger.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:4",
   "offset": 388,
   "jp": "どうして、カリンツを？",
-  "en": "",
+  "en": "Why would they take Calintz?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:5",
   "offset": 410,
   "jp": "リースをヤソンロベンへ連れてこい、とさ。",
-  "en": "",
+  "en": "He says to bring Reith to Yason-Roven.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:6",
   "offset": 450,
   "jp": "わたしを？$nじゃあ、カリンツはわたしのせいで…",
-  "en": "",
+  "en": "Me? Then it's because of me that Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:7",
   "offset": 496,
   "jp": "またリースを渡そうって言うんなら…$n承知しないよ。",
-  "en": "",
+  "en": "If you're thinking of handing Reith over again... I won't stand for it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:8",
   "offset": 546,
   "jp": "そんな事をしたら、$nカリンツは俺を許さないだろうな。",
-  "en": "",
+  "en": "If I did that, Calintz would never forgive me.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:9",
   "offset": 598,
   "jp": "わたしが行けば、カリンツは戻ってこれるのね？",
-  "en": "",
+  "en": "If I go, Calintz can come back, right?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:10",
   "offset": 642,
   "jp": "やめろ！$nなんでこんな事になったと思ってるんだ！？$n$nそもそも、あんたを渡すつもりがあれば、$nカリンツがむざむざと捕まるわけねぇだろ！",
-  "en": "",
+  "en": "Cut it out! Why d'ya think it turned out like this!?$n$nIf we'd ever meant to hand ya over, Calintz wouldn't have let 'em take him that easy, dammit!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:11",
   "offset": 776,
   "jp": "そうだよ。カリンツ隊長の苦労が台無しになるって。$nだから、リースは渡せないんだ。",
-  "en": "",
+  "en": "That's right. Everything Captain Calintz did would go to waste. That's why we can't hand Reith over.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:12",
   "offset": 856,
   "jp": "でもオルハは、わたしが行くなら…",
-  "en": "",
+  "en": "But Orha said that if I go...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:13",
   "offset": 888,
   "jp": "勘違いするな！　オルハは敵なんだぜ！$n敵の話なんぞ信じる間抜けに、$n戦場で生き残る資格などない！",
-  "en": "",
+  "en": "Get this through your head! Orha's the enemy! Any fool who takes the enemy at his word ain't got any business survivin' on a battlefield!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:14",
   "offset": 984,
   "jp": "怒るのはいいけどさ…お客さんが来てるよ。",
-  "en": "",
+  "en": "You can be angry all you like, but... we've got company.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:15",
   "offset": 1024,
   "jp": "ザコどもまでちょっかい出してきやがる！ $n紅の旋風は今日付けで解散だ！$n各自、自力で脱出しろ！",
-  "en": "",
+  "en": "Now even the small fry are pickin' fights with us! As of today, the Tears of Blood is disbanded! Everybody, get out on your own!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:16",
   "offset": 1117,
   "jp": "何も考えないで、あたしについて来な！",
-  "en": "",
+  "en": "Don't think twice, hon! Just follow me!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8306:17",
   "offset": 1153,
   "jp": "野郎ども、行くぜ！　戦場離脱！！",
-  "en": "",
+  "en": "Let's go, boys! We're gettin' outta here!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

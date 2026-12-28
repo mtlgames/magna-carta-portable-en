@@ -3,56 +3,56 @@
   "id": "2123:0",
   "offset": 92,
   "jp": "フン、どこまで逃げられるかな？",
-  "en": "",
+  "en": "Hmph. How far do you think you can run?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2123:1",
   "offset": 122,
   "jp": "気の毒だが…",
-  "en": "",
+  "en": "My condolences, but...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2123:2",
   "offset": 134,
   "jp": "俺に剣を向けた者は、簡単には始末してやらんぞ。$nレスターにお前達の首を送ってやろう。",
-  "en": "",
+  "en": "I do not grant a quick death to those who turn their swords on me. I will send your heads to Lester.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2123:3",
   "offset": 218,
   "jp": "ま、まさか…！",
-  "en": "",
+  "en": "I-it can't be...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2123:4",
   "offset": 232,
   "jp": "隊長～！",
-  "en": "",
+  "en": "Captaaain!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2123:5",
   "offset": 240,
   "jp": "お助けクリス様、参上！",
-  "en": "",
+  "en": "Never fear, Chris-sama is here!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2123:6",
   "offset": 262,
   "jp": "そんな馬鹿な。$nなぜ、こんなところに…！？",
-  "en": "",
+  "en": "Impossible. Why here, of all places...!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

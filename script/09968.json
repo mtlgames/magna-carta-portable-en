@@ -3,56 +3,56 @@
   "id": "9968:0",
   "offset": 92,
   "jp": "ここからは、俺ひとりで行く。",
-  "en": "",
+  "en": "From here on, I go alone.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9968:1",
   "offset": 120,
   "jp": "何を言ってるんだ？",
-  "en": "",
+  "en": "What're you talkin' about?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9968:2",
   "offset": 138,
   "jp": "向こうの状況はわからないんだ。$nもし危なくなったら、信号を送る。$n$nだが、俺が一時間以内に戻ってこなければ、$nラウル達と合流しろ。",
-  "en": "",
+  "en": "We don't know what the situation is over there. If things get dangerous, I'll send a signal.$n$nBut if I'm not back within an hour, join up with Raul and the others.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9968:3",
   "offset": 268,
   "jp": "俺達がみんな御用になったら、$n彼らまで危なくなるだろう？",
-  "en": "",
+  "en": "If we all got arrested, they'd be in danger too, wouldn't they?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9968:4",
   "offset": 324,
   "jp": "わかりました。隊長。$n危なくなったら、絶対信号を送って下さいね。$n$nいつでも飛んで行けるように、$n準備しておきますから。",
-  "en": "",
+  "en": "Understood, Captain. If it gets dangerous, please be absolutely sure to send the signal.$n$nWe'll be ready to come running at any time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9968:5",
   "offset": 444,
   "jp": "ありがとう。",
-  "en": "",
+  "en": "Thanks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "9968:6",
   "offset": 456,
   "jp": "…すまない。",
-  "en": "",
+  "en": "...Sorry.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

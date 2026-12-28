@@ -3,16 +3,16 @@
   "id": "13607:0",
   "offset": 32,
   "jp": "とにかく修行を終えないとな。$n話はそれからだ。",
-  "en": "",
+  "en": "I have to finish my training first. We'll talk after that.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13607:1",
   "offset": 78,
   "jp": "みんながどうなったのか、わからないの。$n早く修行を終えてアスティネ湖へ行きましょう。",
-  "en": "",
+  "en": "I don't know what's happened to everyone. Hurry up and finish your training, and let's go to Lake Astine.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

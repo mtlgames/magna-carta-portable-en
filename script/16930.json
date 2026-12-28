@@ -3,8 +3,8 @@
   "id": "16930:0",
   "offset": 20,
   "jp": "アゼルの容態が心配だな。$n早く宿に戻ろう。",
-  "en": "",
+  "en": "I'm worried about Azel. Let's hurry back to the inn.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

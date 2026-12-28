@@ -3,152 +3,152 @@
   "id": "11943:0",
   "offset": 236,
   "jp": "ちょ…ちょっと…待って。$nわたし、わたしは…",
-  "en": "",
+  "en": "W-wait... Just a moment... I... I'm...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:1",
   "offset": 280,
   "jp": "死ぬ間際になって怖くなったのか？$nどれだけ多くの人間が、この戦争で死んだ事か…$nお前には、命乞いをする資格などない！！",
-  "en": "",
+  "en": "Now that you're about to die, you're scared? Do you know how many people have died in this war...? You have no right to beg for your life!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:2",
   "offset": 398,
   "jp": "リース…？",
-  "en": "",
+  "en": "Reith...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:3",
   "offset": 408,
   "jp": "ごめんなさい…カリンツ。",
-  "en": "",
+  "en": "I'm sorry... Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:4",
   "offset": 432,
   "jp": "どうして…",
-  "en": "",
+  "en": "Why...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:5",
   "offset": 442,
   "jp": "大地の欠片を持って来い！カリンツ。",
-  "en": "",
+  "en": "Bring me the Earth Fragment, Calintz!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:6",
   "offset": 476,
   "jp": "カリンツ…",
-  "en": "",
+  "en": "Calintz...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:7",
   "offset": 486,
   "jp": "お願い…わたしの代わりに$n…光の樹を…壊して…",
-  "en": "",
+  "en": "Please... Take my place... Destroy... the Tree of Light...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:8",
   "offset": 532,
   "jp": "最後まで俺のために、$nよく働いてくれたな。カリンツ。",
-  "en": "",
+  "en": "You served me well, right to the very end, Calintz.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:9",
   "offset": 584,
   "jp": "救援の光を狙っていたのは、お前だったのか。",
-  "en": "",
+  "en": "So it was you who was after the Light of Salvation.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:10",
   "offset": 626,
   "jp": "でも、息子としての役割は$nうまくやったと思いませんか？母上。",
-  "en": "",
+  "en": "But don't you think I played the part of your son rather well, Mother?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:11",
   "offset": 686,
   "jp": "私は、お前の母などではない！",
-  "en": "",
+  "en": "I am no mother of yours!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:12",
   "offset": 714,
   "jp": "まあ、何だっていいでしょう？$n最後に息子と一緒にあの世を見物するのも$n悪くないでしょう。",
-  "en": "",
+  "en": "Well, what does it matter? Surely a little sightseeing in the next world with your son would be a pleasant way to spend eternity.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:13",
   "offset": 802,
   "jp": "なんて事を！",
-  "en": "",
+  "en": "How could you!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:14",
   "offset": 814,
   "jp": "陛下！",
-  "en": "",
+  "en": "Your Majesty!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:15",
   "offset": 820,
   "jp": "ウウッ！　$n…ウウッ…ウッ！",
-  "en": "",
+  "en": "Nngh! ...Hngh... Nngh!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:16",
   "offset": 848,
   "jp": "ラドリンヌ様！",
-  "en": "",
+  "en": "Ladrinne-sama!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:18",
   "offset": 862,
   "jp": "お願い…わたしの代わりに$n……",
-  "en": "",
+  "en": "Please... Take my place...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "11943:19",
   "offset": 892,
   "jp": "お願い…わたしの代わりに$n…光の樹を…壊して…",
-  "en": "",
+  "en": "Please... Take my place... Destroy... the Tree of Light...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

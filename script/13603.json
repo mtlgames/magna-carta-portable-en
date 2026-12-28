@@ -3,72 +3,72 @@
   "id": "13603:0",
   "offset": 116,
   "jp": "ああ、これはこれは。",
-  "en": "",
+  "en": "Well, well. Look who we have here.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13603:1",
   "offset": 136,
   "jp": "…ヒューゴ。",
-  "en": "",
+  "en": "...Hugo.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13603:2",
   "offset": 148,
   "jp": "お前が…",
-  "en": "",
+  "en": "You're the one...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13603:3",
   "offset": 156,
   "jp": "お前が…姉さんを死に追い込んだのね？",
-  "en": "",
+  "en": "You're the one... who drove my sister to her death, aren't you?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13603:4",
   "offset": 192,
   "jp": "俺は彼女に指一本触れてはいない。 $n確か、彼女が死んだのは… $nカリンツのせいではなかったかな？",
-  "en": "",
+  "en": "I never laid a finger on her. If I recall correctly, was it not Calintz's fault that she died?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13603:5",
   "offset": 286,
   "jp": "お前が大魔法を使ったせいじゃない！",
-  "en": "",
+  "en": "It was because you used that great magic!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13603:6",
   "offset": 320,
   "jp": "それで？　復讐でもしに来たのか？",
-  "en": "",
+  "en": "And? Have you come for revenge?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13603:7",
   "offset": 352,
   "jp": "…もうやめよう。$nお前と話しても、時間の無駄になるだけだ。",
-  "en": "",
+  "en": "...Enough of this. Talking to you is just a waste of time.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "13603:8",
   "offset": 410,
   "jp": "俺に勝てる自信があるのか？",
-  "en": "",
+  "en": "Are you so sure that you can beat me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

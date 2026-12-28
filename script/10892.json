@@ -3,96 +3,96 @@
   "id": "10892:0",
   "offset": 152,
   "jp": "女王は…？",
-  "en": "",
+  "en": "Where is the queen...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:1",
   "offset": 162,
   "jp": "申し訳ありませんが、私達とご同行願います。$n陛下のご命令です。決して、危害は加えません。",
-  "en": "",
+  "en": "My apologies, but I must ask you to come with us. It is Her Majesty's order. We will not harm you in any way.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:2",
   "offset": 250,
   "jp": "拉致の言い訳にしては、図々しいな。",
-  "en": "",
+  "en": "That's a pretty brazen excuse for a kidnapping.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:3",
   "offset": 284,
   "jp": "アグレイアン？　なぜここに！？",
-  "en": "",
+  "en": "Agreian? Why are you here!?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:4",
   "offset": 314,
   "jp": "お下がりください、母上。$nアミラは母上を騙したんです。$n$n平和会談のような薄っぺらい嘘に、$n踊らされてはいけません。",
-  "en": "",
+  "en": "Stand back, Mother. Amila has deceived you.$n$nYou must not let yourself be taken in by a flimsy lie like peace talks.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:5",
   "offset": 430,
   "jp": "でも、この者達は…",
-  "en": "",
+  "en": "But these people are...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:6",
   "offset": 448,
   "jp": "信じてはなりません。母上。",
-  "en": "",
+  "en": "You must not believe them, Mother.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:7",
   "offset": 474,
   "jp": "貴様がアグレイアンだと？　$nとっくにわかっているんだ！$n貴様は…うっ…",
-  "en": "",
+  "en": "You call yourself Agreian? We've known for a long time! You're... Urk...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:8",
   "offset": 544,
   "jp": "無礼者。よくも大巫女様に…",
-  "en": "",
+  "en": "Insolent wretch. How dare you do that to the Grand Priestess...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:9",
   "offset": 570,
   "jp": "お待ちなさい。$n話を聞こうともしないなんて…",
-  "en": "",
+  "en": "Wait, please. You will not even try to hear them out...?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:10",
   "offset": 614,
   "jp": "母上、相手はヤソンです。$n彼らを信じるのですか？",
-  "en": "",
+  "en": "Mother, these are Yason. Do you mean to trust them?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "10892:11",
   "offset": 662,
   "jp": "アグレイアン…",
-  "en": "",
+  "en": "Agreian...",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

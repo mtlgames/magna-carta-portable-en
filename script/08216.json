@@ -3,32 +3,32 @@
   "id": "8216:0",
   "offset": 56,
   "jp": "カリンツ…助けて…！$n私よ、リースよ！　私を殺すつもり？$nあなたのために犠牲になった私を…！",
-  "en": "",
+  "en": "Calintz... Help me...! It's me, it's Reith! Are you going to kill me? Me, after I sacrificed myself for you...!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8216:1",
   "offset": 148,
   "jp": "もういいです、お師匠様。",
-  "en": "",
+  "en": "That's enough, Master.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8216:2",
   "offset": 172,
   "jp": "目が覚めたようだな。$n見えるか？カンの流れが。",
-  "en": "",
+  "en": "You seem to have awakened. Do you see it? The flow of Chi.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "8216:3",
   "offset": 218,
   "jp": "はい、見えます。",
-  "en": "",
+  "en": "Yes. I see it.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

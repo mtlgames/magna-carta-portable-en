@@ -3,40 +3,40 @@
   "id": "14373:0",
   "offset": 68,
   "jp": "ふふ、お前は私と同類だ。$n戦ってないと、ガマンできないんだろ？　わかるぜ。$n血が見たくて、体中がムズムズするんだよなぁ？",
-  "en": "",
+  "en": "Heh heh... You and I are two of a kind. You can't stand it when you're not fighting, can you? Oh, I know the feeling. Your whole body's just itching to see blood, isn't it?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14373:1",
   "offset": 188,
   "jp": "お前なんかと一緒にするな。$n反吐が出るぜ。",
-  "en": "",
+  "en": "Don't lump me in with the likes of you. You make me want to puke.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14373:2",
   "offset": 230,
   "jp": "ハッ、吐き気がするのはこっちの方だ。$nお前の体からは血の匂いがぷんぷんするぜ。$n知らないとは言わせないぞ？",
-  "en": "",
+  "en": "Hah, I'm the one who feels sick here. Your body reeks of blood. Don't tell me you haven't noticed.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14373:3",
   "offset": 336,
   "jp": "腐りきった醜い心を持っているくせに。$nお前に、俺を非難する資格があるとでも$n思っているのか？",
-  "en": "",
+  "en": "And you, with that ugly heart of yours, rotten to the core. You think you have any right to condemn me?",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "14373:4",
   "offset": 428,
   "jp": "クソッタレがぁ！！",
-  "en": "",
+  "en": "You son of a bitch!!",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

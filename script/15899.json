@@ -3,24 +3,24 @@
   "id": "15899:0",
   "offset": 44,
   "jp": "【カンの力学　第三巻】$nカンとは自然界の万物に存在している$n不変的な力のようなものである。$n本書の第二巻での実験で$n詳しく言及してあるように、$n生命体が活動していくためには、$nカンの力が必要となる。",
-  "en": "",
+  "en": "'The Dynamics of Chi, Volume 3'$nChi may be described as an immutable force present in all things in the natural world. As the experiments discussed in Volume 2 demonstrate in detail, all living things require the power of Chi to function.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15899:1",
   "offset": 242,
   "jp": "自然界に存在するカンは消滅したり、$n新しく生成される事はない。$nこれは、何らかの手段を用いて人為的に$nカンを作り出す事は$n不可能であるという事を意味している。$nカンは特殊な属性を表すが、これを人為的に$n違う属性に変化させる事は不可能である。",
-  "en": "",
+  "en": "Chi can neither be created nor destroyed in nature. It follows that no artificial means can produce Chi. Chi possesses distinct elemental properties, and no artificial means can change one element into another.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "15899:2",
   "offset": 482,
   "jp": "さらにカンは万能なものではなく、$nカンを利用して$n死人を甦らせるような事もできない。",
-  "en": "",
+  "en": "Furthermore, Chi is not all-powerful, and it cannot be used to do such things as bring the dead back to life.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]

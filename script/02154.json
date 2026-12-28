@@ -3,16 +3,16 @@
   "id": "2154:0",
   "offset": 32,
   "jp": "アグレイアン将軍が、宿でお待ちです。 ",
-  "en": "",
+  "en": "General Agreian is waiting for you at the inn, sir. ",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  },
  {
   "id": "2154:1",
   "offset": 69,
   "jp": "将軍が？　わかった。",
-  "en": "",
+  "en": "The general is? Understood.",
   "box": "message",
-  "status": "todo"
+  "status": "done"
  }
 ]
