@@ -201,7 +201,7 @@
   "id": "682@4172",
   "offset": 4172,
   "jp": "これは「風の呪符」です。補助武器装着時　攻＋１　防＋３",
-  "en": "This is a \"Wind Talisman\". Second weapon: Attack +1, Defense +3",
+  "en": "\"Wind Talisman\". With a second weapon: Attack +1, Defense +3",
   "box": "ui",
   "status": "done",
   "max": 127

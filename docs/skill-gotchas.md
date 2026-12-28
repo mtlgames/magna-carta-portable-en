@@ -21,3 +21,7 @@
 - pipeline.md §Marker: give the marker ISO its own path. Built over the English ISO, phase 5's check fails as soon as phase 6 builds.
 - translation.md §Review: a chapter whose corrections were applied is not a reviewed chapter. Keep the text each review read and compare it with today's; ask the reviewer about the old findings and the changed entries only, or every pass opens new matters of taste.
 - assets/batches.py: speaker tags are review input. Corrections of a speaker go into the scene table, not only into the English, and `7?` in a cast list must not drop the whole entry (47 entries were blank to the reviewers).
+- assets/batches.py `fix`: pieces of one joined message must go in together or not at all (`#unit` lines, `hold()`), and a parser of review reports must keep the blanks inside backticks: a stripped " Sid." reads "100Sid." in the game.
+- translation.md §Review: gate batch findings too, not only the story pass. Compare each finding with the text now and have the reviewer judge every reworded one; that gate also caught a fix that put back the wording a finding was about.
+- platform-psp.md: Unreal games join text in bytecode: 70 is `$` (no blank), A8 is `@` (adds one). Search a RAM dump for `10 2C <index>` near the text list to see which pieces meet.
+- SKILL.md §TSV edits: Edit also drops a tab at the end of new_string in the middle of a row; end the edit inside the next column. A Write drops blanks at line ends as well, so fix rows with a trailing blank go into the JSON by Edit.

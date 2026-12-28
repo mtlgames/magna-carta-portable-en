@@ -426,7 +426,7 @@
   "id": "468@5965",
   "offset": 5965,
   "jp": "青空よりしたたる水を氷結させ、利用する流派。",
-  "en": "A style that freezes the water dripping from the blue sky.",
+  "en": "A style that freezes water falling from the blue sky to wield it.",
   "box": "style_detail",
   "status": "done",
   "max": 66
@@ -444,7 +444,7 @@
   "id": "468@6216",
   "offset": 6216,
   "jp": "体中のカンの流れを正して活性化させ、異常を癒す流派。",
-  "en": "A style that cures ailments by restoring the body's flow of Chi.",
+  "en": "A style that heals by restoring and boosting the body's Chi flow.",
   "box": "style_detail",
   "status": "done",
   "max": 66
@@ -480,7 +480,7 @@
   "id": "468@6718",
   "offset": 6718,
   "jp": "カンの流れを読み、流水の形を自在に変え使用する流派。",
-  "en": "A style that reads the flow of Chi and freely reshapes the water.",
+  "en": "A style that freely reshapes flowing water by reading its Chi.",
   "box": "style_detail",
   "status": "done",
   "max": 66

@@ -237,7 +237,7 @@
   "id": "14107@6772",
   "offset": 6772,
   "jp": "神力でも幻術を見破る事が$n可能だとは聞きましたが…$nリースさんの能力は、$n想像以上だわ。",
-  "en": "I'd heard divine power could see through illusions, but... Reith-san's abilities far exceed anything I imagined.",
+  "en": "I'd heard divine power lets one see through illusions, but... Reith-san's abilities far exceed anything I imagined.",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -318,7 +318,7 @@
   "id": "14107@9112",
   "offset": 9112,
   "jp": "記憶が戻る時…幻を見るの。$n気が付くと手には変な欠片が…$nわたしの記憶を構成している$nカンが込められているの…？",
-  "en": "When memories return, I see visions... Then I'm holding a strange Fragment. Is it the Chi of my memories...?",
+  "en": "As memories return, I see visions... and I'm holding a strange Fragment. Does it hold the Chi that makes up my memories...?",
   "box": "ui",
   "status": "done",
   "max": 127

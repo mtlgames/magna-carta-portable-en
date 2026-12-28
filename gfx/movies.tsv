@@ -17,7 +17,7 @@ movie	first	end	speaker	japanese	english
 180115	1108	1346	Mano	誰って？　僕の友達でライバルだよ。/こないだ話したのに、忘れちゃったの？	Who? My friend and rival. I just told you/the other day. Did you forget already?
 180115	1360	1505	Girl	そんなの知らない！/あんたなんかと話したくない！/早く帰って！	I don't care! I don't want to talk/to the likes of you! Just go home!
 180115	1506	1619	Mano	どうしたの？/なんで怒ってるの？	What's wrong?/Why are you angry?
-180115	1682	1944	?	左腕に…黒い蝶のような/ビンディがあるヤソンを探している。/心当たりはないか？	I'm looking for a Yason with a Vindhi like/a black butterfly on the left arm. Seen one?
+180115	1682	1944	Calintz	左腕に…黒い蝶のような/ビンディがあるヤソンを探している。/心当たりはないか？	I'm looking for a Yason with a Vindhi like/a black butterfly on the left arm. Seen one?
 180216	26	90	Teacher	今日は、ここまでにしましょう。	Let's stop here for today.
 180216	149	213	Children	ありがとうございましたー！	Thank you very much!
 180217	234	282	Mano	ああっ！！	Aah!
@@ -73,8 +73,8 @@ movie	first	end	speaker	japanese	english
 180296	638	824	Mano	僕のせいなんだ！　みんな僕のせいだから…/このまま逃げるのは卑怯だよ！	It's my fault! It's all my fault...!/Running away like this is cowardly!
 180296	877	925	Hugo	マノっ！	Mano!
 180328	439	502	Hugo	俺達の友情の証に。	As proof of our friendship.
-180328	606	822	Hugo	これ俺がここに来たときに持ってたんだって。/よくおぼえてないけど…	They say I had this when I first came here./I don't really remember, though...
-180328	824	949	Mano	大事なものなんだろ？/他のものでもいいよ。	Isn't it important to you?/Something else would be fine.
+180328	606	822	Mano	これ俺がここに来たときに持ってたんだって。/よくおぼえてないけど…	They say I had this when I first came here./I don't really remember, though...
+180328	824	949	Hugo	大事なものなんだろ？/他のものでもいいよ。	Isn't it important to you?/Something else would be fine.
 180328	971	1156	Mano	ううん…これ、やるよ。/ヒューゴも一番大事なものをくれたんだから。	No... you can have it. After all, you gave me/your most precious thing too, Hugo.
 180328	1159	1375	Hugo	ありがとう。大事にするよ。/これからもずっと友達でいような、マノ。	Thank you. I'll treasure it./Let's stay friends forever, Mano.
 180407	89	303	Teacher	マメがつぶれるまで素振りするなんて。/無茶したからといって、上達するものじゃないのよ。	Practicing swings till your blisters burst.../Pushing too hard won't make you any better.
@@ -82,7 +82,7 @@ movie	first	end	speaker	japanese	english
 180407	577	654	Teacher	マノ…	Mano...
 181207	18	201	?	バカバカしいにもほどがある。/笑わせるな。	This is beyond absurd./Don't make me laugh.
 181207	238	339	?	交渉は決裂だな。	Then the negotiations are over.
-181306	161	521	?	きゃつらは…闇のヤソンだ。/ビリュウも…アリアンも…そして私にまで/復讐しに来たのだ…	Them... they're Dark Yason. They've come for/revenge on Biryu... Arian... and even me...
+181306	161	521	Elaine	きゃつらは…闇のヤソンだ。/ビリュウも…アリアンも…そして私にまで/復讐しに来たのだ…	Them... they're Dark Yason. They've come for/revenge on Biryu... Arian... and even me...
 181307	73	210	Ladrinne	ジャスティーナ、/イレイン様の死はとても悲しいけれど、	Justina, Elaine-sama's death/is truly sad, but...
 181307	210	358	Ladrinne	それだけで紅の旋風を逮捕するとは/行き過ぎではありませんか？	isn't arresting the Tears of Blood/on that alone going too far?
 181307	360	665	Justina	わかっています。/大巫女様が、私にどのような罰を下そうと/覚悟しています。ただ…	I know. I am prepared for whatever penalty/the Grand Priestess may give me. However...
@@ -108,7 +108,7 @@ movie	first	end	speaker	japanese	english
 181406	2591	2638	Mano	アアアーーっ！！	Aaaaaah!!
 1825381	44	107	Reith	カリンツ…	Calintz...
 1825381	149	417	Reith	お願い…わたしの代わりに/…光の樹を…壊して…	Please... do what I couldn't.../...destroy... the Tree of Light...
-182216	3	122	Mano	大事なものなんだろ？/他のものでもいいよ。	Isn't it important to you?/Something else would be fine.
+182216	3	122	Hugo	大事なものなんだろ？/他のものでもいいよ。	Isn't it important to you?/Something else would be fine.
 182216	146	331	Mano	ううん…これ、やるよ。/ヒューゴも一番大事なものをくれたんだから。	No... you can have it. After all, you gave me/your most precious thing too, Hugo.
 182216	333	548	Hugo	ありがとう。大事にするよ。/これからもずっと友達でいような、マノ。	Thank you. I'll treasure it./Let's stay friends forever, Mano.
 991803	59	154	Girl	バーカ。	Duuummy.

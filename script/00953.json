@@ -561,7 +561,7 @@
   "id": "953@18426",
   "offset": 18426,
   "jp": "極・真風月刀",
-  "en": "Ultimate Fuget Blade",
+  "en": "Final True Fuget Blade",
   "box": "item",
   "status": "done",
   "max": 254
@@ -1218,7 +1218,7 @@
   "id": "953@40137",
   "offset": 40137,
   "jp": "王族が使用したと言われる、高貴な杖。名に恥じぬゴージャスな杖。",
-  "en": "A noble rod said to have been used by royalty. As splendid as its name.",
+  "en": "A noble rod once used by royalty, they say. Its splendor lives up to its name.",
   "box": "item_detail",
   "status": "done",
   "max": 254
@@ -2280,7 +2280,7 @@
   "id": "953@75183",
   "offset": 75183,
   "jp": "死霊の怨念のため、着用すると時折寒気を感じるが他に害はない。",
-  "en": "A necklace haunted by a vengeful spirit. Gives you chills, but is harmless.",
+  "en": "A necklace haunted by a vengeful spirit. Occasional chills, but no real harm.",
   "box": "item_detail",
   "status": "done",
   "max": 254
@@ -2901,7 +2901,7 @@
   "id": "953@95646",
   "offset": 95646,
   "jp": "千年のイヤリング",
-  "en": "Earrings of Millennia",
+  "en": "Millennium Earrings",
   "box": "item",
   "status": "done",
   "max": 254
@@ -3090,7 +3090,7 @@
   "id": "953@101913",
   "offset": 101913,
   "jp": "宝石の中に小さな稲妻が走っている/救援の光の一つ。",
-  "en": "A jewel with tiny lightning bolts inside. Part of the Light of Salvation.",
+  "en": "A jewel with tiny lightning bolts flashing inside. Part of the Light of Salvation.",
   "box": "item_detail",
   "status": "done",
   "max": 254
@@ -4287,7 +4287,7 @@
   "id": "953@141384",
   "offset": 141384,
   "jp": "天災の書",
-  "en": "Book of Disasters",
+  "en": "Book of Cataclysms",
   "box": "item",
   "status": "done",
   "max": 254
@@ -5178,7 +5178,7 @@
   "id": "953@170817",
   "offset": 170817,
   "jp": "猛獣が象られたベルト留めが印象的。仲間にカリスマを発揮しやすくなる。",
-  "en": "A belt with a striking beast buckle. Makes it easier to show your Charisma.",
+  "en": "A belt with a striking beast-shaped buckle. Helps your Charisma inspire allies.",
   "box": "item_detail",
   "status": "done",
   "max": 254
@@ -5412,7 +5412,7 @@
   "id": "953@178539",
   "offset": 178539,
   "jp": "紅の旋風を含む、連合軍の内部で使われる信号用の発火ポット。",
-  "en": "A signaling fire pot used across the Alliance and by the Tears of Blood.",
+  "en": "A signaling fire pot used within the Alliance, including the Tears of Blood.",
   "box": "item_detail",
   "status": "done",
   "max": 254
@@ -5628,7 +5628,7 @@
   "id": "953@185667",
   "offset": 185667,
   "jp": "人を安眠に導くという欠片。加工に失敗し永遠の不眠症にかかる事も。",
-  "en": "A Fragment said to bring sound sleep. Made wrong, it may rob you of sleep.",
+  "en": "A Fragment said to bring sound sleep. A crafting error may end sleep forever.",
   "box": "item_detail",
   "status": "done",
   "max": 254
@@ -7241,7 +7241,7 @@
   "id": "953@238800",
   "offset": 238800,
   "jp": "山・あべこべな世界",
-  "en": "Mountain: Upside Down",
+  "en": "Mountain: Inverse World",
   "box": "item",
   "status": "done",
   "max": 254
@@ -7781,7 +7781,7 @@
   "id": "953@256620",
   "offset": 256620,
   "jp": "地・守れない命令",
-  "en": "Earth: Hard Orders",
+  "en": "Earth: Impossible Order",
   "box": "item",
   "status": "done",
   "max": 254

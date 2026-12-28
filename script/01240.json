@@ -1835,7 +1835,7 @@
   "id": "1240@49672",
   "offset": 49672,
   "jp": "ＳＥ／ＶＯＩＣＥ音量",
-  "en": "Effect/Voice Volume",
+  "en": "Effects and Voices",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -1916,7 +1916,7 @@
   "id": "1240@51752",
   "offset": 51752,
   "jp": "戦闘組から外す",
-  "en": "Leave Battle Party",
+  "en": "Remove from Battle",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -2222,7 +2222,7 @@
   "id": "1240@60592",
   "offset": 60592,
   "jp": "経験値が少々上昇しました。",
-  "en": "EXP gain is up slightly.",
+  "en": "Experience rose slightly.",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -2231,7 +2231,7 @@
   "id": "1240@60852",
   "offset": 60852,
   "jp": "得られる経験値が１．２５倍上昇しました。",
-  "en": "You now earn 1.25x EXP.",
+  "en": "You now earn 1.25x experience.",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -2240,7 +2240,7 @@
   "id": "1240@61112",
   "offset": 61112,
   "jp": "得られる経験値が１．５倍上昇しました。",
-  "en": "You now earn 1.5x EXP.",
+  "en": "You now earn 1.5x experience.",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -2276,7 +2276,7 @@
   "id": "1240@62152",
   "offset": 62152,
   "jp": "本タイトルのセーブデータの作成には",
-  "en": "To create save data for this game, you need at least",
+  "en": "To create save data for this game, you need at least ",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -2285,7 +2285,7 @@
   "id": "1240@62412",
   "offset": 62412,
   "jp": "以上の空き容量を必要とします。",
-  "en": "of free space.",
+  "en": " of free space.",
   "box": "ui",
   "status": "done",
   "max": 127

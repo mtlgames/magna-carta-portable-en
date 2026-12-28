@@ -120,7 +120,7 @@
   "id": "6460@3435",
   "offset": 3435,
   "jp": "仲間達の気分を高潮させて、$n一生懸命に戦わせる呪符。$nこれも使いすぎると体に障る。",
-  "en": "A Talisman that lifts allies' spirits so they fight harder. Overuse harms the body, too.",
+  "en": "A Talisman that lifts allies' spirits so they fight harder. This one, too, is harmful if overused.",
   "box": "index_detail",
   "status": "done",
   "max": 254
@@ -777,7 +777,7 @@
   "id": "6460@22634",
   "offset": 22634,
   "jp": "山・あべこべな世界",
-  "en": "Mountain: Upside Down",
+  "en": "Mountain: Inverse World",
   "box": "index",
   "status": "done",
   "max": 254
@@ -885,7 +885,7 @@
   "id": "6460@25790",
   "offset": 25790,
   "jp": "地・守れない命令",
-  "en": "Earth: Hard Orders",
+  "en": "Earth: Impossible Order",
   "box": "index",
   "status": "done",
   "max": 254

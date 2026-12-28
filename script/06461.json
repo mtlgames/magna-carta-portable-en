@@ -570,7 +570,7 @@
   "id": "6461@16585",
   "offset": 16585,
   "jp": "アミラ女王のファミリアで、$n神獣のように扱われており$n代々ヤソンの君主にのみ従う。$nヤソンの守護神のような存在。",
-  "en": "Queen Amila's Familiar, revered as a Guardian. It serves only the rulers of the Yason, as their patron deity.",
+  "en": "Queen Amila's Familiar, revered as a Guardian. For generations it has served only Yason rulers, as their patron deity.",
   "box": "index_detail",
   "status": "done",
   "max": 254
@@ -642,7 +642,7 @@
   "id": "6461@18689",
   "offset": 18689,
   "jp": "雷の遺跡を守る神獣。$n強力な雷の属性を持っており、$n身軽で動きが素早い。$n破壊力のある雷で攻撃してくる。 ",
-  "en": "The Guardian of the Lightning Ruins. Strong in Lightning, light and quick. Attacks with devastating bolts. ",
+  "en": "The Guardian of the Lightning Ruins. Strongly attuned to Lightning, nimble and fast. Attacks with devastating bolts. ",
   "box": "index_detail",
   "status": "done",
   "max": 254

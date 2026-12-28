@@ -8,10 +8,14 @@
         all of them): same report and reviewer, asked about the old findings and the changed entries. A finding that was
         not applied needs its reason in docs/story-declined.tsv (id<TAB>reason), which the reviewer sees and may reject.
     python -X utf8 tools/review.py fixes REPORT.md ..                    its corrections as work/tl/fix_<name>.tsv
-        (read them, then `batches.py fix work/tl/fix_<name>.tsv`)
+        (read them, then `batches.py fix work/tl/fix_<name>.tsv`; a `#unit` line names pieces of one message, which go
+        in together or not at all)
+    python -X utf8 tools/review.py settle [01 ..]                        batch findings the script does not hold word for
+        word: does today's text settle them? One not applied needs its reason in docs/batch-declined.tsv (id<TAB>reason)
+        -> work/review/settled/reports/NN.md
     python -X utf8 tools/review.py verdicts                              reports -> manifest, verdicts, docs/polish.md
     python -X utf8 tools/review.py gate                                  exit 1 unless every chapter's last review read
-                                                                         today's text and left nothing open
+        today's text and left nothing open, and every batch finding is applied or settled
 
 The agent can't open files, so the prompt carries the brief, voices, glossary, plot and text.
 """
@@ -32,8 +36,21 @@ from skill import SKILL
 ROOT = batches.ROOT
 REVIEW, STORY = ROOT / "work/review", ROOT / "work/qa/story"
 CHAPTERS, REPORTS, READ = STORY / "chapters", STORY / "reports", STORY / "read"
+SETTLED = REVIEW / "settled/reports"
 DECLINED, POLISH = ROOT / "docs/story-declined.tsv", ROOT / "docs/polish.md"
+BATCH_DECLINED = ROOT / "docs/batch-declined.tsv"
 JOBS = 6
+CHUNK = 60  # batch findings per settle review
+SETTLE = """
+This is a follow-up on earlier reviews of these UI, item and dialogue lines. Each entry shows the Japanese, the English
+now, the English the finding was about, the reason if a finding was declined, and the finding itself. The English now
+is not the proposed correction word for word. Judge one thing: does the English now settle the finding (by an equally
+good wording, or because the reason given holds)? Later story-order reviews changed many lines with more context than
+the first reviewer had, so different wording is fine. Entries whose finding says "together with" are pieces the game
+joins into one message, with no blanks added: read them joined. Don't open new matters of taste.
+Answer with `### Issues`, `#### Critical`, `#### Important`, `#### Minor` (one line per issue, starting with its id;
+"None." where empty), then `### Assessment` with `ok` on the next line when no Critical or Important issue is left,
+else `issue`."""
 ASCII = str.maketrans({"“": '"', "”": '"', "‘": "'", "’": "'", "…": "...", "—": "--", "–": "-", "é": "e"})
 ID = r"\d+[:@]\d+"
 DASH = r"\s[-–—]\s"
@@ -49,14 +66,15 @@ def run(job):
               "End each issue with the full corrected English of the entry, ready to paste.\n\n"
               + "\n\n".join(parts) + f"\n\n<text to review>\n{shown}\n</text to review>\n{extra}")
     out.parent.mkdir(parents=True, exist_ok=True)
-    if out.parent == REPORTS and out.exists():
-        (STORY / "archive").mkdir(exist_ok=True)
-        out.replace(STORY / "archive" / f"{out.stem}-{time.strftime('%Y%m%d-%H%M%S')}.md")
+    base = out.parent.parent if out.parent in (REPORTS, SETTLED) else None  # these keep the text each review read
+    if base and out.exists():
+        (base / "archive").mkdir(exist_ok=True)
+        out.replace(base / "archive" / f"{out.stem}-{time.strftime('%Y%m%d-%H%M%S')}.md")
     done = subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/review_agent.py", agent, "--out", str(out)],
                           input=prompt, text=True, encoding="utf-8", capture_output=True, cwd=ROOT)
-    if out.parent == REPORTS and not done.returncode:
-        READ.mkdir(exist_ok=True)
-        (READ / text.name).write_text(shown, encoding="utf-8", newline="\n")
+    if base and not done.returncode:
+        (base / "read").mkdir(exist_ok=True)
+        (base / "read" / text.name).write_text(shown, encoding="utf-8", newline="\n")
     print(f"{out.relative_to(ROOT)}: " + ("ok" if not done.returncode else f"FAILED {done.stderr[-300:]}"), flush=True)
     return done.returncode
 
@@ -70,14 +88,41 @@ def corrections(report):
         head = issue.split("\n", 1)[0]
         ids = re.findall(ID, re.split(DASH, head, maxsplit=1)[0])
         body = re.split(r"\n#{2,4} ", issue)[0]
-        text = re.findall(r"(?m)^\s*\*\*[^*\n]+:\*\*\s*([^`\n]+?)\s*$", body) or re.findall(r"`([^`]*)`", body)
+        text = re.findall(r"(?m)^\s*\*\*[^*\n]+:\*\*\s*([^`\n]+?)\s*$", body)
+        alone = [] if text else [s for s in re.findall(r"(?m)^[ \t]*(?:[-*][ \t]+)?`([^`\n]+)`[ \t]*$", body)
+                                 if not re.fullmatch(ID, s)]  # on a line of its own: a correction, even one word long
+        text = text or alone or re.findall(r"`([^`]*)`", body)
         if not text and len(cells := re.split(DASH, head)) > 3:
             text = [cells[-1].strip().strip('"')]
-        if (len(ids) == 1 and text or len(text) == 1) and " " in text[-1].strip():  # one text for several ids: repeats
-            found |= dict.fromkeys(ids, " ".join(text[-1].split("\n")).strip().translate(ASCII))
+        # one text for several ids: repeats. The blanks inside backticks are part of the text: the game joins pieces.
+        if (len(ids) == 1 and text or len(text) == 1) and (len(alone) == 1 or " " in text[-1].strip()):
+            found |= dict.fromkeys(ids, text[-1].replace("\n", " ").translate(ASCII))
         else:
             missing += ids
     return found, missing
+
+
+def issues(report):
+    """{id: the whole text of its issue}"""
+    out = {}
+    for issue in re.split(rf"(?m)^\s*(?:[-*]\s+)?(?=[*`]*{ID})", report)[1:]:
+        body = re.split(r"\n#{2,4} ", issue)[0].strip()
+        out |= dict.fromkeys(re.findall(ID, re.split(DASH, body.split("\n", 1)[0], maxsplit=1)[0]), body)
+    return out
+
+
+def units(report):
+    """Sets of ids whose corrections only work together ("Rewrite together with 1255@3392"): pieces of one message."""
+    out = []
+    for i, body in issues(report).items():
+        linked = re.findall(rf"(?i)together with\W*({ID}(?:(?:\W|and)+{ID})*)", body)
+        unit = {i, *re.findall(ID, " ".join(linked))}
+        if len(unit) > 1:
+            for other in [u for u in out if u & unit]:
+                out.remove(other)
+                unit |= other
+            out.append(unit)
+    return out
 
 
 def findings(report):
@@ -105,11 +150,46 @@ def open_findings(report):
 
 def fixes(paths):
     for path in paths:
-        found, missing = corrections(Path(path).read_text(encoding="utf-8"))
+        report = Path(path).read_text(encoding="utf-8")
+        found, missing = corrections(report)
+        linked = units(report)
+        for unit in linked:  # half a message must not go in alone
+            if not unit <= found.keys():
+                missing += sorted(i for i in unit if found.pop(i, None) is not None)
         out = batches.TL / f"fix_{Path(path).stem}.tsv"
-        out.write_text("".join(f"{i}\t{en}\n" for i, en in found.items()), encoding="utf-8", newline="\n")
+        out.write_text("".join(f"{i}\t{en}\n" for i, en in found.items())
+                       + "".join("\t".join(["#unit", *sorted(u)]) + "\n" for u in linked if u <= found.keys()),
+                       encoding="utf-8", newline="\n")
         print(f"{out.name}: {len(found)} corrections; by hand: {' '.join(missing) or 'none'}")
     return 0
+
+
+def unsettled():
+    """(findings of the batch reports that today's script does not hold word for word, ids nobody dealt with). A
+    finding is dealt with when the text is no longer what the reviewer read, or docs/batch-declined.tsv says why not."""
+    script = batches.index()
+    declined = dict(r[:2] for r in batches.read_tsv(BATCH_DECLINED)) if BATCH_DECLINED.exists() else {}
+    shown, ignored = [], []
+    for path in sorted(REVIEW.glob("*.md")):
+        report = path.read_text(encoding="utf-8")
+        found, _ = corrections(report)
+        body, kind = issues(report), {i: k for k, ids in findings(report).items() for i in ids}
+        pairs = path.with_suffix(".txt").read_text(encoding="utf-8")
+        read = dict(re.findall(rf"(?m)^>> ({ID}) \| .*\n   (.*)$", pairs))
+        for i, severity in kind.items():
+            now = script[i]["en"] if i in script else None
+            if now is None or i in found and now.replace("$n", " ") == found[i].replace("$n", " "):
+                continue
+            if now == read.get(i) and i not in declined:
+                ignored.append(i)
+            shown.append(f">> {i} | {script[i]['jp']}\n   now: {now}\n   was: {read.get(i, '?')}\n"
+                         f"   reason: {declined.get(i, '-')}\n   {severity} finding: {body[i]}\n")
+    return shown, ignored
+
+
+def settled_texts():
+    shown, ignored = unsettled()
+    return {f"{n // CHUNK + 1:02}.txt": "\n".join(shown[n:n + CHUNK]) for n in range(0, len(shown), CHUNK)}, ignored
 
 
 def rows(text):
@@ -174,24 +254,43 @@ def gate():
             if why:
                 bad.append(f"{now.stem}: {why}")
         total = len(list(Path(tmp).glob("*.txt")))
-    print("\n".join(bad) or f"{total} chapters: the last review read today's text and left nothing open")
+    texts, ignored = settled_texts()
+    bad += [f"{i}: batch finding neither applied nor in docs/batch-declined.tsv" for i in ignored]
+    for name, text in texts.items():
+        read, report = SETTLED.parent / "read" / name, SETTLED / name.replace(".txt", ".md")
+        if not (read.exists() and report.exists()) or read.read_text(encoding="utf-8") != text:
+            bad.append(f"batch findings {name}: changed since their last review (review.py settle)")
+        elif why := open_findings(report.read_text(encoding="utf-8")):
+            bad.append(f"batch findings {name}: {why}")
+    print("\n".join(bad) or f"{total} chapters: the last review read today's text and left nothing open; "
+          "every batch finding is applied or settled")
     return 1 if bad else 0
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("kind", choices=["batches", "story", "recheck", "fixes", "verdicts", "gate"])
+    ap.add_argument("kind", choices=["batches", "story", "recheck", "fixes", "settle", "verdicts", "gate"])
     ap.add_argument("names", nargs="*")
     ap.add_argument("--agent", default="codex")
     args = ap.parse_args()
     if args.kind in ("verdicts", "gate"):
         return verdicts() if args.kind == "verdicts" else gate()
-    if not args.names and args.kind != "recheck":
+    if not args.names and args.kind not in ("recheck", "settle"):
         ap.error("names needed")
     if args.kind == "fixes":
         return fixes(args.names)
     jobs = []
-    if args.kind == "batches":
+    if args.kind == "settle":
+        texts, ignored = settled_texts()
+        if ignored:
+            sys.exit(f"apply these findings, or give a reason in docs/batch-declined.tsv: {' '.join(ignored)}")
+        for name, text in texts.items():
+            path, read = SETTLED.parent / name, SETTLED.parent / "read" / name
+            if not read.exists() or read.read_text(encoding="utf-8") != text or args.names and name[:2] in args.names:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_text(text, encoding="utf-8", newline="\n")
+                jobs.append(("docs/reviewer-brief.md", path, SETTLED / f"{path.stem}.md", args.agent, SETTLE))
+    elif args.kind == "batches":
         for group in args.names:
             names = group.split("+")
             stem = names[0] if len(names) == 1 else f"{names[0]}-{names[-1][1:]}"

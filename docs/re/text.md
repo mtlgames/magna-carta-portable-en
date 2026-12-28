@@ -87,6 +87,18 @@ and preload copies above. Binary image and mesh data also produce spurious kana 
 paths. No additional script tables were identified there. The gate covers the identified tables, not
 graphics, movie subtitles, code-generated labels or text in a still unknown encoding.
 
+## Joined messages
+
+The scripts join pieces with UnrealScript's `$` (bytecode 70), which adds no blank: every blank must be in the English.
+`tests/test_joined.py` holds the joined messages. Read from the bytecode in `CELFGM.bin` and a RAM dump of the camp:
+
+- Style learned in the field: name, 1255@5732, style, 1255@7292 (bytecode at 0x217F20 in `CELFGM.bin`).
+- Stat raised: name, 1255@7552, stat, 1255@7812, number, 1255@8072 (14 copies from 0x218017).
+- Save size: 1240@62152 is a line of its own; the next is the size, then 1240@62412 (0x2B3400-0x2B3600). The only size
+  string in the EBOOT is "320 KB", without a blank at the end.
+- No caller found for the money loss (1255@3132, 1255@3392) or the dojo style (1249@5992, 1249@6252): their joins are
+  inferred from the Japanese. Check them in phase 8.
+
 ## Line breaks
 
 **verified** in the running game (RAM-patched texts, then the stress ISO with the patched EBOOT).

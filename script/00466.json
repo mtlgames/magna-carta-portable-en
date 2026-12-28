@@ -1000,7 +1000,7 @@
   "id": "466@10188",
   "offset": 10188,
   "jp": "進拓暁来",
-  "en": "Dawn Charge",
+  "en": "Dawn Rush",
   "box": "ability",
   "status": "done",
   "max": 39
@@ -1038,7 +1038,7 @@
   "id": "466@10572",
   "offset": 10572,
   "jp": "流星五掌",
-  "en": "Five Meteors",
+  "en": "Five Stars",
   "box": "ability",
   "status": "done",
   "max": 39
@@ -1399,7 +1399,7 @@
   "id": "466@14220",
   "offset": 14220,
   "jp": "五裂山壊",
-  "en": "Fivefold Landslide",
+  "en": "Five Rifts",
   "box": "ability",
   "status": "done",
   "max": 39

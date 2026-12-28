@@ -3,7 +3,7 @@
   "id": "16916@20",
   "offset": 20,
   "jp": "「山・暗黒の空」と「山・山のこだま」を$n合成すると「地・守れない命令」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "Combining \"Mountain: Eclipse\" with \"Mountain: Echoes\" makes \"Earth: Hard Orders\". If you have these Talismans, please try combining them.",
+  "en": "Combining \"Mountain: Eclipse\" with \"Mountain: Echoes\" makes \"Earth: Impossible Order\". If you have these Talismans, please try combining them.",
   "box": "npc",
   "status": "done",
   "max": 511

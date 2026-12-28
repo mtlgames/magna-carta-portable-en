@@ -476,6 +476,15 @@ def stale(rows, since):
     return old, [r for r in rows if r not in old]
 
 
+def hold(units, found):
+    """Reject the good pieces of a message too when another piece of it is missing or has problems."""
+    for unit in units:
+        if bad := [i for i in unit if i not in found or found[i]]:
+            for i in unit:
+                if i in found and not found[i]:
+                    found[i] = [f"goes in only together with {' '.join(bad)}"]
+
+
 def reviewed(name):
     """The pairs file a fix file's name points to (fix_b012.tsv -> work/review/b012.txt), or None: story, polish and
     term fixes come from no pairs file and are never held back."""
@@ -616,7 +625,9 @@ def main(argv):
         names = [a for a in args if a not in ("--dry", "--skip")]
         if len(names) != 1:
             sys.exit(__doc__)
-        rows = [(r[0], "\t".join(r[1:])) for r in read_tsv(ROOT / names[0])]
+        rows = read_tsv(ROOT / names[0])
+        units = [r[1:] for r in rows if r[0] == "#unit"]  # review.py fixes: pieces of one message
+        rows = [(r[0], "\t".join(r[1:])) for r in rows if r[0] != "#unit"]
         since = since or reviewed(names[0])
         if since and since != "none":
             old, rows = stale(rows, since)
@@ -628,6 +639,7 @@ def main(argv):
         # a report can't show the blank that ends a string: put back the one the JP has
         rows = [(i, en + " " if i in entries and entries[i]["jp"][-1:] in BLANK and en[-1:] not in BLANK else en) for i, en in rows]
         found = {i: problems(entries[i], en, terms_) if i in entries else ["unknown id"] for i, en in rows}
+        hold(units, found)
         if skip:  # write what fits; the rest goes to FILE.rej as id, problems, wanted English, English now, JP
             rej = [(i, "; ".join(found[i]), en, *((entries[i].get("en", ""), entries[i]["jp"]) if i in entries else ("", "")))
                    for i, en in rows if found[i]]

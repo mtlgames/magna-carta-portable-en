@@ -1,0 +1,33 @@
+460@14663	Name plate holds 105 px; "Tears of Blood Member" needs 131. The plate already names the speaker as one of them.
+460@87619	Name plate holds 105 px; "Enhanced Blast Worm" needs 122. "Elite" marks the stronger variant, as the damaged first character (強) does.
+1238@3392	Smith's result column holds 32 px; "Attack" needs 37. ATK is a code, as on the badges (D17, D23).
+1238@3652	Smith's result column holds 32 px; "Defense" needs 46. DEF is a code, as on the badges (D17, D23).
+1238@5472	Counter after a number, 18 px; "piece(s)" needs 44. "pc." is the last resort (D23).
+1238@4952	Button label holds 30 px; "Cancel" needs 39. "Back" is a full word for the same button.
+1240@39792	Camp stat label, 32 px (D11). The help text uses "Physical Attack".
+1240@40052	Camp stat label, 32 px (D11). The help text uses "Physical Defense".
+1240@40312	Camp stat label, 32 px (D11). The help text uses "Magic Attack".
+1240@40572	Camp stat label, 32 px (D11). The help text uses "Magic Defense".
+1240@41352	Slot list label, 32 px; "Weapon" needs 43 (D11).
+1240@41612	Slot list label, 32 px; "Armor" needs 35 (D11).
+1240@41872	Slot list label, 32 px; "Accessory" needs 59 (D11).
+1240@44992	Map exit label holds 90 px; "East Yason-Roven" needs 104 (D11).
+1240@45252	Map exit label holds 90 px; "West Yason-Roven" needs 108 (D11).
+1240@54092	Camp stat label, 32 px; even "Max HP" needs 42 (D11).
+1643@2388	Location list holds 94 px; "North Astine Marsh" needs 110. Last resort: the direction, not the name (D23).
+1643@2652	Location list holds 94 px; "South Astine Marsh" needs 112. Last resort: the direction, not the name (D23).
+2789@23152	The ability cell holds 120 px and "1st Palm: Five Meteors" needs 130. The skill itself, 466@10572, is now "Five Stars" too, so the names match.
+2789@12232	The ability cell holds 120 px and "Tenkei Shin'en Secrets" needs 133, "Secret" 127. Ruled (D25): the style's full name stays and "Arts" stands for the secret arts, in this one cell.
+953@18426	The item list holds 135 px and "Ultimate True Fuget Blade" needs 148. "Final" says the same of a last, highest form and keeps the whole weapon name.
+2789@23932	The ability cell holds 120 px and "4th Palm: Six-Headed Dragon" needs 164. Ruled (D25): the creature stays recognizable as 466@14796 "Six-Headed Dragon", "Palm" goes.
+2789@24192	The ability cell holds 120 px and "5th Palm: Dragon and Phoenix" needs 168. Ruled (D25): both creatures stay, as in 466@14988, "Palm" goes.
+468@6216	The slot holds 66 bytes; the correction has 93. The text now has the cure, the mending, the stimulation and the body's flow of Chi.
+5213:8	The number of Shields differs by style, zero to five (13491:53, 16655@17052). The story review rejected "Every style has five Shield levels" as a contradiction.
+1984:1	The story review rejected "ain't it": it is Haren's speech, and Haren talks in the same conversation. Chris is casual, not rough.
+5617:21	Haren stays behind and delegates (5617:17-19, 5617:23). The story review rejected "we" as a contradiction.
+2196:18	Hugo gave the dagger to Mano as a child (movie 180328), so it is Hugo who sees it again. The story review rejected the reversed wording.
+2193:16	The story review chose this wording: "Heh" sounds dismissive for Ladrinne's motherly teasing.
+6460@16322	Must match the item's name (953, 135 px), where "Water: Beyond the Light" needs 136. "Far Light" is light too far away to arrive.
+16762@1624	The speaker is Haren, not Calintz: Eonis answers this line and the ones before it, and scolds the speaker for calling comrades useless (docs/scenes.tsv). Haren's rough voice is right.
+453:5	The world has no elves; this is the only line with the word, a leftover of an early draft. The writer is a Dark Yason, as the rest of the diary and its scene show.
+11012@532	Follows the destination's name in one line; the piece holds 90 px and the correction needs 161.

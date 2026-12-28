@@ -6,7 +6,9 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Honorifics: kept, hyphenated (X-san). Name order: Western (given name first).
 - Names and terms: official English from *Magna Carta: Tears of Blood* (PS2) where they exist, else an earlier fan patch, else Hepburn without macrons. Dialogue is our own translation, never copied from the official script.
 - Credits: English.
-- Abbreviations: full names and terms everywhere; prefer engine changes over shortening.
+- Abbreviations: full names and terms everywhere; prefer engine changes over shortening. Ruled exceptions, only in these cells (D11, D23): camp stat labels P.Atk, P.Def, M.Atk, M.Def, HP, Cha.; slot list Wpn., Arm., Acc.; map exits E/W Yason-Roven; location list N./S. Astine Marsh; smith's windows ATK, DEF, "pc.".
+- Technique cells hold 120 px: "4th: Six-Head Dragon" (2789@23932) and "5th: Dragon Phoenix" (2789@24192) drop "Palm" by ruling (D25); "Tenkei Shin'en Arts" (2789@12232) has "Arts" where the shorter styles have "Secrets".
+- Name plates hold 105 px, one line: "Tears of Blood" (a nameless member) and "Elite Blast Worm" (強化 or an unreadable first character) are ruled as they are (D23).
 - Notes: `PS2` = official spelling, read from web search results about the PS2 release (the guide sites block automated reads); `ours` = no official spelling found.
 
 ## Style rules
@@ -157,7 +159,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ランスの森 | Rance Woods | | PS2 | |
 | ランス | Rance | | PS2 | Lance |
 | レミエ | Remie | | PS2 | |
-| アスティネ沼 | Astine Marsh | | PS2. (北部)/(南部) -> North/South | |
+| アスティネ沼 | Astine Marsh | | PS2. (北部)/(南部) -> North/South; "N."/"S." only in the 94 px location list (D23) | |
 | アスティネ湖 | Lake Astine | | PS2 | |
 | エントレス砂漠 | Entress Desert | | PS2 | |
 | プノセン図書館 | Pnosen Library / Pnosen Maze | | PS2 | |

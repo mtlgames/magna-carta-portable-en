@@ -111,7 +111,7 @@
   "id": "1255@3132",
   "offset": 3132,
   "jp": "お金が",
-  "en": "You lost",
+  "en": "You lost ",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -120,7 +120,7 @@
   "id": "1255@3392",
   "offset": 3392,
   "jp": "Sid 減りました。",
-  "en": " Sid lost.",
+  "en": " Sid.",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -206,7 +206,7 @@
   "id": "1255@5732",
   "offset": 5732,
   "jp": "が流派「",
-  "en": ": style '",
+  "en": " learned a style: \"",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -260,7 +260,7 @@
   "id": "1255@7292",
   "offset": 7292,
   "jp": "」を修得した！",
-  "en": "\" style!",
+  "en": "\"!",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -278,7 +278,7 @@
   "id": "1255@7812",
   "offset": 7812,
   "jp": "が",
-  "en": ": ",
+  "en": " increased by ",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -287,7 +287,7 @@
   "id": "1255@8072",
   "offset": 8072,
   "jp": "増えました。",
-  "en": "increased.",
+  "en": ".",
   "box": "ui",
   "status": "done",
   "max": 127

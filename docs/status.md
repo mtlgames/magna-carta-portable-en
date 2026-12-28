@@ -2,12 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check. Phase 6 passed on 2026-12-28, and again after its failed review was fixed.
+- **Phase:** 7. Insert, fit, check. Phase 6 passed on 2026-12-28, and again after each
+  of its two failed reviews was fixed.
 - **Text:** all 13,885 rows are English in `script/`. codex reviewed every batch (`work/review/`) and all 21 chapters in
   story order (`work/qa/story/`). The third read (corrected speaker tags) gave 155 corrections; codex then rechecked
   every edited chapter and says ok to all 21 on today's text. `docs/polish.md` has nothing open.
+  After the second phase review every batch finding is applied, or reworded and judged settled by codex (D24); those
+  kept as they were have a reason in `docs/batch-declined.tsv`.
 - **After any edit of dialogue, `docs/scenes.tsv` or `docs/synopsis.md`:** `tools/review.py recheck`, then `verdicts`.
-  Phase 6's check fails until then (`tools/review.py gate` compares the text each review read with today's).
+  After an edit of a line with a batch finding: `tools/review.py settle`. Phase 6's check fails until then
+  (`tools/review.py gate` compares the text each review read with today's).
 - **Build:** `python -X utf8 tools/build.py` writes the English text into the ISO (`tools/insert.py`), patches the EBOOT's
   24-character line break (`tools/eboot.py`) and wraps in pixels (`tools/fit.py`). It does **not** insert graphics yet.
   Title smoke passed on the first English build. The camp screens and the intro dialogue looked right in `work/qa/en1/`.
@@ -22,7 +26,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   4. `PARAM.SFO` title; `romdiff`/allowed-range check for the ISO; identity build again after the `build.py` changes.
   5. `python -X utf8 tools/marker.py check` against a fresh marker ISO: groups `character.npc`, `camp.friendship` and
      `camp.element` are new in `docs/boxes.tsv`.
-- **Check in phase 8:** where `camp.friendship` is drawn; the joined text pieces of 1240, 1249 and 1255 (spaces);
+- **Check in phase 8:** where `camp.friendship` is drawn; the money-loss and dojo style messages (1255@3132, 1249@5992: no
+  caller found, so their joins are inferred; the other joined messages are read from the bytecode, "Joined messages" in
+  `docs/re/text.md`);
   prices in front of 682@1832 and 682@7680; "Yes  No" against the cursor (1238@5732); 2788@3392 says L2/R2 as the
   Japanese does; element codes at 25 px on the badges; the title screen's redrawn feathers.
 - **Debug:** `docs/re/debug.md`. `tools/debug/marker_tour.py` has the routes for stores, monster book, dojo and real combat.

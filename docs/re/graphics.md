@@ -11,7 +11,8 @@ copy. Ranges are by key and need a per-file look when redrawing.
 | HUD atlas | `01002_1481_256x128` and its dimmed copy (`65533_68662_256x128`) | 編成 道具 装備 流派 情報 設定 整列 完; START, SHIELD |
 | Icon atlas | `01008_1503_256x256` | element names 天 江 火 雷 風 水 山 地; HP LV EXP |
 | Battle banners | `00752_3781_256x256` | ジャスティーナ (Crazy/Back/Counter Attack are English) |
-| Skill/stat badges | keys 04010-04530, 14633-14682, 16840-16860: diamonds, plus 3x3 sheets of them | 屬 攻 体 態 術 防 速 率 |
+| Skill/stat badges | keys 04010-04530, 16840-16860: diamonds, plus 3x3 sheets of them | 屬 攻 体 態 術 防 速 率 |
+| Monster pictures (first taken for badges) | keys 14633-14682, 42 distinct images | none: not in `gfx/surveyed.txt` |
 | Dojo signs | `04677_1502`, `05050_1497`, `05060_1497`, `08137_1476`, `13194/13195/13198_1497`, `13208_1497`, `13214_1476` | 天道 拍周 晴陰 阿羅 流星 太坤 破邪 黑雲 + 道場 |
 | Stone tiles | `03006_1481_256x256` (found while redrawing) | ten rotated badge kanji |
 | Title logo | `29142_4927_256x256` (`00765_2657` and `65533_103070` turned out to have no Japanese) | katakana マグナカルタ ポータブル |

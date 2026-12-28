@@ -65,6 +65,61 @@ def test_bare_ids_and_one_line_findings():
     assert review.findings(BARE) == {"critical": [], "important": ["9968:4"], "minor": ["7542:1"]}
 
 
+PIECES = """#### Minor
+
+- **1240@62152** - 「作成には」 introduces an amount. Rewrite together with 1240@62412 to avoid the passive.
+  - `To create save data, you need at least `
+
+- **1240@62412** - 「以上の」 completes it. "Data" stays.
+  - ` of free space.`
+
+- **1255@3132** - 「お金が」 is a loss. Rewrite together with 1255@3392.
+  - `You lost `
+
+- **1255@3392** - completes the message.
+  - ` Sid.`
+
+- **1249@5992** - 「が流派の」 joins `learned` and a name. Rewrite together with **1249@6252**.
+  - ` has learned `
+
+- **1249@6252** - completes it, no text given.
+"""
+
+
+def test_blanks_and_one_word_corrections_survive():
+    found, missing = review.corrections(PIECES)
+    assert found == {"1240@62152": "To create save data, you need at least ", "1240@62412": " of free space.",
+                     "1255@3132": "You lost ", "1255@3392": " Sid.", "1249@5992": " has learned "}
+    assert missing == ["1249@6252"]
+    assert review.units(PIECES) == [{"1240@62152", "1240@62412"}, {"1255@3132", "1255@3392"}, {"1249@5992", "1249@6252"}]
+
+
+def test_half_a_message_is_never_applied(tmp_path, monkeypatch):
+    monkeypatch.setattr(review.batches, "TL", tmp_path)
+    (tmp_path / "x.md").write_text(PIECES, encoding="utf-8")
+    review.fixes([tmp_path / "x.md"])
+    rows = (tmp_path / "fix_x.tsv").read_text(encoding="utf-8").splitlines()
+    assert "1255@3392\t Sid." in rows and "#unit\t1255@3132\t1255@3392" in rows
+    assert not [r for r in rows if "1249@" in r]  # one half has no text
+    found = {"a": [], "b": ["too wide"], "c": [], "d": []}
+    review.batches.hold([["a", "b"], ["c", "gone"]], found)
+    assert found["a"] and found["c"] and not found["d"]
+
+
+def test_batch_findings_need_a_fix_or_a_reason(tmp_path, monkeypatch):
+    (tmp_path / "b1.md").write_text(PIECES, encoding="utf-8")
+    (tmp_path / "b1.txt").write_text(">> 1255@3132 | お金が\n   You lost\n>> 1255@3392 | Sid\n    Sid lost.\n"
+                                     ">> 1240@62412 | 以上の\n   of free space.\n", encoding="utf-8")
+    now = {"1255@3132": "You lost ", "1255@3392": " Sid lost.", "1240@62412": " of space."}
+    monkeypatch.setattr(review, "REVIEW", tmp_path)
+    monkeypatch.setattr(review, "BATCH_DECLINED", tmp_path / "declined.tsv")
+    monkeypatch.setattr(review.batches, "index", lambda: {i: {"jp": "", "en": en} for i, en in now.items()})
+    shown, ignored = review.unsettled()
+    assert ignored == ["1255@3392"] and len(shown) == 2  # applied: not shown; reworded: shown, not ignored
+    (tmp_path / "declined.tsv").write_text("1255@3392\tbecause\n", encoding="utf-8")
+    assert review.unsettled()[1] == []
+
+
 def test_a_report_passes_only_with_nothing_open():
     assert "9968:4" in review.open_findings(BARE)
     unreadable = "#### Important\nThe third line falls flat.\n### Assessment\nissue - see above\n"

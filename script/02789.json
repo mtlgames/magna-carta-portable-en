@@ -426,7 +426,7 @@
   "id": "2789@12232",
   "offset": 12232,
   "jp": "開.天圭新延流奧義",
-  "en": "Tenkei Secrets",
+  "en": "Tenkei Shin'en Arts",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -570,7 +570,7 @@
   "id": "2789@16392",
   "offset": 16392,
   "jp": "四掌、進拓暁来",
-  "en": "4th: Dawn Charge",
+  "en": "4th Palm: Dawn Rush",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -606,7 +606,7 @@
   "id": "2789@17432",
   "offset": 17432,
   "jp": "三掌、五裂山壊",
-  "en": "3rd: Fivefold Slide",
+  "en": "3rd Palm: Five Rifts",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -804,7 +804,7 @@
   "id": "2789@23152",
   "offset": 23152,
   "jp": "一掌、流星五掌",
-  "en": "1st: Five Meteors",
+  "en": "1st Palm: Five Stars",
   "box": "ui",
   "status": "done",
   "max": 127
