@@ -3,7 +3,7 @@
   "id": "6460@16",
   "offset": 16,
   "jp": "天・意気揚々",
-  "en": "Celestial: High Spirits",
+  "en": "Celestial: Elation",
   "box": "index",
   "status": "done",
   "max": 254
@@ -21,7 +21,7 @@
   "id": "6460@542",
   "offset": 542,
   "jp": "天・空かける雲",
-  "en": "Celestial: Racing Clouds",
+  "en": "Celestial: Nimbus",
   "box": "index",
   "status": "done",
   "max": 254
@@ -39,7 +39,7 @@
   "id": "6460@1068",
   "offset": 1068,
   "jp": "天・動いてごらん",
-  "en": "Celestial: Try to Move",
+  "en": "Celestial: Move It",
   "box": "index",
   "status": "done",
   "max": 254
@@ -57,7 +57,7 @@
   "id": "6460@1594",
   "offset": 1594,
   "jp": "天・迷いの袋小路",
-  "en": "Celestial: Blind Alley",
+  "en": "Celestial: Impasse",
   "box": "index",
   "status": "done",
   "max": 254
@@ -75,7 +75,7 @@
   "id": "6460@2120",
   "offset": 2120,
   "jp": "天・まばゆい陽光",
-  "en": "Celestial: Dazzling Sun",
+  "en": "Celestial: Radiance",
   "box": "index",
   "status": "done",
   "max": 254
@@ -93,7 +93,7 @@
   "id": "6460@2646",
   "offset": 2646,
   "jp": "天・壊れた石",
-  "en": "Celestial: Broken Stone",
+  "en": "Celestial: Rubble",
   "box": "index",
   "status": "done",
   "max": 254
@@ -111,7 +111,7 @@
   "id": "6460@3172",
   "offset": 3172,
   "jp": "天・気分は上々",
-  "en": "Celestial: In Top Form",
+  "en": "Celestial: Upbeat",
   "box": "index",
   "status": "done",
   "max": 254
@@ -129,7 +129,7 @@
   "id": "6460@3698",
   "offset": 3698,
   "jp": "天・自分の殻",
-  "en": "Celestial: My Own Shell",
+  "en": "Celestial: My Shell",
   "box": "index",
   "status": "done",
   "max": 254
@@ -147,7 +147,7 @@
   "id": "6460@4224",
   "offset": 4224,
   "jp": "天・今こそ立ち上がれ",
-  "en": "Celestial: Time to Rise",
+  "en": "Celestial: Rise Up",
   "box": "index",
   "status": "done",
   "max": 254
@@ -165,7 +165,7 @@
   "id": "6460@4750",
   "offset": 4750,
   "jp": "風・風のささやき",
-  "en": "Wind: Whisper of the Wind",
+  "en": "Wind: Whisper",
   "box": "index",
   "status": "done",
   "max": 254
@@ -201,7 +201,7 @@
   "id": "6460@5802",
   "offset": 5802,
   "jp": "風・悲しき咆吼",
-  "en": "Wind: Sorrowful Howl",
+  "en": "Wind: Mournful Howl",
   "box": "index",
   "status": "done",
   "max": 254
@@ -219,7 +219,7 @@
   "id": "6460@6328",
   "offset": 6328,
   "jp": "風・麗しき薫風",
-  "en": "Wind: Sweet Summer Breeze",
+  "en": "Wind: Fair Breeze",
   "box": "index",
   "status": "done",
   "max": 254
@@ -237,7 +237,7 @@
   "id": "6460@6854",
   "offset": 6854,
   "jp": "風・束縛からの自由",
-  "en": "Wind: Freedom from Bonds",
+  "en": "Wind: Unshackled",
   "box": "index",
   "status": "done",
   "max": 254
@@ -255,7 +255,7 @@
   "id": "6460@7380",
   "offset": 7380,
   "jp": "風・傷は消える",
-  "en": "Wind: Wounds Fade Away",
+  "en": "Wind: Fading Scars",
   "box": "index",
   "status": "done",
   "max": 254
@@ -291,7 +291,7 @@
   "id": "6460@8432",
   "offset": 8432,
   "jp": "風・大脱走",
-  "en": "Wind: The Great Escape",
+  "en": "Wind: Mass Escape",
   "box": "index",
   "status": "done",
   "max": 254
@@ -309,7 +309,7 @@
   "id": "6460@8958",
   "offset": 8958,
   "jp": "風・天使の声",
-  "en": "Wind: Voice of an Angel",
+  "en": "Wind: Angel Voice",
   "box": "index",
   "status": "done",
   "max": 254
@@ -327,7 +327,7 @@
   "id": "6460@9484",
   "offset": 9484,
   "jp": "江・江のうるおい",
-  "en": "Ice: Glacial Dew",
+  "en": "Ice: River Dew",
   "box": "index",
   "status": "done",
   "max": 254
@@ -345,7 +345,7 @@
   "id": "6460@10010",
   "offset": 10010,
   "jp": "江・侵食する毒",
-  "en": "Ice: Creeping Poison",
+  "en": "Ice: Biting Poison",
   "box": "index",
   "status": "done",
   "max": 254
@@ -399,7 +399,7 @@
   "id": "6460@11588",
   "offset": 11588,
   "jp": "江・怒りの鉄拳",
-  "en": "Ice: Iron Fist of Rage",
+  "en": "Ice: Fist of Fury",
   "box": "index",
   "status": "done",
   "max": 254
@@ -417,7 +417,7 @@
   "id": "6460@12114",
   "offset": 12114,
   "jp": "江・祝福の声",
-  "en": "Ice: Voice of Blessing",
+  "en": "Ice: Blessed Voice",
   "box": "index",
   "status": "done",
   "max": 254
@@ -489,7 +489,7 @@
   "id": "6460@14218",
   "offset": 14218,
   "jp": "水・薄れゆく毒",
-  "en": "Water: Fading Poison",
+  "en": "Water: Poison Ebb",
   "box": "index",
   "status": "done",
   "max": 254
@@ -507,7 +507,7 @@
   "id": "6460@14744",
   "offset": 14744,
   "jp": "水・水のせせらぎ",
-  "en": "Water: Babbling Brook",
+  "en": "Water: Murmur",
   "box": "index",
   "status": "done",
   "max": 254
@@ -525,7 +525,7 @@
   "id": "6460@15270",
   "offset": 15270,
   "jp": "水・小さなありがとう",
-  "en": "Water: A Small Thank-You",
+  "en": "Water: My Thanks",
   "box": "index",
   "status": "done",
   "max": 254
@@ -543,7 +543,7 @@
   "id": "6460@15796",
   "offset": 15796,
   "jp": "水・脱がされた鎧",
-  "en": "Water: Stripped Armor",
+  "en": "Water: Armor Off",
   "box": "index",
   "status": "done",
   "max": 254
@@ -561,7 +561,7 @@
   "id": "6460@16322",
   "offset": 16322,
   "jp": "水・届かない光",
-  "en": "Water: Beyond the Light",
+  "en": "Water: Far Light",
   "box": "index",
   "status": "done",
   "max": 254
@@ -579,7 +579,7 @@
   "id": "6460@16848",
   "offset": 16848,
   "jp": "水・若葉のように",
-  "en": "Water: Like Young Leaves",
+  "en": "Water: Young Leaf",
   "box": "index",
   "status": "done",
   "max": 254
@@ -615,7 +615,7 @@
   "id": "6460@17900",
   "offset": 17900,
   "jp": "水・絆の力",
-  "en": "Water: Power of Bonds",
+  "en": "Water: Our Bonds",
   "box": "index",
   "status": "done",
   "max": 254
@@ -633,7 +633,7 @@
   "id": "6460@18426",
   "offset": 18426,
   "jp": "水・天上の響き",
-  "en": "Water: Heavenly Echo",
+  "en": "Water: Sky Chorus",
   "box": "index",
   "status": "done",
   "max": 254
@@ -651,7 +651,7 @@
   "id": "6460@18952",
   "offset": 18952,
   "jp": "山・究極の孤独",
-  "en": "Mountain: Utter Solitude",
+  "en": "Mountain: Solitude",
   "box": "index",
   "status": "done",
   "max": 254
@@ -669,7 +669,7 @@
   "id": "6460@19478",
   "offset": 19478,
   "jp": "山・山のこだま",
-  "en": "Mountain: Mountain Echo",
+  "en": "Mountain: Echoes",
   "box": "index",
   "status": "done",
   "max": 254
@@ -687,7 +687,7 @@
   "id": "6460@20004",
   "offset": 20004,
   "jp": "山・金しばり",
-  "en": "Mountain: Bound Fast",
+  "en": "Mountain: Bound",
   "box": "index",
   "status": "done",
   "max": 254
@@ -705,7 +705,7 @@
   "id": "6460@20530",
   "offset": 20530,
   "jp": "山・悲しみの連鎖",
-  "en": "Mountain: Chain of Sorrow",
+  "en": "Mountain: Sorrow Chain",
   "box": "index",
   "status": "done",
   "max": 254
@@ -723,7 +723,7 @@
   "id": "6460@21056",
   "offset": 21056,
   "jp": "山・暗黒の空",
-  "en": "Mountain: Pitch-Dark Sky",
+  "en": "Mountain: Eclipse",
   "box": "index",
   "status": "done",
   "max": 254
@@ -741,7 +741,7 @@
   "id": "6460@21582",
   "offset": 21582,
   "jp": "山・動かざる抵抗",
-  "en": "Mountain: Unmoving Stand",
+  "en": "Mountain: Bulwark",
   "box": "index",
   "status": "done",
   "max": 254
@@ -759,7 +759,7 @@
   "id": "6460@22108",
   "offset": 22108,
   "jp": "山・接触禁止",
-  "en": "Mountain: Do Not Touch",
+  "en": "Mountain: Hands Off",
   "box": "index",
   "status": "done",
   "max": 254
@@ -777,7 +777,7 @@
   "id": "6460@22634",
   "offset": 22634,
   "jp": "山・あべこべな世界",
-  "en": "Mountain: Topsy-Turvy World",
+  "en": "Mountain: Upside Down",
   "box": "index",
   "status": "done",
   "max": 254
@@ -795,7 +795,7 @@
   "id": "6460@23160",
   "offset": 23160,
   "jp": "山・まれにみる幸運",
-  "en": "Mountain: Rare Good Luck",
+  "en": "Mountain: Jackpot",
   "box": "index",
   "status": "done",
   "max": 254
@@ -813,7 +813,7 @@
   "id": "6460@23686",
   "offset": 23686,
   "jp": "地・地の響き",
-  "en": "Earth: Rumble of the Earth",
+  "en": "Earth: Rumbling",
   "box": "index",
   "status": "done",
   "max": 254
@@ -831,7 +831,7 @@
   "id": "6460@24212",
   "offset": 24212,
   "jp": "地・精神統一",
-  "en": "Earth: Focused Mind",
+  "en": "Earth: Deep Focus",
   "box": "index",
   "status": "done",
   "max": 254
@@ -849,7 +849,7 @@
   "id": "6460@24738",
   "offset": 24738,
   "jp": "地・石像の瞳",
-  "en": "Earth: Eyes of the Statue",
+  "en": "Earth: Statue Eyes",
   "box": "index",
   "status": "done",
   "max": 254
@@ -867,7 +867,7 @@
   "id": "6460@25264",
   "offset": 25264,
   "jp": "地・とらわれた風",
-  "en": "Earth: Captive Wind",
+  "en": "Earth: Caged Wind",
   "box": "index",
   "status": "done",
   "max": 254
@@ -885,7 +885,7 @@
   "id": "6460@25790",
   "offset": 25790,
   "jp": "地・守れない命令",
-  "en": "Earth: Impossible Orders",
+  "en": "Earth: Hard Orders",
   "box": "index",
   "status": "done",
   "max": 254
@@ -903,7 +903,7 @@
   "id": "6460@26316",
   "offset": 26316,
   "jp": "地・一糸乱れず",
-  "en": "Earth: In Perfect Order",
+  "en": "Earth: In Lockstep",
   "box": "index",
   "status": "done",
   "max": 254
@@ -921,7 +921,7 @@
   "id": "6460@26842",
   "offset": 26842,
   "jp": "地・いざゆかん！",
-  "en": "Earth: Onward We Go!",
+  "en": "Earth: Onward!",
   "box": "index",
   "status": "done",
   "max": 254
@@ -957,7 +957,7 @@
   "id": "6460@27894",
   "offset": 27894,
   "jp": "地・ささやかな幸せ",
-  "en": "Earth: Small Happiness",
+  "en": "Earth: Simple Joy",
   "box": "index",
   "status": "done",
   "max": 254
@@ -993,7 +993,7 @@
   "id": "6460@28946",
   "offset": 28946,
   "jp": "火・火の激情",
-  "en": "Fire: Passion of Fire",
+  "en": "Fire: Passion",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1011,7 +1011,7 @@
   "id": "6460@29472",
   "offset": 29472,
   "jp": "火・霊魂分離",
-  "en": "Fire: Parting of the Soul",
+  "en": "Fire: Soul Split",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1029,7 +1029,7 @@
   "id": "6460@29998",
   "offset": 29998,
   "jp": "火・苦しみの結末",
-  "en": "Fire: End of Suffering",
+  "en": "Fire: End of Pain",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1047,7 +1047,7 @@
   "id": "6460@30524",
   "offset": 30524,
   "jp": "火・干上がった江",
-  "en": "Fire: Dried-Up River",
+  "en": "Fire: Dry River",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1065,7 +1065,7 @@
   "id": "6460@31050",
   "offset": 31050,
   "jp": "火・あばかれた力",
-  "en": "Fire: Power Laid Bare",
+  "en": "Fire: Bared Power",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1101,7 +1101,7 @@
   "id": "6460@32102",
   "offset": 32102,
   "jp": "火・満たされた世界",
-  "en": "Fire: World Made Full",
+  "en": "Fire: Brimming World",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1137,7 +1137,7 @@
   "id": "6460@33154",
   "offset": 33154,
   "jp": "雷・おきざりの時間",
-  "en": "Lightning: Time Left Behind",
+  "en": "Lightning: Stasis",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1155,7 +1155,7 @@
   "id": "6460@33680",
   "offset": 33680,
   "jp": "雷・自分を守る力",
-  "en": "Lightning: Power to Guard Me",
+  "en": "Lightning: Ward Me",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1173,7 +1173,7 @@
   "id": "6460@34206",
   "offset": 34206,
   "jp": "雷・雷鳴のとどろき",
-  "en": "Lightning: Roar of Thunder",
+  "en": "Lightning: Thunder",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1191,7 +1191,7 @@
   "id": "6460@34732",
   "offset": 34732,
   "jp": "雷・揺れる心",
-  "en": "Lightning: Wavering Heart",
+  "en": "Lightning: Doubt",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1209,7 +1209,7 @@
   "id": "6460@35258",
   "offset": 35258,
   "jp": "雷・戻って来た時間",
-  "en": "Lightning: Time Returned",
+  "en": "Lightning: Rewind",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1227,7 +1227,7 @@
   "id": "6460@35784",
   "offset": 35784,
   "jp": "雷・荒れ狂う水",
-  "en": "Lightning: Raging Waters",
+  "en": "Lightning: Torrent",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1245,7 +1245,7 @@
   "id": "6460@36310",
   "offset": 36310,
   "jp": "雷・無敵最強",
-  "en": "Lightning: Unrivaled Strength",
+  "en": "Lightning: Almighty",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1263,7 +1263,7 @@
   "id": "6460@36836",
   "offset": 36836,
   "jp": "雷・皆を守る力",
-  "en": "Lightning: Power to Guard All",
+  "en": "Lightning: Ward All",
   "box": "index",
   "status": "done",
   "max": 254
@@ -1281,7 +1281,7 @@
   "id": "6460@37362",
   "offset": 37362,
   "jp": "雷・満ちる心",
-  "en": "Lightning: Brimming Heart",
+  "en": "Lightning: Full Heart",
   "box": "index",
   "status": "done",
   "max": 254

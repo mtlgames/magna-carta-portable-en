@@ -19,7 +19,7 @@
   "id": "15890:2",
   "offset": 496,
   "jp": "トリカスが剣を握った手を震わせながら叫ぶ。$n「この残酷な運命の悪戯なんか、$nこの剣で切り捨ててやる！　こんな運命なんか$nあの昇り日の強い日差しの下で解けてしまえ！$nこの世のすべての者よ！　俺を責め立てるがいい！$nこの世のすべての者よ！　俺を呪うがいい！",
-  "en": "The hand gripping his sword trembles as Tricas cries out. \"With this very sword, I shall cut down this cruel trick of fate! Let such a fate melt away beneath the fierce light of the rising sun! All you people of this world! Condemn me if you will! All you people of this world! Curse me if you will!",
+  "en": "The hand that holds the sword trembles as Tricas cries out. \"This cruel trick of fate, I shall cut it down with this very sword! Let such a fate melt away beneath the fierce light of the rising sun! All you people of this world! Condemn me if you will! All you people of this world! Curse me if you will!",
   "box": "message",
   "status": "done"
  },
@@ -27,7 +27,7 @@
   "id": "15890:3",
   "offset": 748,
   "jp": "ガルート一の戦士トリカスは、ヤソンの娘$nユースティンに愛の告白をしたのだ！$nそうだ！　責め立てるがいい！$n俺を責めるこの世の中なんて、$nこの剣でぶっ壊してやる！$nこの愛を諦めるくらいなら、俺の名誉と$n俺が守ろうとしたこの世を俺の手で始末してやる！」",
-  "en": "Tricas, the greatest warrior in Garute, has declared his love for Justin, a daughter of the Yason! Yes! Condemn me if you will! I'll smash this world that condemns me to pieces with my sword! Before I surrender this love, I shall destroy with my own hands both my honor and the world I swore to protect!\"",
+  "en": "Tricas, the greatest warrior in Garute, has declared his love for Justin, a daughter of the Yason! Yes! Condemn me if you will! I'll smash this whole world that condemns me to pieces with my sword! Sooner than give up this love, I'll destroy with my own hands both my honor and the world I swore to protect!\"",
   "box": "message",
   "status": "done"
  },

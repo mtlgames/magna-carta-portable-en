@@ -3,7 +3,7 @@
   "id": "5628:0",
   "offset": 152,
   "jp": "全部同じ人じゃないか！",
-  "en": "They're all the same person!",
+  "en": "They all look exactly alike!",
   "box": "message",
   "status": "done"
  },
@@ -11,7 +11,7 @@
   "id": "5628:1",
   "offset": 174,
   "jp": "変装に決まってるでしょ。",
-  "en": "They are obviously disguised.",
+  "en": "They're in disguise, obviously.",
   "box": "message",
   "status": "done"
  },
@@ -43,7 +43,7 @@
   "id": "5628:5",
   "offset": 310,
   "jp": "紅の旋風と申します。 ラドリンヌ様…$n…ではありませんよね？",
-  "en": "We are the Tears of Blood. You are not... Ladrinne-sama, are you?",
+  "en": "We are the Tears of Blood. Ladrinne-sama... Oh, but you are not really Ladrinne-sama, are you?",
   "box": "message",
   "status": "done"
  },

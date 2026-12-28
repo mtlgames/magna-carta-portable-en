@@ -123,7 +123,7 @@
   "id": "2224:15",
   "offset": 892,
   "jp": "みんなわからないの？$nこの人たちはヤソンじゃない。$n人間よ！　人間なのよ！？",
-  "en": "Can't any of you see it? These people aren't Yason. They're human! Don't you understand!?",
+  "en": "Can't any of you see it? These people aren't Yason! They're human! They're human, can't you see!?",
   "box": "message",
   "status": "done"
  },
@@ -131,7 +131,7 @@
   "id": "2224:16",
   "offset": 968,
   "jp": "俺は、仕事に私情ははさまない。$nどうしてもどかないのならば、お前も…",
-  "en": "I keep my feelings out of the job. If you insist on standing in my way, I'll have to cut you down, too...",
+  "en": "I keep my feelings out of the job. If you won't move, I'll cut you down, too...",
   "box": "message",
   "status": "done"
  },

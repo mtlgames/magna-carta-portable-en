@@ -2,35 +2,29 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Ready for translation. Phase 5 passed on 2026-12-28.
-- **Done:** repo wired; phase 1 recon in `docs/re/`; phase 2 debug tool (`docs/re/debug.md`): cold-boot warps to 276
-  fields, menus, a battle, movies (staff roll, epilogue), string viewer (`tools/debug/textview.py`).
-- **Build:** `python -X utf8 tools/build.py --identity` rebuilt both SHIP copies and CELF files, reinserted
-  the encrypted EBOOT and matched all 1,611,497,472 bytes (SHA-1 `0f785df517a9ac4a9fd48cec7a8d829eeed2707e`).
-  Identity was rechecked separately. The current ISO in `build/` is the **marker test**, not playable English.
-  SHA-1 `9ea8f6a2676e14af9614102a031ad1d6a6df0264`. Title smoke passed in 426.0 s including the slot wait
-  (`work/qa/marker/smoke/final.png`).
-- **Extraction:** `python -X utf8 tools/extract.py check` passed against the original ISO. 992 JSON files in
-  `script/` hold 8,027 messages and 6,798 filled fixed slots. 13,885 rows await translation. See `docs/re/text.md`
-  for 940 preserved rows, encoding exceptions, the 18 embedded tables and two inline world-map buttons in
-  both CELF preloads. The buttons form virtual table 99999.
-- **Markers:** `python -X utf8 tools/build.py --marker` and `python -X utf8 tools/marker.py verify`.
-  All 13,885 tags in 982 changed tables read back, including 65532 and both CELFs. NormalFont advances
-  agree with 94 measured printable characters. Intro wraps after 24 characters. See [marker notes](re/marker.md)
-  for the routes, glyph restrictions and local proof shots. Tests and extraction pass.
-  `python -X utf8 tools/marker.py check` passed with all 92 groups and zero box problems. The combined
-  tour reached 10/10 boot scenes and the gallery, shops, map, dojo and battle. The stress tour reached
-  7/7 cold scenes. The final submenu retest showed all five bio rows and four monster rows, the map
-  legend and both inline buttons, plus space before upgrade counts. See `work/qa/marker/stress/windows/`.
-- **Next:** Source official PS2 names and terms (D2), prepare batches and glossary, and wire the phase 6
-  review, story and graphics checks. Use `work/qa/marker/key.tsv` to map tags and `docs/boxes.tsv` for
-  per-screen budgets. Apply `marker.DISPLAY_BYTES` too. The intro paged in threes. Other messages have
-  the conservative two-row limit. Verify long lines and additional choice callers in context.
-- **Debug:** `tools/debug/marker_tour.py` includes new routes for stores, monster book, dojo and real combat.
-  The old 1861 `battle` scene only proved field rest mode. Use `work/qa/marker/combat.ppst` for the command list.
+- **Phase:** 7. Insert, fit, check. Phase 6 passed on 2026-12-28.
+- **Text:** all 13,885 rows are English in `script/`. codex reviewed every batch (`work/review/`) and all 21 chapters in
+  story order (`work/qa/story/`); every correction, Minor ones too, is applied, so `docs/polish.md` is empty.
+  The corrected lines were not read a second time.
+- **Build:** `python -X utf8 tools/build.py` writes the English text into the ISO (`tools/insert.py`), patches the EBOOT's
+  24-character line break (`tools/eboot.py`) and wraps in pixels (`tools/fit.py`). It does **not** insert graphics yet.
+  Title smoke passed. Camp screens looked right in `work/qa/en1/`.
+- **Graphics:** English versions of every surveyed texture, disc image and movie are made, not inserted. How to rebuild
+  and insert them: "Redraws" in `docs/re/graphics.md`. `python -X utf8 tools/graphics.py check` proves they are there.
+- **Next (phase 7):**
+  1. Insert the graphics in `tools/build.py`: textures into every copy, three disc images, movies (same size, in place).
+  2. Move the clip of the style name in the battle HUD from 87 to 93 px or more: Gekisho Shinzan, Yakumo Dengeki, Ranka Shoretsu.
+  3. Camp screen: stat labels touch their bars; see if the bars or labels can move, then use fuller words (D11).
+  4. `PARAM.SFO` title; `romdiff`/allowed-range check for the ISO; identity build again after the `build.py` changes.
+  5. `python -X utf8 tools/marker.py check` against a fresh marker ISO: groups `character.npc`, `camp.friendship` and
+     `camp.element` are new in `docs/boxes.tsv`.
+- **Check in phase 8:** where `camp.friendship` is drawn; the joined text pieces of 1240, 1249 and 1255 (spaces);
+  prices in front of 682@1832 and 682@7680; "Yes  No" against the cursor (1238@5732); 2788@3392 says L2/R2 as the
+  Japanese does; element codes at 25 px on the badges; the title screen's redrawn feathers.
+- **Debug:** `docs/re/debug.md`. `tools/debug/marker_tour.py` has the routes for stores, monster book, dojo and real combat.
+  The 1861 `battle` scene only proves field rest mode; use `work/qa/marker/combat.ppst` for the command list.
   Story events past the first room, bosses and a save editor remain open.
-- **Open risks:** oversized diagnostic tags clip in the style HUD, unit suffix and map key legend. Use
-  the tighter budgets for English. Several sample tables and the first gallery field have no confirmed
-  caller and share the corresponding measured widget limits. Coverage is by layout, not a playthrough.
+- **Open risks:** several sample tables and the first gallery field have no confirmed caller and share the measured
+  widget limits. Coverage is by layout, not a playthrough. Speaker tags for some scenes are guesses from the text.
 - **Waiting on the user:** nothing blocking. Non-blocking: keyboard input in the windowed emulator (`tools/ppsspp/`) is
   unverified, because testing it takes over the screen. Press Space (Start) on the title once.

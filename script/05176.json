@@ -57,7 +57,7 @@
   "id": "5176@3220",
   "offset": 3220,
   "jp": "そう思うなら、早く記憶を取り戻してくれ。",
-  "en": "If you feel that way, hurry up and get your memory back.",
+  "en": "Then hurry up and get your memory back.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -183,7 +183,7 @@
   "id": "5176@10668",
   "offset": 10668,
   "jp": "ちょっと…妙な味がするんだけど…",
-  "en": "It does have a rather... peculiar taste, you know...",
+  "en": "It tastes... a little strange.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -354,7 +354,7 @@
   "id": "5176@20776",
   "offset": 20776,
   "jp": "おいおい、冷たいなぁ。$n俺の故郷じゃないか。",
-  "en": "Hey, hey, that's cold. It's my hometown, remember?",
+  "en": "Hey, hey, that's cold. I'm from Maracatte, remember?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -372,7 +372,7 @@
   "id": "5176@21840",
   "offset": 21840,
   "jp": "そうだな、お前の故郷だもんな。",
-  "en": "Right. It's your hometown, after all.",
+  "en": "Right. That's where you're from.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -381,7 +381,7 @@
   "id": "5176@22372",
   "offset": 22372,
   "jp": "なに言ってるんだ？$nマラカットは、俺の故郷なんかじゃないぞ？$nってのはウソで…覚えていてくれたのか。$nうれしいぞ、お兄さんはぁ～。",
-  "en": "What are you talking about? Maracatte isn't my hometown at all! ...I'm only joking. So you did remember. Oh, it makes your big brother here so happy...",
+  "en": "What are you talking about? I'm not from Maracatte! ...Just kidding. You really did remember! Oh, you've made your big brother so happy...",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -516,7 +516,7 @@
   "id": "5176@30352",
   "offset": 30352,
   "jp": "みっともない奴だなぁ。$nその年になるまで、布団に地図を描いてたんだぜ。",
-  "en": "Pathetic. At twelve, he was still drawin' maps on his sheets in his sleep. Big, wet ones.",
+  "en": "Pathetic. At twelve, he was still drawing maps on his sheets in his sleep. Big, wet ones.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -849,7 +849,7 @@
   "id": "5176@50036",
   "offset": 50036,
   "jp": "えぇっ？",
-  "en": "Whaaat?",
+  "en": "W-what?",
   "box": "conversation",
   "status": "done",
   "max": 511

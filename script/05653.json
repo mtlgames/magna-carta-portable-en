@@ -83,7 +83,7 @@
   "id": "5653:9",
   "offset": 738,
   "jp": "行かないのぉ？",
-  "en": "Aren't you gonna gooo?",
+  "en": "Aren't you going to go get him...?",
   "box": "message",
   "status": "done"
  },
@@ -187,7 +187,7 @@
   "id": "5653:22",
   "offset": 1126,
   "jp": "えーっ、$nせっかくパーティーの準備までしたのにぃ。",
-  "en": "Awww, and we went and got a party ready and everything.",
+  "en": "Aww... After you went to all that trouble getting a party ready for him, too...",
   "box": "message",
   "status": "done"
  },
@@ -195,7 +195,7 @@
   "id": "5653:23",
   "offset": 1176,
   "jp": "忙しいのはいい事よ。$nしっかり稼いでもらわないと$n維持費もバカにならないんだし。$nもったいないから、みんなで食べましょう。",
-  "en": "It's good that he's busy. He needs to bring in some money. Keeping this place running isn't cheap. We shouldn't let the food go to waste, so let's all dig in.",
+  "en": "It's good that he's busy. He needs to earn his keep. Running this place isn't cheap. We might as well eat. There's no sense letting it all go to waste.",
   "box": "message",
   "status": "done"
  },

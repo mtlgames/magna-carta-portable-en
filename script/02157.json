@@ -3,7 +3,7 @@
   "id": "2157:0",
   "offset": 116,
   "jp": "挨拶もなしに行くなんて、あんまりじゃない？$nあの子、昨日もずっと泣いてたのよ。$n一人ぼっちで、あなたしか頼れる人がいないのに。",
-  "en": "Leaving without even a goodbye? Isn't that too cruel? She was crying all day yesterday too, you know. She's all alone, and you're the only one she can lean on.",
+  "en": "You're leaving without even seeing her off? Isn't that a little cruel? She was crying all day yesterday, too, you know. She's all alone, and you're the only one she can count on.",
   "box": "message",
   "status": "done"
  },
@@ -51,7 +51,7 @@
   "id": "2157:6",
   "offset": 575,
   "jp": "くだらない事を言うな！",
-  "en": "Don't talk crap!",
+  "en": "Don't give me that crap!",
   "box": "message",
   "status": "done"
  },

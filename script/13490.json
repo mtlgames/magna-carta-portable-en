@@ -139,7 +139,7 @@
   "id": "13490:17",
   "offset": 2145,
   "jp": "隊長！　やっと認めてくれるのですねっ。$nいつまで子供扱いされるのかなって$nずっと思っていたんですよ。",
-  "en": "Captain! You really think I can hold my own now? I was beginning to wonder how long you'd keep treating me like a child!",
+  "en": "Captain! So I've finally earned your respect! I was beginning to wonder how long you'd keep treating me like a child!",
   "box": "message",
   "status": "done"
  },
@@ -347,7 +347,7 @@
   "id": "13490:43",
   "offset": 4265,
   "jp": "急な要請ですまない。$n仕事に余裕ができたらバイエルに帰るって話、$n…それも今は叶えてやれそうに無い。",
-  "en": "Sorry this came up so suddenly. You wanted to go home to Bayer once work let up... Looks like I can't give you that yet, either.",
+  "en": "Sorry for the short notice. You wanted to go home to Bayer once things quieted down... Looks like that'll have to wait, too.",
   "box": "message",
   "status": "done"
  },
@@ -387,7 +387,7 @@
   "id": "13490:48",
   "offset": 4727,
   "jp": "俺はな、いくら戦い続けても恨みが晴れたり$nなんかしねえんだ。$n$nフェリシアを死に追いやった奴を探し出し、$nこの手で仇を討つまではな。",
-  "en": "Listen, I can fight and fight, and this grudge ain't ever gonna go away.$n$nNot till I hunt down the one who sent Felicia to her death, and avenge her with my own two hands.",
+  "en": "I could keep fightin' forever and I'd still hate 'em just as much.$n$nNot till I hunt down the bastard who sent Felicia to her death and avenge her with my own two hands.",
   "box": "message",
   "status": "done"
  },

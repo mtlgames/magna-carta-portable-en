@@ -83,7 +83,7 @@
   "id": "6280:10",
   "offset": 773,
   "jp": "…本当だ。純粋な研究が目的ではなかったが$nお前に嘘はついていない。",
-  "en": "...It was true. My aim was not pure research, but I have told you no lies.",
+  "en": "...That was true. I had other reasons for doing the research, but I never lied to you.",
   "box": "message",
   "status": "done"
  },
@@ -107,7 +107,7 @@
   "id": "6280:13",
   "offset": 933,
   "jp": "ふん、茶番はおしまいだ。$n俺は１０年もお前を探し歩いた。$n$n忍耐なんかもうとっくに$n使い果たしちまったんだよ。",
-  "en": "Hmph. The farce is over. I've been searching for you for ten years.$n$nI ran out of patience a long time ago.",
+  "en": "Hmph. Enough of the act. I've spent ten years hunting you down.$n$nI ran out of patience a long time ago.",
   "box": "message",
   "status": "done"
  },
@@ -148,7 +148,7 @@
   "id": "6280:18",
   "offset": 1198,
   "jp": "ヤソンのスパイでもなければ、$nお前を利用した覚えもない。",
-  "en": "I am no Yason spy, and I don't recall ever using you.",
+  "en": "I'm no Yason spy. And I never used you.",
   "box": "message",
   "status": "done"
  },

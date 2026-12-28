@@ -107,7 +107,7 @@
   "id": "7296:13",
   "offset": 907,
   "jp": "まっさかぁ。",
-  "en": "Oh, come on! No waaay!",
+  "en": "Oh, get outta here! As if I'd cry over that!",
   "box": "message",
   "status": "done"
  },
@@ -115,7 +115,7 @@
   "id": "7296:14",
   "offset": 919,
   "jp": "（しかし、リアンナがここにいる事を、$n　どうやって知ったんだ…？）",
-  "en": "(But how did he find out that Rianna is here...?)",
+  "en": "(But how'd he know Rianna was here...?)",
   "box": "message",
   "status": "done"
  }

@@ -36,7 +36,7 @@ STYLE = {  # (movie or kind): size, colour
     "991804": (13, (232, 210, 188)),
     "heading": (12, (222, 200, 160)),
     "job": (11, (205, 138, 80)),
-    "name": (11, (218, 218, 218)),
+    "name": (10, (228, 228, 228)),
 }
 
 
@@ -86,7 +86,7 @@ def japanese_mask(frames, v, height):
         stack = [cv2.warpAffine(cv2.morphologyEx(frames[i].min(axis=2), cv2.MORPH_TOPHAT, np.ones((5, 5), np.uint8)),
                                 np.float32([[1, 0, 0], [0, 1, v * i - y0]]), (W, y1 - y0)) for i in ii[::max(1, len(ii) // 9)]]
         tall[y0:y1] = np.median(np.stack(stack), axis=0)
-    return cv2.dilate((tall > 22).astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
+    return cv2.dilate((tall > 22).astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7)))
 
 
 def clean_opening(frames, masks):
@@ -111,8 +111,10 @@ def clean_opening(frames, masks):
             src = cv2.warpAffine(frames[j], warp, (W, H), flags=flags, borderMode=cv2.BORDER_REPLICATE).astype(np.float32)
             hidden = cv2.warpAffine(masks.get(j, clear), warp, (W, H), flags=flags, borderValue=1) > 0
             seen = ~hidden & (m == 0)
-            gain = frames[i][seen].mean() / max(src[seen].mean(), 1)   # the picture fades in and out
-            src = np.clip(src * gain, 0, 255)
+            # flames flicker and the picture fades: carry the local brightness difference around each hole into it
+            weight = seen.astype(np.float32)
+            diff = (frames[i].astype(np.float32) - src) * weight[..., None]
+            src = np.clip(src + cv2.GaussianBlur(diff, (0, 0), 4) / (cv2.GaussianBlur(weight, (0, 0), 4) + 1e-3)[..., None], 0, 255)
             src[hidden] = np.nan
             sources.append(src)
         out = filled[i].copy()

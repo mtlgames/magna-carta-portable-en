@@ -123,7 +123,7 @@
   "id": "15221:14",
   "offset": 1330,
   "jp": "戦場でケガをして帰ってきた人達の$n酷い現実をよく見てごらん。",
-  "en": "Take a good look at what life is like for the people who come home wounded from the war.",
+  "en": "Take a good look at what those poor souls go through when they come home wounded from the war.",
   "box": "message",
   "status": "done"
  },
@@ -188,7 +188,7 @@
   "id": "15221:22",
   "offset": 1731,
   "jp": "我々が、彼らを追い出したのじゃ。$n後から来たにもかかわらずな…",
-  "en": "We're the ones who drove them out. Even though we were the ones who came later, eh...",
+  "en": "We're the ones who drove them out. And we were the ones who came here after them...",
   "box": "message",
   "status": "done"
  },

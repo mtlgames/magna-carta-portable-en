@@ -84,7 +84,7 @@ def measure():
 
 
 def glyphs(run, state):
-    tables = textview.Tables(build.OUTPUT)
+    tables = textview.Tables(build.MARKER)
     try:
         anchor = tables.get(1944)[3]
     finally:
@@ -121,7 +121,7 @@ def state_for(scene):
 
 def capture(*scenes):
     """Reload the same build's states in one process, sharing one emulator slot."""
-    run = psp.Run(psp.find_emu(None), str(build.OUTPUT), str(SHOTS), state=str(state_for(scenes[0])),
+    run = psp.Run(psp.find_emu(None), str(build.MARKER), str(SHOTS), state=str(state_for(scenes[0])),
                   extra=warp.GPU, memstick=str(marker.OUT / ("ms_" + scenes[0])))
     try:
         run.ws.s.settimeout(300)

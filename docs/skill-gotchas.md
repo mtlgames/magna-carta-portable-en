@@ -11,3 +11,9 @@
 - emulator-qa.md §Debug tool: a field ID can stay constant between exploration and combat. Check the command menu and HUD before accepting a battle route.
 - platform-psp.md: check Unreal StringConst (1F) operands for short UI literals. A two-character Yes button escaped the table survey. Pad before the NUL to keep bytecode offsets and instruction boundaries.
 - pipeline.md §Width gate: one confirm can finish typing the current page without changing it. Capture subsequent presses through the next string ID.
+- translation.md: codex as review agent varies its report layout (bullets or not, backticks or "Suggested EN:"). Parse all forms, and ask for the full corrected line; then a whole report applies as one fix file.
+- translation.md: reviewers don't know the box sizes. About 1 in 10 of their corrections is too long. `batches.py fix --skip` writes the rest and lists the rejects to shorten.
+- translation.md: Edit/Write strip the blank that ends a line; 8 of 11 translator agents each wrote a script to put it back. `batches.py` could restore it itself from the Japanese.
+- translation.md: the honorific check saw 巫女 + 様 inside the title 大巫女様. Titles in the glossary must hide the shorter names in them.
+- translation.md: `batches.py merge` stops at the first row it would overwrite and writes nothing for that batch; apply review fixes only after the merge.
+- graphics.md §Survey: sampling a movie every 4 s missed three subtitled ones. Listen for voices (decode the audio) and look at every voiced movie.

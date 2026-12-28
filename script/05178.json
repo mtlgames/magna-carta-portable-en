@@ -48,7 +48,7 @@
   "id": "5178@2688",
   "offset": 2688,
   "jp": "あまり…",
-  "en": "Not that much...",
+  "en": "Not really...",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -111,7 +111,7 @@
   "id": "5178@6412",
   "offset": 6412,
   "jp": "あら、先に質問したのは私よ？$n素直に答えればいいだけの事じゃない。$nたいした質問でもないのに。",
-  "en": "My, I believe I asked first, didn't I? You need only give me an honest answer. It isn't much of a question, after all.",
+  "en": "Now, I asked you first, didn't I? All you have to do is tell me the truth. It's a simple enough question, isn't it?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -147,7 +147,7 @@
   "id": "5178@8540",
   "offset": 8540,
   "jp": "はぁ…思ったとおりの答えね…",
-  "en": "Hah... Just the answer I expected...",
+  "en": "Haaah... Just the answer I expected...",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -174,7 +174,7 @@
   "id": "5178@10136",
   "offset": 10136,
   "jp": "あいつはなんかしでかしそうで、いつも不安だ。",
-  "en": "She always looks like she's about to do something reckless. It keeps me worried.",
+  "en": "She's always about to do something reckless. I'm constantly worrying about her.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -318,7 +318,7 @@
   "id": "5178@18648",
   "offset": 18648,
   "jp": "高いところは危険なんだぞ？",
-  "en": "High places are dangerous, y'know?",
+  "en": "You know it's dangerous up there, don't you?",
   "box": "conversation",
   "status": "done",
   "max": 511

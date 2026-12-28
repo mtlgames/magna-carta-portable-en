@@ -27,7 +27,7 @@
   "id": "11306:3",
   "offset": 156,
   "jp": "俺は…いままで何を…$n誰を憎んでいたんだ？",
-  "en": "What have I been hating all this time...? Who have I been hating?",
+  "en": "What... What have I hated all this time...? Who have I hated?",
   "box": "message",
   "status": "done"
  },
@@ -35,7 +35,7 @@
   "id": "11306:4",
   "offset": 198,
   "jp": "俺の怒りは、憎しみは…$nあの者達に向けられていたのか？　$n$n俺がなしとげようとしていた…$nヤソンへの復讐は、あんなものだったのか？",
-  "en": "My anger, my hatred... Was it aimed at these people?$n$nThe thing I was trying to achieve... My revenge on the Yason... Is this all it was?",
+  "en": "All that anger... All that hatred... Was it directed at these people?$n$nWas this what I wanted... when I swore revenge on the Yason?",
   "box": "message",
   "status": "done"
  },

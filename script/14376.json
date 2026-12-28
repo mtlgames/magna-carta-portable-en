@@ -19,7 +19,7 @@
   "id": "14376:2",
   "offset": 130,
   "jp": "お前はしょせん、そんな醜い人間だ。$nなぜ、まるで気づいてなかった$nふりをするのだ？$nただお前が…$nそのけがれを認めれば、終わること。",
-  "en": "In the end, you are just such an ugly human being. Why do you pretend that you never noticed? If you would only... admit to that filth, this would be over.",
+  "en": "That ugliness is part of who you are. Why pretend you never saw it? All you have to do is... admit to the filth in your heart, and this will all be over.",
   "box": "message",
   "status": "done"
  },
@@ -27,7 +27,7 @@
   "id": "14376:3",
   "offset": 262,
   "jp": "そうさ。俺はそんな奴なんだ。$n…これでいいか？$nもうつべこべ言うのはやめてくれ。",
-  "en": "That's right. That's the kind of man I am. ...Is that good enough? Now quit your nagging.",
+  "en": "That's right. That's the kind of man I am. ...Is that good enough? Just stop talking already.",
   "box": "message",
   "status": "done"
  },

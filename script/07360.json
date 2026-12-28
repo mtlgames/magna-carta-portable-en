@@ -109,7 +109,7 @@
   "id": "7360:13",
   "offset": 1157,
   "jp": "…くっ、…救われたいのか？",
-  "en": "...Ngh... You want to be saved?",
+  "en": "...Ngh... Looking for salvation, are you?",
   "box": "message",
   "status": "done"
  },
@@ -269,7 +269,7 @@
   "id": "7360:33",
   "offset": 2645,
   "jp": "鉛色の心を持っている者は海にのまれる。$n力と怒りに捕らわれた者もまた愚かである。$nまさにお前がそうだ。じゃあな。",
-  "en": "He whose heart is lead-gray is swallowed by the sea. Those blinded by power and anger are just as foolish. That's you to a fault. See you around.",
+  "en": "A heart the color of lead is swallowed by the sea. Those blinded by power and anger are just as foolish. That describes you perfectly. Farewell.",
   "box": "message",
   "status": "done"
  },
@@ -277,7 +277,7 @@
   "id": "7360:34",
   "offset": 2757,
   "jp": "まさにお前がそうだ。じゃあな。",
-  "en": "That's you to a fault. See you around.",
+  "en": "That describes you perfectly. Farewell.",
   "box": "message",
   "status": "done"
  }

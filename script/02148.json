@@ -35,7 +35,7 @@
   "id": "2148:4",
   "offset": 316,
   "jp": "あなたに一日も早く$n現実に目を向けて欲しかったんじゃないかしら。$nもっと傷つく前に。$n大抵みんな、ヤソンに恨みがあるから。",
-  "en": "I wonder if he wanted you to face reality, and as soon as possible. Before you get hurt even more. Most of us here have some grudge against the Yason, you see.",
+  "en": "Maybe he wanted you to see how the world works before you got hurt even more. Most of us have our own reasons for hating the Yason, you see.",
   "box": "message",
   "status": "done"
  },
@@ -59,7 +59,7 @@
   "id": "2148:7",
   "offset": 672,
   "jp": "でも私は、いつかはこの戦いが$n終わると信じているわ。たとえ私にできる事が$nヤソンと戦う事しかないとしてもね。",
-  "en": "But I do believe this fighting will end someday. Even if the only thing I can do is fight the Yason, you know.",
+  "en": "But I still believe this war will end someday. Even if all I can do is fight the Yason.",
   "box": "message",
   "status": "done"
  }

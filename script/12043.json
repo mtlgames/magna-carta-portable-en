@@ -282,7 +282,7 @@
   "id": "12043@16520",
   "offset": 16520,
   "jp": "そうですか？　$n楽天家の夢とかって言わないんですか？",
-  "en": "Was it? You're not going to call it an optimist's dream?",
+  "en": "Really? You're not going to tell me it's just a pipe dream?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -291,7 +291,7 @@
   "id": "12043@17052",
   "offset": 17052,
   "jp": "その一時の平和のために、$n命をかけている人間は、ここにもいるからな。",
-  "en": "Well, there are people right here staking their lives on that little while of peace.",
+  "en": "Well, some of us right here are risking our lives for even a moment of peace.",
   "box": "conversation",
   "status": "done",
   "max": 511

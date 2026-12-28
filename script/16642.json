@@ -3,7 +3,7 @@
   "id": "16642:0",
   "offset": 140,
   "jp": "久しぶりだな、カリンツ。$nクリスの奴も元気にしてるのか？",
-  "en": "It's been a while, Calintz! Is that Chris keeping well, too?",
+  "en": "Been a while, Calintz! Is that boy of mine, Chris, doing well, too?",
   "box": "message",
   "status": "done"
  },
@@ -51,7 +51,7 @@
   "id": "16642:6",
   "offset": 854,
   "jp": "ありがとうございます！$nいままでの数回の飛行でロスティ号の$n性能は信用しておりますので。$n乗せて頂けると、とても助かります。",
-  "en": "Thank you very much! Our previous flights have given me every confidence in the Rosti. We'd be very grateful for the transportation.",
+  "en": "Thank you very much! After our previous flights, I know I can count on the Rosti. Being able to ride with you would be a great help.",
   "box": "message",
   "status": "done"
  },

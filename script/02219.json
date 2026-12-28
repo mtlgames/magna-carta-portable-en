@@ -83,7 +83,7 @@
   "id": "2219:10",
   "offset": 734,
   "jp": "焦っても、何もうまくいかない。$nたまには落ち込んだ気分を味わうのもいいさ。$n$nそうすれば、お前がいつか一人で$n生きていけるようになった時、希望をなくした$n人達に、手を差し伸べることもできるだろ。",
-  "en": "Nothing goes right when you rush it. It's not so bad to feel down once in a while.$n$nThat way, when the day comes that you can live on your own, you'll be able to reach out a hand to people who have lost hope.",
+  "en": "Nothing goes right when you rush it. It's not so bad to feel down once in a while.$n$nSomeday, when you can stand on your own, you'll know how to reach out to someone who's lost hope.",
   "box": "message",
   "status": "done"
  },
@@ -91,7 +91,7 @@
   "id": "2219:11",
   "offset": 928,
   "jp": "カリンツ…$nそうね、そんな考え方もあるのね。",
-  "en": "Calintz... You're right. You can think of it like that, too.",
+  "en": "Calintz... You're right. I never thought of it that way.",
   "box": "message",
   "status": "done"
  },

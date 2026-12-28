@@ -23,6 +23,9 @@ CHECK = ROOT / "work/tmp/gfx_movies"
 FONT = ImageFont.truetype(str(ROOT / "fonts/LiberationSans-Bold.ttf"), 15)
 W, H, Y0 = 480, 272, 180
 pmf.ThreadPoolExecutor = lambda n: ThreadPoolExecutor(4)     # CPU cap: 4 encoders + this process
+_x264 = pmf._x264
+# some originals leave 45 bytes for a near-still frame: a 3-byte start code on tiny frames buys the byte x264 overshoots by
+pmf._x264 = lambda frames, qps: [a[1:] if len(a) < 64 and a.startswith(b"\x00\x00\x00\x01") else a for a in _x264(frames, qps)]
 
 
 def decode(path):
@@ -62,7 +65,8 @@ def text_mask(frames, a, b, japanese):
     for box in boxes(*best):
         inside[box] = True
     full = np.zeros((H, W), np.uint8)
-    full[Y0:] = inside & ((vote > 0.3) | (high > 10))
+    white = np.median([cv2.blur(gray(frames[i]), (15, 15)) for i in ids], axis=0) > 236    # faint strokes: take it all
+    full[Y0:] = inside & ((vote > 0.3) | (high > 10) | white)
     return full
 
 
@@ -87,6 +91,18 @@ def fades(frames, a, b, mask):
     return alpha
 
 
+def grain(f, hole, filled):
+    """filled plus the fine texture of the nearest untouched pixels above or below, so the patch is not a smooth smear."""
+    fine = np.clip(f.astype(np.float32) - cv2.GaussianBlur(f, (0, 0), 2), -14, 14)     # grain, not other edges
+    near = cv2.dilate(hole, np.ones((5, 5), np.uint8)) > 0     # its own fine detail is still the lettering's edge
+    out, todo = filled.astype(np.float32), hole > 0
+    for dy in (14, -14, 20, -20, 28, -28, 40, -40, 56, -56):
+        ok = todo & ~np.roll(near, dy, axis=0)
+        out[ok] += np.roll(fine, dy, axis=0)[ok]
+        todo &= ~ok
+    return np.clip(np.rint(out), 0, 255).astype(np.uint8)
+
+
 def erase(frames, i, hole, clean):
     """Frame i without the Japanese: pixels of a nearby subtitle-free frame of the same still shot, else inpainted."""
     f = frames[i]
@@ -97,7 +113,7 @@ def erase(frames, i, hole, clean):
         out = f.copy()
         out[hole > 0] = frames[best[2]][hole > 0]
         return out
-    return cv2.inpaint(f, hole, 3, cv2.INPAINT_TELEA)
+    return grain(f, hole, cv2.inpaint(f, hole, 3, cv2.INPAINT_TELEA))
 
 
 def lettering(text):
@@ -148,7 +164,9 @@ def build(name, cues):
         rgb, al = lettering(c["english"])
         for i, fade in zip(range(a, b), fades(frames, a, b, mask)):
             base = erase(frames, i, hole, clean).astype(np.float32)
-            new[i] = np.rint(base + (rgb - base) * al * fade).astype(np.uint8)
+            # a picture the original holds still must stay still, or its tiny frames cannot store the difference
+            still = i > a and cv2.absdiff(frames[i], frames[i - 1]).mean() < 0.5
+            new[i] = new[i - 1] if still else np.rint(base + (rgb - base) * al * fade).astype(np.uint8)
     out = OUT / f"{name}.PMF"
     out.write_bytes(pmf.replace(data, new, busy | orphans(data, busy)))
     check(name, cues, frames, out, len(data))

@@ -59,7 +59,7 @@
   "id": "14291:7",
   "offset": 436,
   "jp": "江の欠片を手に入れたのか？",
-  "en": "Did you get the Ice Fragment?",
+  "en": "You have the Ice Fragment, then?",
   "box": "message",
   "status": "done"
  },
@@ -75,7 +75,7 @@
   "id": "14291:9",
   "offset": 524,
   "jp": "後は任せろ。私が処理する。",
-  "en": "Leave the rest to me. I will take care of it.",
+  "en": "Leave the rest to me. I'll take care of it.",
   "box": "message",
   "status": "done"
  },

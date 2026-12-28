@@ -3,7 +3,7 @@
   "id": "5049:0",
   "offset": 140,
   "jp": "【八英雄について】$n光の樹を封印した八人の英雄。$n我々は彼らの名前も知らず、$nそれぞれのカンで呼んでいた。$nこの本では、$n明らかとなっている事実だけを記す。",
-  "en": "About the Eight Heroes$n$nThe eight heroes who sealed the Tree of Light. We do not even know their names, and used to call them each by their Chi. This book records only the facts that have come to light.",
+  "en": "About the Eight Heroes$n$nThe Eight Heroes sealed the Tree of Light. In those days, we did not even know their names and referred to each of them by their Chi. This book records only the facts that have since come to light.",
   "box": "message",
   "status": "done"
  },
@@ -51,7 +51,7 @@
   "id": "5049:5",
   "offset": 1424,
   "jp": "『火の英雄イージャ』$n彼はガルートの傭兵出身。端麗な容姿とは裏腹に$n巨人のような体力を誇り、槍術に秀でていた。$nノティアに暮らしていたが、冒険を求めて$n旅に出たといわれている。$nヤソンロベンに乗り込んだという情報もある。",
-  "en": "'The Fire Hero, Ija'$nHe was once a mercenary of Garute. Contrary to his handsome looks, he boasted the strength of a giant, and he excelled with the spear.$nHe was living in Notia, but is said to have set out on a journey in search of adventure. There is also information that he made his way into Yason-Roven.",
+  "en": "'The Fire Hero, Ija'$nA former mercenary from Garute, Ija possessed the strength of a giant despite his refined appearance. He was also a master of the spear.$nHe lived in Notia but is said to have left in search of adventure. Some accounts even place him in Yason-Roven.",
   "box": "message",
   "status": "done"
  },
@@ -75,7 +75,7 @@
   "id": "5049:9",
   "offset": 2124,
   "jp": "『大地の英雄ビリュウ・エスクラノ』$n人間とヤソンの間に生まれたハーフヤソンである。$nヤソンロベンで生まれ育ったが、$nヤソンに追い出される形でイフェリアにやってきた。$n光の樹を封印し、生まれた国を裏切る結果と$nなったが、人間にとってはかけがえのない$n八英雄のひとりになったのだ。",
-  "en": "'The Earth Hero, Biryu Esclano'$nHe was a half-Yason, born between a human and a Yason. He was born and raised in Yason-Roven, but came to Efferia when the Yason drove him out.$nBy sealing the Tree of Light he ended up betraying the land of his birth, but to humans, he became one of the irreplaceable Eight Heroes.",
+  "en": "'The Earth Hero, Biryu Esclano'$nBiryu was a half-Yason, born to a human and a Yason. He was raised in his native Yason-Roven but came to Efferia after the Yason drove him out.$nBy sealing the Tree of Light, he ultimately betrayed his homeland. To humanity, however, he became an invaluable member of the Eight Heroes.",
   "box": "message",
   "status": "done"
  },

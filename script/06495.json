@@ -67,7 +67,7 @@
   "id": "6495:8",
   "offset": 772,
   "jp": "でもあいかわらず離れ離れになっていて、$n自分の生活で忙しいかも知れませんね。$n$nそんな時に備えて未来のあなたに、$nこの手紙をお送りします。",
-  "en": "Or maybe we'll still be apart, each of us busy with our own lives.$n$nJust in case, I'm writing this letter to your future self.",
+  "en": "Or maybe we'll still be apart, each of us busy with our own lives.$n$nSo just in case, I'm sending this letter to your future self.",
   "box": "message",
   "status": "done"
  },
@@ -99,7 +99,7 @@
   "id": "6495:12",
   "offset": 1280,
   "jp": "フェリシアが、２年後のハレンに$n手紙を書いて送ったって。$n$n冗談にしか思わなかったけど…$nまさか本当に届くとは。",
-  "en": "Felicia told me she'd written a letter to the Haren of two years from now and sent it off.$n$nI thought she was joking, but... I never imagined it would actually arrive.",
+  "en": "Haren, Felicia told me she'd written you a letter and sent it off to reach you two years later.$n$nI thought she was joking, but... I never imagined it would actually arrive.",
   "box": "message",
   "status": "done"
  },
@@ -107,7 +107,7 @@
   "id": "6495:13",
   "offset": 1392,
   "jp": "ふふ…あきれた話だぜ。$n自分がこの手紙を書いた数ヶ月後に死ぬとは、$n想像もできなかっただろう。",
-  "en": "Heh... Can ya believe it? Bet she never dreamed she'd be dead just a few months after writin' this letter.",
+  "en": "Heh... Ain't that somethin'. Bet she never dreamed she'd be dead just a few months after writin' this.",
   "box": "message",
   "status": "done"
  },
@@ -147,7 +147,7 @@
   "id": "6495:18",
   "offset": 1646,
   "jp": "もう…この世にいない人の願いよ。$nそれも…最後の願い。$n聞いてあげてもいいんじゃない。",
-  "en": "She's... gone now, Haren. And this was her wish... her very last wish. Don't you think you could grant it?",
+  "en": "Haren... she's gone now. And this was her wish... her last wish. Don't you think you could do this for her?",
   "box": "message",
   "status": "done"
  },
@@ -163,7 +163,7 @@
   "id": "6495:20",
   "offset": 1736,
   "jp": "いってらっしゃい。",
-  "en": "Go on. We'll see you when you get back.",
+  "en": "Go on, Haren.",
   "box": "message",
   "status": "done"
  }

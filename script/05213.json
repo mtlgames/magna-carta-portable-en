@@ -27,7 +27,7 @@
   "id": "5213:3",
   "offset": 466,
   "jp": "それぞれの流派は、$n三つから七つまでの技が使えるけど、$n最初は一つの技しか使えないの。",
-  "en": "Each style has anywhere from three to seven skills, but you can only use one of them at first, you know.",
+  "en": "Each style has anywhere from two to seven skills, but you can only use one of them at first, you know.",
   "box": "message",
   "status": "done"
  },
@@ -67,7 +67,7 @@
   "id": "5213:8",
   "offset": 878,
   "jp": "それぞれの流派には、$n５段階の防御シールドがある。$n$n防御に成功した場合、$n自分の防御力（DEF)に比例して$n自分が受けるダメージが軽減する。",
-  "en": "Every style has five Shield levels.$n$nWhen you defend successfully, the damage you take is reduced in proportion to your defense (DEF).",
+  "en": "A style can have up to five Shields.$n$nWhen you defend successfully, the damage you take is reduced in proportion to your defense (DEF).",
   "box": "message",
   "status": "done"
  },

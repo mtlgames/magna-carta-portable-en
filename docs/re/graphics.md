@@ -13,7 +13,8 @@ copy. Ranges are by key and need a per-file look when redrawing.
 | Battle banners | `00752_3781_256x256` | ジャスティーナ (Crazy/Back/Counter Attack are English) |
 | Skill/stat badges | keys 04010-04530, 14633-14682, 16840-16860: diamonds, plus 3x3 sheets of them | 屬 攻 体 態 術 防 速 率 |
 | Dojo signs | `04677_1502`, `05050_1497`, `05060_1497`, `08137_1476`, `13194/13195/13198_1497`, `13208_1497`, `13214_1476` | 天道 拍周 晴陰 阿羅 流星 太坤 破邪 黑雲 + 道場 |
-| Title logo | `00765_2657_256x256` + the other logo halves (`65533_103070`) | katakana マグナカルタ ポータブル |
+| Stone tiles | `03006_1481_256x256` (found while redrawing) | ten rotated badge kanji |
+| Title logo | `29142_4927_256x256` (`00765_2657` and `65533_103070` turned out to have no Japanese) | katakana マグナカルタ ポータブル |
 | Already English | area maps `1114x`, title menu `13133_1480`, `05210_1466` (EXTRA), maps, minimaps | none |
 
 The contact sheets showed no other text on portraits, monsters, minimaps, model skins or book pages (the engraved
@@ -21,7 +22,8 @@ script on backgrounds is decorative).
 
 ## Disc images
 
-- `PIC1.PNG`, `ICON0.PNG` (both folders), `GR_ICON0.PNG`: logo with a small katakana line.
+- `PIC1.PNG`, `ICON0.PNG` (both folders): logo with a small katakana line. `GR_ICON0.PNG` ("NO DATA") is blurred
+  until nothing reads as Japanese: kept.
 - `SPLASH0.RAW`, `SPLASH1.RAW` (16-bit 512x272): Banpresto, Softmax; no Japanese.
 - `PARAM.SFO` title: check in phase 7.
 
@@ -29,10 +31,26 @@ script on backgrounds is decorative).
 
 | Kind | Movies |
 |---|---|
-| Subtitles | 180101 (opening crawl), 180111, 180115, 180216, 180217, 180233, 180291-180296, 180328, 180407, 181207, 181306, 181307, 181310, 181406, 1825381, 991803, 991804 (epilogue crawl) |
+| Subtitles | 180101 (opening crawl), 180111, 180115, 180216, 180217, 180233, 180291-180296, 180328, 180407, 181207, 181306, 181307, 181310, 181406, 1802171, 182216, 182223, 1825381, 991803, 991804 (epilogue crawl) |
 | Staff roll (Japanese job titles) | 189992 |
 
-The other movies showed none at 4 s sampling; re-sample at 1 s before redrawing (platform-psp.md, Video).
+182216, 182223 and 1802171 were missed at 4 s sampling. They turned up by listening for voices: every voiced movie has
+burned-in subtitles. 181818 is the opening song, without subtitles.
+
+## Redraws (phase 6)
+
+| Text | English | Rebuild | Output |
+|---|---|---|---|
+| Textures, disc images | `gfx/textures.tsv` | `tools/gfx_textures.py` | `gfx/out/textures/` |
+| Subtitles | `gfx/movies.tsv` | `tools/gfx_movies.py` | `work/gfx/out/movies/` |
+| Opening and epilogue crawls, staff roll | `gfx/crawls.tsv` | `tools/gfx_crawls.py` | `work/gfx/out/crawls/` |
+
+`python -X utf8 tools/graphics.py check` lists any surveyed item without an English file. `tools/pmf.py` swaps only the
+keyframe groups that change and pads them to the old size, so a movie keeps its length and place on the disc.
+Outputs hold original art and are not committed.
+
+For the insert (phase 7): write each texture into every copy of the picture (`work/gfx/utx/index.tsv`; key 29143 repeats
+the HUD atlas) and map its colours back to the texture's own palette, which holds all of them.
 
 ## Not covered
 

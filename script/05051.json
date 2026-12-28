@@ -19,7 +19,7 @@
   "id": "5051:9",
   "offset": 358,
   "jp": "ヤソンロベンに向かった時、$n我々は光の樹を消せば、$nヤソンから一方的に攻め込まれる$nこの戦争が終わると信じていた。$nそして、困難を乗り越え光の樹から$n救援の光を見つけ出したのだ。",
-  "en": "When we set out for Yason-Roven, we believed that if we destroyed the Tree of Light, this war, in which the Yason did nothing but attack us, would come to an end.$nAnd so we overcame many hardships, and found the Light of Salvation within the Tree of Light.",
+  "en": "When we set out for Yason-Roven, we believed that destroying the Tree of Light would end this one-sided war, in which we were constantly at the mercy of the invading Yason.$nAfter overcoming many hardships, we found the Light of Salvation within the Tree of Light.",
   "box": "message",
   "status": "done"
  },
@@ -35,7 +35,7 @@
   "id": "5051:7",
   "offset": 766,
   "jp": "ヤソンに追われたビリュウが偶然、$n大地の欠片を使った。$nその力は一帯にすさまじい地震を起こし、$nヤソンを残らず飲み込んでしまった。$n欠片ひとつでさえ、これほどすさまじい力を$n持っているのだ。",
-  "en": "Biryu, pursued by the Yason, happened to use the Earth Fragment. Its power brought on a terrible earthquake all around, and swallowed up every last one of the Yason.$nEven a single Fragment holds a power as dreadful as this.",
+  "en": "While fleeing the Yason, Biryu accidentally activated the Earth Fragment. A tremendous earthquake shook the entire region and swallowed up every last one of his pursuers.$nSuch is the dreadful power of even a single Fragment.",
   "box": "message",
   "status": "done"
  },
@@ -59,7 +59,7 @@
   "id": "5051:11",
   "offset": 1374,
   "jp": "もしも、救援の光がヤソンの手に戻ったら、$n人間は再び、ヤソンに敗北する事になるだろう。$n戦争を終えるためにも、ヤソンが人間に対抗する力を$n手に入れる事は阻止しなくてはならない。$n救援の光は…残りの七つの欠片は、$nどんな事をしても、死守しなければならなかった…",
-  "en": "If the Light of Salvation returned to the hands of the Yason, humans would once again be defeated by them. To bring the war to an end, too, we had to keep the Yason from gaining the power to oppose humans.$nThe Light of Salvation... the seven Fragments that remained had to be defended to the death, whatever it took...",
+  "en": "If the Light of Salvation fell back into Yason hands, humanity would once again suffer defeat. To end the war, we had to prevent the Yason from regaining the power to fight us.$nThe Light of Salvation... We had to defend the seven remaining Fragments to the death, whatever the cost...",
   "box": "message",
   "status": "done"
  }

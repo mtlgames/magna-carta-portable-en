@@ -35,7 +35,7 @@
   "id": "13585:15",
   "offset": 398,
   "jp": "安心しろ、これからもずっと$n知らないフリをしてやる。$n事を進めるのはあんたにまかせる。",
-  "en": "Rest easy. We will go on pretending we know nothing. I leave it to you to carry things forward.",
+  "en": "Rest easy. We'll keep pretending we don't know a thing. I'll leave the rest to you.",
   "box": "message",
   "status": "done"
  },
@@ -51,7 +51,7 @@
   "id": "13585:17",
   "offset": 486,
   "jp": "これからも、あいつを信じて大丈夫なのか？",
-  "en": "Is it really all right to go on trusting him?",
+  "en": "Can we really keep trusting someone like that?",
   "box": "message",
   "status": "done"
  },

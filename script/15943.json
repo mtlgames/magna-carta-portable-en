@@ -3,7 +3,7 @@
   "id": "15943:0",
   "offset": 188,
   "jp": "…脱出しろ。",
-  "en": "...Escape from here.",
+  "en": "...Get out of here.",
   "box": "message",
   "status": "done"
  },
@@ -35,7 +35,7 @@
   "id": "15943:4",
   "offset": 252,
   "jp": "陛下の…いや、リース様の唯一の肉親だ。$nだから…頼む。",
-  "en": "She is the only family Her Majesty has left... No, Reith-sama's only family. So... I beg you.",
+  "en": "She's Her Majesty's... No, she's Reith-sama's only surviving relative. So... I beg you.",
   "box": "message",
   "status": "done"
  },

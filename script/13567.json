@@ -3,7 +3,7 @@
   "id": "13567:0",
   "offset": 404,
   "jp": "ああ、苦痛に満ちた人生よ。$n俺が天才だからって$nどこまで試練を与えりゃ気がすむんだ？",
-  "en": "Ah, life, so full of suffering! I may be a genius, but how many trials must I be given before heaven is satisfied?",
+  "en": "Ah, what a life of suffering! Just because I'm a genius, how many more trials must the heavens put me through?",
   "box": "message",
   "status": "done"
  },
@@ -75,7 +75,7 @@
   "id": "13567:9",
   "offset": 934,
   "jp": "ヤソンロベンに攻めこむ方法なら、あるぜ。",
-  "en": "If you want a way to get into Yason-Roven, I've got one.",
+  "en": "If you want to invade Yason-Roven, I know a way.",
   "box": "message",
   "status": "done"
  },
@@ -107,7 +107,7 @@
   "id": "13567:13",
   "offset": 1032,
   "jp": "そんな事をしたら、道案内がいなくなっちまうぜ。$n俺は、あるルートから$nヤソンロベンに入った事があるんだ。",
-  "en": "Do that, and you'll lose your guide. I've gotten into Yason-Roven by a certain route before, you know.",
+  "en": "Do that, and you'll lose your guide. I know a way into Yason-Roven. I've taken it before.",
   "box": "message",
   "status": "done"
  },
@@ -163,7 +163,7 @@
   "id": "13567:20",
   "offset": 1621,
   "jp": "半分もかよ！　涙が出そうなくらい$n明るい未来だぜ。",
-  "en": "Just half!? Our future's so damn bright, I could cry.",
+  "en": "A whole half of us!? Our future's so damn bright, I could cry.",
   "box": "message",
   "status": "done"
  },
@@ -243,7 +243,7 @@
   "id": "13567:30",
   "offset": 2251,
   "jp": "奴の事だから、$n助けなんぞ待ってないと思うけどな。$nでも、一度くらい期待を裏切ってやるか。",
-  "en": "Knowing him, I doubt he's sitting around waiting to be rescued. But just this once, why don't we go against his expectations?",
+  "en": "Knowing him, I doubt he's sitting around waiting to be rescued. How about we surprise him for once?",
   "box": "message",
   "status": "done"
  },
@@ -251,7 +251,7 @@
   "id": "13567:31",
   "offset": 2341,
   "jp": "エペンタードに到着するまでは$nみんな覚悟した方がいいぞぉ。",
-  "en": "Until we get to Epentar, you'd all better be ready for the worst!",
+  "en": "You'd all better be ready for the worst, all the waaay to Epentar!",
   "box": "message",
   "status": "done"
  },
@@ -259,7 +259,7 @@
   "id": "13567:32",
   "offset": 2399,
   "jp": "嬉しげに言う事じゃないっつーの。",
-  "en": "That's not something to sound so happy about.",
+  "en": "You don't have to sound so damn happy about it!",
   "box": "message",
   "status": "done"
  }

@@ -12,7 +12,7 @@
   "id": "16917@9756",
   "offset": 9756,
   "jp": "「山・山のこだま」と「山・接触禁止」を$n合成すると「地・ささやかな幸せ」が出来ます。$n呪符をお持ちでしたら、合成してみて下さい。",
-  "en": "Combining \"Mountain: Echoes\" with \"Mountain: Stay Off\" makes \"Earth: Simple Joy\". If you have these Talismans, please try combining them.",
+  "en": "Combining \"Mountain: Echoes\" with \"Mountain: Hands Off\" makes \"Earth: Simple Joy\". If you have these Talismans, please try combining them.",
   "box": "npc",
   "status": "done",
   "max": 511

@@ -187,7 +187,7 @@
   "id": "2198:53",
   "offset": 1877,
   "jp": "ふぅ…$n部下は使うためにいるものだろう?",
-  "en": "Hah... What's the point of having men under your command if you won't use them?",
+  "en": "Haaah... What's the point of having men under your command if you won't use them?",
   "box": "message",
   "status": "done"
  },
@@ -227,7 +227,7 @@
   "id": "2198:61",
   "offset": 2082,
   "jp": "いや、…もう昔とは違う。$nフレイア先生は、忌々しいヤソンの$n手にかかって、亡くなったのだから。 ",
-  "en": "No... things are not as they used to be. Freya-sensei died at the hands of those accursed Yason, after all. ",
+  "en": "No... I'm not the same man I was back then. Not since Freya-sensei died at the hands of those accursed Yason. ",
   "box": "message",
   "status": "done"
  },

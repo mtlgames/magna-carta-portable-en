@@ -334,3 +334,6 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 
 ## Decisions from earlier batches
 - Item names follow the PS2 guides where one was seen: Boiled Egg, Rusty Necklace, Silver Ring, Thunder Bracelet, Earrings of Promise, Earrings of the Sky, Sky Fin, Rose Thorns, Book of Spirituality, Imperial Rod, Sacred Rod, Shadow Sword, Magic Wear, Leather Armor, Mithril.
+- Item, weapon and Talisman names are the ones in the item list (`script/00953.json`). Books, recipes, orders and dialogue
+  copy them; `tests/test_names.py` compares the quoted ones.
+- `大魔法` great magic / great spell; `禁呪` Forbidden Spell; an exhaled `ふう/はぁ` is spelled out (Haaah..., Whew...), never *sigh*.

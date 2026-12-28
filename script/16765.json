@@ -21,7 +21,7 @@
   "id": "16765@1092",
   "offset": 1092,
   "jp": "…お前…もう少し自分のために生きても$nいいんじゃないか？",
-  "en": "...Look... wouldn't it be all right if ya lived for yourself a little more?",
+  "en": "...Look... Can't ya live for yourself a little, too?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -75,7 +75,7 @@
   "id": "16765@4284",
   "offset": 4284,
   "jp": "全員が無駄死にしたよりはマシだろう。$nじゃあ…お前が犠牲になるつもりだったのか？",
-  "en": "It's better than all of us dying for nothing. Or... were you planning to be the sacrifice?",
+  "en": "Better than all of us dying for nothing. Or... were you going to take my place?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -93,7 +93,7 @@
   "id": "16765@5348",
   "offset": 5348,
   "jp": "すまない。俺が言いすぎた。今度の作戦の失敗で、$nちょっと神経質になっていたみたいだ。",
-  "en": "Sorry. I went too far. Guess I've been kinda on edge since the operation failed.",
+  "en": "Sorry. I went too far. I guess I've been on edge since the operation failed.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -102,7 +102,7 @@
   "id": "16765@5880",
   "offset": 5880,
   "jp": "隊長…僕達はみんな、隊長に感謝しています。$nでも、もしかしたら隊長に二度と会えない$nのではないかと、恐れていたのも事実です。",
-  "en": "Captain... We're all grateful to you. But it's also true that we were afraid we might never see you again.",
+  "en": "Captain... We're all grateful to you. But we were also afraid we might never see you again.",
   "box": "conversation",
   "status": "done",
   "max": 511

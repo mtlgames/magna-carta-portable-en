@@ -107,7 +107,7 @@
   "id": "5182:13",
   "offset": 1526,
   "jp": "出身地ごとにまとまっちゃって、$n意味のないプライドだけ張り合ってるのが、$nいまの連合軍の内情さ。",
-  "en": "But everyone sticks with people from their own homeland and competes over meaningless pride. That's what the Alliance is really like inside these days.",
+  "en": "Everyone sticks with their own countrymen, and each bunch has to prove it's better than the rest. That's what the Alliance is really like these days.",
   "box": "message",
   "status": "done"
  },
@@ -131,7 +131,7 @@
   "id": "5182:16",
   "offset": 1794,
   "jp": "紅の旋風は任務遂行のためなら、$n味方の犠牲もいとわないってウワサだね。",
-  "en": "Rumor has it the Tears of Blood will even sacrifice their own allies to carry out a mission.",
+  "en": "Rumor has it the Tears of Blood will even sacrifice its own allies to carry out a mission.",
   "box": "message",
   "status": "done"
  },

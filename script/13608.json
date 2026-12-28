@@ -27,7 +27,7 @@
   "id": "13608:3",
   "offset": 465,
   "jp": "リースは、俺達を守るために$n大魔法を防御して消えました。$nいまならわかります。$nあの時、リースは$n自分を構成するカンをすべて使って、$n最後にマグナカルタを起こしたのです。",
-  "en": "Reith blocked the great magic to protect us, and she vanished. Now I understand. In that moment, Reith used all of the Chi that made up her own being, and at the very end she brought about the Magna Carta.",
+  "en": "Reith blocked the great magic to protect us, and she vanished. Now I understand. She used every last bit of the Chi that made her who she was to bring about the Magna Carta one last time.",
   "box": "message",
   "status": "done"
  },
@@ -43,7 +43,7 @@
   "id": "13608:5",
   "offset": 701,
   "jp": "いえ、破壊するつもりだったそうです。$n$n$n『ヤソンが生き残るための唯一の方法だ』$nと言っていたと…オルハから聞きました。$nまったくおかしな話ですが。",
-  "en": "No, I'm told she meant to destroy it.$n$nOrha told me... that she called it 'the only way for the Yason to survive.' It doesn't make any sense, though.",
+  "en": "No. She meant to destroy the Tree of Light.$n$nOrha told me... she called it 'the only way for the Yason to survive.' It doesn't make any sense, though.",
   "box": "message",
   "status": "done"
  },

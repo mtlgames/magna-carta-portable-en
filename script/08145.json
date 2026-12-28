@@ -57,7 +57,7 @@
   "id": "8145@3220",
   "offset": 3220,
   "jp": "どうして、ひとりだけ生き残ったのかって…$n神力なんかいらないから、家族と一緒に$n死なせて…って、そんな事ばかり考えていたけど、$nラドリンヌ様のおかげで、私の神力を$n必要とする人々のために使おうって、$nそう思えるようになったの。",
-  "en": "Why was I the only one who survived...? I don't want this divine power! Just let me die with my family... That was all I could think about. But thanks to Ladrinne-sama, I came to see that I could use my divine power to help those who needed it.",
+  "en": "Why was I the only one who survived...? I don't want this divine power! Just let me die with my family... That was all I could think about. But thanks to Ladrinne-sama, I finally decided to use my divine power to help the people who needed it.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -291,7 +291,7 @@
   "id": "8145@17052",
   "offset": 17052,
   "jp": "…っていうか、それって男性の仕事でしょう？$n料理とか洗濯は？",
-  "en": "...Um, aren't those a man's jobs? What about cooking and laundry?",
+  "en": "...Um, isn't that usually the man's job? What about cooking and doing the laundry?",
   "box": "conversation",
   "status": "done",
   "max": 511

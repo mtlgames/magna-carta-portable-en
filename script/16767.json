@@ -228,7 +228,7 @@
   "id": "16767@13328",
   "offset": 13328,
   "jp": "君の仲間である、巫者を捜しに行くんだ。",
-  "en": "We're going to look for a Priest, one of your comrades.",
+  "en": "We're going to look for some Priests. They're comrades of yours.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -291,7 +291,7 @@
   "id": "16767@17052",
   "offset": 17052,
   "jp": "さっき話しただろう？　巫者を捜しに行くんだ。",
-  "en": "I just told you, didn't I? We're going to look for a Priest.",
+  "en": "I just told you, didn't I? We're going to look for some Priests.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -345,7 +345,7 @@
   "id": "16767@20244",
   "offset": 20244,
   "jp": "予定より結構遅れたから…$nレハス、怒っているだろうな。",
-  "en": "We're running pretty far behind schedule... Lehas must be angry.",
+  "en": "We're running pretty far behind schedule... I bet Lehas is furious with us by now.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -354,7 +354,7 @@
   "id": "16767@20776",
   "offset": 20776,
   "jp": "ほお、レハスの事もちゃんと考えているとはな。",
-  "en": "Huh. So ya do think about Lehas too.",
+  "en": "Oh? So you do think about Lehas, too.",
   "box": "conversation",
   "status": "done",
   "max": 511

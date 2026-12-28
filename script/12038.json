@@ -165,7 +165,7 @@
   "id": "12038@9604",
   "offset": 9604,
   "jp": "…ひょっとしたら、そうかも…",
-  "en": "...You might be right...",
+  "en": "...Maybe I do...",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -237,7 +237,7 @@
   "id": "12038@13860",
   "offset": 13860,
   "jp": "そして俺は…$nそんなヒューゴの提案を受け入れたのさ。",
-  "en": "And I... accepted Hugo's offer.",
+  "en": "And that's why I... agreed to Hugo's plan.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -390,7 +390,7 @@
   "id": "12038@22904",
   "offset": 22904,
   "jp": "そういう考え方には、あんまり賛成できないな。",
-  "en": "I can't really agree with that way of thinking.",
+  "en": "I don't see it that way.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -399,7 +399,7 @@
   "id": "12038@23436",
   "offset": 23436,
   "jp": "だよな？　バカ野郎！　それくらいの覚悟なら$n紅の旋風からさっさと出て行け！",
-  "en": "Damn right! You idiot! If that's all the guts ya got, get the hell out of the Tears of Blood!",
+  "en": "Damn right! You idiot! If ya ain't in this to the end, get the hell out of the Tears of Blood!",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -417,7 +417,7 @@
   "id": "12038@24500",
   "offset": 24500,
   "jp": "俺のせいで、俺のような奴を$n生み出しているんじゃないかと思う時がある。",
-  "en": "Sometimes I wonder if I'm turning other people into men like me.",
+  "en": "Sometimes I wonder if I'm the one turning other people into people just like me.",
   "box": "conversation",
   "status": "done",
   "max": 511

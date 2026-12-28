@@ -99,7 +99,7 @@
   "id": "11423:12",
   "offset": 956,
   "jp": "軍の内部に裏切り者がいるかも知れないから$n大事にしない方がいいだろう。",
-  "en": "There may be a traitor inside the army. It's best not to make a big thing of it.",
+  "en": "There may be a traitor in the army. We'd better keep this quiet.",
   "box": "message",
   "status": "done"
  },
@@ -179,7 +179,7 @@
   "id": "11423:22",
   "offset": 1706,
   "jp": "任せてくれ。$n俺はむしろ、君の方が心配でならないよ。$nくれぐれも無理しないでくれ。$n唯一無二の親友を失いたくはないからな。",
-  "en": "Leave it to me. If anything, it's you I can't help worrying about. Please, don't push yourself too hard. I don't want to lose my one and only best friend.",
+  "en": "Leave it to me. If anything, I'm far more worried about you. Please, don't push yourself too hard. I couldn't bear to lose the closest friend I've ever had.",
   "box": "message",
   "status": "done"
  },

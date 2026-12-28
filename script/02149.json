@@ -3,7 +3,7 @@
   "id": "2149:0",
   "offset": 188,
   "jp": "アゼルのケガの事、$nどうして教えてくれなかったの？$nびっくりして飛んできちゃった。",
-  "en": "Why didn't you tell me Azel was hurt? I was so surprised, I came running.",
+  "en": "Why didn't you tell me Azel was hurt? I was so worried, I came running!",
   "box": "message",
   "status": "done"
  },
@@ -75,7 +75,7 @@
   "id": "2149:9",
   "offset": 830,
   "jp": "じゃあわたし、$nがんばるね…",
-  "en": "Then I'll... I'll do my best, okay...?",
+  "en": "Then I'll... I'll do my best...",
   "box": "message",
   "status": "done"
  },
@@ -83,7 +83,7 @@
   "id": "2149:10",
   "offset": 858,
   "jp": "う…くうぅっ…ダメだ。",
-  "en": "Ngh... nnngh... It's no use.",
+  "en": "Ngh... nnngh... I can't take it anymore...",
   "box": "message",
   "status": "done"
  },

@@ -11,7 +11,7 @@
   "id": "11943:1",
   "offset": 280,
   "jp": "死ぬ間際になって怖くなったのか？$nどれだけ多くの人間が、この戦争で死んだ事か…$nお前には、命乞いをする資格などない！！",
-  "en": "Now that you're about to die, you're scared? Do you know how many people have died in this war...? You have no right to beg for your life!!",
+  "en": "Scared now that you're about to die? Do you know how many humans have died in this war...? You have no right to beg for your life!!",
   "box": "message",
   "status": "done"
  },
@@ -59,7 +59,7 @@
   "id": "11943:7",
   "offset": 486,
   "jp": "お願い…わたしの代わりに$n…光の樹を…壊して…",
-  "en": "Please... Take my place... Destroy... the Tree of Light...",
+  "en": "Please... Do this for me... Destroy... the Tree of Light...",
   "box": "message",
   "status": "done"
  },
@@ -139,7 +139,7 @@
   "id": "11943:18",
   "offset": 862,
   "jp": "お願い…わたしの代わりに$n……",
-  "en": "Please... Take my place...",
+  "en": "Please... Do this for me...",
   "box": "message",
   "status": "done"
  },
@@ -147,7 +147,7 @@
   "id": "11943:19",
   "offset": 892,
   "jp": "お願い…わたしの代わりに$n…光の樹を…壊して…",
-  "en": "Please... Take my place... Destroy... the Tree of Light...",
+  "en": "Please... Do this for me... Destroy... the Tree of Light...",
   "box": "message",
   "status": "done"
  }

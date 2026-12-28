@@ -102,7 +102,7 @@
   "id": "12036@5880",
   "offset": 5880,
   "jp": "変よね？　$nバカバカ…わたしってば。",
-  "en": "That's strange, isn't it? Silly, silly me...",
+  "en": "That's strange, isn't it? I'm so silly... So silly...",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -219,7 +219,7 @@
   "id": "12036@12796",
   "offset": 12796,
   "jp": "あ、まあ当たり前のことだから、$nそんなにうろたえる必要はないよ。 ",
-  "en": "Ah, well, it's only common sense, so there's no need to get that flustered. ",
+  "en": "Hey, easy there. Of course they're gonna worry about you. That's only natural. ",
   "box": "conversation",
   "status": "done",
   "max": 511

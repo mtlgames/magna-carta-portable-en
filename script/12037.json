@@ -3,7 +3,7 @@
   "id": "12037@28",
   "offset": 28,
   "jp": "レハスさん…まさかあれが…あの時が$n最後になるなんて思わなかったんです。$n$n何もやってあげられなかった…$n隊長、僕達はどうすればいいんですか？",
-  "en": "Lehas-san... I never thought that... that would be the last time I'd see her.$n$nI couldn't do a single thing for her... Captain, what should we do?",
+  "en": "Lehas-san... I never thought that... that would be our last chance to talk.$n$nI couldn't do a single thing for her... Captain, what should we do?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -57,7 +57,7 @@
   "id": "12037@3220",
   "offset": 3220,
   "jp": "カリンツ、あなたの気持ちもわかるけど、$nあまり冷静に言わないで。$nみんな後悔してるんだから。",
-  "en": "Calintz, I understand how you feel, but please don't talk about it so calmly. We all have regrets.",
+  "en": "Calintz, I understand how you feel, but please don't sound so cold about it. We all have regrets.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -111,7 +111,7 @@
   "id": "12037@6412",
   "offset": 6412,
   "jp": "頑張ろうよ、俺達みんな。$nいままでも、つらい事は何度もあったじゃん。$nここでつまずくにはまだ早すぎるぜ。",
-  "en": "Let's hang in there, all of us. We've been through plenty of hard times before, haven't we? It's far too soon for us to stumble here.",
+  "en": "Come on, let's hang in there. All of us. We've been through plenty of rough times before, haven't we? We can't let this stop us now.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -120,7 +120,7 @@
   "id": "12037@6944",
   "offset": 6944,
   "jp": "じゃあ、ここでつまずいてほしいのか。",
-  "en": "So ya want us to stumble here, is that it?",
+  "en": "So you'd rather we let this stop us?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -219,7 +219,7 @@
   "id": "12037@12796",
   "offset": 12796,
   "jp": "罪の意識を感じるぜ。まさかこんな事になるなんて…$nあの時、怒って出ていっちまったのが$n最後になるなんて想像もつかなかった。",
-  "en": "I feel guilty as hell. I never thought it'd come to this... When I stormed outta there that day, I never dreamed it'd be the last time I'd see her.",
+  "en": "I feel guilty as hell. Never thought it'd come to this... We parted on such lousy terms that day. Never dreamed that'd be the last time we'd talk.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -237,7 +237,7 @@
   "id": "12037@13860",
   "offset": 13860,
   "jp": "そう、そうだと思いたいのに…$nそれが出来ねえんだよ。フェリシアとの最後も、$n何か下らない事で口げんかした日だったのさ。$nあの時もそれが最後だとは考えられなかった。$nそれで…なんかな…",
-  "en": "Yeah, I wanna believe that... but I can't, dammit. Last time I saw Felicia, we got into a fight over somethin' stupid, too. Never dreamed that'd be the last time I'd see her, either. So... I dunno...",
+  "en": "Yeah, I wanna believe that... but I can't, dammit. Last time I talked to Felicia, we got into a fight over somethin' stupid, too. Never dreamed those'd be my last words to her, either. So... I dunno...",
   "box": "conversation",
   "status": "done",
   "max": 511

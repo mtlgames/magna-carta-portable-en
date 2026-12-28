@@ -67,7 +67,7 @@
   "id": "10824:8",
   "offset": 574,
   "jp": "ああ。お前を逮捕しろと言われた。$nだから、早く…",
-  "en": "Yeah. I was told to arrest you. So hurry and...",
+  "en": "Yeah. They told me to arrest you. So hurry up and...",
   "box": "message",
   "status": "done"
  },
@@ -99,7 +99,7 @@
   "id": "10824:12",
   "offset": 698,
   "jp": "カリンツ！　お前にはがっかりだ！$nアグレイアンの飼い犬だったのかよ！？",
-  "en": "Calintz! I'm damn disappointed in you! You were just Agreian's lapdog!?",
+  "en": "Calintz! I thought better of you! So you're just Agreian's lapdog!?",
   "box": "message",
   "status": "done"
  },
@@ -147,7 +147,7 @@
   "id": "10824:18",
   "offset": 1044,
   "jp": "見損なったわ、カリンツ！　$nリアンナ！　待って！",
-  "en": "I thought better of you, Calintz! Rianna! Wait!",
+  "en": "I was wrong about you, Calintz! Rianna! Wait!",
   "box": "message",
   "status": "done"
  },

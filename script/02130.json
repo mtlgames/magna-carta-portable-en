@@ -19,7 +19,7 @@
   "id": "2130:2",
   "offset": 132,
   "jp": "兵士の治療のため、アマバトから$n腕のいい巫者を送ったというのだが、$n到着がかなり遅れているのだ。$n森で化け物にでも出くわして、$nてこずっているのかもしれん。",
-  "en": "Amabat says it has sent a skilled Priest to treat our soldiers, but he is very late in arriving. He may have run into some beast in the woods and be having a hard time of it.",
+  "en": "Amabat says it sent some skilled Priests to treat our soldiers, but they're long overdue. They may have run into some beast in the woods that's giving them trouble.",
   "box": "message",
   "status": "done"
  },
@@ -35,7 +35,7 @@
   "id": "2130:4",
   "offset": 372,
   "jp": "では、レスターの森へ$n巫者をお迎えに行けばよろしいのでしょうか？",
-  "en": "Then you'd like us to go to Lester Woods and meet the Priest?",
+  "en": "Then you'd like us to go to Lester Woods and meet the Priests?",
   "box": "message",
   "status": "done"
  },

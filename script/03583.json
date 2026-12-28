@@ -30,7 +30,7 @@
   "id": "3583@1624",
   "offset": 1624,
   "jp": "どうせ成功させても、手柄は連合軍のものさ。",
-  "en": "Even if we pull it off, the Alliance is just gonna take the credit.",
+  "en": "Even if we succeed, the Alliance will take all the credit.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -93,7 +93,7 @@
   "id": "3583@5348",
   "offset": 5348,
   "jp": "さぁ…俺達には関係がないように感じるけどな。",
-  "en": "Who knows... It doesn't feel like it has much to do with us, though.",
+  "en": "Hard to say... I don't see what it has to do with us.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -192,7 +192,7 @@
   "id": "3583@11200",
   "offset": 11200,
   "jp": "何いってやがる！$n俺だって、紅の旋風の一員だっつー$n自覚くらいあるぜ。",
-  "en": "The hell are ya talkin' about!? Even I know I'm part of the Tears of Blood, dammit.",
+  "en": "The hell are ya talkin' about!? I know what it means to be one of the Tears of Blood, too, dammit!",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -201,7 +201,7 @@
   "id": "3583@11732",
   "offset": 11732,
   "jp": "へぇ～、ハレンさんにも、$n意外な一面があったんですね。",
-  "en": "Well, that's a surprise... I didn't know you had it in you, Haren-san.",
+  "en": "Well, that's a surprise... I didn't know you had such a thoughtful side, Haren-san.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -318,7 +318,7 @@
   "id": "3583@18648",
   "offset": 18648,
   "jp": "そうじゃない。大魔法は禁呪（きんじゅ）として、$nずっと封印されていたのよ。みんな、大魔法に$nどれほどの威力があるのかを知らないじゃない。",
-  "en": "That's not it. The great magic was a forbidden spell, sealed away all this time. None of us know just how powerful it really is, you know.",
+  "en": "That's not it. The great spell is a Forbidden Spell. It's been sealed away all this time. None of us even know how powerful it really is!",
   "box": "conversation",
   "status": "done",
   "max": 511

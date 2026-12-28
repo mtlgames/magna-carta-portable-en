@@ -131,7 +131,7 @@
   "id": "14903:16",
   "offset": 1728,
   "jp": "…そうですか、知りませんか。$n残念ですわ…他の方をあたります。$nありがとうございました。",
-  "en": "...I see, so you don't know him. That's a pity... I'll ask someone else. Thank you very much.",
+  "en": "...I see. You don't know him... I was hoping you might. I'll ask someone else. Thank you very much.",
   "box": "message",
   "status": "done"
  },

@@ -211,7 +211,7 @@
   "id": "13491:26",
   "offset": 3644,
   "jp": "周りのカンが減ってきたら、$n当然そのカンを使用する技のパワーも$n落ちてしまう。$nまあ、技も魔法もすべてカンの力を$n利用してるから、こればかりは仕方ない事だ。$n$nカンを使いすぎて完全に無くなったら、$nもうそのカンを使う技は出せなくなるから$n注意しろよ。",
-  "en": "When the Chi around you drops, naturally the skills that use it lose power too. Skills and magic all draw on the power of Chi, so there's no getting around that.$n$nBe careful. If you overuse a Chi until it's completely gone, you can't use its skills at all anymore.",
+  "en": "When the Chi around you drops, the skills that use it lose power too. Skills and magic all draw on Chi, so there's no getting around that.$n$nWatch yourself. If you use up all of one kind of Chi, you can't use skills that need it until it recovers.",
   "box": "message",
   "status": "done"
  },
@@ -499,7 +499,7 @@
   "id": "13491:62",
   "offset": 8254,
   "jp": "へえ…けっこうおいしい話ですね。",
-  "en": "Oh... That sounds like a pretty sweet deal.",
+  "en": "Oh... That sounds like quite an advantage, Captain.",
   "box": "message",
   "status": "done"
  },

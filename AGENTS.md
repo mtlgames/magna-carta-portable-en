@@ -8,6 +8,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/magna-carta-portable_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke --timeout 3600` (ends on the title menu)
 - Debug:    `python -X utf8 tools/debug/scenes.py` (cold-boot warp to every scene) and `tools/debug/textview.py T:ID` (any string in the game's box); `docs/re/debug.md`. Never ask the user for saves.
+- Text:     `python -X utf8 tools/batches.py` (help lists check, fix, fill, chapters) and `tools/review.py` (codex reviews of batches and chapters; `fixes` turns reports into fix files).
+- Graphics: `python -X utf8 tools/graphics.py check`; rebuild with `tools/gfx_textures.py`, `tools/gfx_movies.py`, `tools/gfx_crawls.py` (`docs/re/graphics.md`).
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; written in phase 9)
 - Clean:    `python -X utf8 tools/skill.py clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

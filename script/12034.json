@@ -111,7 +111,7 @@
   "id": "12034@6412",
   "offset": 6412,
   "jp": "それが隊長の仕事だっていうのか？",
-  "en": "You sayin' that's part of a captain's job?",
+  "en": "Are you saying that's part of a captain's job?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -120,7 +120,7 @@
   "id": "12034@6944",
   "offset": 6944,
   "jp": "そんな言い方おかしくない？　$n仕事だからって訳じゃないでしょう。$n$n外で戦う事だけが、紅の旋風の仕事だと思ったら、$n大間違いよ。",
-  "en": "Isn't that a strange way to put it? It isn't about whether it's his job.$n$nAnd if you think fighting out in the field is the only work the Tears of Blood does, you're very much mistaken.",
+  "en": "Is that any way to put it? Who said anything about duty?$n$nAnd if you think fighting out in the field is the only work the Tears of Blood does, you're very much mistaken.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -246,7 +246,7 @@
   "id": "12034@14392",
   "offset": 14392,
   "jp": "ハレンが俺の肩を持つなんて…何だか変。",
-  "en": "Haren, taking my side...? This feels strange.",
+  "en": "Haren's sticking up for me...? Well, there's a first.",
   "box": "conversation",
   "status": "done",
   "max": 511

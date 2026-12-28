@@ -11,7 +11,7 @@
   "id": "5684:1",
   "offset": 156,
   "jp": "誤解しないで。$nマヤ、手当てをお願い。",
-  "en": "Don't get the wrong idea. Maya, please, treat her.",
+  "en": "Don't get the wrong idea. Maya, would you take care of her?",
   "box": "message",
   "status": "done"
  },
@@ -19,7 +19,7 @@
   "id": "5684:2",
   "offset": 194,
   "jp": "無駄だ。もう死んだ。",
-  "en": "It's no use. She's already dead.",
+  "en": "It's too late. She's dead.",
   "box": "message",
   "status": "done"
  },

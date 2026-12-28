@@ -120,7 +120,7 @@
   "id": "16655@6944",
   "offset": 6944,
   "jp": "周辺のカンの量が少なければ少ないほど、$n技は弱くなります。そしてその技に該当するカンが$nなくなると、その技は使えないようになります。$nそうなると、もう仲間を頼るしかないですね。$n他のカンを使う技を持っている仲間が$n攻撃するしかないのですから。",
-  "en": "The less surrounding Chi there is, the weaker your skills become. And when the Chi a skill needs is gone, that skill can no longer be used.$n$nWhen that happens, all you can do is rely on your comrades. The attack must come from one who has skills that use a different Chi.",
+  "en": "The less surrounding Chi there is, the weaker your skills become. And when the Chi a skill needs is gone, you can no longer use that skill.$n$nIf you have no skills that use a different Chi, you'll have to rely on your comrades. Let someone who can draw on another kind of Chi attack instead.",
   "box": "conversation",
   "status": "done",
   "max": 511

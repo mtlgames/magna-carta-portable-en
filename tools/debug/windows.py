@@ -136,7 +136,7 @@ def world_help(ram, write):
 
 def tour(windows, state, stress=False):
     out = marker.OUT / ("stress/windows" if stress else "windows")
-    iso = marker.STRESS if stress else build.OUTPUT
+    iso = marker.STRESS if stress else build.MARKER
     run = psp.Run(psp.find_emu(None), str(iso), str(out), state=state, extra=warp.GPU)
     timer = threading.Timer(3600, run.p.kill)
     timer.start()

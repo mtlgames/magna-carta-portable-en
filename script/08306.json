@@ -59,7 +59,7 @@
   "id": "8306:7",
   "offset": 496,
   "jp": "またリースを渡そうって言うんなら…$n承知しないよ。",
-  "en": "If you're thinking of handing Reith over again... I won't stand for it.",
+  "en": "If I hear one more word about handing Reith over... I won't stand for it.",
   "box": "message",
   "status": "done"
  },
@@ -115,7 +115,7 @@
   "id": "8306:14",
   "offset": 984,
   "jp": "怒るのはいいけどさ…お客さんが来てるよ。",
-  "en": "You can be angry all you like, but... we've got company.",
+  "en": "You can get mad all you like, but... we've got company.",
   "box": "message",
   "status": "done"
  },
@@ -131,7 +131,7 @@
   "id": "8306:16",
   "offset": 1117,
   "jp": "何も考えないで、あたしについて来な！",
-  "en": "Don't think twice, hon! Just follow me!",
+  "en": "Don't stop to think, hon! Just follow me!",
   "box": "message",
   "status": "done"
  },

@@ -9,6 +9,7 @@ Run emulator jobs in the background. Finish one before rebuilding the same ISO.
     python -X utf8 tools/debug/marker_tour.py boot extra saves probes menus gallery field battle
     python -X utf8 tools/marker.py check
 
+The marker ISO is `work/qa/marker/marker.iso`; `build/` holds the English one.
 All paths below are under `work/qa/marker/`. The tour accepts individual steps. A step that loads states requires the
 same build as the step that made them. `boot` runs the 3600 s smoke and generates the cold states.
 `extra`, `saves`, `probes` and `menus` require `boot`. `battle` needs `field`. The shots are local, like the scene states.

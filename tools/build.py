@@ -14,6 +14,7 @@ import textbank
 ROOT = Path(__file__).resolve().parents[1]
 ISO = ROOT / "rom/Magna Carta Portable.iso"
 OUTPUT = ROOT / "build/magna-carta-portable_en.iso"
+MARKER = ROOT / "work/qa/marker/marker.iso"
 SHIP = "/PSP_GAME/USRDIR/SHIP.PPS"
 SHIP1 = "/PSP_GAME/USRDIR/SHIP1.PPS"
 PRELOADS = ("/PSP_GAME/USRDIR/CELFGM.LIX", "/PSP_GAME/USRDIR/CELFID.LIX")
@@ -104,7 +105,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     if args.marker:
         import marker
-        build(OUTPUT, marker.tables())
+        build(MARKER, marker.tables())
     elif args.identity:
         build(OUTPUT)
         verify_identity(ISO, OUTPUT)

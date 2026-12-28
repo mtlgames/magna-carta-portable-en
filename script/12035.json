@@ -192,7 +192,7 @@
   "id": "12035@11200",
   "offset": 11200,
   "jp": "でも…わたしは一緒にいたいの。",
-  "en": "But... I want us to stay together.",
+  "en": "But... I still want to be together.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -435,7 +435,7 @@
   "id": "12035@25564",
   "offset": 25564,
   "jp": "あ、じゃあ信じちゃいけないんですか？",
-  "en": "Oh, then is it wrong for me to trust you?",
+  "en": "Oh... Is it wrong to trust people, then?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -489,7 +489,7 @@
   "id": "12035@28756",
   "offset": 28756,
   "jp": "頼むから、そんな誤解されて$n当然な言葉遣いは止めとくれ。",
-  "en": "I'm begging you, stop saying things in a way that's bound to give people the wrong idea.",
+  "en": "For the love of... Can you quit saying things that way? You're just asking to be misunderstood!",
   "box": "conversation",
   "status": "done",
   "max": 511

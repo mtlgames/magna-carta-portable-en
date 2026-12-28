@@ -59,7 +59,7 @@
   "id": "13144:7",
   "offset": 704,
   "jp": "ラウルは、救援の光の事を警告していた。$n救援の光は精神を支配するそうだ。$n$nその力には、聖者ジョシュアでさえ、$n逆らえなかった…と。",
-  "en": "Raul gave me a warning about the Light of Salvation. He says it takes control of your mind.$n$nEven the saint, Joshua, couldn't resist its power...",
+  "en": "Raul warned me about the Light of Salvation. He says it takes control of your mind.$n$nEven Saint Joshua couldn't resist its power...",
   "box": "message",
   "status": "done"
  },
@@ -99,7 +99,7 @@
   "id": "13144:12",
   "offset": 956,
   "jp": "もしも、私が取り返しの付かない状態になったら……$nその時は君に頼む。すべてを終わらせてくれ。",
-  "en": "If I should ever pass the point of no return... then I leave it to you. Put an end to everything.",
+  "en": "If I ever reach the point of no return... I'm counting on you to be the one to put an end to it all.",
   "box": "message",
   "status": "done"
  },

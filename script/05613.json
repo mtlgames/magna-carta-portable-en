@@ -43,7 +43,7 @@
   "id": "5613:5",
   "offset": 426,
   "jp": "すでに、多くの魔法師と連合軍兵士が$n犠牲になったのですよ。$nもちろん、巫者や巫女達も。$nあの時、私が反対したのを覚えていますね？$n大魔法でヤソンロベンを攻撃するなど、$n愚かな選択でした。",
-  "en": "Many mages and Alliance soldiers have already been sacrificed. And priests and priestesses too, of course. You remember that I opposed it at the time, do you not? To attack Yason-Roven with great magic was a foolish choice.",
+  "en": "So many mages and Alliance soldiers have already lost their lives. Priests and priestesses too, of course. You remember that I opposed the attack, do you not? It was foolish to attack Yason-Roven with great magic.",
   "box": "message",
   "status": "done"
  },
@@ -59,7 +59,7 @@
   "id": "5613:7",
   "offset": 752,
   "jp": "アグレイアン、$nあなたが心配する気持ちはよくわかります。$n$nでも、あなたが私を守ろうとしている間も、$n多くの人々が危険にさらされているのですよ。",
-  "en": "Agreian, I understand very well how worried you are.$n$nBut even while you are trying to protect me, a great many people are being exposed to danger.",
+  "en": "Agreian, I understand how worried you are about me.$n$nBut even as you try to keep me safe, so many others are in danger.",
   "box": "message",
   "status": "done"
  },

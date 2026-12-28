@@ -11,7 +11,7 @@
   "id": "5630:1",
   "offset": 124,
   "jp": "やっとお出ましね、大巫女様ご一行。$n待ちくたびれて帰っちゃおうかと思ってたのよぉ。",
-  "en": "So you've finally shown yourselves, Grand Priestess and company. I was so tired of waiting, I was thinking of going hooome.",
+  "en": "Well, well. The Grand Priestess and her entourage, at last. I was beginning to think I might as well go home.",
   "box": "message",
   "status": "done"
  },
@@ -19,7 +19,7 @@
   "id": "5630:2",
   "offset": 206,
   "jp": "機密情報だったはずなのに…よくわかったわね。",
-  "en": "It was supposed to be classified information... How did you find out?",
+  "en": "But that was supposed to be a secret... How did you find out?",
   "box": "message",
   "status": "done"
  },

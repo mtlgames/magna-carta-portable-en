@@ -19,7 +19,7 @@ def run(*args):
 
 
 def play(name, route, field=1717, mode="field", start=None, every=60):
-    final, here = warp.warp(str(build.OUTPUT), str(OUT / name), field, mode=mode, route=route,
+    final, here = warp.warp(str(build.MARKER), str(OUT / name), field, mode=mode, route=route,
                             state=str(OUT / start) if start else None, shot_every=every,
                             state_out=str(OUT / (name + ".ppst")), timeout=3600)
     if here != field:
@@ -27,9 +27,9 @@ def play(name, route, field=1717, mode="field", start=None, every=60):
 
 
 def boot():
-    run("tools/skill.py", "emu.py", build.OUTPUT, "--out", OUT / "smoke", "--route",
+    run("tools/skill.py", "emu.py", build.MARKER, "--out", OUT / "smoke", "--route",
         "tools/routes/boot.txt", "--smoke", "--timeout", 3600)
-    run("tools/debug/scenes.py", "--iso", build.OUTPUT, "--out", BOOT, "--only", SCENES)
+    run("tools/debug/scenes.py", "--iso", build.MARKER, "--out", BOOT, "--only", SCENES)
 
 
 def gallery():
@@ -68,7 +68,7 @@ def extra():
 def saves():
     memstick = OUT / "save/memstick"
     shutil.copytree(BOOT / "saves/camp_save", memstick / "PSP/SAVEDATA", dirs_exist_ok=True)
-    run = warp.psp.Run(warp.psp.find_emu(None), str(build.OUTPUT), str(OUT / "save"),
+    run = warp.psp.Run(warp.psp.find_emu(None), str(build.MARKER), str(OUT / "save"),
                        state=str(BOOT / "camp.ppst"), extra=warp.GPU,
                        memstick=str(memstick))
     try:
@@ -88,7 +88,7 @@ if __name__ == "__main__":
              "gallery": gallery, "field": field, "battle": battle, "extra": extra, "saves": saves}
     parser.add_argument("steps", nargs="*", help="in order: " + ", ".join(steps))
     chosen = parser.parse_args().steps or steps
-    marker.verify(build.OUTPUT, marker.tables())
+    marker.verify(build.MARKER, marker.tables())
     for step in chosen:
         print(step, flush=True)
         steps[step]()

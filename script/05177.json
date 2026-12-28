@@ -48,7 +48,7 @@
   "id": "5177@2688",
   "offset": 2688,
   "jp": "俺達は任務にだけ注意を払ってればいい。",
-  "en": "All we need to pay attention to is our mission.",
+  "en": "Just focus on the mission.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -318,7 +318,7 @@
   "id": "5177@18648",
   "offset": 18648,
   "jp": "…………（ガマンして聞いてやる）",
-  "en": "...... (Puts up with it and listens)",
+  "en": "... (Forces himself to listen)",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -327,7 +327,7 @@
   "id": "5177@19180",
   "offset": 19180,
   "jp": "やっぱカリンツしかいないよ。$n俺の話をまじめに聞いてくれるのは。",
-  "en": "Calintz really is the only one for me. The only one who takes what I say seriously.",
+  "en": "I knew I could count on you, Calintz. You're the only one who takes what I say seriously.",
   "box": "conversation",
   "status": "done",
   "max": 511

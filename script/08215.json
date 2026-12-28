@@ -3,7 +3,7 @@
   "id": "8215:0",
   "offset": 164,
   "jp": "俺という人間について、$n誰よりも…自分がよく知っている。$n$nみんなに言われた通りだ。$n俺は愚かな存在だ。$nこんな俺が消えることを願うのなら…",
-  "en": "I know better than anyone... what kind of man I am.$n$nIt's just like they all said. I'm a fool. If what they want is for someone like me to disappear...",
+  "en": "I know better than anyone... what kind of man I am.$n$nThey were right about me. I'm a fool. If someone like me really should just disappear...",
   "box": "message",
   "status": "done"
  },
@@ -27,7 +27,7 @@
   "id": "8215:3",
   "offset": 322,
   "jp": "こんなことだろうと思った。$nカリンツは本当に目が離せないんだから。",
-  "en": "I thought as much. I really can't leave you alone for a minute, can I, Calintz?",
+  "en": "I had a feeling I'd find you like this. I really can't leave you alone for a minute, can I, Calintz?",
   "box": "message",
   "status": "done"
  },
@@ -67,7 +67,7 @@
   "id": "8215:8",
   "offset": 840,
   "jp": "きっとやり直せるよ。$n何もなかったように、真っ白なところから。",
-  "en": "I'm sure you can start over. From a clean white page, as if nothing had ever happened.",
+  "en": "I'm sure you can start over. Somewhere pure white... as if nothing had ever happened.",
   "box": "message",
   "status": "done"
  },

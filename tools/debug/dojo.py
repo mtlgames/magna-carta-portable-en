@@ -24,7 +24,7 @@ def party(ram):
 
 def main():
     out = marker.OUT / "practice"
-    run = psp.Run(psp.find_emu(None), str(build.OUTPUT), str(out),
+    run = psp.Run(psp.find_emu(None), str(build.MARKER), str(out),
                   state=str(marker.OUT / "dojo.ppst"), extra=warp.GPU)
     timer = threading.Timer(360, run.p.kill)
     timer.start()

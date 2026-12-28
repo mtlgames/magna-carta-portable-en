@@ -19,7 +19,7 @@
   "id": "2211:2",
   "offset": 274,
   "jp": "愚かな事を…傷つけるなと言ったはずだ。$nなぜ毒を使った？　俺が人間の女を追うのが、$nそんなに気に入らないか？",
-  "en": "What a foolish thing to do... I told you not to harm her. Why did you use poison? Does it displease you that much to see me go after a human woman?",
+  "en": "You fool... I told you not to hurt her. Why did you use poison? Does it bother you that much that I'm after a human woman?",
   "box": "message",
   "status": "done"
  },
@@ -75,7 +75,7 @@
   "id": "2211:9",
   "offset": 725,
   "jp": "捕まった捕虜達が拷問を受けて、$n情報を聞きだされた可能性もあるわ。",
-  "en": "They could have tortured the information out of our prisoners.",
+  "en": "They could have tortured the information out of our captured soldiers.",
   "box": "message",
   "status": "done"
  },
@@ -99,7 +99,7 @@
   "id": "2211:12",
   "offset": 1008,
   "jp": "スパイがいる。$n連合軍に情報を提供している者がいるのだ。$n早く見つけ出さなくてはならん。",
-  "en": "There is a spy. Someone is feeding information to the Alliance. We must find him, and quickly.",
+  "en": "There is a spy. Someone is feeding information to the Alliance. We must find out who it is, and quickly.",
   "box": "message",
   "status": "done"
  }

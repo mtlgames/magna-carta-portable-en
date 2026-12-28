@@ -39,7 +39,7 @@
   "id": "2106@656",
   "offset": 656,
   "jp": "「乱世大剣」は乱世を切り抜けられる硬い剣である。$nそして、その材料も全て硬いものでできている。$n$nそれを得るためには、アマバト街道、ラエデ山地、$n浮遊島などにいるモンスター達と$n戦わなければならん。",
-  "en": "The \"Greatsword of Turmoil\" is tough enough to see you through tough times. Its materials are all tough, too.$n$nTo get them, you must fight monsters on the Road to Amabat, Mt. Rhyde, the Floating Island and so on.",
+  "en": "The \"Chaos Greatsword\" is tough enough to see you through chaotic times. Its materials are all tough, too.$n$nTo get them, you must fight monsters on the Road to Amabat, Mt. Rhyde, the Floating Island and so on.",
   "box": "order",
   "status": "done",
   "max": 239
@@ -93,7 +93,7 @@
   "id": "2106@1776",
   "offset": 1776,
   "jp": "「風雲剣」を持つものは風や雲のように$n自由になれるそうな。でも直接見た事はない。$n材料を得るのが難しくてな…$nそれでも集める気があるのならば、$nアムロンドの森、レスター渓谷やオルボンの森などに$n行ってみな。",
-  "en": "They say whoever wields the \"Windcloud Sword\" is free as the wind and clouds. Never seen it, though. The materials are hard to get... If you still want them, try Amrond Woods, the Valley of Lester or Orbonne Woods.",
+  "en": "They say whoever wields the \"Stormcloud Sword\" is free as the wind and clouds. Never seen it, though. The materials are hard to get... If you still want them, try Amrond Woods, the Valley of Lester or Orbonne Woods.",
   "box": "order",
   "status": "done",
   "max": 239
@@ -120,7 +120,7 @@
   "id": "2106@2336",
   "offset": 2336,
   "jp": "「セイントロッド」こそ、魔法のための武器だろう。$nランカ山脈、アマバト大寺院の地下等に$n行ってみなさい。$nそこのモンスターと戦って勝てば、$n武器は君のものだ。",
-  "en": "The \"Saint Rod\" is just the weapon for a spellcaster. Try places such as Mt. Ranca and the basement of Amabat's Great Temple. Defeat the monsters there, and the weapon is yours.",
+  "en": "The \"Sacred Rod\" is just the weapon for a spellcaster. Try places such as Mt. Ranca and the basement of Amabat's Great Temple. Defeat the monsters there, and the weapon is yours.",
   "box": "order",
   "status": "done",
   "max": 239
@@ -174,7 +174,7 @@
   "id": "2106@3456",
   "offset": 3456,
   "jp": "「進化型ハンターボウ」を改造したより強力な弓だ。$nリッドの森や天の遺跡などのモンスターを$nよく見てみろ。$n弓は希少な武器なんで、ぜひ手に入れる事を$nお勧めするよ。",
-  "en": "It's a more powerful version of the \"Evolved Hunter Bow.\" Take a good look at the monsters in places like Lidd Woods and the Celestial Ruins. Bows are hard to come by, so I'd get my hands on this one if I were you.",
+  "en": "It's a more powerful version of the \"Neo Hunter Bow.\" Take a good look at the monsters in places like Lidd Woods and the Celestial Ruins. Bows are hard to come by, so I'd get my hands on this one if I were you.",
   "box": "order",
   "status": "done",
   "max": 239
@@ -255,7 +255,7 @@
   "id": "2106@5136",
   "offset": 5136,
   "jp": "「絶望のワンド」は相手に絶望を与える威力を$n持っています。$n$nプノセン図書館迷路、プノセン図書館、$nドレン遺跡などのモンスターから材料を$n得られます。",
-  "en": "The \"Wand of Despair\" has the power to bring despair to your foes.$n$nYou can get the materials from monsters in places such as Pnosen Maze, Pnosen Library and the Dren Ruins.",
+  "en": "The \"Despair Wand\" has the power to bring despair to your foes.$n$nYou can get the materials from monsters in places such as Pnosen Maze, Pnosen Library and the Dren Ruins.",
   "box": "order",
   "status": "done",
   "max": 239
@@ -309,7 +309,7 @@
   "id": "2106@6256",
   "offset": 6256,
   "jp": "「シルファの護り」は性能のいいアーマーだ。$n戦士ならぜひ着る価値のある防具だろう。$n$n浮遊島、火山地帯、雷の遺跡のモンスターから$n材料は入手できるぞ。では幸運を祈る。",
-  "en": "\"Sylpha's Protection\" is excellent armor. Any warrior would be glad to wear it.$n$nYou can get the materials from monsters on the Floating Island, in the Volcanic Area and in the Lightning Ruins. Good luck.",
+  "en": "\"Sylpha's Guard\" is excellent armor. Any warrior would be glad to wear it.$n$nYou can get the materials from monsters on the Floating Island, in the Volcanic Area and in the Lightning Ruins. Good luck.",
   "box": "order",
   "status": "done",
   "max": 239
@@ -363,7 +363,7 @@
   "id": "2106@7376",
   "offset": 7376,
   "jp": "「大巫女の法衣」は、高貴な心をお持ちの方の$nためにお作りする最上の防具です。$n$nエペンタードの地下通路やアセラの森、$n天の遺跡などのモンスターから$nその材料を得る事ができます。",
-  "en": "The \"Grand Priestess's Robe\" is the finest armor we make, reserved for those of noble heart.$n$nYou can obtain the materials from monsters in places such as Epentar's underground passage, Asera Woods and the Celestial Ruins.",
+  "en": "The \"Grand Priestess Robe\" is the finest armor we make, reserved for those of noble heart.$n$nYou can obtain the materials from monsters in places such as Epentar's underground passage, Asera Woods and the Celestial Ruins.",
   "box": "order",
   "status": "done",
   "max": 239

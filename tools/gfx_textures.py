@@ -455,13 +455,84 @@ def erase(rgb, x0, y0, x1, y1, threshold, grow):
     return np.where(mask[..., None] > 0, filled, rgb)
 
 
+# The feathers and the swirl that run behind the title's katakana line, traced on 29142_4927:
+# outline, then the clean patches of the same feather its colours come from (on 29142, on PIC1).
+FEATHERS = [
+    # lower left feather
+    ([(32.5, 83), (38, 83), (46, 84.5), (55, 86.5), (62, 89), (70, 92.5), (78, 96), (84, 99), (86, 103),
+      (66, 103), (60, 100.5), (55, 99), (49, 97.5), (45, 96), (41, 91.5), (36, 86.5)],
+     (78, 74, 86, 85), (389, 198, 395, 204)),  # its own clean part is too thin: same colours as next
+    # upper left feather, narrowing to its root
+    ([(69, 70), (96, 70), (90, 76), (87, 82), (86.3, 90), (87, 103), (80.5, 103), (80, 95), (77.5, 89),
+      (74.5, 82), (72, 76)],
+     (78, 74, 86, 85), (389, 198, 395, 204)),
+    # ring of the swirl around its white eye
+    ([(107, 83), (101, 82), (96, 83.5), (92.5, 86.5), (90.5, 91), (90.5, 96), (92, 103), (95, 103),
+      (93.5, 96), (93.5, 92), (95, 88.5), (98, 86), (102, 85), (107, 86)],
+     (96, 80, 108, 84), (400, 202, 410, 205)),
+    # long lower right feather
+    ([(106, 79), (115, 80), (125, 82), (133, 83.5), (140, 86.5), (145, 89), (150, 91.5), (156, 94.5), (162, 98),
+      (167, 101), (158, 101), (150, 99), (142, 96.5), (135, 94.5), (130, 92), (124, 89), (117, 86),
+      (108, 84)],
+     (110, 80, 140, 86), (410, 205, 418, 206)),
+    # its stem, curving down beside the swirl
+    ([(107, 84), (114, 85), (116.5, 90), (117.5, 96), (118, 103), (112.5, 103), (112.5, 96), (111, 90)],
+     (111, 87, 115, 100), (410, 205, 418, 206)),
+]
+
+
+def redraw_feathers(orig, rect, pic):
+    """Rebuild the strip `rect` as flat background plus the feathers, with no inpainting.
+
+    `pic` marks PIC1, the same logo at 0.63x over art, where the feathers have white outlines.
+    """
+    x0, y0, x1, y1 = rect
+    rgb = orig[..., :3].astype(np.float32)
+    rng = np.random.default_rng(0)
+    img = rgb.copy()
+    if pic:
+        for y in range(y0, y1):
+            img[y, x0:x1] = np.median(rgb[y, 452:459], axis=0)
+            left = rgb[y, 362:x0]  # the character's dress, left of the logo's gap
+            img[y, x0:377] = left[rng.integers(0, len(left), 377 - x0)]
+    else:
+        img[y0:y1, x0:x1] = 255
+    for outline, sample, pic_sample in FEATHERS:
+        points = np.array(outline, np.float32)
+        if pic:
+            points = (points - (33, 83)) * (0.632, 0.625) + (363, 204.5)
+        a0, b0, a1, b1 = pic_sample if pic else sample
+        colours = rgb[b0:b1, a0:a1].reshape(-1, 3)
+        colours = colours[colours.min(axis=1) < (225 if pic else 180)]  # leave the white around the feather out
+
+        def cover(thickness):
+            big = np.zeros((rgb.shape[0] * 8, rgb.shape[1] * 8), np.uint8)
+            pts = [np.rint(points * 8).astype(np.int32)]
+            cv2.fillPoly(big, pts, 255)
+            if thickness:
+                cv2.polylines(big, pts, True, 255, thickness)
+            return cv2.resize(big, rgb.shape[1::-1], interpolation=cv2.INTER_AREA)[..., None] / 255.0
+
+        if pic:
+            edge = cover(14)
+            img = img * (1 - edge) + 253 * edge
+        face = cover(0)
+        img = img * (1 - face) + colours[rng.integers(0, len(colours), img.shape[:2])] * face
+    out = orig[..., :3].copy()
+    out[y0:y1, x0:x1] = np.rint(img[y0:y1, x0:x1])
+    return out
+
+
 def logo(rows):
     for r in rows['logo']:
         texture = r['file'][0].isdigit()
         path = src(r['file']) if texture else DISC / r['file']
         orig = load(path)
-        threshold, grow = map(int, r['style'].split(','))
-        rgb = erase(np.ascontiguousarray(orig[..., :3]), *box(r), threshold, grow)
+        if r['style'] == 'feathers':
+            rgb = redraw_feathers(orig, box(r), not texture)
+        else:
+            threshold, grow = map(int, r['style'].split(','))
+            rgb = erase(np.ascontiguousarray(orig[..., :3]), *box(r), threshold, grow)
         if r['en']:  # the XMB icon has no "PORTABLE" of its own
             m = bitmap(r['en'], TINY).astype(np.uint8)
             x0, y0, x1, y1 = box(r)

@@ -49,8 +49,8 @@ def corrections(report):
         ids = re.findall(r"\d+[:@]\d+", re.split(r"\s[-–—]\s", head, maxsplit=1)[0])
         body = issue.split("\n## ")[0].split("\n### ")[0]
         text = re.findall(r"(?m)^\s*\*\*[^*\n]+:\*\*\s*([^`\n]+?)\s*$", body) or re.findall(r"`([^`]*)`", body)
-        if len(ids) == 1 and text and " " in text[-1].strip():
-            found[ids[0]] = " ".join(text[-1].split("\n")).strip().translate(ASCII)
+        if (len(ids) == 1 and text or len(text) == 1) and " " in text[-1].strip():  # one text for several ids: repeats
+            found |= dict.fromkeys(ids, " ".join(text[-1].split("\n")).strip().translate(ASCII))
         else:
             missing += ids
     return found, missing

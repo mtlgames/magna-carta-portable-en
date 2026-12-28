@@ -59,7 +59,7 @@
   "id": "11449:7",
   "offset": 484,
   "jp": "我々八英雄が…この俺が封印した、$n救援の光のせいで生じた災厄だ。",
-  "en": "This disaster came from the Light of Salvation, which we Eight Heroes... which I sealed away.",
+  "en": "The Light of Salvation that we Eight Heroes sealed away... that I sealed away... did this to them.",
   "box": "message",
   "status": "done"
  },
@@ -67,7 +67,7 @@
   "id": "11449:8",
   "offset": 548,
   "jp": "お前達が恋焦がれてる、$nマグナカルタが引き起こした奇跡の終末を…$nその目で目撃する気分はどうだ？",
-  "en": "How does it feel to see with your own eyes... how the miracle wrought by that Magna Carta you all long for ends?",
+  "en": "That Magna Carta you all want so badly... How does it feel to see with your own eyes what became of its miracle?",
   "box": "message",
   "status": "done"
  },
@@ -83,7 +83,7 @@
   "id": "11449:10",
   "offset": 746,
   "jp": "そんな人間達の醜い欲望のせいで、俺たち八英雄が$n一生をかけて隠したあのクソッタレどもが、$n世の中に流れ出てしまった。",
-  "en": "It's because of that ugly human greed that those damn things, the ones we Eight Heroes spent our whole lives hiding, have gotten out into the world.",
+  "en": "And thanks to that ugly human greed, those damn Fragments are loose in the world again. We Eight Heroes spent our whole lives hiding them.",
   "box": "message",
   "status": "done"
  },

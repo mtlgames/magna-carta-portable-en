@@ -19,7 +19,7 @@
   "id": "14377:2",
   "offset": 162,
   "jp": "でも、おかげで別の世界が$n見えるようになりました。$n$nまるで、過去の自分から$n脱皮したような感覚です。$n$nこの世に光があると、$n初めて気づいたような…",
-  "en": "But thanks to that, I can see a different world now.$n$nIt feels as if I've shed my old self like a skin.$n$nAs if I'd noticed for the first time that there is light in this world...",
+  "en": "But thanks to you, I see a different world now.$n$nIt's as if I've shed my old skin.$n$nAs if I'm seeing the light in this world for the first time...",
   "box": "message",
   "status": "done"
  },
@@ -43,7 +43,7 @@
   "id": "14377:5",
   "offset": 476,
   "jp": "でも、操り人形として生きてきた自分を$n許せなかっただけなんですね。$n$nヒューゴを憎む事で、みじめな自分を$n隠そうとしていたに過ぎません。",
-  "en": "But really, I just couldn't forgive myself for having lived as a puppet.$n$nBy hating Hugo, I was only trying to hide how miserable I was.",
+  "en": "But the truth is, I couldn't forgive myself for being a puppet all that time.$n$nI hid behind my hatred of Hugo so I wouldn't have to face how pathetic I was.",
   "box": "message",
   "status": "done"
  },
@@ -59,7 +59,7 @@
   "id": "14377:7",
   "offset": 726,
   "jp": "今、仲間達が危機におちいっています。$n俺はもう二度と、立ち止まる事はないでしょう。",
-  "en": "Right now, my comrades are in danger. I will never stand still again.",
+  "en": "My friends are in danger right now. I won't let anything stop me again.",
   "box": "message",
   "status": "done"
  },
@@ -67,7 +67,7 @@
   "id": "14377:8",
   "offset": 808,
   "jp": "それが、お前の悟りなのだな。",
-  "en": "So that is your enlightenment.",
+  "en": "So that is what you have come to understand.",
   "box": "message",
   "status": "done"
  },

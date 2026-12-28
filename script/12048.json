@@ -138,7 +138,7 @@
   "id": "12048@8008",
   "offset": 8008,
   "jp": "最後まで聞け。リースは無事だって事が$nわかってから救いに行けばいい。$n$nしかしいまは…あいつがどうなったか$nまったくわからない以上、$n下手に動かない方がいいと思うんだ。",
-  "en": "Hear me out. We can go save Reith once we know she's safe.$n$nBut right now... we have no idea what's happened to her, so I think it's better not to make any careless moves.",
+  "en": "Hear me out. Once we know Reith's safe, we can go get her.$n$nBut right now... we have no idea what's happened to her. We'd better not make a move until we know more.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -174,7 +174,7 @@
   "id": "12048@10136",
   "offset": 10136,
   "jp": "リースは無事だって事がわかってから、$n救いにいけばいい。いまは…$nあいつがどうなったか全くわからないから…",
-  "en": "We can go save Reith once we know she's safe. Right now... we have no idea what's happened to her...",
+  "en": "Once we know Reith's safe, we can go get her. Right now... we have no idea what's happened to her...",
   "box": "conversation",
   "status": "done",
   "max": 511

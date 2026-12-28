@@ -43,7 +43,7 @@
   "id": "8214:5",
   "offset": 464,
   "jp": "どうしてあなたのような人間のために、$n命を捨てたのかしら。$n$n私の大切なヤソンロベンを$n滅ぼそうとした敵なのに…$n$nいいえ、それは私のした事ではない。$nリースという不完全な自分の過ちだわ。",
-  "en": "Why did I throw away my life for a human like you, I wonder?$n$nYou tried to destroy my beloved Yason-Roven...$n$nNo, that was not my doing. That was Reith's mistake. She was only a part of who I am.",
+  "en": "Why did I throw away my life for a human like you, I wonder?$n$nYou were my enemy. You tried to destroy my beloved Yason-Roven...$n$nNo, that was not my doing. That was Reith's mistake. I was incomplete when I was Reith.",
   "box": "message",
   "status": "done"
  },
@@ -51,7 +51,7 @@
   "id": "8214:6",
   "offset": 652,
   "jp": "でなければ、こんなクズのために、$n自分を犠牲にするはずがない。",
-  "en": "Otherwise, I would never have sacrificed myself for scum like this.",
+  "en": "Otherwise, I would never have sacrificed myself for scum like you.",
   "box": "message",
   "status": "done"
  },
@@ -83,7 +83,7 @@
   "id": "8214:10",
   "offset": 868,
   "jp": "ふふ。$nやっぱりあなたは、私が愛したカリンツだわ。",
-  "en": "Hehe. You are the Calintz I loved after all.",
+  "en": "Heh... You really are the Calintz I loved, after all.",
   "box": "message",
   "status": "done"
  }

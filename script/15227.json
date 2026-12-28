@@ -220,7 +220,7 @@
   "id": "15227:27",
   "offset": 1811,
   "jp": "アグレイアン将軍は人間ではありません。",
-  "en": "General Agreian is no mere human.",
+  "en": "General Agreian is not human.",
   "box": "message",
   "status": "done"
  },
@@ -236,7 +236,7 @@
   "id": "15227:29",
   "offset": 1897,
   "jp": "それが我々にできる最大の恩返しです。",
-  "en": "That's the best we can do to repay him.",
+  "en": "There could be no greater way to repay him!",
   "box": "message",
   "status": "done"
  },

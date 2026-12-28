@@ -91,7 +91,7 @@
   "id": "1644:11",
   "offset": 860,
   "jp": "まあそうおっしゃらずに、受け取ってくださいよぉ。$nじゃないと本当に申し訳なくってぇ。",
-  "en": "Oh, now don't say that. Please, just take iiit. I'd feel simply awful if you didn't.",
+  "en": "Oh, come now, please take it. I'd feel just terrible if you didn't.",
   "box": "message",
   "status": "done"
  },
@@ -99,7 +99,7 @@
   "id": "1644:12",
   "offset": 944,
   "jp": "あんた、これからどこへ行くんだ？",
-  "en": "Where are you headed now?",
+  "en": "Where are you headed now, hon?",
   "box": "message",
   "status": "done"
  },

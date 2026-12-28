@@ -27,7 +27,7 @@
   "id": "6513:3",
   "offset": 282,
   "jp": "お忙しいとこ邪魔して悪いんだが、あの小包は？",
-  "en": "Sorry to bother you when you're busy, but what about that parcel?",
+  "en": "Sorry to bother you when you're busy, but, uh... I've got a parcel for you.",
   "box": "message",
   "status": "done"
  },
@@ -91,7 +91,7 @@
   "id": "6513:11",
   "offset": 717,
   "jp": "信じてくれ。お前を裏切った形に$nなってしまったが、それだけは誓える。$nテュルボのアジトを示した地図も入っている。$n詳しい事が知りたければ、ここを調べるといい。",
-  "en": "Believe me. I know I ended up betraying you, but I swear that everything I've written is true. I've also enclosed a map showing Turvo's hideout. If you want to know more, that's where you should look.",
+  "en": "Believe me. I know it must look like I betrayed you, but I swear everything I've written is true. I've also enclosed a map showing Turvo's hideout. If you want to know more, that's where you should look.",
   "box": "message",
   "status": "done"
  },

@@ -39,7 +39,7 @@
   "id": "3609@2156",
   "offset": 2156,
   "jp": "別にお前に手伝ってくれとは、言ってないぜ。",
-  "en": "I don't remember askin' you to help.",
+  "en": "I don't remember asking for your help.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -48,7 +48,7 @@
   "id": "3609@2688",
   "offset": 2688,
   "jp": "あっそ？$nじゃあ、ひとりでがんばるんだな。",
-  "en": "Oh, is that so? Then do your best all by your lonesome.",
+  "en": "Oh, yeah? Then have fun doin' it all by yourself.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -84,7 +84,7 @@
   "id": "3609@4816",
   "offset": 4816,
   "jp": "恩人に借りを返すのと興味があるのは別問題だろ？",
-  "en": "Repaying someone I owe and being interested in her are two different things.",
+  "en": "Paying back a debt and being interested in her are two different things.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -138,7 +138,7 @@
   "id": "3609@8008",
   "offset": 8008,
   "jp": "しばらく、連合軍を刺激するような行動は、$n慎んでほしいわ。",
-  "en": "I'd like you to refrain from doing anything to provoke the Alliance for a while.",
+  "en": "I'd like you to try not to antagonize the Alliance for a while, Calintz.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -435,7 +435,7 @@
   "id": "3609@25564",
   "offset": 25564,
   "jp": "…俺達をお前と一緒にしないでくれ。",
-  "en": "...Don't lump us in with you.",
+  "en": "...Don't lump the rest of us in with you.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -498,7 +498,7 @@
   "id": "3609@29288",
   "offset": 29288,
   "jp": "あの子は記憶を失った病人だ。",
-  "en": "She's a patient who's lost her memories.",
+  "en": "She's lost her memory. She needs help.",
   "box": "conversation",
   "status": "done",
   "max": 511

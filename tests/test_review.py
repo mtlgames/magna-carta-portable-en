@@ -18,6 +18,8 @@ REPORT = """### Issues
 `It's all thanks to the Fragment.`
 - **8127@40460** - labelled, asks `why`.
   **Suggested EN:** Are you getting along all right?
+- **5066:2, 14905:2** - the same line twice.
+  `He's still chasing skirts.`
 #### Minor
 - **12:3** - no suggestion here.
 ### Assessment
@@ -30,5 +32,6 @@ def test_corrections():
     assert found == {"1960:7": "Listen well, Mano.$n$nIt's how the world works...",
                      "3583@6412": "It ain't got a damn thing to do with us.",
                      "5682:18": "It's all thanks to the Fragment.",
-                     "8127@40460": "Are you getting along all right?"}
+                     "8127@40460": "Are you getting along all right?",
+                     "5066:2": "He's still chasing skirts.", "14905:2": "He's still chasing skirts."}
     assert missing == ["13489:0", "13489:1", "12:3"]

@@ -19,7 +19,7 @@
   "id": "14901:2",
   "offset": 732,
   "jp": "そういやたしか兄弟がいたはず。$nあれれ、双子だったかな？",
-  "en": "Come to think of it, I'm pretty sure he had a brother. Wait, were they twins?",
+  "en": "Come to think of it, I'm pretty sure he has a brother. Wait, are they twins?",
   "box": "message",
   "status": "done"
  },
@@ -43,7 +43,7 @@
   "id": "14901:5",
   "offset": 910,
   "jp": "でも、憎んだところで問題は解決しないのに…",
-  "en": "But hating them won't solve anything...",
+  "en": "But all that hatred won't solve anything...",
   "box": "message",
   "status": "done"
  },
@@ -171,7 +171,7 @@
   "id": "14901:21",
   "offset": 2042,
   "jp": "ワシはたまに思うんだ。$n光の園エモンこそが人間もヤソンも$n見習わなくてはいけない姿だと。",
-  "en": "Sometimes I think we could all learn a thing or two from Emon, Garden of Light. Humans and Yason alike, eh?",
+  "en": "Sometimes I think Emon, Garden of Light, is the very example we ought to follow. Humans and Yason alike, eh?",
   "box": "message",
   "status": "done"
  },

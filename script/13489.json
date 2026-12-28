@@ -195,7 +195,7 @@
   "id": "13489:24",
   "offset": 3856,
   "jp": "モンスターが使うカンと$n相応関係のカンを使って技を出しても、$nダメージはあまり大きくはならん。$n例えば、風のカンを使うモンスターに$n天のカンを使う技を出してもあまり効果がない、$nというわけだ。$nしかし、相反関係のカン、$nつまり風の相反である山か地のカンを使う技であれば$n一発でものすごいダメージを与えられるぞ。",
-  "en": "If you use a skill whose Chi is compatible with the monster's, it won't do much damage. For example, a skill that uses Celestial Chi won't have much effect on a monster that uses Wind Chi.$n$nBut if you use a skill with opposing Chi, which for Wind means Mountain or Earth, you can deal tremendous damage in a single blow!",
+  "en": "If you use a skill whose Chi is compatible with the monster's, it won't do much damage. For example, a skill that uses Celestial Chi won't have much effect on a monster that uses Wind Chi.$n$nBut use a skill with opposing Chi, like Earth against Wind, and you can deal tremendous damage in a single blow!",
   "box": "message",
   "status": "done"
  },

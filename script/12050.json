@@ -30,7 +30,7 @@
   "id": "12050@1624",
   "offset": 1624,
   "jp": "俺達が無謀なのは事実だが、だからって$nアグレイアンを放っておくわけにはいかないだろ。$n$nどうにかしなきゃなんないなら、$n逆にいまがチャンスなのかもしれない。",
-  "en": "Sure, we're reckless, but that don't mean we can just leave Agreian be.$n$nIf we gotta do somethin' about him anyway, maybe now's actually our chance.",
+  "en": "Sure, we're being reckless, but we can't just leave Agreian to his own devices, can we?$n$nIf we've got to do something about him anyway, maybe this is our chance.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -381,7 +381,7 @@
   "id": "12050@22372",
   "offset": 22372,
   "jp": "よし、よくやった。",
-  "en": "Good. Nicely done.",
+  "en": "Good. You fell for it.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -543,7 +543,7 @@
   "id": "12050@31948",
   "offset": 31948,
   "jp": "無駄だよ。俺もカリンツと同じ$n意見なんだけどさ。このお姫様はガンコでね。$n一度心に決めたら絶対に折れないぜ。",
-  "en": "It's no use. I'm of the same mind as you, Calintz, but this princess is a stubborn one. Once she's made up her mind, she'll never give in.",
+  "en": "It's no use. I agree with you, Calintz, but our little princess here is stubborn. Once she's made up her mind, there's no changing it.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -606,7 +606,7 @@
   "id": "12050@35672",
   "offset": 35672,
   "jp": "うらやましかった…$nわたしもホントは…いや、やめときましょう。$nすぎてしまった事ですもの。",
-  "en": "I was so jealous... The truth is, I wanted to... No, let's not. It's all in the past now, after all.",
+  "en": "I was so jealous... The truth is, I wanted to... No, never mind. It's all in the past now.",
   "box": "conversation",
   "status": "done",
   "max": 511

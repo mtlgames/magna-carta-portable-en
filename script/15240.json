@@ -3,7 +3,7 @@
   "id": "15240:0",
   "offset": 572,
   "jp": "人間？！　こんなとこに？",
-  "en": "Humans?! Here, of all places?",
+  "en": "Humans!? Here, of all places?",
   "box": "message",
   "status": "done"
  },
@@ -11,7 +11,7 @@
   "id": "15240:1",
   "offset": 596,
   "jp": "なぜだ？！",
-  "en": "But why?!",
+  "en": "But why!?",
   "box": "message",
   "status": "done"
  },
@@ -84,7 +84,7 @@
   "id": "15240:10",
   "offset": 811,
   "jp": "オマエ達は私達を滅ぼす気よね？！",
-  "en": "You mean to wipe us out, don't you?!",
+  "en": "You mean to wipe us out, don't you!?",
   "box": "message",
   "status": "done"
  },
@@ -92,7 +92,7 @@
   "id": "15240:11",
   "offset": 843,
   "jp": "早くしなさいよ！$nそうしたいんでしょ？！",
-  "en": "Then hurry up and do it! That's what you want, isn't it?!",
+  "en": "Then hurry up and do it! That's what you want, isn't it!?",
   "box": "message",
   "status": "done"
  },
@@ -188,7 +188,7 @@
   "id": "15240:19",
   "offset": 1295,
   "jp": "相手が流した血を気にする連中が$nいるかのう？",
-  "en": "Is there a soul alive who cares about the blood the other side has shed, eh?",
+  "en": "Does anyone ever spare a thought for how much blood the other side has lost, eh?",
   "box": "message",
   "status": "done"
  },

@@ -35,7 +35,7 @@
   "id": "1963:4",
   "offset": 330,
   "jp": "これくらいのモンスターも倒せないのか？",
-  "en": "You cannot even beat a monster like this?",
+  "en": "You can't even beat a monster like this?",
   "box": "message",
   "status": "done"
  },
@@ -91,7 +91,7 @@
   "id": "1963:11",
   "offset": 674,
   "jp": "左腕に…黒い蝶のような$nビンディがあるヤソンを探している。$n心当たりはないか？",
-  "en": "I'm looking for a Yason with a Vindhi on his left arm... one shaped like a black butterfly. Does that mean anything to you?",
+  "en": "I'm looking for a Yason with a Vindhi on his left arm, shaped like a black butterfly. Does that mean anything to you?",
   "box": "message",
   "status": "done"
  }

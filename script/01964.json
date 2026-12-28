@@ -11,7 +11,7 @@
   "id": "1964:1",
   "offset": 223,
   "jp": "そりゃねえぜ！$nやっとあいつを見つけたってのによぉ！",
-  "en": "The hell we are! I finally found her, dammit!",
+  "en": "The hell we are! I finally found the one I've been lookin' for, dammit!",
   "box": "message",
   "status": "done"
  },
@@ -27,7 +27,7 @@
   "id": "1964:3",
   "offset": 317,
   "jp": "へっ、笑えるな。$nあんな小娘のファミリアに…$nフェリシアが…!",
-  "en": "Heh, what a joke. Felicia got killed by... by some little brat's Familiar...!",
+  "en": "Heh... What a joke. Some little brat's Familiar... That's what killed... Felicia...!",
   "box": "message",
   "status": "done"
  },
@@ -52,7 +52,7 @@
   "id": "1964:6",
   "offset": 417,
   "jp": "俺ぁあいつを倒すまでは動かねぇぞ！$n行くならお前達だけで行くんだな！",
-  "en": "I ain't movin' an inch till I take her down! If ya wanna go, go on without me!",
+  "en": "I ain't movin' an inch till I settle the score! If ya wanna go, go on without me!",
   "box": "message",
   "status": "done"
  },
@@ -60,7 +60,7 @@
   "id": "1964:7",
   "offset": 485,
   "jp": "お前を見捨てるわけないだろ？$nここで一緒に死ぬ道を選ぶさ。 ",
-  "en": "You think I'd abandon you? Then I guess we'll die here together. ",
+  "en": "You think I'd abandon you? If you're staying, I'll stay and die with you. ",
   "box": "message",
   "status": "done"
  },
@@ -76,7 +76,7 @@
   "id": "1964:9",
   "offset": 554,
   "jp": "正体はわかったんだ。$n必ず、またチャンスはあるさ。",
-  "en": "Now we know who she is. There'll be another chance. I promise you.",
+  "en": "Now we know who we're after. There'll be another chance. I promise.",
   "box": "message",
   "status": "done"
  },

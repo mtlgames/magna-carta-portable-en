@@ -51,7 +51,7 @@
   "id": "14259:6",
   "offset": 598,
   "jp": "いつかお前にも、目を覚ます時が来るだろう。",
-  "en": "Someday the time will come when you open your eyes, too.",
+  "en": "Someday... you'll see the truth, too.",
   "box": "message",
   "status": "done"
  },
@@ -75,7 +75,7 @@
   "id": "14259:9",
   "offset": 680,
   "jp": "…カリンツ…あなたのそばへ行きたいのに…$n私、もう…",
-  "en": "...Calintz... I want to be there beside you... but I can't... anymore...",
+  "en": "...Calintz... I want to come to your side... but I... I can't...",
   "box": "message",
   "status": "done"
  },
@@ -123,7 +123,7 @@
   "id": "14259:15",
   "offset": 924,
   "jp": "姉さんより前から、カリンツを見てたのよ。$n最後だから…これだけは伝えたかった。$nわたし、ずっと…カリンツの事…",
-  "en": "I noticed you long before my sister did, Calintz. This is my last chance... and I wanted you to know that. All this time, Calintz, I've...",
+  "en": "I'd been watching you since before my sister ever noticed you, Calintz. This is my last chance... and I wanted you to know that. All this time, Calintz, I've...",
   "box": "message",
   "status": "done"
  },
@@ -139,7 +139,7 @@
   "id": "14259:17",
   "offset": 1042,
   "jp": "やだ…もう…口まで…",
-  "en": "No... Now I can barely... move my lips...",
+  "en": "No... It's reached... my lips...",
   "box": "message",
   "status": "done"
  },

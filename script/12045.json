@@ -111,7 +111,7 @@
   "id": "12045@6412",
   "offset": 6412,
   "jp": "闇のヤソンの見かけは人間と酷似してる。$n人間を装って暮らしてるから俺達が$n気付いてないだけかもな。$nアスタルもそうやってリアンナを騙してたし。",
-  "en": "The Dark Yason look damn near the same as humans. Maybe he's been livin' among us, passin' for human, and we just ain't noticed. That's how Astal had Rianna fooled, too.",
+  "en": "The Dark Yason look almost exactly like humans. Maybe he's living among us, passing for human, and we just haven't noticed. That's how Astal fooled Rianna, too.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -138,7 +138,7 @@
   "id": "12045@8008",
   "offset": 8008,
   "jp": "カリンツ、あなたの仇討ちをするのもいいけど、$nいまは目の前の事態を片付けるのが先よ。$nあんまり感情にとらわれて行動しちゃダメ。",
-  "en": "Calintz, taking your revenge is all very well, but the first thing to do is deal with what's right in front of us. You mustn't let your feelings carry you away, you know.",
+  "en": "Calintz, I know you want revenge, but let's deal with what's in front of us first. Don't let your feelings get the better of you, all right?",
   "box": "conversation",
   "status": "done",
   "max": 511

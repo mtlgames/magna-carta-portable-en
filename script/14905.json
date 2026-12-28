@@ -19,7 +19,7 @@
   "id": "14905:2",
   "offset": 650,
   "jp": "だがな、あいかわらず女グセの悪さは健在だ。$nまぁ、ちょっとおかしな人だよ。",
-  "en": "Mind you, he's as bad with the ladies as he ever was. Well, he's a bit of an odd one.",
+  "en": "Mind you, he's still chasing skirts, same as ever. Well, he's a bit of an odd one.",
   "box": "message",
   "status": "done"
  },
@@ -99,7 +99,7 @@
   "id": "14905:12",
   "offset": 1472,
   "jp": "ちょっと、聞いたかい？$nそれがさ、療養中だったアミラ女王が$n復帰したんですってよ…",
-  "en": "Say, have you heard? Queen Amila was recovering from her injuries, but now they say she's back...",
+  "en": "Say, have you heard? They say Queen Amila's back after taking some time to recover...",
   "box": "message",
   "status": "done"
  },
@@ -139,7 +139,7 @@
   "id": "14905:35",
   "offset": 1830,
   "jp": "聞いた話によれば、あそこは図書館じゃなくて$n博物館なんですって。ワナと呪いの博物館。$n$nこの世に存在する、すべてのワナと呪いの魔法を$n経験できるっていうけど…",
-  "en": "From what I've heard, it isn't a library, it's a museum. A museum of traps and curses.$n$nThey say you can experience every trap and curse that exists in this world there, but...",
+  "en": "From what I've heard, it isn't a library. It's a museum. A museum of traps and curses.$n$nThey say you can experience every trap and curse in the world firsthand...",
   "box": "message",
   "status": "done"
  },

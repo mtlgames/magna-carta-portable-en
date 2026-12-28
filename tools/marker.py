@@ -243,7 +243,7 @@ def check(widths):
                     continue
                 en = expand(name, en, budgets, widths)
             print(row["id"], name, drawn(row["jp"]), en, sep="\t", file=f)
-            if set(en.replace(r"\n", "")) - (widths.keys() - set("$|\\")):
+            if set(en.replace(r"\n", "")) - (widths.keys() - set("$|\\")) - fit.WIDE.keys():
                 problems.append(row["id"] + " uses a reserved or unsupported glyph")
                 continue
             if not en or name not in budgets:
@@ -251,10 +251,10 @@ def check(widths):
             if len(en.replace(r"\n", "$n")) > row.get("max", 65535):
                 problems.append(row["id"] + " exceeds storage limit")
             px, lines, chars = budgets[name]
-            if not fits(en, (px, 999 if name in fit.PAGED else lines, chars), widths):
+            if not fits(en, (px, 999 if name in fit.PAGED else lines, chars), widths | fit.WIDE):
                 problems.append(row["id"] + " over budget in " + name)
     with (OUT / "widths.tsv").open("w", encoding="utf-8") as f:
-        for ch, width in widths.items():
+        for ch, width in (widths | fit.WIDE).items():
             print(ch, width, sep="\t", file=f)
     print(f"{len(counts)} groups, {len(counts.keys() - budgets.keys())} unmeasured", flush=True)
     ret = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "boxes.py",
@@ -288,6 +288,6 @@ if __name__ == "__main__":
         build.build(STRESS, expected)
         verify(STRESS, expected)
     else:
-        widths = verify(build.OUTPUT, tables())
+        widths = verify(build.MARKER, tables())
         if action == "check":
             sys.exit(check(widths))

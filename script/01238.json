@@ -453,7 +453,7 @@
   "id": "1238@11972",
   "offset": 11972,
   "jp": "探査巫女の服を入手しました。",
-  "en": "Seeker Priestess Outfit obtained.",
+  "en": "Seeker's Outfit obtained.",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -462,7 +462,7 @@
   "id": "1238@12232",
   "offset": 12232,
   "jp": "超ゴージャスな服を入手しました。",
-  "en": "Super Gorgeous Outfit obtained.",
+  "en": "Super Posh Outfit obtained.",
   "box": "ui",
   "status": "done",
   "max": 127

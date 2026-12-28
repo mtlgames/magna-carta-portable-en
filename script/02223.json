@@ -35,7 +35,7 @@
   "id": "2223:4",
   "offset": 252,
   "jp": "連合軍の機密情報を持ち帰ろうとしているんだ。$nレスターの時のように、ヤソンロベンに戻る余裕を$n与えてはならない。 ",
-  "en": "They're trying to take Alliance secrets back with them. We must not give them a chance to return to Yason-Roven as we did at Lester. ",
+  "en": "They're trying to take Alliance secrets back with them. Remember what happened at Lester. We must not give them a chance to return to Yason-Roven. ",
   "box": "message",
   "status": "done"
  },

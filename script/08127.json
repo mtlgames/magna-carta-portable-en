@@ -147,7 +147,7 @@
   "id": "8127@8540",
   "offset": 8540,
   "jp": "怖気づいたというわけではないのだろう？",
-  "en": "You're not telling me you've lost your nerve, are you?",
+  "en": "Don't tell me you've got cold feet.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -228,7 +228,7 @@
   "id": "8127@13328",
   "offset": 13328,
   "jp": "ヒューゴは、信じられる奴だよ。",
-  "en": "Hugo is someone we can trust.",
+  "en": "I trust Hugo.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -381,7 +381,7 @@
   "id": "8127@22372",
   "offset": 22372,
   "jp": "しかも、$n「自分は弱いです」って全身で主張しているような$n奴らから言われたら腹が立つよな。",
-  "en": "And it really pisses ya off when the guys sayin' it have \"I'm weak\" written all over 'em.",
+  "en": "And it really pisses ya off when the guys bad-mouthin' us have \"I'm weak\" written all over 'em.",
   "box": "conversation",
   "status": "done",
   "max": 511

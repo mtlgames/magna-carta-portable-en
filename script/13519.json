@@ -35,7 +35,7 @@
   "id": "13519:4",
   "offset": 424,
   "jp": "その時は『厄払い』をしてもらえば済む事でしょ。$nそれに少し時間が経てば効果は消えてしまうわ。$nそうね戦闘数回分くらいの時間かしら。$nあと占いは経験値以外にも色々なところで$n影響を与えるから、出来る限り吉以上で$nずっと維持しておきたいわね。",
-  "en": "If that happens, you can simply have a 'Purification' done. Besides, the effect wears off after a little while. Let me see... after a few battles or so, I'd say.$n$nFortunes affect all sorts of things besides experience points, too, so it's best to keep yours at Good Luck or better whenever you can.",
+  "en": "If you get a bad fortune, you can simply have a 'Purification' done. Besides, the effect wears off after a little while. Let me see... after a few battles or so, I'd say.$n$nFortunes affect all sorts of things besides experience points, too, so it's best to keep yours at Good Luck or better whenever you can.",
   "box": "message",
   "status": "done"
  },
