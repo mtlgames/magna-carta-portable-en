@@ -52,8 +52,9 @@ movies: the table above), pixels changed outside a box, and movies made from oth
 keyframe groups that change and pads them to the old size, so a movie keeps its length and place on the disc.
 Outputs hold original art and are not committed.
 
-For the insert (phase 7): write each texture into every copy of the picture (`work/gfx/utx/index.tsv`; key 29143 repeats
-the HUD atlas) and map its colours back to the texture's own palette, which holds all of them.
+`tools/gfx_insert.py` (run by `tools/build.py`) writes each texture into every copy of the picture
+(`work/gfx/utx/index.tsv`, 118 packages), keeping the index of every unchanged pixel, and puts the disc pictures and
+same-size movies in place. `tools/isocheck.py` proves nothing else on the disc changed.
 
 ## Not covered
 

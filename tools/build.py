@@ -1,15 +1,21 @@
 """Rebuild Magna Carta Portable from the verified UMD."""
 import argparse
 import hashlib
+import sys
 from collections import Counter
 from pathlib import Path
 
 import check_rom
 import eboot
+import gfx_insert
 import iso9660
 import msg
 import smpf
 import textbank
+from skill import SKILL
+
+sys.path.append(str(Path(SKILL) / "scripts"))
+import sfo
 
 ROOT = Path(__file__).resolve().parents[1]
 ISO = ROOT / "rom/Magna Carta Portable.iso"
@@ -19,12 +25,14 @@ SHIP = "/PSP_GAME/USRDIR/SHIP.PPS"
 SHIP1 = "/PSP_GAME/USRDIR/SHIP1.PPS"
 PRELOADS = ("/PSP_GAME/USRDIR/CELFGM.LIX", "/PSP_GAME/USRDIR/CELFID.LIX")
 EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
+PARAM = "/PSP_GAME/PARAM.SFO"
 # The final zlib stream runs beyond the entry on the original disc (index -> key).
 TRUNCATED = {25: 81, 192: 700, 318: 1120, 7694: 14720}
 
 
-def rebuild_ship(f, base, tables=None):
+def rebuild_ship(f, base, tables=None, textures=None):
     counts = Counter()
+    textures = textures or {}
 
     def rebuild_entry(i, key, data):
         if i in TRUNCATED:
@@ -34,6 +42,11 @@ def rebuild_ship(f, base, tables=None):
             return data
         if data[8:10] == b"\x78\x01":
             counts["packages"] += 1
+            if i in textures:
+                counts["textures"] += len(textures[i])
+                if key == 65532:
+                    raise ValueError("a redrawn texture shares the text bundle")
+                return gfx_insert.patch_package(data, textures[i])
             if tables is not None:
                 if key == 65532:
                     return smpf.deflate(textbank.rebuild_bundle(smpf.inflate(data), tables))
@@ -50,13 +63,16 @@ def rebuild_ship(f, base, tables=None):
         return data
 
     archive = smpf.repack(f, base, rebuild_entry)
-    if counts != dict(packages=6139, tables=710, truncated=4, raw=2665):
+    want = dict(packages=6139, tables=710, truncated=4, raw=2665)
+    if textures:
+        want["textures"] = sum(map(len, textures.values()))
+    if counts != want:
         raise ValueError(f"unexpected SHIP inventory: {counts}")
     print(f"SHIP and SHIP1: {sum(counts.values())} entries each, {dict(counts)}", flush=True)
     return archive
 
 
-def build(output, tables=None):
+def build(output, tables=None, gfx=False):
     check_rom.check()
     with ISO.open("rb") as f:
         files = {path: (lba * 2048, size) for path, lba, size, _ in iso9660.listing(f)}
@@ -67,7 +83,7 @@ def build(output, tables=None):
             return f.read(size)
 
         # Both SHIP paths contain the same archive. The whole-image comparison tests both copies.
-        ship = rebuild_ship(f, files[SHIP][0], tables)
+        ship = rebuild_ship(f, files[SHIP][0], tables, gfx_insert.textures() if gfx else None)
         replacements = {SHIP: ship, SHIP1: ship,
                         EBOOT: read(EBOOT) if tables is None else eboot.patch(read(EBOOT))}
         for path in PRELOADS:
@@ -75,6 +91,9 @@ def build(output, tables=None):
             if tables is not None:
                 blob = textbank.rebuild_bundle(blob, tables, Path(path).name)
             replacements[path] = smpf.deflate(blob)
+        if gfx:
+            replacements.update(gfx_insert.disc_files(files))
+            replacements[PARAM] = sfo.set_str(read(PARAM), "TITLE", "Magna Carta Portable")
     output.parent.mkdir(parents=True, exist_ok=True)
     iso9660.patch(ISO, output, replacements)
     print(f"Built {output}", flush=True)
@@ -111,4 +130,4 @@ if __name__ == "__main__":
         verify_identity(ISO, OUTPUT)
     else:
         import insert
-        build(OUTPUT, insert.tables())
+        build(OUTPUT, insert.tables(), gfx=True)

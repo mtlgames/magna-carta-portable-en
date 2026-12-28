@@ -2,8 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check. Phase 6 passed on 2026-12-28, and again after each
-  of its two failed reviews was fixed.
+- **Phase:** 8. QA in the emulator. Phase 7 passed on 2026-12-29; phase 6 on 2026-12-28.
 - **Text:** all 13,885 rows are English in `script/`. codex reviewed every batch (`work/review/`) and all 21 chapters in
   story order (`work/qa/story/`). The third read (corrected speaker tags) gave 155 corrections; codex then rechecked
   every edited chapter and says ok to all 21 on today's text. `docs/polish.md` has nothing open.
@@ -14,18 +13,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`tools/review.py gate` compares the text each review read with today's).
 - **Build:** `python -X utf8 tools/build.py` writes the English text into the ISO (`tools/insert.py`), patches the EBOOT's
   24-character line break (`tools/eboot.py`) and wraps in pixels (`tools/fit.py`). It does **not** insert graphics yet.
-  Title smoke passed on the first English build. The camp screens and the intro dialogue looked right in `work/qa/en1/`.
-  The ISO was not built again after the corrections of the phase 6 review.
-- **Graphics:** English versions of every surveyed texture, disc image and movie are made, not inserted. How to rebuild
-  and insert them: "Redraws" in `docs/re/graphics.md`. `python -X utf8 tools/graphics.py check` proves they are there
-  and made from the lines the tables hold now. Subtitles are 19 px, each up for a second or more (D19).
-- **Next (phase 7):**
-  1. Insert the graphics in `tools/build.py`: textures into every copy, three disc images, movies (same size, in place).
-  2. Move the clip of the style name in the battle HUD from 87 to 93 px or more: Gekisho Shinzan, Yakumo Dengeki, Ranka Shoretsu.
-  3. Camp screen: stat labels touch their bars; see if the bars or labels can move, then use fuller words (D11).
-  4. `PARAM.SFO` title; `romdiff`/allowed-range check for the ISO; identity build again after the `build.py` changes.
-  5. `python -X utf8 tools/marker.py check` against a fresh marker ISO: groups `character.npc`, `camp.friendship` and
-     `camp.element` are new in `docs/boxes.tsv`.
+  The build also inserts the graphics and sets the `PARAM.SFO` title. `python -X utf8 tools/check.py insert` (phase 7,
+  passed 2026-12-29) builds both ISOs and checks disc writes, box widths, lint, tests and the title boot.
+- **Graphics:** every surveyed texture, disc image and movie is in the build ("Redraws" in `docs/re/graphics.md`),
+  not yet looked at in the game. Subtitles are 19 px, each up for a second or more (D19).
+- **Open bug (cosmetic):** in the battle HUD Gekisho Shinzan, Yakumo Dengeki and Ranka Shoretsu lose part of the last
+  letter; the panel cuts at x253 and the label's code was not found (D27).
+- **Next (phase 8):** QA tour with the debug tool, contact sheets, `work/qa/manifest.tsv` and codex visual-QA verdicts;
+  zoomed cold-boot shot of every graphics row; stress saves; `textcover.py`.
 - **Check in phase 8:** where `camp.friendship` is drawn; the money-loss and dojo style messages (1255@3132, 1249@5992: no
   caller found, so their joins are inferred; the other joined messages are read from the bytecode, "Joined messages" in
   `docs/re/text.md`);
