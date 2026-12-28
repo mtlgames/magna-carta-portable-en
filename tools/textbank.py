@@ -25,6 +25,22 @@ LAYOUTS = {
 }
 KOREAN = {218, 356, 358, 443}
 CELF_ONLY = {460, 466, 468, 1643}
+# The two inline StringConst operands in MrtsFieldMapWindow.WorldMapRun.
+# A virtual table concatenates just their NUL-terminated payloads, never the opcodes.
+MAP_BUTTONS = 99999
+MAP_OFFSETS = {"CELFGM.LIX": 2784686, "CELFID.LIX": 2828496}
+
+
+def map_buttons(blob, name):
+    first = MAP_OFFSETS[name]
+    second = first + 36
+    for pos, size in ((first, 4), (second, 6)):
+        if (blob[pos - 1:pos] != b"\x1f" or b"\0" in blob[pos:pos+size]
+                or blob[pos+size:pos+size+6] != b"\0\x1e\0\0\x80\xbf"):
+            raise ValueError("unexpected WorldMapRun button operand")
+    return blob[first:first+5] + blob[second:second+7]
+
+
 CELF_SHARED = {682, 953, 1238, 1239, 1240, 1249, 1255, 2381, 2788, 3591, 6460, 6461, 9962, 11012}
 MEMBER = re.compile(rb"\.\.\\\w+\\(\d{8})\.\w{3}\x00")
 
@@ -90,8 +106,12 @@ class Field:
         return value.ljust(self.size, b"\0")
 
 
-def fields(data):
+def fields(data, key=None):
     """All fields in file order, including empty slots. Non-text entries yield nothing."""
+    if key == MAP_BUTTONS:
+        yield Field(0, 5, "map.answer")
+        yield Field(5, 7, "map.answer")
+        return
     strings = msg.parse(data)
     if strings is not None:
         if len(dict(strings)) != len(strings) or msg.build(strings) != data:
@@ -125,17 +145,20 @@ def rebuild(key, data, values):
     """Rebuild a text table from id -> encoded bytes. An unspecified field keeps its original."""
     strings = []
     out = bytearray(data)
-    for field in fields(data):
+    for field in fields(data, key):
         label = field.label(key)
         value = values.get(label, field.read(data))
         if field.ident is not None:
             strings.append((field.ident, value))
         else:
+            if key == MAP_BUTTONS:
+                # The VM reads to the first NUL. Padding after it would execute as instructions.
+                value = value.center(field.size - 1, b" ")
             out[field.offset:field.offset + field.size] = field.pack(value)
     return msg.build(strings) if strings else bytes(out)
 
 
-def rebuild_bundle(blob, tables):
+def rebuild_bundle(blob, tables, name=None):
     """Patch every embedded copy without changing unrelated members or their offsets."""
     out = bytearray(blob)
     for key, start, end in members(blob):
@@ -143,4 +166,12 @@ def rebuild_bundle(blob, tables):
         if len(table) != end - start:
             raise ValueError(f"member {key} changed size")
         out[start:end] = table
+    if name in MAP_OFFSETS and MAP_BUTTONS in tables:
+        map_buttons(blob, name)
+        first = MAP_OFFSETS[name]
+        pair = tables[MAP_BUTTONS]
+        out[first:first+5] = pair[:5]
+        out[first+36:first+43] = pair[5:]
+        if len(out) != len(blob) or map_buttons(out, name) != pair:
+            raise ValueError("invalid WorldMapRun button sizes")
     return bytes(out)

@@ -70,7 +70,7 @@ def build(output, tables=None):
         for path in PRELOADS:
             blob = smpf.inflate(read(path))
             if tables is not None:
-                blob = textbank.rebuild_bundle(blob, tables)
+                blob = textbank.rebuild_bundle(blob, tables, Path(path).name)
             replacements[path] = smpf.deflate(blob)
     output.parent.mkdir(parents=True, exist_ok=True)
     iso9660.patch(ISO, output, replacements)

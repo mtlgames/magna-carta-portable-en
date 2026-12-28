@@ -13,84 +13,91 @@ import textbank
 ROOT = extract.SCRIPT.parent
 OUT = ROOT / "work/qa/marker"
 STRESS = OUT / "stress.iso"
+FORMAT = re.compile(r"%\d*[ds]")
+# Both the monster pane and the status biography cut long entries on the third line.
+DISPLAY_BYTES = {"monster.index_detail": 58, "profile.ui": 58}
 
 # Menu layouts vary within a single UI table. Keep unclassified fields visible to boxes.py.
-CAMP = {
-    "camp.stat": (39792, 40052, 40312, 40572),
-    "camp.lead": (54352,),
-    "camp.header": (39272, 39532),
-    "camp.money": (53572,),
-    "camp.prompt": (54872, 55132, 55392, 55652),
-    "camp.equipslot": (41352, 41612, 41872),
-    "camp.list": (2872, 41092, 44472),
-    "camp.sort": (10412,),
-    "camp.info": (3652, 3912, 4172, 4692),
-    "camp.config": (49412, 49672, 10672),
-    "camp.back": (9372,),
-    "camp.ok": (9632,),
-    "camp.save": (61892,),
-    "camp.switch": (9892, 12752),
-    "inn.action": (42912, 43172, 43432, 43692),
-    "inn.title": (42652,),
-    "map.link": range(44732, 46293, 260),
-    "save.summary": (28872,),
-}
 UI = {682: "fortune", 1238: "smith", 1239: "shop", 1240: "camp", 1249: "gym", 1255: "field",
       2380: "gift", 2381: "quiz", 2382: "reply", 2459: "styles", 2788: "battle", 2789: "skills",
       2792: "names", 9962: "road", 11012: "travel", 14107: "profile"}
 BOOK = {6460: "charm", 6461: "monster", 29090: "gallery"}
-BUTTONS = {682: (272, 532, 792, 1052, 1312, 1572, 5732),
-           1238: (272, 532, 792, 5992),
-           1239: (1572, 1832, 2092, 4172, 4432, 6512, 6772),
-           1249: (12, 272, 532, 792)}
+
+# Main column of each .tui, indexed from zero (offset = 12 + 260 * ordinal).
+# Keep even the sample strings with no known caller within the real widget's budget.
+WIDGETS = {
+    682: {
+        "fortune.action": [1, 2, 3, 4, 5, 6, 22], "fortune.who": [8, 10],
+        "store.title": [0], "fortune.reading": [9, 13, 14, *range(23, 29), 33],
+        "field.prompt": [7, 11, 12, 15, 16, 29, 30], "charm.index": [17, 19],
+        "charm.index_detail": [18, 20], "fortune.ui_detail": [21], "shop.list": [31, 32],
+    },
+    1238: {
+        "smith.action": [1, 2, 3, 23], "smith.unit": [21],
+        "store.title": [0], "smith.prompt": [4, 5, 7, *range(39, 52), *range(53, 61)],
+        "order": [6, *range(28, 39)], "item": [8],
+        "smith.header": [9, 10, 11, 12, 16, 17, 20, 24, 25, 26],
+        "camp.stat": [13, 14, 15], "shop.key": [18, 19], "shop.answer": [22],
+        "smith.ui_detail": [27], "shop.list": [52], "smith.sign": [61, 62],
+    },
+    1239: {
+        "shop.key": [1, 2], "shop.action": [6, 7, 8, 16, 17, 25, 26], "shop.note": [9],
+        "shop.qty": [11, 29, 30], "shop.answer": [21, 22], "shop.list": [24],
+        "shop.scroll": [0, 3, 4, 28, 31, 32, 33], "store.title": [5, 15], "shop.offer": [10, 18],
+        "shop.prompt": [12, 13, 14, 19, 23, 27], "shop.compare": [20],
+    },
+    1240: {
+        "camp.tab": range(6), "location": [6, 21, 22, 202, 203, 204],
+        "camp.list": [*range(7, 14), 25, 32, 33, 34, 158, 169, 171, 210],
+        "camp.info": range(14, 19), "monster.index": [23, 24], "style": range(27, 32),
+        "camp.switch": [35, 38, 39, 49, 71], "camp.config": [*range(41, 48), *range(190, 198)],
+        "camp.back": [36], "camp.ok": [37], "camp.sort": [40], "camp.save": [238],
+        "camp.equipslot": [159, 160, 161], "camp.money": [206], "camp.lead": [209],
+        "field.dialogue": [48, 162], "field.rest": [200], "map.link": range(172, 179),
+        "camp.stat": [*range(57, 63), *range(73, 81), *range(153, 157), 208],
+        "inn.title": [164], "inn.action": [64, 65, 147, 165, 166, 167, 168, 170, 199, 216],
+        "save.system": [*range(91, 108), 112, *range(114, 141), 239, 240],
+        "save.title": [108], "save.summary": [111], "save.party": [113], "field.answer": [109, 110],
+        "camp.header": [142, 151, 152], "camp.prompt": [144, 145, 163, 211, 212, 213, 214],
+        "style.suffix": [68, 69, 157, 198], "profile.ui": range(179, 190),
+        "battle.escape": [205, *range(218, 238)],
+        "field.prompt": [19, 20, 56, 63, 66, 67, 70, 72, *range(81, 91), 141, 143,
+                         146, 148, 149, 150, 201, 207, 215, 217],
+    },
+    1249: {
+        "dojo": [4], "gym.action": [0, 1, 2, 3, 5, 6, 7, 8, 9, 25], "gym.ui_detail": [10],
+        "gym.cost": [*range(11, 25), 26],
+    },
+    1255: {
+        "field.menu": [3, 4, 7], "shop.key": [5, 6],
+        "field.answer": [1, 2], "field.prompt": [8, 9, 10, 11, 19, 20],
+        "field.fragment": [0, 12, 13, *range(21, 35)],
+    },
+    2380: {"camp.prompt": [0], "camp.list": [1], "gift.sample": range(2, 7),
+           "field.fragment": [7, 8]},
+    2381: {"quiz.question": [0], "quiz.choice": [1, 2, 3], "map.prompt": [4], "field.prompt": [5]},
+    2788: {"battle.button": range(4), "camp.list": [8], "battle.notice": [10, 11, 12, 19],
+           "field.menu": [9, 13, 14], "battle.escape": [15, 16, 17, 18, *range(20, 27)]},
+}
+ALIASES = {2459: "style", 2789: "ability", 2792: "character"}
 
 
 def group(key, row):
     role = row["box"]
-    if row["offset"] in BUTTONS.get(key, ()):
-        return UI[key] + ".action"
-    if key == 1239 and row["offset"] in (272, 532):
-        return "shop.key"
-    if key == 1239 and row["offset"] in (5472, 5732):
-        return "shop.answer"
-    if key == 1239 and row["offset"] == 2352:
-        return "shop.note"
-    if key == 1239 and row["offset"] in (2872, 7552, 7812):
-        return "shop.qty"
-    if key == 1239 and row["offset"] in (7292, 8072):
-        return "shop.scroll"
-    if key == 1239 and row["offset"] == 6252:
-        return "shop.list"
-    if key == 1238 and row["offset"] in (2612, 4432, 5212, 6252, 6512, 6772):
-        return "smith.header"
-    if key == 1238 and row["offset"] == 5472:
-        return "smith.unit"
-    if key == 682 and row["offset"] in (2092, 2612):
-        return "fortune.who"
-    if key == 1255 and row["offset"] in (272, 532):
-        return "field.answer"
-    if key == 1255 and row["offset"] == 2872:
-        return "field.prompt"
-    if key == 2381 and row["offset"] in (272, 532, 792):
-        return "quiz.choice"
-    if key == 2788 and row["offset"] == 2352:
-        return "field.menu"
-    if key == 2788 and row["offset"] in (12, 272, 532, 792):
-        return "battle.button"
-    if key == 2788 and row["offset"] in (5472, 5732):
-        return "battle.escape"
-    if key == 1249 and row["offset"] == 3132:
-        return "gym.cost"
-    if key == 1240 and row["offset"] == 52012:
-        return "field.rest"
-    if key == 11463 and role == "message":
+    if role == "ui":
+        if key in ALIASES:
+            return ALIASES[key]
+        for widget, indices in WIDGETS.get(key, {}).items():
+            if row["offset"] // 260 in indices:
+                return widget
+    if role == "message":
+        if key == 1944:
+            return "message"
+        if key == 11463 and row["id"].split(":")[1] in {"1", "2", "5", "6"}:
+            return "quiz.choice"
         return "field.dialogue"
-    if key == 1240:
-        if role == "ui_detail":
-            return "camp.prompt"
-        for name, offsets in CAMP.items():
-            if row["offset"] in offsets:
-                return name
+    if key == 1240 and role == "ui_detail":
+        return "camp.prompt"
     if role in ("ui", "ui_detail"):
         return UI[key] + "." + role
     if role in ("index", "index_detail"):
@@ -105,7 +112,9 @@ def rows():
                 yield int(path.stem), row
 
 
-def tag(i):
+def tag(i, row=None):
+    if row and row["box"] == "map.answer":
+        return "[MY]" if row["offset"] == 0 else "[MN]"
     digits = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
     if not 0 <= i < 36 ** 3:
         raise ValueError(i)
@@ -113,9 +122,11 @@ def tag(i):
 
 
 def probe(i, row):
-    prefix = tag(i)
+    prefix = tag(i, row)
+    if row["box"] == "map.answer":
+        return prefix
     if "%" in row["jp"]:
-        return prefix + " ".join(re.findall(r"%\d*[ds]", row["jp"]))
+        return prefix + " ".join(FORMAT.findall(row["jp"]))
     length = dict(message=48, item=22, item_detail=33, character=10, location=16,
                   index=20, index_detail=28, ability=18, style=20, style_detail=32,
                   ui_detail=36, ui=6).get(row["box"], 30)
@@ -129,7 +140,8 @@ def limits():
         for line in f:
             if line.strip() and not line.startswith("#"):
                 name, mode, px, shot, note, lines, chars = line.rstrip().split("\t")
-                if name in result or mode != "px" or not note:
+                if (name in result or mode != "px" or not note or int(px) <= 0
+                        or int(lines) <= 0 or int(chars) < 0):
                     raise ValueError(line)
                 result[name] = int(px), int(lines), int(chars)
     return result
@@ -145,6 +157,13 @@ def stress(i, key, row, widths, budgets):
     limit, lines, chars = budgets[name]
     if name == "smith.unit":
         return "1Ui"  # Unique short form of [19U], 7 + 8 + 3 px.
+    if name == "smith.sign":
+        return "+" if row["offset"] == 15872 else "-"
+    if name == "map.answer":
+        return probe(i, row)
+    if name in DISPLAY_BYTES:
+        cells = (DISPLAY_BYTES[name] - 2 * (lines - 1)) // lines
+        return "$n".join(tag(i) + "M" * (cells - 6) + str(n + 1) for n in range(lines))
     line = font.fill(tag(i), limit, widths)
     if (chars and len(line) > chars) or len("$n".join([line] * lines)) > row.get("max", 65535):
         line = font.fill(tag(i) + "M" * ((limit - font.pixels(tag(i), widths) - 10) // 10), limit, widths)
@@ -165,8 +184,8 @@ def tables(stress_test=False):
             value = stress(i, key, row, widths, budgets) if stress_test else probe(i, row)
             values[row["id"]] = value.encode("ascii")
             keys.add(key)
-            print(tag(i), row["id"], group(key, row), value, sep="\t", file=f)
-    if len(values) != 13883:
+            print(tag(i, row), row["id"], group(key, row), value, sep="\t", file=f)
+    if len(values) != 13885:
         raise ValueError("marker inventory changed")
     print(f"{len(values)} markers in {len(keys)} tables")
     return {key: textbank.rebuild(key, raw[key], values) for key in keys}
@@ -185,25 +204,52 @@ def drawn(text):
     return re.sub(r"\$D\d\d|\[09\]", "", text).replace("$n", r"\n")
 
 
+def expand(name, text, budgets, widths):
+    """Measure the two PSP save formats with a filled name and wide numeric values."""
+    if name == "save.summary":
+        values = (font.fill("", budgets["location"][0], widths), 999, 59, 59, 2147483647)
+    elif name == "save.party":
+        values = (font.fill("", budgets["character"][0], widths), 99, 9999, 9999)
+    else:
+        return text
+    return text % values
+
+
+def fits(text, budget, widths):
+    px, lines, chars = budget
+    parts = text.split(r"\n")
+    return len(parts) <= lines and all(font.pixels(part, widths) <= px
+                                       and (not chars or len(part) <= chars) for part in parts)
+
+
 def check(widths):
     budgets = limits()
     problems = []
     counts = {}
     with (OUT / "text.tsv").open("w", encoding="utf-8") as f:
-        for key, row in rows():
+        for i, (key, row) in enumerate(rows()):
             name = group(key, row)
             counts[name] = counts.get(name, 0) + 1
+            if name in budgets:
+                sample = stress(i, key, row, widths, budgets)
+                if (len(sample) > min(row.get("max", 65535), DISPLAY_BYTES.get(name, 65535))
+                        or not fits(drawn(sample), budgets[name], widths)):
+                    problems.append(row["id"] + " invalid stress probe for " + name)
             en = drawn(row["en"])
+            if en and "%" in row["jp"]:
+                if FORMAT.findall(en) != FORMAT.findall(row["jp"]) or "%" in FORMAT.sub("", en):
+                    problems.append(row["id"] + " changed format arguments")
+                    continue
+                en = expand(name, en, budgets, widths)
             print(row["id"], name, drawn(row["jp"]), en, sep="\t", file=f)
             if set(en.replace(r"\n", "")) - (widths.keys() - set("$|\\")):
                 problems.append(row["id"] + " uses a reserved or unsupported glyph")
                 continue
             if not en or name not in budgets:
                 continue
-            px, lines, chars = budgets[name]
-            parts = en.split(r"\n")
-            if len(parts) > lines or any(font.pixels(s, widths) > px or (chars and len(s) > chars)
-                                         for s in parts):
+            if len(row["en"]) > min(row.get("max", 65535), DISPLAY_BYTES.get(name, 65535)):
+                problems.append(row["id"] + " exceeds storage limit")
+            if not fits(en, budgets[name], widths):
                 problems.append(row["id"] + " over budget in " + name)
     with (OUT / "widths.tsv").open("w", encoding="utf-8") as f:
         for ch, width in widths.items():
@@ -212,12 +258,18 @@ def check(widths):
     ret = subprocess.run([sys.executable, "-X", "utf8", "tools/skill.py", "boxes.py",
                           str(OUT / "text.tsv"), "docs/boxes.tsv"], cwd=ROOT)
     try:
+        from PIL import Image
+        for shot in ("smoke/final.png", "proof/more1.png", "stress/dialogue.png"):
+            with Image.open(OUT / shot) as image:
+                if image.size != (480, 272):
+                    problems.append(f"unexpected PSP frame size for {shot}")
+                image.verify()
         sys.path.insert(0, str(ROOT / "tools/debug"))
         import measure
         if measure.measure() != {ch: w for ch, w in widths.items() if ch != "$"}:
             problems.append("glyph torture render does not match the NormalFont advances")
     except (OSError, ValueError, IndexError) as exc:
-        problems.append(f"missing or invalid glyph proof: {exc}")
+        problems.append(f"missing or invalid emulator proof: {exc}")
     if budgets.keys() - counts.keys():
         problems.append(f"unknown box rows: {sorted(budgets.keys() - counts.keys())}")
     for problem in problems[:20]:

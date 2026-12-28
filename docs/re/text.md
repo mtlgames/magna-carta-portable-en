@@ -8,9 +8,10 @@ original ISO hash, decodes the tables again, checks the committed source fields,
 `jp` string and compares the rebuilt tables and bundle contents byte for byte. It permits edits to
 `en`, notes and box assignments. The original offset always points into the uncompressed table.
 
-Verified totals are 991 populated tables, 14,823 rows and 715,060 string bytes excluding fixed padding.
+Verified totals including the phase 5 map operands are 992 populated tables, 14,825 rows and
+715,070 string bytes excluding fixed padding.
 Keep repeated lines separate by ID. The two occurrences of a line can have different speakers or boxes.
-Translation is pending on 13,883 rows. The remaining 940 have `status: data`. These preserve ASCII
+Translation is pending on 13,885 rows. The remaining 940 have `status: data`. These preserve ASCII
 (including English, numbers, spaces and question-mark placeholders), empty messages and two test pools.
 Check placeholders for visibility during marker QA. Japanese punctuation-only strings are included.
 
@@ -35,7 +36,7 @@ all pointers and lengths in record order. All pools match exactly, with no alias
 
 ## Fixed records — verified by layout, padding and roundtrip
 
-11,343 slots, of which 6,796 are filled. Empty slots must be all zero and get no translation row.
+11,345 slots, of which 6,798 are filled. Empty slots must be all zero and get no translation row.
 This includes the entirety of the text fields in 3419 and 16863. Fixed IDs use key and decimal offset,
 e.g. `953@12`. `max` is the field size minus one byte for the NUL. Treat it as a storage ceiling.
 Pixel widths and which slots are actually drawn still need in-game checks.
@@ -71,6 +72,14 @@ That bundle contains a second copy of 953. Both CELF files contain copies of 682
 1240, 1249, 1255, 2381, 2788, 3591, 6460, 6461, 9962 and 11012, plus the four preload-only tables
 460, 466, 468 and 1643. Each set must match the canonical source. Use `textbank.rebuild` for individual
 tables and `textbank.rebuild_bundle` on inflated 65532 and both inflated CELFs.
+
+Virtual table 99999 contains two inline StringConst operands in MrtsFieldMapWindow.WorldMapRun.
+These have no SHIP key. Concatenate the two NUL-terminated payloads for extraction. The first begins at
+2784686 in inflated CELFGM and 2828496 in CELFID. The second begins 36 bytes later. The preceding
+opcode is 1F, the next instruction is a float constant -1. The operands take exactly four and six bytes
+before the NUL. `textbank.rebuild` pads short translations with spaces inside the string, since the
+VM would interpret any padding after the NUL as instructions. Always pass the preload basename
+to `rebuild_bundle`. Both files are checked against the same virtual table.
 
 The phase 4 survey also searched unpacked packages, available portions of truncated entries, preloads
 and the decrypted ELF for kana runs, names from 2792 and embedded file paths. Name hits led to the item

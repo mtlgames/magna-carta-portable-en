@@ -1,5 +1,6 @@
 """Generate phase 5 proof shots from the marker ISO. Run in the background."""
 import argparse
+import shutil
 import subprocess
 import sys
 
@@ -58,10 +59,33 @@ def menus():
     run("tools/debug/measure.py", *measure.SUBMENUS)
 
 
+def extra():
+    windows.tour(["flight", "travel", "road", "destination", "hint", "reading", "quiz",
+                  "battle_notice", "shop_prompt", "save_system", "fragment", "gift_sample",
+                  "pages", "portrait_pages"], str(BOOT / "camp.ppst"))
+
+
+def saves():
+    memstick = OUT / "save/memstick"
+    shutil.copytree(BOOT / "saves/camp_save", memstick / "PSP/SAVEDATA", dirs_exist_ok=True)
+    run = warp.psp.Run(warp.psp.find_emu(None), str(build.OUTPUT), str(OUT / "save"),
+                       state=str(BOOT / "camp.ppst"), extra=warp.GPU,
+                       memstick=str(memstick))
+    try:
+        run.ws.s.settimeout(300)
+        for frame, key in [(6, "start"), (230, ""), (236, "triangle"), (370, "")]:
+            run.press({key} if key else set())
+            run.run_to(frame)
+            if not key:
+                run.shot(f"slot{frame}.png")
+    finally:
+        run.close()
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     steps = {"boot": boot, "probes": lambda: run("tools/debug/measure.py"), "menus": menus,
-             "gallery": gallery, "field": field, "battle": battle}
+             "gallery": gallery, "field": field, "battle": battle, "extra": extra, "saves": saves}
     parser.add_argument("steps", nargs="*", help="in order: " + ", ".join(steps))
     chosen = parser.parse_args().steps or steps
     marker.verify(build.OUTPUT, marker.tables())

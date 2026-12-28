@@ -1,8 +1,8 @@
 # group	wrap	line_max	shot	note	lines	max_chars (0 = pixel limit only)
-message	px	240	work/qa/marker/proof/ruler.png	Intro subtitles x20 y202 stride 20. 24 characters even with narrow glyphs.	3	24
+message	px	240	work/qa/marker/proof/ruler.png	Intro subtitles x20 y202 stride 20. Three rows per page. See more1.png for rows 4-6.	3	24
 character	px	75	work/qa/marker/boot/battle.png	Field HUD x23..97 above HP bar. Also camp and status.	1	0
 location	px	94	work/qa/marker/proof/map.png	Map node x268..365 with two pixels inset. Also camp and save.	1	0
-item	px	120	work/qa/marker/proof/battle_use.png	Selected item x129 before HUD edge x253. Camp equipment allows 136.	1	0
+item	px	106	work/qa/marker/stress/windows/upgrade_detail.png	Upgrade material x296 before count x416. Leave room for two digits. Battle allows 120.	1	0
 item_detail	px	435	work/qa/marker/boot/camp_items.png	Help strip x23..457.	1	0
 style	px	84	work/qa/marker/combat/final.png	HUD x166 before edge x253. The marker overflows here. Camp status allows 144.	1	0
 style_detail	px	435	work/qa/marker/proof/styles.png	Help strip x23..457.	1	0
@@ -10,18 +10,18 @@ ability	px	120	work/qa/marker/proof/styles.png	Skill x30 before input icons x154
 camp.prompt	px	435	work/qa/marker/boot/camp.png	Help strip x23..457.	1	0
 camp.header	px	194	work/qa/marker/boot/camp.png	Formation columns x29 and x255.	1	0
 camp.money	px	120	work/qa/marker/boot/camp.png	x38 before amount and currency x166..230.	1	0
-camp.stat	px	32	work/qa/marker/boot/camp_equip.png	Left label x25 before value x59.	1	0
+camp.stat	px	29	work/qa/marker/stress/windows/upgrade_detail.png	Stat label x292 before upgrade sign x324. Camp value starts at x59 after label x25.	1	0
 camp.lead	px	43	work/qa/marker/boot/camp_style.png	x86 before leadership value x131.	1	0
 camp.equipslot	px	32	work/qa/marker/boot/camp_equip.png	x261 before divider x295.	1	0
 camp.list	px	122	work/qa/marker/boot/camp_items.png	List header x261 before sort icon x394.	1	0
 camp.info	px	154	work/qa/marker/boot/camp_info.png	Centered in x49..214.	1	0
 camp.config	px	124	work/qa/marker/boot/camp_config.png	Centered in x37..171.	1	0
 camp.back	px	30	work/qa/marker/boot/camp.png	x35 before circle icon x66.	1	0
-camp.ok	px	32	work/qa/marker/boot/camp_items.png	x85 before L icon x117.	1	0
+camp.ok	px	23	work/qa/marker/stress/windows/flight_confirm.png	Map legend x455 before screen edge x480. Camp items allow 32.	1	0
 camp.save	px	56	work/qa/marker/boot/camp.png	Start legend x411 to right margin.	1	0
 camp.switch	px	184	work/qa/marker/boot/camp_items.png	Page legend x188 before Start area x380.	1	0
 map.link	px	80	work/qa/marker/proof/map.png	Exit labels centered on x45 x186 x390. Left label must stay clear of x0.	1	0
-profile.ui	px	184	work/qa/marker/proof/status.png	Status bio x265..448 y141..243.	5	0
+profile.ui	px	184	work/qa/marker/stress/windows/profile.png	Status bio x265..448 y141..243. Limit all five rows together to 58 bytes including breaks.	5	24
 inn.action	px	124	work/qa/marker/windows/camp.png	Centered in x56..191.	1	0
 inn.title	px	190	work/qa/marker/windows/camp.png	Title strip x30..220.	1	0
 field.menu	px	124	work/qa/marker/boot/battle.png	Triangle legend x111.	1	0
@@ -47,7 +47,7 @@ reply.ui	px	180	work/qa/marker/windows/choices.png	Second response centered at x
 charm.index	px	186	work/qa/marker/proof/charm_detail.png	x249..438. Same layout at x28 in combine.png.	1	0
 charm.index_detail	px	168	work/qa/marker/proof/charm_detail.png	x249 y196. Wrap after 24 letters on the ruler string.	3	24
 monster.index	px	178	work/qa/marker/windows/monster.png	x38 before scrollbar at x221. Also header x257.	1	0
-monster.index_detail	px	168	work/qa/marker/windows/monster.png	x257 y182 before x455. 24 letters then a forced break.	4	24
+monster.index_detail	px	168	work/qa/marker/stress/windows/monster.png	x257 y182 before x455. Limit the four rows together to 58 bytes including breaks.	4	24
 gallery.index_detail	px	318	work/qa/marker/gallery/f002520.png	x100 before counter x431. Same ID in full-screen viewer f002880.png.	1	0
 npc	px	240	work/qa/marker/windows/npc.png	No portrait x52 y38. Two-line test in SetChatText.	2	24
 conversation	px	240	work/qa/marker/windows/conversation.png	Portrait x143 y30 and y46. Arrow x443.	2	24
@@ -67,3 +67,27 @@ gym.cost	px	320	work/qa/marker/practice/f000526.png	Centered offer in x18..461. 
 battle.button	px	124	work/qa/marker/combat/final.png	Centered in x41..176.	1	0
 battle.ui_detail	px	435	work/qa/marker/combat/final.png	Help strip x23..457.	1	0
 battle.escape	px	180	work/qa/marker/proof/flee.png	Left-aligned notification x7 under the elements.	1	0
+store.title	px	214	work/qa/marker/windows/fortune.png	Store title x41. Same region as the gym title to the left of the money icon.	1	0
+fortune.reading	px	240	work/qa/marker/windows/reading.png	Reading in the no-portrait chat panel. x52 before arrow x443.	2	24
+smith.prompt	px	380	work/qa/marker/proof/order_accept.png	Single centered line inside x18..461. Clear of circle x443.	1	0
+smith.sign	px	7	work/qa/marker/proof/upgrade.png	Sign between old and new values. [1AZ] overprints the next column. One plus or minus.	1	1
+shop.offer	px	168	work/qa/marker/windows/shop.png	Specials panel below [1BD] x252..434. Two rows like the original offers.	2	24
+shop.prompt	px	380	work/qa/marker/windows/shop_prompt.png	Centered store confirmation x18..461. Allow for the circle on notices.	1	0
+shop.compare	px	184	work/qa/marker/proof/upgrade.png	Compare legend after shoulder buttons starts at x247.	1	0
+camp.tab	px	60	work/qa/marker/boot/camp.png	Tab centers 69 pixels apart. Normal tabs use textures. Apply the same limit to the text copies.	1	0
+style.suffix	px	90	work/qa/marker/proof/styles.png	Skill header x34..226 after style up to 84 px. Include separator in suffix.	1	0
+save.system	px	380	work/qa/marker/windows/save_system.png	In-game fallback notices in the x18..461 banner. PSP also supplies its own messages.	1	0
+save.title	px	180	work/qa/marker/save/slot230.png	Save metadata TITLE next to slot icon x180 above horizontal rule. Larger firmware font.	1	0
+save.summary	px	255	work/qa/marker/save/slot230.png	Firmware summary x175..470 below date. Allow for larger digits in location, time and amount.	1	0
+save.party	px	250	work/qa/marker/save/slot230.png	SAVEDATA_DETAIL x175..470 below summary. Includes character, level and both HP values.	1	0
+field.fragment	px	96	work/qa/marker/windows/fragment.png	Part of centered notice. Reserve space for character, style and second fragment.	1	0
+location_detail	px	435	work/qa/marker/stress/windows/flight.png	Map help strip x23..457. Long marker truncated after brown. Stay under 60 characters.	1	59
+hint	px	240	work/qa/marker/windows/hint.png	QuestPlotText shares SetChatText with the order body. Two lines per page.	2	24
+gift.sample	px	240	work/qa/marker/windows/gift_sample.png	Legacy sample in the portrait window x143 y30 and y46.	2	24
+quiz.question	px	240	work/qa/marker/windows/quiz.png	Portrait question before showing the response list.	2	24
+map.prompt	px	276	work/qa/marker/windows/flight_confirm.png	Centered WorldMapRun message with 94 pixels reserved for selected destination.	1	0
+map.answer	px	118	work/qa/marker/windows/flight_confirm.png	WorldMapRun buttons centered inside x171..300. Inline strings limited to 4 and 6 bytes.	1	0
+battle.notice	px	380	work/qa/marker/windows/battle_notice.png	Centered ShowMessageBox banner x18..461 with space for circle.	1	0
+road.ui	px	180	work/qa/marker/windows/road.png	Sign text in the centered banner. Also keep inside the narrower destination list.	1	0
+travel.ui	px	90	work/qa/marker/windows/travel.png	Travel fee prompt. Two fragments plus 94 px destination and up to 10 digits inside 380 px.	1	0
+gallery.index	px	318	work/qa/marker/gallery/f002520.png	Alternate caption field. Use the same width as the visible second caption x100..418.	1	0

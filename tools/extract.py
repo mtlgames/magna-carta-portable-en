@@ -59,6 +59,10 @@ def read_tables(iso):
             f.seek(pos)
             bundles[Path(path).name] = smpf.inflate(f.read(size))
     for name, blob in bundles.items():
+        if name in tb.MAP_OFFSETS:
+            pair = tb.map_buttons(blob, name)
+            if raw.setdefault(tb.MAP_BUTTONS, pair) != pair:
+                raise ValueError("map buttons differ between preloads")
         seen = []
         for key, start, end in tb.members(blob):
             seen.append(key)
@@ -111,7 +115,7 @@ def inventory(key, data, lang, totals):
     rows = []
     covered = bytearray(len(data))
     last = 0
-    for field in tb.fields(data):
+    for field in tb.fields(data, key):
         start, end = field.offset, field.offset + field.size
         if start < last or end > len(data):
             raise ValueError(f"{field.label(key)}: overlap or out of range")
@@ -182,11 +186,11 @@ def run(dump=False, lang="en", folder=SCRIPT):
     if extra:
         raise ValueError(f"unexpected script file: {min(extra)}")
     for name, blob in bundles.items():
-        if tb.rebuild_bundle(blob, tables) != blob:
+        if tb.rebuild_bundle(blob, tables, name) != blob:
             raise ValueError(f"{name} differs after rebuilding")
     print(dict(totals))
-    if totals != dict(pools=710, messages=8027, fixed=281, slots=11343, empty=4547,
-                      data=940, todo=13883, bytes=715060):
+    if totals != dict(pools=710, messages=8027, fixed=282, slots=11345, empty=4547,
+                      data=940, todo=13885, bytes=715070):
         raise ValueError("source text inventory changed")
     print(f"{len(paths)} tables roundtrip, both SHIP archives, 65532 and both CELF preloads verified")
 

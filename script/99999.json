@@ -1,0 +1,20 @@
+[
+ {
+  "id": "99999@0",
+  "offset": 0,
+  "jp": "はい",
+  "en": "",
+  "box": "map.answer",
+  "status": "todo",
+  "max": 4
+ },
+ {
+  "id": "99999@5",
+  "offset": 5,
+  "jp": "いいえ",
+  "en": "",
+  "box": "map.answer",
+  "status": "todo",
+  "max": 6
+ }
+]

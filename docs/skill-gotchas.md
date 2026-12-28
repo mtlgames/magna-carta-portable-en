@@ -9,3 +9,5 @@
 - platform-psp.md: packed Unreal .u exports can retain logical file offsets after script sources were stripped. Search the physical preload for the font array header and confirm its advances in-game.
 - pipeline.md §Width gate: proportional glyphs can still wrap every 24 characters. Test repeated narrow and wide characters plus the character-count limit.
 - emulator-qa.md §Debug tool: a field ID can stay constant between exploration and combat. Check the command menu and HUD before accepting a battle route.
+- platform-psp.md: check Unreal StringConst (1F) operands for short UI literals. A two-character Yes button escaped the table survey. Pad before the NUL to keep bytecode offsets and instruction boundaries.
+- pipeline.md §Width gate: one confirm can finish typing the current page without changing it. Capture subsequent presses through the next string ID.

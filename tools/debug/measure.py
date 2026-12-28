@@ -103,33 +103,47 @@ def glyphs(run, state):
     run.press(set())
     run.run_to(312)
     run.shot("more.png")
+    for i in range(1, 5):
+        run.press({"circle"})
+        run.run_to(318 + (i - 1) * 195)
+        run.press(set())
+        run.run_to(312 + i * 195)
+        run.shot(f"more{i}.png")
 
 
-def capture(scene):
-    state = (marker.OUT / "windows" / (("camp" if scene == "inn" else scene) + ".ppst")
-             if scene in SUBMENUS else BOOT / (scene + ".ppst"))
+def state_for(scene):
     if scene == "combat":
-        state = marker.OUT / "combat.ppst"
-    run = psp.Run(psp.find_emu(None), str(build.OUTPUT), str(SHOTS), state=str(state),
-                  extra=warp.GPU, memstick=str(marker.OUT / ("ms_" + scene)))
+        return marker.OUT / "combat.ppst"
+    if scene in SUBMENUS:
+        return marker.OUT / "windows" / (("camp" if scene == "inn" else scene) + ".ppst")
+    return BOOT / (scene + ".ppst")
+
+
+def capture(*scenes):
+    """Reload the same build's states in one process, sharing one emulator slot."""
+    run = psp.Run(psp.find_emu(None), str(build.OUTPUT), str(SHOTS), state=str(state_for(scenes[0])),
+                  extra=warp.GPU, memstick=str(marker.OUT / ("ms_" + scenes[0])))
     try:
         run.ws.s.settimeout(300)
-        if scene == "dialogue":
-            glyphs(run, state)
-            return
-        for name, route in (ROUTES | SUBMENUS)[scene].items():
-            run.ws.call("game.state.load", path=str(state), wait=True)
-            run.base = run.ws.call("cpu.status")["us"]
-            run.keys = None
-            frame = 0
-            for button in route.split():
-                run.press({button})
-                run.run_to(frame + 6)
-                run.press(set())
-                frame += 66
-                run.run_to(frame)
-            run.run_to(frame + 90)
-            run.shot(name + ".png")
+        for scene in scenes:
+            print(scene, flush=True)
+            state = state_for(scene)
+            if scene == "dialogue":
+                glyphs(run, state)
+                continue
+            for name, route in (ROUTES | SUBMENUS)[scene].items():
+                run.ws.call("game.state.load", path=str(state), wait=True)
+                run.base = run.ws.call("cpu.status")["us"]
+                run.keys = None
+                frame = 0
+                for button in route.split():
+                    run.press({button})
+                    run.run_to(frame + 6)
+                    run.press(set())
+                    frame += 66
+                    run.run_to(frame)
+                run.run_to(frame + 90)
+                run.shot(name + ".png")
     finally:
         run.close()
 
@@ -144,6 +158,4 @@ if __name__ == "__main__":
             print(ch, width, sep="\t")
         sys.exit(0)
     SHOTS.mkdir(parents=True, exist_ok=True)
-    for scene in args.scenes or ["dialogue", *[s for s in ROUTES if s != "combat"]]:
-        print(scene, flush=True)
-        capture(scene)
+    capture(*(args.scenes or ["dialogue", *[s for s in ROUTES if s != "combat"]]))
