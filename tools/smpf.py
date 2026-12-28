@@ -8,16 +8,16 @@ import sys
 import zlib
 
 
-def directory(f):
-    """[(key, sector, stored_length)] in table order."""
-    f.seek(0)
+def directory(f, base=0):
+    """[(key, sector, stored_length)] in table order. `base`: the archive's offset in `f` (inside an ISO)."""
+    f.seek(base)
     magic, count = struct.unpack("<4sI", f.read(8))
     if magic != b"SMPF":
         raise ValueError("not an SMPF archive")
-    f.seek(0x800)
+    f.seek(base + 0x800)
     keys = struct.unpack("<%dH" % count, f.read(2 * count))
     table = (0x800 + 2 * count + 0x7FF) // 0x800 * 0x800
-    f.seek(table)
+    f.seek(base + table)
     raw = f.read(8 * count)
     return [(k, *struct.unpack_from("<II", raw, i * 8)) for i, k in enumerate(keys)]
 

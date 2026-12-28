@@ -1,1 +1,5 @@
 - platform-psp.md: `pyeboot.decrypt` takes (in path, out path) strings, not bytes.
+- emulator-qa.md §PPSSPP: psp.Run stops at the entry point, so boot-time strings (command line, path formats) can be rewritten in RAM: a warp with no patched disc.
+- emulator-qa.md §PPSSPP: a crashed game can flood the debugger with log events so the socket never times out; kill the process by wall clock.
+- emulator-qa.md §PPSSPP: `psp.py` routes have no analog stick; `input.analog.send` does it (tools/debug/warp.py).
+- emulator-qa.md §PPSSPP: `disc0:/sce_lbn0x%x_size0x%x` redirects a file path when a longer name does not fit its slot.
