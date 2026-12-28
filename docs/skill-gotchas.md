@@ -6,3 +6,6 @@
 - platform-psp.md: SHIP's key order differs from sector order. Check declared chunk lengths against each entry's stored size before inflating. Four original streams end inside a chunk.
 - pipeline.md §Extract: check the entire CP949 pool when individual Shift-JIS strings fail. SHIP 106 splits double-byte characters across pointers, while 356, 358 and 443 contain intact Korean lines.
 - platform-psp.md: a compressed package can contain multiple named files. Check each text member against its raw twin and search preloads for additional tables absent from the main index.
+- platform-psp.md: packed Unreal .u exports can retain logical file offsets after script sources were stripped. Search the physical preload for the font array header and confirm its advances in-game.
+- pipeline.md §Width gate: proportional glyphs can still wrap every 24 characters. Test repeated narrow and wide characters plus the character-count limit.
+- emulator-qa.md §Debug tool: a field ID can stay constant between exploration and combat. Check the command menu and HUD before accepting a battle route.

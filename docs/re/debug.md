@@ -23,20 +23,20 @@ move the character). Triangle: camp menu; in it Start: save; circle: OK. Square 
 | Proof of arrival | u32 at `0x08BFCDEC` is the current field id |
 | Movie (staff roll `189992`, epilogue `991804`, any `MOVIE/*.PMF`) | mode `movie:NAME`: the movie path format string becomes a raw-sector path, so the opening plays NAME |
 | Menus, save | triangle in a field; the save written by `camp_save` is what `load_game` loads |
-| Battle | walk in field 1861 until a monster is met (scene `battle`); `gamemode=battle` crashes (no battle data) |
+| Field rest HUD | the old `battle` route in 1861 ends in rest mode. Triangle opens camp. The field number alone does not prove combat. |
+| Battle | [Dojo route](marker.md) in field 1717. The marker state `work/qa/marker/combat.ppst` has the command list open. |
 | Story dialogue | New Game from the title (scene `dialogue`, field 7678) |
 
 ## String viewer
 
 The line on screen is pre-rendered, so the viewer swaps the *next* line's string object (heap
 `{pointer, length, capacity}` of table 1944 id 3) before pressing circle. Any length, ASCII included. Seen: the box
-wraps by itself, shows three lines and drops the rest; `$n` breaks a line.
+wraps by itself, shows three lines at once and recognizes `$n`. Whether longer lines page depends on the caller.
 
 ## Not covered
 
-- Shops, NPC talk, and story events after the first room (field flags stay empty after a warp, so fields play no
-  events; New Game plus circle presses reaches Calintz's room, field 13461).
-- Only one battle; no boss or gym battle.
+- See [phase 5](marker.md) for shops, NPC and dojo probes. Story events past the first room and bosses still
+  need routes. New Game plus circle presses reaches Calintz's room, field 13461.
 - No save editor: saves are encrypted by the firmware dialog (`EncryptSave = False` would give plain ones,
   platform-psp.md). Build it if phase 8 needs stress saves.
 - 25 of 301 fields fail a plain warp (flat frame, crash, or they move on to another field); `fields.tsv` lists the

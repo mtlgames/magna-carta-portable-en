@@ -78,7 +78,7 @@ and preload copies above. Binary image and mesh data also produce spurious kana 
 paths. No additional script tables were identified there. The gate covers the identified tables, not
 graphics, movie subtitles, code-generated labels or text in a still unknown encoding.
 
-## Font - open (phase 5)
+## Font
 
-The EBOOT imports no sceFont/libfont, and no inline texture is a glyph page. `JIS2UCS.BIN` and the script names
-`KatakanaFont`, `NormalFont1..3` are leads. Find the glyph source by dumping VRAM with dialogue on screen.
+The original NormalFont supports proportional ASCII. [Marker findings](marker.md) give the physical font
+layout, glyph test, screen variants and restrictions on English punctuation.

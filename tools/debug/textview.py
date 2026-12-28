@@ -67,15 +67,18 @@ def show(run, state, anchor, items, out):
     def write(address, data):
         ws.call("memory.write", address=address, base64=base64.b64encode(data).decode())
 
-    for name, text in items:
+    for i, (name, text) in enumerate(items):
         ws.call("game.state.load", path=os.path.abspath(state), wait=True)
         run.base = ws.call("cpu.status")["us"]
-        ram = ws.mem(RAM, RAM_SIZE)
-        ref = find_string_object(ram, anchor)
-        scratch = ram.find(bytes(0x10000), 0x00A00000)  # an untouched heap stretch, only used for these frames
-        if scratch < 0:
-            raise RuntimeError("no free scratch memory in this state")
+        if not i:  # Same state, same addresses for the whole batch.
+            ram = ws.mem(RAM, RAM_SIZE)
+            ref = find_string_object(ram, anchor)
+            scratch = ram.find(bytes(0x10000), 0x00A00000)
+            if scratch < 0:
+                raise RuntimeError("no free scratch memory in this state")
         data = text + b"\0"
+        if len(data) > 0xff00:
+            raise ValueError("viewer input exceeds the scratch region")
         write(RAM + scratch + 0x100, data)
         write(RAM + ref, struct.pack("<III", RAM + scratch + 0x100, len(data), len(data)))
         run.keys = None

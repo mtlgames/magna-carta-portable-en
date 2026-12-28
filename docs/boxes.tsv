@@ -1,0 +1,69 @@
+# group	wrap	line_max	shot	note	lines	max_chars (0 = pixel limit only)
+message	px	240	work/qa/marker/proof/ruler.png	Intro subtitles x20 y202 stride 20. 24 characters even with narrow glyphs.	3	24
+character	px	75	work/qa/marker/boot/battle.png	Field HUD x23..97 above HP bar. Also camp and status.	1	0
+location	px	94	work/qa/marker/proof/map.png	Map node x268..365 with two pixels inset. Also camp and save.	1	0
+item	px	120	work/qa/marker/proof/battle_use.png	Selected item x129 before HUD edge x253. Camp equipment allows 136.	1	0
+item_detail	px	435	work/qa/marker/boot/camp_items.png	Help strip x23..457.	1	0
+style	px	84	work/qa/marker/combat/final.png	HUD x166 before edge x253. The marker overflows here. Camp status allows 144.	1	0
+style_detail	px	435	work/qa/marker/proof/styles.png	Help strip x23..457.	1	0
+ability	px	120	work/qa/marker/proof/styles.png	Skill x30 before input icons x154.	1	0
+camp.prompt	px	435	work/qa/marker/boot/camp.png	Help strip x23..457.	1	0
+camp.header	px	194	work/qa/marker/boot/camp.png	Formation columns x29 and x255.	1	0
+camp.money	px	120	work/qa/marker/boot/camp.png	x38 before amount and currency x166..230.	1	0
+camp.stat	px	32	work/qa/marker/boot/camp_equip.png	Left label x25 before value x59.	1	0
+camp.lead	px	43	work/qa/marker/boot/camp_style.png	x86 before leadership value x131.	1	0
+camp.equipslot	px	32	work/qa/marker/boot/camp_equip.png	x261 before divider x295.	1	0
+camp.list	px	122	work/qa/marker/boot/camp_items.png	List header x261 before sort icon x394.	1	0
+camp.info	px	154	work/qa/marker/boot/camp_info.png	Centered in x49..214.	1	0
+camp.config	px	124	work/qa/marker/boot/camp_config.png	Centered in x37..171.	1	0
+camp.back	px	30	work/qa/marker/boot/camp.png	x35 before circle icon x66.	1	0
+camp.ok	px	32	work/qa/marker/boot/camp_items.png	x85 before L icon x117.	1	0
+camp.save	px	56	work/qa/marker/boot/camp.png	Start legend x411 to right margin.	1	0
+camp.switch	px	184	work/qa/marker/boot/camp_items.png	Page legend x188 before Start area x380.	1	0
+map.link	px	80	work/qa/marker/proof/map.png	Exit labels centered on x45 x186 x390. Left label must stay clear of x0.	1	0
+profile.ui	px	184	work/qa/marker/proof/status.png	Status bio x265..448 y141..243.	5	0
+inn.action	px	124	work/qa/marker/windows/camp.png	Centered in x56..191.	1	0
+inn.title	px	190	work/qa/marker/windows/camp.png	Title strip x30..220.	1	0
+field.menu	px	124	work/qa/marker/boot/battle.png	Triangle legend x111.	1	0
+field.rest	px	56	work/qa/marker/boot/battle.png	Square legend x34 before triangle x94.	1	0
+shop.key	px	30	work/qa/marker/windows/shop.png	Cancel and confirm legends x35 and x95.	1	0
+shop.note	px	170	work/qa/marker/windows/shop.png	Note x252 before edge x434.	1	0
+shop.action	px	124	work/qa/marker/windows/shop.png	Centered in x56..191.	1	0
+shop.ui_detail	px	435	work/qa/marker/windows/shop.png	Help strip x23..457.	1	0
+smith.action	px	124	work/qa/marker/windows/smith.png	Centered in x56..191.	1	0
+fortune.action	px	124	work/qa/marker/windows/fortune.png	Centered in x56..191.	1	0
+fortune.ui_detail	px	435	work/qa/marker/windows/fortune.png	Help strip x23..457.	1	0
+camp.sort	px	39	work/qa/marker/proof/sell.png	x155 before L icon at x197.	1	0
+fortune.who	px	154	work/qa/marker/proof/fortune_read.png	x55 to x223 inside the selection prompt.	1	0
+shop.qty	px	126	work/qa/marker/proof/buy.png	x43 before quantity x177.	1	0
+shop.scroll	px	184	work/qa/marker/proof/sell.png	L/R legend starts at x247.	1	0
+shop.list	px	120	work/qa/marker/proof/sell.png	x38 before icon at x170.	1	0
+smith.header	px	176	work/qa/marker/proof/order.png	x269 inside x260..459.	1	0
+smith.unit	px	18	work/qa/marker/proof/order.png	x437 before border x459. The five-character marker spills.	1	0
+field.answer	px	118	work/qa/marker/windows/prompt.png	Two centered buttons x171..300.	1	0
+field.prompt	px	380	work/qa/marker/windows/prompt.png	Centered banner x18..461. See notice.png for circle at x447.	1	0
+quiz.choice	px	180	work/qa/marker/windows/choices.png	Centered response list x141..339.	1	0
+reply.ui	px	180	work/qa/marker/windows/choices.png	Second response centered at x240.	1	0
+charm.index	px	186	work/qa/marker/proof/charm_detail.png	x249..438. Same layout at x28 in combine.png.	1	0
+charm.index_detail	px	168	work/qa/marker/proof/charm_detail.png	x249 y196. Wrap after 24 letters on the ruler string.	3	24
+monster.index	px	178	work/qa/marker/windows/monster.png	x38 before scrollbar at x221. Also header x257.	1	0
+monster.index_detail	px	168	work/qa/marker/windows/monster.png	x257 y182 before x455. 24 letters then a forced break.	4	24
+gallery.index_detail	px	318	work/qa/marker/gallery/f002520.png	x100 before counter x431. Same ID in full-screen viewer f002880.png.	1	0
+npc	px	240	work/qa/marker/windows/npc.png	No portrait x52 y38. Two-line test in SetChatText.	2	24
+conversation	px	240	work/qa/marker/windows/conversation.png	Portrait x143 y30 and y46. Arrow x443.	2	24
+advice	px	240	work/qa/marker/windows/advice.png	Portrait x143 y30 and y46.	2	24
+friendship	px	240	work/qa/marker/windows/friendship.png	Portrait x143 y30 and y46.	2	24
+gift	px	240	work/qa/marker/windows/gift.png	Portrait x143 y30 and y46.	2	24
+targets	px	168	work/qa/marker/proof/order.png	x269 y82 in x260..459. 24 letters then a forced break.	3	24
+order	px	240	work/qa/marker/proof/order_detail.png	Bottom text x52 y212 and y228. Arrow x443.	2	24
+shop.answer	px	118	work/qa/marker/proof/order_confirm.png	Yes and no buttons x171..300.	1	0
+smith.ui_detail	px	435	work/qa/marker/proof/smith_help.png	Help strip x23..457.	1	0
+gym.action	px	124	work/qa/marker/talk/f000540.png	Centered in x56..191.	1	0
+gym.ui_detail	px	435	work/qa/marker/talk/f000540.png	Help strip x23..457.	1	0
+dojo	px	214	work/qa/marker/talk/f000540.png	x41 before the Sid counter.	1	0
+dojo_detail	px	168	work/qa/marker/training/final.png	x253 y72 before x438 with 15px line pitch.	10	24
+field.dialogue	px	240	work/qa/marker/talk/f000120.png	Instructor x52 y212 then y228. 24 characters per line.	2	24
+gym.cost	px	320	work/qa/marker/practice/f000526.png	Centered offer in x18..461. Reserve space for the appended fee.	1	0
+battle.button	px	124	work/qa/marker/combat/final.png	Centered in x41..176.	1	0
+battle.ui_detail	px	435	work/qa/marker/combat/final.png	Help strip x23..457.	1	0
+battle.escape	px	180	work/qa/marker/proof/flee.png	Left-aligned notification x7 under the elements.	1	0

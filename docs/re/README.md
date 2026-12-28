@@ -14,7 +14,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | this file | first look at the disc (phase 0), prior work | partly guessed |
 | archives.md | SMPF, CELF, EBOOT, free space | verified |
-| text.md | encoding, string tables, other text, font | verified; font open |
+| text.md | encoding, string tables, other text | verified |
+| marker.md | marker ISO, proportional font, menu probes and widths | verified subset, phase 5 open |
 | textures.md | Unreal texture layout | verified |
 | graphics.md | graphics and movie text survey | survey done |
 | debug.md | warps, string viewer, what they can't reach | verified |

@@ -25,8 +25,13 @@ GAP = re.compile(rb"\0+")
 def originals():
     """One canonical source per key and the bundles that also contain those sources."""
     check_rom.check()
+    return read_tables(build.ISO)
+
+
+def read_tables(iso):
+    """Read back text and verify all copies, including on a resized disc."""
     raw, bundles = {}, {}
-    with build.ISO.open("rb") as f:
+    with iso.open("rb") as f:
         files = {name: (lba * 2048, size) for name, lba, size, _ in iso9660.listing(f)}
         base = files[build.SHIP][0]
         mirror = files[build.SHIP1][0]

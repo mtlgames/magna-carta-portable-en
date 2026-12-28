@@ -1,4 +1,4 @@
-"""Rebuild Magna Carta Portable from the verified UMD. Phase 3 applies no edits."""
+"""Rebuild Magna Carta Portable from the verified UMD."""
 import argparse
 import hashlib
 from collections import Counter
@@ -8,6 +8,7 @@ import check_rom
 import iso9660
 import msg
 import smpf
+import textbank
 
 ROOT = Path(__file__).resolve().parents[1]
 ISO = ROOT / "rom/Magna Carta Portable.iso"
@@ -20,7 +21,7 @@ EBOOT = "/PSP_GAME/SYSDIR/EBOOT.BIN"
 TRUNCATED = {25: 81, 192: 700, 318: 1120, 7694: 14720}
 
 
-def rebuild_ship(f, base):
+def rebuild_ship(f, base, tables=None):
     counts = Counter()
 
     def rebuild_entry(i, key, data):
@@ -31,7 +32,14 @@ def rebuild_ship(f, base):
             return data
         if data[8:10] == b"\x78\x01":
             counts["packages"] += 1
+            if tables is not None:
+                if key == 65532:
+                    return smpf.deflate(textbank.rebuild_bundle(smpf.inflate(data), tables))
+                return data
             return smpf.deflate(smpf.inflate(data))
+        if tables is not None and key in tables:
+            counts["tables" if msg.parse(data) is not None else "raw"] += 1
+            return tables[key]
         strings = msg.parse(data)
         if strings is not None:
             counts["tables"] += 1
@@ -46,7 +54,7 @@ def rebuild_ship(f, base):
     return archive
 
 
-def build(output):
+def build(output, tables=None):
     check_rom.check()
     with ISO.open("rb") as f:
         files = {path: (lba * 2048, size) for path, lba, size, _ in iso9660.listing(f)}
@@ -57,10 +65,13 @@ def build(output):
             return f.read(size)
 
         # Both SHIP paths contain the same archive. The whole-image comparison tests both copies.
-        ship = rebuild_ship(f, files[SHIP][0])
+        ship = rebuild_ship(f, files[SHIP][0], tables)
         replacements = {SHIP: ship, SHIP1: ship, EBOOT: read(EBOOT)}
         for path in PRELOADS:
-            replacements[path] = smpf.deflate(smpf.inflate(read(path)))
+            blob = smpf.inflate(read(path))
+            if tables is not None:
+                blob = textbank.rebuild_bundle(blob, tables)
+            replacements[path] = smpf.deflate(blob)
     output.parent.mkdir(parents=True, exist_ok=True)
     iso9660.patch(ISO, output, replacements)
     print(f"Built {output}", flush=True)
@@ -85,8 +96,14 @@ def verify_identity(original, rebuilt):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--identity", action="store_true", help="rebuild without edits and compare with the dump")
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--identity", action="store_true", help="rebuild without edits and compare with the dump")
+    modes.add_argument("--marker", action="store_true", help="insert box probes and export the marker key")
     args = parser.parse_args()
-    build(OUTPUT)
+    if args.marker:
+        import marker
+        build(OUTPUT, marker.tables())
+    else:
+        build(OUTPUT)
     if args.identity:
         verify_identity(ISO, OUTPUT)

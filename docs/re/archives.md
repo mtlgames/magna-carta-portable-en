@@ -41,9 +41,10 @@ SHIP paths, reinserts the encrypted EBOOT unchanged, then compares the entire ou
 
 ## Space
 
-No fixed free space is needed: rewrite the archive and its table, and `iso9660.patch` appends a file that grew
-to the end of the image. **Guess** until a resized entry boots (phase 5): that the EBOOT keeps no sector numbers of
-its own.
+Rewrite the archive and its table. **Verified** on the phase 5 marker disc: SHIP shrank by 36 sectors.
+9,503 entries moved within SHIP. Table 1944 moved from sector 2106 (566 bytes) to 2100 (548 bytes).
+Its markers displayed during New Game. The outer LBAs did not move on that build.
+`iso9660.patch` appends a file that outgrows its original allocation. Test that case separately on growth.
 
 ## Other disc files
 
