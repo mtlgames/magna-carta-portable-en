@@ -12,4 +12,26 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| this file | first look at the disc (phase 0) | partly guessed |
+
+## First look (phase 0)
+
+ULJS-00042, disc version 1.03, firmware 2.60, ISO 1,611,497,472 bytes. Layout checks: `tests/test_iso_layout.py`.
+All paths below are in `PSP_GAME/USRDIR` unless they start with `SYSDIR`.
+
+- `SYSDIR/BOOT.BIN` is all zeros, `SYSDIR/EBOOT.BIN` is encrypted (`~PSP`, module name `softma...`). **verified**
+- `SHIP.PPS` and `SHIP1.PPS` (309,938,176 bytes each) are byte-identical: any edit goes into both. **verified**
+- `SHIP.PPS`, `SHIP1.PPS`, `MUSIC.PPS` start with `SMPF`, then a u32 (0x25 in SHIP, 0x10FC in MUSIC). In SHIP a sorted u16
+  list starts at 0x800. **verified**; meaning of the count and list: not decoded.
+- `CELFGM.LIX`, `CELFID.LIX`: from offset 8, zlib streams (`78 01`), after what look like two u32 sizes (0x14000 first).
+  **guess**
+- Engine: Unreal. `PSX2GAME.INI` and `PSX2USER.INI` are plain-text Unreal inis (packages `.u`, `.unr`, `.utx`; classes
+  `MrtsGame.MrtsGameInfo`, `MrtsEngine.MrtsRootWindow`). The files are on the disc (**verified**); that the game reads
+  them is a **guess**.
+- Debug-tool leads (phase 2), all **guess** until a scratch ISO boots with them changed: `PSPCMDLINE.TXT` holds
+  `-ell?fieldid=583,gamemode=title -mll -dll -includedata -nolcdlog` (a field warp?), `CONSOLECOMMAND.TXT` is empty (console
+  commands at boot?), `PSX2GAME.INI` has `bMustGameClear`, `bMustGameOver`, `bAI` and similar switches.
+- `MOVIE/*.PMF`: 44 movies to survey for text and voice; `ICON1.PMF`, `ICON0.PNG`, `PIC1.PNG`, `GR_ICON0.PNG` too.
+- Boot: Banpresto logo at frame 180, opening movie by 720; Start at 900 leads to the title menu (already English:
+  NEW GAME / LOAD GAME / GALLERY, with a small katakana line in the logo). New Game opens on an in-engine scene with
+  white subtitles, no box, by frame 2340 (`work/qa/boot`). **verified**
