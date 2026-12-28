@@ -1,0 +1,26 @@
+[
+ {
+  "id": "2142:0",
+  "offset": 44,
+  "jp": "くそっ！$nまだ、追ってくるとは…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2142:1",
+  "offset": 76,
+  "jp": "なぜ、リースをさらおうとしたんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2142:2",
+  "offset": 110,
+  "jp": "そんな事より、$n自分の命の心配でもしたら？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

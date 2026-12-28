@@ -1,0 +1,20 @@
+[
+ {
+  "id": "2271:0",
+  "offset": 32,
+  "jp": "This is Test field. First, $nTest character commands",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "2271:1",
+  "offset": 84,
+  "jp": "This is check for No-wait event animation. $nIf you skip this text, you could see $nineterupted animations.",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

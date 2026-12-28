@@ -1,0 +1,122 @@
+[
+ {
+  "id": "15943:0",
+  "offset": 188,
+  "jp": "…脱出しろ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:1",
+  "offset": 200,
+  "jp": "なに？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:2",
+  "offset": 206,
+  "jp": "セリナ様を…頼む。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:3",
+  "offset": 224,
+  "jp": "敵に、望みすぎじゃないのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:4",
+  "offset": 252,
+  "jp": "陛下の…いや、リース様の唯一の肉親だ。$nだから…頼む。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:5",
+  "offset": 306,
+  "jp": "リース…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:6",
+  "offset": 314,
+  "jp": "なにを…$nいまさらなにを言っているの！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:7",
+  "offset": 354,
+  "jp": "逃げるつもりか？$nまぁ、できる事ならどうぞ、ご自由に。$nハーッハッハッ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:8",
+  "offset": 426,
+  "jp": "俺の命をかけて頼む。$n陛下は、お前を助けるために犠牲になった…$nその事を忘れるな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:9",
+  "offset": 508,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:10",
+  "offset": 512,
+  "jp": "…ついて来い。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:11",
+  "offset": 526,
+  "jp": "なに？　なんでわたしが？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:12",
+  "offset": 550,
+  "jp": "ついて来いと言っただろう！$nこのままここで死にたいのか！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:13",
+  "offset": 606,
+  "jp": "セリナ様…御無事で。$n自分も機会を見て脱出いたします。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15943:14",
+  "offset": 660,
+  "jp": "いまの言葉…嘘になったら、許さないから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

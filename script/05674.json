@@ -1,0 +1,90 @@
+[
+ {
+  "id": "5674:0",
+  "offset": 140,
+  "jp": "あなた…何者？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:1",
+  "offset": 154,
+  "jp": "フッ、ちょっと剣が使える、ただの浪人さ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:2",
+  "offset": 194,
+  "jp": "ただの、ねえ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:3",
+  "offset": 208,
+  "jp": "お嬢さん、何が知りたいんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:4",
+  "offset": 236,
+  "jp": "あなたの正体。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:5",
+  "offset": 250,
+  "jp": "ただの浪人だって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:6",
+  "offset": 268,
+  "jp": "だが…特別な剣術を習った事はある。$nただ、俺の手におえない剣術なもんで、$n使うたびに体に負担がかかる。$nだから本当にピンチの時にしか$n使わないのさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:7",
+  "offset": 416,
+  "jp": "守ってやったのに疑うのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:8",
+  "offset": 442,
+  "jp": "そんなっ！　そんな事ないです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:9",
+  "offset": 472,
+  "jp": "俺は、なぜファミリアが俺達に攻撃しなかったか、$nその方が不思議だけどな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5674:10",
+  "offset": 544,
+  "jp": "あ、それもそうですね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

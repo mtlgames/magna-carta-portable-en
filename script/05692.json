@@ -1,0 +1,26 @@
+[
+ {
+  "id": "5692:0",
+  "offset": 44,
+  "jp": "じゃあ行くね。$nわたしは紅の旋風には戻れない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5692:1",
+  "offset": 90,
+  "jp": "リース。$n……おかえり。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5692:2",
+  "offset": 114,
+  "jp": "…ただいま。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

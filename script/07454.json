@@ -1,0 +1,90 @@
+[
+ {
+  "id": "7454:0",
+  "offset": 140,
+  "jp": "困ったな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:1",
+  "offset": 150,
+  "jp": "デートの約束があるんだ。$nそろそろ、帰らせてもらってもいいかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:2",
+  "offset": 214,
+  "jp": "あっはっははは…本当に困ったな。$nあははははっ…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:3",
+  "offset": 264,
+  "jp": "……………",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:4",
+  "offset": 274,
+  "jp": "そうさ、壊れちまった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:5",
+  "offset": 296,
+  "jp": "完全に。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:6",
+  "offset": 304,
+  "jp": "弟子ってのは、師匠に似るもんだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:7",
+  "offset": 338,
+  "jp": "あきらめればよいものを、自分の死に場所さえ$nわからないまま突っ走るんだからな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:8",
+  "offset": 416,
+  "jp": "その汚い口で、師匠の事を口にするな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:9",
+  "offset": 452,
+  "jp": "ふ…あの女、最後の最後に命乞いをしていたよ。$n涙ながらに、俺の足にすがりついてな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7454:10",
+  "offset": 534,
+  "jp": "黙れ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

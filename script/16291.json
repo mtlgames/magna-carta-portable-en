@@ -1,0 +1,18 @@
+[
+ {
+  "id": "16291:0",
+  "offset": 32,
+  "jp": "こっちは、牢への道だ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "16291:1",
+  "offset": 54,
+  "jp": "ダメだ！　一時後退だ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

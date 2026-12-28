@@ -1,0 +1,92 @@
+[
+ {
+  "id": "3600@28",
+  "offset": 28,
+  "jp": "何がなんだかわからない。$nとても不安なの…$nはやく記憶を取り戻した方がいいよね？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3600@560",
+  "offset": 560,
+  "jp": "いつまでも守っている訳にもいかないからな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3600@1092",
+  "offset": 1092,
+  "jp": "そ、そうね…ごめん。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3600@1624",
+  "offset": 1624,
+  "jp": "あせっても、いいことはないさ。気にするな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3600@2156",
+  "offset": 2156,
+  "jp": "うん…ありがと…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3600@2688",
+  "offset": 2688,
+  "jp": "カリンツ…$nこれからどうするの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3600@3220",
+  "offset": 3220,
+  "jp": "俺についてくれば大丈夫だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3600@3752",
+  "offset": 3752,
+  "jp": "うん…はやく行こう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3600@4284",
+  "offset": 4284,
+  "jp": "君はどう思う？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3600@4816",
+  "offset": 4816,
+  "jp": "うーん、$nわたしはわからないから、カリンツについていくね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

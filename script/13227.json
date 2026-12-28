@@ -1,0 +1,90 @@
+[
+ {
+  "id": "13227:0",
+  "offset": 140,
+  "jp": "ついに、ここまで来たか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:1",
+  "offset": 164,
+  "jp": "来ると思ってたろう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:2",
+  "offset": 184,
+  "jp": "もちろん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:3",
+  "offset": 194,
+  "jp": "結局は、こうなるんだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:4",
+  "offset": 218,
+  "jp": "運命とあきらめるしかない。$nお前を失うのは惜しいが。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:5",
+  "offset": 270,
+  "jp": "ヒューゴ、$n俺は、お前に返すものがあって来たんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:6",
+  "offset": 320,
+  "jp": "なんだと？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:7",
+  "offset": 330,
+  "jp": "これはもう、必要ない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:8",
+  "offset": 352,
+  "jp": "ふっふふふ…$n昔の情など忘れて戦おうという訳か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:9",
+  "offset": 400,
+  "jp": "もうこのナイフには、何の意味もない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13227:10",
+  "offset": 436,
+  "jp": "そうか…$nこれでお互い…ただの敵だな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

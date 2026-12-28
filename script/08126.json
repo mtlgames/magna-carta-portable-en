@@ -1,0 +1,344 @@
+[
+ {
+  "id": "8126@28",
+  "offset": 28,
+  "jp": "ホント、頭の痛い世の中だわ。$nあちこちがヤソンとの戦いで騒がしいし。$nそう思わない？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@560",
+  "offset": 560,
+  "jp": "うん、戦わずに平和にすごせればいいのに。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@1092",
+  "offset": 1092,
+  "jp": "それができないから血を流して$n戦ってるんでしょ？$n$nあんたもしかして、寝言みたいな事ばかり言ってる$n平和主義者みたいな輩じゃあないでしょうね？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@1624",
+  "offset": 1624,
+  "jp": "もしかしたら…そうかもしれない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@2156",
+  "offset": 2156,
+  "jp": "えっ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@2688",
+  "offset": 2688,
+  "jp": "でも、平和に暮らそうって言うのが$n悪い事なの？　寝言かもしれないけど…$n知らん顔なんてできないよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@3220",
+  "offset": 3220,
+  "jp": "それはそうだけど…だからって$nそれは夢にすぎないじゃん。言葉で終わる戦争なら、$nとっくに終わってるはずだよ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@3752",
+  "offset": 3752,
+  "jp": "だから…答えを探してるの。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@4284",
+  "offset": 4284,
+  "jp": "うん？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@4816",
+  "offset": 4816,
+  "jp": "彼女はまだ、記憶を取り戻してる途中なの。$n記憶を取り戻せばたくさんの事に気づくはずよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@5348",
+  "offset": 5348,
+  "jp": "うん、でも戦争は仕方のない事なのかな…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@5880",
+  "offset": 5880,
+  "jp": "あたし達みたいなのは力がないからね。$n戦争反対って叫んでみたところで何も変わらない。$n$n言葉で終わる戦争なら、$nとっくに終わってるはずよね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@6412",
+  "offset": 6412,
+  "jp": "……",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@6944",
+  "offset": 6944,
+  "jp": "なんでそんな目で見るの？$n傍観者を決め込んでるのが不満なの？$n$nあぁ、平和主義者の巫女様のご意見は$n凡人とはちょっと違うのかしら？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@7476",
+  "offset": 7476,
+  "jp": "巫女がみんな平和主義者だと決めつけるのは$nあなたの誤解よ。でも巫女達は$n少なくとも戦争を傍観したりしない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@8008",
+  "offset": 8008,
+  "jp": "ふーん、オトコ受けしそうな顔してるじゃないの。$n好きな人とかいるの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@8540",
+  "offset": 8540,
+  "jp": "えっ！？　さ、さぁ…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@9072",
+  "offset": 9072,
+  "jp": "怪しいわね。いるんじゃないの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@9604",
+  "offset": 9604,
+  "jp": "それが、その…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@10136",
+  "offset": 10136,
+  "jp": "気に入った奴がいるなら、ちゃんと捕まえるのよ！$nあとで後悔しないようにね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@10668",
+  "offset": 10668,
+  "jp": "リースさんが困ってるじゃないの。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@11200",
+  "offset": 11200,
+  "jp": "まさかそんな…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@11732",
+  "offset": 11732,
+  "jp": "ちょっとがっかり。$nじゃなきゃ、恥ずかしくて隠そうとしてるの？$n$nあたしが相談にのってやるよ。$nこう見えてもいちおう経験があるのよ。 ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@12264",
+  "offset": 12264,
+  "jp": "あなたが相談相手って、$n変な事ばかり影響されそう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@12796",
+  "offset": 12796,
+  "jp": "少なくても男に縁のない巫女よりは、$n経験豊富だから心配しないで。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@13328",
+  "offset": 13328,
+  "jp": "まぁ戦争のせいで女性が貴重ですからね…$nいくらアレでも女性は女性ですもの。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@13860",
+  "offset": 13860,
+  "jp": "ちょっと！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@14392",
+  "offset": 14392,
+  "jp": "あぁ…あの…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@14924",
+  "offset": 14924,
+  "jp": "愛する人が連絡もせずに$nいきなり消えちまったら、追うのは当然よね？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@15456",
+  "offset": 15456,
+  "jp": "うん、なんでそうしたのか知りたいよね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@15988",
+  "offset": 15988,
+  "jp": "やっぱり…そうよね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@16520",
+  "offset": 16520,
+  "jp": "あきられて捨てられたんじゃないの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@17052",
+  "offset": 17052,
+  "jp": "なによ、あんた！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@17584",
+  "offset": 17584,
+  "jp": "わたしは、待ってた方がいいんじゃないかと思う。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@18116",
+  "offset": 18116,
+  "jp": "だったらいつ帰ってくるか言ってくれないと。$n残された方は身動きとれないじゃない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@18648",
+  "offset": 18648,
+  "jp": "でもその人を信じてるなら待てるわ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@19180",
+  "offset": 19180,
+  "jp": "でも、もしかしたら$nそういう仲じゃなかったのかもよ？$nフラれたんじゃないの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8126@19712",
+  "offset": 19712,
+  "jp": "あのね！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

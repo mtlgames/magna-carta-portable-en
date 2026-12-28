@@ -1,0 +1,66 @@
+[
+ {
+  "id": "11432:0",
+  "offset": 104,
+  "jp": "カリンツ…！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11432:1",
+  "offset": 118,
+  "jp": "よりによって、こんなところで……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11432:2",
+  "offset": 150,
+  "jp": "さあ、始めよう！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11432:3",
+  "offset": 166,
+  "jp": "日ごろのうっぷんを晴らさせてもらうぜ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11432:4",
+  "offset": 206,
+  "jp": "裏切るのか！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11432:5",
+  "offset": 220,
+  "jp": "とんでもない。俺達の仲間は$n最初からお前らじゃなく、あっちなんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11432:6",
+  "offset": 286,
+  "jp": "紅の旋風も、これからはエリュネドの敵だ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11432:7",
+  "offset": 326,
+  "jp": "そう思ってもらった方が助かるな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

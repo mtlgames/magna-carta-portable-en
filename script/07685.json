@@ -1,0 +1,106 @@
+[
+ {
+  "id": "7685:0",
+  "offset": 164,
+  "jp": "今日のような天気では、砂漠は通れんぞ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:1",
+  "offset": 202,
+  "jp": "じゃが、方法はあるぞ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:2",
+  "offset": 224,
+  "jp": "「砂の風」ってもんがあれば、$nエントレス砂漠を無事に通れるのじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:4",
+  "offset": 290,
+  "jp": "あれはなぁ風のカンの力で、$n砂漠の風を操る事ができるのじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:5",
+  "offset": 350,
+  "jp": "３０００Sidで売ってやるが$n買うか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:6",
+  "offset": 385,
+  "jp": "買う。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:7",
+  "offset": 391,
+  "jp": "買わない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:8",
+  "offset": 401,
+  "jp": "うまく使いなされ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:9",
+  "offset": 419,
+  "jp": "これだけじゃ、渡す訳にはいかんのぉ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:10",
+  "offset": 455,
+  "jp": "また、きなさい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:11",
+  "offset": 471,
+  "jp": "まだ行っとらんのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:12",
+  "offset": 491,
+  "jp": "風が強いわね。砂漠を通るのは無理よ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7685:13",
+  "offset": 527,
+  "jp": "この村に長く住んでおられる方は、$n多分通る方法を知っているだろう。$n話を聞いてみようか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

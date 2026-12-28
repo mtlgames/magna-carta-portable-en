@@ -1,0 +1,50 @@
+[
+ {
+  "id": "11091:0",
+  "offset": 80,
+  "jp": "ここか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11091:1",
+  "offset": 88,
+  "jp": "よいしょ…っと…びくともしねぇ。$n本当に開けられるのか？$nこの俺様の怪力でも開かないなんて。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11091:2",
+  "offset": 180,
+  "jp": "カリンツしか開けられないと言ってたわね。$nどういう意味かしら？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11091:3",
+  "offset": 242,
+  "jp": "やってみる？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11091:4",
+  "offset": 254,
+  "jp": "ああっ、勝手に開きましたよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11091:5",
+  "offset": 282,
+  "jp": "入ろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

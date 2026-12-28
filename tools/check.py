@@ -12,7 +12,8 @@ PY = [sys.executable, "-X", "utf8"]
 
 
 def steps():
-    yield "dump", PY + ["tools/check_rom.py"]
+    # The extraction gate verifies rom.sha1 first.
+    yield "script", PY + ["tools/extract.py", "check"]
     for test in sorted((ROOT / "tests").glob("test_*.py")):
         yield test.name, PY + ["-m", "pytest", "-q", "-p", "no:cacheprovider", str(test)]
 

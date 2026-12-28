@@ -1,0 +1,8680 @@
+[
+ {
+  "id": "953@12",
+  "offset": 12,
+  "jp": "使い込まれた剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@339",
+  "offset": 339,
+  "jp": "幾つもの戦場で使用された剣。さすがに切れ味が鈍っており買い替え時。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@606",
+  "offset": 606,
+  "jp": "古風な剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@933",
+  "offset": 933,
+  "jp": "古風な装飾がされた剣。人の手になじんでおり使い易い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@1200",
+  "offset": 1200,
+  "jp": "桜花の剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@1527",
+  "offset": 1527,
+  "jp": "刀身に桜の文様が浮かび上がる、破魔の妖刀。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@1794",
+  "offset": 1794,
+  "jp": "アサルトソード",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@2121",
+  "offset": 2121,
+  "jp": "持ち運びしやすく鋭利なので、潜入や奇襲に有利な剣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@2388",
+  "offset": 2388,
+  "jp": "修練者の剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@2715",
+  "offset": 2715,
+  "jp": "道場での修練に使う剣で、さほど攻撃力は高くないが長持ちする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@2982",
+  "offset": 2982,
+  "jp": "中級者の刀",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@3309",
+  "offset": 3309,
+  "jp": "修練者の剣よりは良いが、威力はまあまあといった程度。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@3576",
+  "offset": 3576,
+  "jp": "ブロードソード",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@3903",
+  "offset": 3903,
+  "jp": "刀身が幅広く、その攻撃は相手の動きを止めてしまう威力がある。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@4170",
+  "offset": 4170,
+  "jp": "鋼鉄重剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@4497",
+  "offset": 4497,
+  "jp": "巨大な鉄の塊の様な剣。切れ味は鈍いが重量で押し潰す事が出来る。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@4764",
+  "offset": 4764,
+  "jp": "無銘刀",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@5091",
+  "offset": 5091,
+  "jp": "本格的な戦闘でも通用する刀。無銘だが刀鍛冶の心がこもっている。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@5358",
+  "offset": 5358,
+  "jp": "バーストソード",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@5685",
+  "offset": 5685,
+  "jp": "極端に大きな刃を持つ大剣。相手をなで斬りにする破壊力を持つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@5952",
+  "offset": 5952,
+  "jp": "鋼鉄大剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@6279",
+  "offset": 6279,
+  "jp": "刃を何重にも合わせた強力な大剣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@6546",
+  "offset": 6546,
+  "jp": "ロングブレード",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@6873",
+  "offset": 6873,
+  "jp": "攻撃力に優れた片刃の長刀。刀身が非常に長く、抜刀するのが難しい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@7140",
+  "offset": 7140,
+  "jp": "勇銘刀",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@7467",
+  "offset": 7467,
+  "jp": "刀身に勇気を意味する古代文字が刻印してある。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@7734",
+  "offset": 7734,
+  "jp": "天閃剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@8061",
+  "offset": 8061,
+  "jp": "鋼鉄を千回鍛えて作った剣。耐久性に優れており切れ味は常に最高。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@8328",
+  "offset": 8328,
+  "jp": "隠影刀",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@8655",
+  "offset": 8655,
+  "jp": "影を切るほどに、すばやく振れる刀。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@8922",
+  "offset": 8922,
+  "jp": "ダークブレード",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@9249",
+  "offset": 9249,
+  "jp": "闇の力を秘めた漆黒の刀。刀身が毒で黒ずんでいる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@9516",
+  "offset": 9516,
+  "jp": "金剛剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@9843",
+  "offset": 9843,
+  "jp": "金剛石のように硬い剣。見栄えもいいので所持者は少し注目を集める。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@10110",
+  "offset": 10110,
+  "jp": "乱世大剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@10437",
+  "offset": 10437,
+  "jp": "戦乱の時代を象徴する剣。生き残ることへの執念が宿っている。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@10704",
+  "offset": 10704,
+  "jp": "ヴォルテックスソード",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@11031",
+  "offset": 11031,
+  "jp": "攻守に長けた細身の長剣。所有者は生命に満ち溢れるだろう。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@11298",
+  "offset": 11298,
+  "jp": "風月刀",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@11625",
+  "offset": 11625,
+  "jp": "風月林オリジナル製法の刀。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@11892",
+  "offset": 11892,
+  "jp": "シャイニングブレード",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@12219",
+  "offset": 12219,
+  "jp": "光の祝福を受けた美麗な装飾がほどこされた曲刀。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@12486",
+  "offset": 12486,
+  "jp": "バラサダ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@12813",
+  "offset": 12813,
+  "jp": "所持者を称えるために祝福された剣。別名『勝利者の剣』。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@13080",
+  "offset": 13080,
+  "jp": "破空一進刀",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@13407",
+  "offset": 13407,
+  "jp": "その剣風が空を切り裂くとまで言われる刀。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@13674",
+  "offset": 13674,
+  "jp": "ビアトリノ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@14001",
+  "offset": 14001,
+  "jp": "マラカットの貴族の家に代々伝わる製法で作られた名剣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@14268",
+  "offset": 14268,
+  "jp": "滅殺地獄剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@14595",
+  "offset": 14595,
+  "jp": "最強の剣を作るために、鍛冶職人が自らの魂を吹き込んだ剣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@14862",
+  "offset": 14862,
+  "jp": "ソウルブレイカー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@15189",
+  "offset": 15189,
+  "jp": "対戦した相手の魂まで破壊できるといわれるほど強力な剣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@15456",
+  "offset": 15456,
+  "jp": "武極斬魂剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@15783",
+  "offset": 15783,
+  "jp": "対峙した者の心を切り裂くといわれる剣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@16050",
+  "offset": 16050,
+  "jp": "真風月刀",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@16377",
+  "offset": 16377,
+  "jp": "風月林秘伝の製法で作成された刀。風月刀をしのぐ切れ味を持つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@16644",
+  "offset": 16644,
+  "jp": "風雲剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@16971",
+  "offset": 16971,
+  "jp": "静かな心で、疾風のように敵を殲滅する剣。剣風に毒が混じっている。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@17238",
+  "offset": 17238,
+  "jp": "天雷剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@17565",
+  "offset": 17565,
+  "jp": "天地を裂くほどの威力を持つという剣。実際は裂けないがすごい威力。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@17832",
+  "offset": 17832,
+  "jp": "阿修羅剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@18159",
+  "offset": 18159,
+  "jp": "混沌の力で悪を懲罰すると伝えられる剣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@18426",
+  "offset": 18426,
+  "jp": "極・真風月刀",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@18753",
+  "offset": 18753,
+  "jp": "風月林の秘伝が全て凝縮された御神刀。風月流を極めし者にふさわしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@19020",
+  "offset": 19020,
+  "jp": "拳士の篭手",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@19347",
+  "offset": 19347,
+  "jp": "拳士が闘う姿を描いた、豹柄の篭手。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@19614",
+  "offset": 19614,
+  "jp": "デーモンナックル",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@19941",
+  "offset": 19941,
+  "jp": "魔人に力を与えし魔神の力を再現しようとした品。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@20208",
+  "offset": 20208,
+  "jp": "風切りの篭手",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@20535",
+  "offset": 20535,
+  "jp": "非常に軽いため攻撃にも防御にも使いやすい実用的な篭手。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@20802",
+  "offset": 20802,
+  "jp": "パワーグローブ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@21129",
+  "offset": 21129,
+  "jp": "防御をかなぐり捨てて攻撃力だけを高めたグローブ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@21396",
+  "offset": 21396,
+  "jp": "拳王の篭手",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@21723",
+  "offset": 21723,
+  "jp": "百戦錬磨の拳士の姿が描かれた篭手。勝つためならば毒をも使う。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@21990",
+  "offset": 21990,
+  "jp": "勝利者の篭手",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@22317",
+  "offset": 22317,
+  "jp": "この篭手を着ける者に敗北はない。勝利者の栄光に包まれた篭手。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@22584",
+  "offset": 22584,
+  "jp": "鬼神の篭手",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@22911",
+  "offset": 22911,
+  "jp": "荒ぶる神の姿が描かれた篭手。強大な力を誇る。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@23178",
+  "offset": 23178,
+  "jp": "メガトングローブ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@23505",
+  "offset": 23505,
+  "jp": "大きくて不格好だが、着用者の筋力を増大させるグローブ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@23772",
+  "offset": 23772,
+  "jp": "闘神の篭手",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@24099",
+  "offset": 24099,
+  "jp": "闘神が描かれた篭手。使用する者の魔法への抵抗力を高める。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@24366",
+  "offset": 24366,
+  "jp": "デーモンセスタス",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@24693",
+  "offset": 24693,
+  "jp": "伝説の魔人が使用していたセスタスを模した品。毒が塗りこんである。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@24960",
+  "offset": 24960,
+  "jp": "スマッシュグローブ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@25287",
+  "offset": 25287,
+  "jp": "メガトングローブを軽量化した改良型。スピードが上がり使いやすい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@25554",
+  "offset": 25554,
+  "jp": "拳神の篭手",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@25881",
+  "offset": 25881,
+  "jp": "拳に神が宿ったがごとき威力を発揮する篭手。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@26148",
+  "offset": 26148,
+  "jp": "ゴッドフィスト",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@26475",
+  "offset": 26475,
+  "jp": "シンプルで無骨なつくりだが驚異的な力を与えるグローブ。神の拳。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@26742",
+  "offset": 26742,
+  "jp": "フェリシアの手袋",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@27069",
+  "offset": 27069,
+  "jp": "フェリシアがハレンのために編んだ手袋。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@27336",
+  "offset": 27336,
+  "jp": "レッドワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@27663",
+  "offset": 27663,
+  "jp": "赤術魔法が使用出来るようになる杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@27930",
+  "offset": 27930,
+  "jp": "レジストロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@28257",
+  "offset": 28257,
+  "jp": "魔法への抵抗力を高めた杖。形がイマイチなので人気が無い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@28524",
+  "offset": 28524,
+  "jp": "スーペリアワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@28851",
+  "offset": 28851,
+  "jp": "不思議な紋章が所持者の生命力を高めてくれる杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@29118",
+  "offset": 29118,
+  "jp": "破壊のワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@29445",
+  "offset": 29445,
+  "jp": "奇怪な文様と飾りがある、魔法の杖。所持者を魔法から守ってくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@29712",
+  "offset": 29712,
+  "jp": "チャームワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@30039",
+  "offset": 30039,
+  "jp": "レッドワンドに魅惑的な装飾がされた魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@30306",
+  "offset": 30306,
+  "jp": "サープラスワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@30633",
+  "offset": 30633,
+  "jp": "単純な形をしているが、魔力を操る人にはぴったりのワンド。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@30900",
+  "offset": 30900,
+  "jp": "ソーサリーワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@31227",
+  "offset": 31227,
+  "jp": "魔法師が愛用する魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@31494",
+  "offset": 31494,
+  "jp": "絶望のワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@31821",
+  "offset": 31821,
+  "jp": "敵に絶望を与えるために作られたという、強力な魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@32088",
+  "offset": 32088,
+  "jp": "ディープレッドワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@32415",
+  "offset": 32415,
+  "jp": "レッドワンドが強化された魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@32682",
+  "offset": 32682,
+  "jp": "テリブルワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@33009",
+  "offset": 33009,
+  "jp": "上位の魔法師が使用する杖。強力な魔法を使いたい人におススメ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@33276",
+  "offset": 33276,
+  "jp": "破滅のワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@33603",
+  "offset": 33603,
+  "jp": "恐怖と苦痛の支配者とよばれるほど、強力な魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@33870",
+  "offset": 33870,
+  "jp": "アルテミットワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@34197",
+  "offset": 34197,
+  "jp": "究極の呪文を使おうとする者のためのワンド。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@34464",
+  "offset": 34464,
+  "jp": "終末のワンド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@34791",
+  "offset": 34791,
+  "jp": "『すべてを滅ぼしてしまう』という残酷な予言が刻印された魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@35058",
+  "offset": 35058,
+  "jp": "ブルーロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@35385",
+  "offset": 35385,
+  "jp": "青術魔法が使用出来るようになる杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@35652",
+  "offset": 35652,
+  "jp": "ホワイトロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@35979",
+  "offset": 35979,
+  "jp": "素朴な飾りの地味な魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@36246",
+  "offset": 36246,
+  "jp": "ゴージャスロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@36573",
+  "offset": 36573,
+  "jp": "優雅で華麗な飾りがある魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@36840",
+  "offset": 36840,
+  "jp": "ホーリーロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@37167",
+  "offset": 37167,
+  "jp": "聖なる力を秘めた魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@37434",
+  "offset": 37434,
+  "jp": "ディープブルーロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@37761",
+  "offset": 37761,
+  "jp": "ブルーロッドが強化された魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@38028",
+  "offset": 38028,
+  "jp": "クレバリーロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@38355",
+  "offset": 38355,
+  "jp": "持ちやすく使いやすい。機能的で実用性に優れた魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@38622",
+  "offset": 38622,
+  "jp": "グローリーロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@38949",
+  "offset": 38949,
+  "jp": "ゴージャスロッドよりも派手な装飾の杖。杖全体が輝いている。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@39216",
+  "offset": 39216,
+  "jp": "ヘブンズロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@39543",
+  "offset": 39543,
+  "jp": "聖なる力が強くこめられた魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@39810",
+  "offset": 39810,
+  "jp": "ロイヤルロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@40137",
+  "offset": 40137,
+  "jp": "王族が使用したと言われる、高貴な杖。名に恥じぬゴージャスな杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@40404",
+  "offset": 40404,
+  "jp": "セイントロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@40731",
+  "offset": 40731,
+  "jp": "聖なる光の導き手になるべき人のために作られた、魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@40998",
+  "offset": 40998,
+  "jp": "ディヴァインロッド",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@41325",
+  "offset": 41325,
+  "jp": "相応しい者が持てば青術最大の威力が発揮できる、魔法の杖。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@41592",
+  "offset": 41592,
+  "jp": "ハンターボウ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@41919",
+  "offset": 41919,
+  "jp": "重いが、遠くまで矢を射る事が出来るクロスボウ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@42186",
+  "offset": 42186,
+  "jp": "ウイングボウ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@42513",
+  "offset": 42513,
+  "jp": "構造が単純で軽いため、持ち運びに便利な上に使いやすい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@42780",
+  "offset": 42780,
+  "jp": "エンジェルボウ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@43107",
+  "offset": 43107,
+  "jp": "天上界の天使が使っていたと言われるクロスボウ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@43374",
+  "offset": 43374,
+  "jp": "ハンターボウ改",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@43701",
+  "offset": 43701,
+  "jp": "ハンターボウの改良型。さらに遠くへ矢を飛ばすことができる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@43968",
+  "offset": 43968,
+  "jp": "ウイングボウ改",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@44295",
+  "offset": 44295,
+  "jp": "ウイングボウの改良型。さらに軽くて使いやすい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@44562",
+  "offset": 44562,
+  "jp": "進化型ハンターボウ改",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@44889",
+  "offset": 44889,
+  "jp": "進化型ハンターボウを改良し、軽量化、射程延長を実現した。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@45156",
+  "offset": 45156,
+  "jp": "進化型ハンターボウ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@45483",
+  "offset": 45483,
+  "jp": "ハンターボウの威力を飛躍的にアップした進化型。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@45750",
+  "offset": 45750,
+  "jp": "最終型ハンターボウ改",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@46077",
+  "offset": 46077,
+  "jp": "今昔の匠の最高技術で製作されたハンターボウの究極の姿。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@46344",
+  "offset": 46344,
+  "jp": "最終型ハンターボウ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@46671",
+  "offset": 46671,
+  "jp": "最新製法で作り上げられたハンターボウ。あらゆる能力が突出している。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@46938",
+  "offset": 46938,
+  "jp": "コットンシャツ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@47265",
+  "offset": 47265,
+  "jp": "木綿でできた、安くて実用的な服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@47532",
+  "offset": 47532,
+  "jp": "おしゃれな服",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@47859",
+  "offset": 47859,
+  "jp": "絹でできた、肌触りのよい高級服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@48126",
+  "offset": 48126,
+  "jp": "バトルスーツ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@48453",
+  "offset": 48453,
+  "jp": "ムダがなく丈夫なので戦闘にふさわしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@48720",
+  "offset": 48720,
+  "jp": "アドベンチャースーツ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@49047",
+  "offset": 49047,
+  "jp": "冒険者向けの、実用的な服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@49314",
+  "offset": 49314,
+  "jp": "法衣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@49641",
+  "offset": 49641,
+  "jp": "魔法への耐性と高い防御力を兼ね備えた法衣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@49908",
+  "offset": 49908,
+  "jp": "ゴージャスな服",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@50235",
+  "offset": 50235,
+  "jp": "お金持ちの冒険者向けの、華やかな服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@50502",
+  "offset": 50502,
+  "jp": "決戦服",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@50829",
+  "offset": 50829,
+  "jp": "戦闘にのぞんで、決意を固めて着る服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@51096",
+  "offset": 51096,
+  "jp": "サバイバルスーツ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@51423",
+  "offset": 51423,
+  "jp": "熟練した冒険者向けの服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@51690",
+  "offset": 51690,
+  "jp": "すてきな法衣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@52017",
+  "offset": 52017,
+  "jp": "もっと強力な魔法を使えるよう、力を高めてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@52284",
+  "offset": 52284,
+  "jp": "超ゴージャスな服",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@52611",
+  "offset": 52611,
+  "jp": "お金持ちの冒険者向けの、もっとド派手な服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@52878",
+  "offset": 52878,
+  "jp": "コンバットスーツ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@53205",
+  "offset": 53205,
+  "jp": "ベテランの冒険者向け、防御力が高い服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@53472",
+  "offset": 53472,
+  "jp": "とってもすてきな法衣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@53799",
+  "offset": 53799,
+  "jp": "魔力を高める必要があれば見逃さないように。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@54066",
+  "offset": 54066,
+  "jp": "ブレイブスーツ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@54393",
+  "offset": 54393,
+  "jp": "最高の冒険者のために作られた服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@54660",
+  "offset": 54660,
+  "jp": "最高にすてきな法衣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@54987",
+  "offset": 54987,
+  "jp": "物理防御力に最も優れた、すてきな法衣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@55254",
+  "offset": 55254,
+  "jp": "レザーアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@55581",
+  "offset": 55581,
+  "jp": "革でできており、値段のわりに性能が良い防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@55848",
+  "offset": 55848,
+  "jp": "バトルアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@56175",
+  "offset": 56175,
+  "jp": "本格的な戦闘に参加する戦士の基本防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@56442",
+  "offset": 56442,
+  "jp": "アクティブクローク",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@56769",
+  "offset": 56769,
+  "jp": "動きやすいように作られた防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@57036",
+  "offset": 57036,
+  "jp": "フェザーアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@57363",
+  "offset": 57363,
+  "jp": "羽根のように軽い防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@57630",
+  "offset": 57630,
+  "jp": "リーインフォース",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@57957",
+  "offset": 57957,
+  "jp": "勇敢な戦士を守るために作られた防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@58224",
+  "offset": 58224,
+  "jp": "フォースアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@58551",
+  "offset": 58551,
+  "jp": "性能はずばぬけて良いが、重い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@58818",
+  "offset": 58818,
+  "jp": "ソルジャーアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@59145",
+  "offset": 59145,
+  "jp": "丈夫なので実戦でとても役に立つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@59412",
+  "offset": 59412,
+  "jp": "アクティブアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@59739",
+  "offset": 59739,
+  "jp": "もっと素早く動けるように改良した防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@60006",
+  "offset": 60006,
+  "jp": "ウイングアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@60333",
+  "offset": 60333,
+  "jp": "さらに軽さを追求した防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@60600",
+  "offset": 60600,
+  "jp": "ブラストアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@60927",
+  "offset": 60927,
+  "jp": "防御力をひたすら高めた防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@61194",
+  "offset": 61194,
+  "jp": "ストロングアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@61521",
+  "offset": 61521,
+  "jp": "実戦で、かなり優れた効果を発揮する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@61788",
+  "offset": 61788,
+  "jp": "シルファの護り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@62115",
+  "offset": 62115,
+  "jp": "対魔効果を兼ね備え、より軽量化された防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@62382",
+  "offset": 62382,
+  "jp": "ブラストヴァリア",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@62709",
+  "offset": 62709,
+  "jp": "防御力が抜群に高いが、重すぎて動きが鈍くなってしまう。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@62976",
+  "offset": 62976,
+  "jp": "ミスリルアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@63303",
+  "offset": 63303,
+  "jp": "重さを感じないくらい軽い上に、素晴らしい防御力を発揮する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@63570",
+  "offset": 63570,
+  "jp": "オリハルコンアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@63897",
+  "offset": 63897,
+  "jp": "最高の物理防御力を誇る、究極の鎧。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@64164",
+  "offset": 64164,
+  "jp": "マジックウェア",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@64491",
+  "offset": 64491,
+  "jp": "魔法に関する能力を少し上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@64758",
+  "offset": 64758,
+  "jp": "ソウルウェア",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@65085",
+  "offset": 65085,
+  "jp": "魔法師の基本装備。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@65352",
+  "offset": 65352,
+  "jp": "スピリットウェア",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@65679",
+  "offset": 65679,
+  "jp": "精霊の守護を受けている服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@65946",
+  "offset": 65946,
+  "jp": "ミラージュウェア",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@66273",
+  "offset": 66273,
+  "jp": "幻影から守ってくれる服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@66540",
+  "offset": 66540,
+  "jp": "ハイウィンドウェア",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@66867",
+  "offset": 66867,
+  "jp": "風の力が宿っている、高性能防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@67134",
+  "offset": 67134,
+  "jp": "見習い巫女の服",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@67461",
+  "offset": 67461,
+  "jp": "見習い巫女のための、魔法防御力を向上させた服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@67728",
+  "offset": 67728,
+  "jp": "レジストアーマー",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@68055",
+  "offset": 68055,
+  "jp": "魔法に関する能力をさらに高めてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@68322",
+  "offset": 68322,
+  "jp": "ソウルローブ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@68649",
+  "offset": 68649,
+  "jp": "魔法師の中級装備。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@68916",
+  "offset": 68916,
+  "jp": "セイレーンコート",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@69243",
+  "offset": 69243,
+  "jp": "魔法に対する防御力をさらに高めた服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@69510",
+  "offset": 69510,
+  "jp": "探査巫女の服",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@69837",
+  "offset": 69837,
+  "jp": "探査巫女のために物理防御を高めた服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@70104",
+  "offset": 70104,
+  "jp": "ヴィーナスケープ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@70431",
+  "offset": 70431,
+  "jp": "魔法に対する防御力が、抜群に高い服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@70698",
+  "offset": 70698,
+  "jp": "大巫女候補の服",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@71025",
+  "offset": 71025,
+  "jp": "魔法防御力をかなり高めた服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@71292",
+  "offset": 71292,
+  "jp": "ワイズマンローブ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@71619",
+  "offset": 71619,
+  "jp": "魔法師が憧れる、偉大なる賢者の服。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@71886",
+  "offset": 71886,
+  "jp": "大巫女の法衣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@72213",
+  "offset": 72213,
+  "jp": "大巫女様がお召しになる、高貴なる法衣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@72480",
+  "offset": 72480,
+  "jp": "古い首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@72807",
+  "offset": 72807,
+  "jp": "くすんだ感じの古い首飾り。売っても安い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@73074",
+  "offset": 73074,
+  "jp": "錆びた首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@73401",
+  "offset": 73401,
+  "jp": "ありふれた形の首飾り。錆びているのでかなり安価。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@73668",
+  "offset": 73668,
+  "jp": "呪いの首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@73995",
+  "offset": 73995,
+  "jp": "呪いがかけられた首飾り。すでに呪われているため混乱しない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@74262",
+  "offset": 74262,
+  "jp": "魔法の首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@74589",
+  "offset": 74589,
+  "jp": "魔法に関する能力を高めてくれるらしい首飾り。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@74856",
+  "offset": 74856,
+  "jp": "死霊の首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@75183",
+  "offset": 75183,
+  "jp": "死霊の怨念のため、着用すると時折寒気を感じるが他に害はない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@75450",
+  "offset": 75450,
+  "jp": "敗者の首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@75777",
+  "offset": 75777,
+  "jp": "敗北者の痛みをちょこっとだけやわらげてくれる首飾り。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@76044",
+  "offset": 76044,
+  "jp": "勝者の首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@76371",
+  "offset": 76371,
+  "jp": "人生の勝者は敵が多いため、毒殺の対策をこうじた首飾り。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@76638",
+  "offset": 76638,
+  "jp": "神秘の首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@76965",
+  "offset": 76965,
+  "jp": "生命の神秘をモチーフに装飾された首飾り。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@77232",
+  "offset": 77232,
+  "jp": "命の首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@77559",
+  "offset": 77559,
+  "jp": "身に着けるだけで気力がわいてくる首飾り。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@77826",
+  "offset": 77826,
+  "jp": "虚言の首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@78153",
+  "offset": 78153,
+  "jp": "相手が嘘を言っているかどうかが、わかった気になる首飾り。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@78420",
+  "offset": 78420,
+  "jp": "時間の首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@78747",
+  "offset": 78747,
+  "jp": "まわりの時間の流れがゆっくりになった気がする首飾り。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@79014",
+  "offset": 79014,
+  "jp": "星の首飾り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@79341",
+  "offset": 79341,
+  "jp": "流れ星の光が宿っていると伝えられる首飾り。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@79608",
+  "offset": 79608,
+  "jp": "銅の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@79935",
+  "offset": 79935,
+  "jp": "銅製の一見普通のリングだが古代文字で刻印がしてある。麻痺に耐性。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@80202",
+  "offset": 80202,
+  "jp": "銀の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@80529",
+  "offset": 80529,
+  "jp": "聖者の祈りがこめられた銀製のリング。毒キノコも平気で食べられる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@80796",
+  "offset": 80796,
+  "jp": "金の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@81123",
+  "offset": 81123,
+  "jp": "けっこう高くて綺麗なゴールドリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@81390",
+  "offset": 81390,
+  "jp": "翠玉の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@81717",
+  "offset": 81717,
+  "jp": "エメラルドが散りばめられたリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@81984",
+  "offset": 81984,
+  "jp": "紅玉の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@82311",
+  "offset": 82311,
+  "jp": "血のごとき真紅のルビーで飾られたリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@82578",
+  "offset": 82578,
+  "jp": "黄玉の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@82905",
+  "offset": 82905,
+  "jp": "魔法的な細工がされたトパーズのリング。麻痺に耐性。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@83172",
+  "offset": 83172,
+  "jp": "青玉の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@83499",
+  "offset": 83499,
+  "jp": "巨大サファイアがはめられた珍しいリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@83766",
+  "offset": 83766,
+  "jp": "風信子石の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@84093",
+  "offset": 84093,
+  "jp": "手に入れにくいジルコンで作られたリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@84360",
+  "offset": 84360,
+  "jp": "金剛石の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@84687",
+  "offset": 84687,
+  "jp": "ダイヤモンドで作られた豪華なリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@84954",
+  "offset": 84954,
+  "jp": "珊瑚の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@85281",
+  "offset": 85281,
+  "jp": "珊瑚で作られたリングで手に入れにくい。体が石になるのを防ぐ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@85548",
+  "offset": 85548,
+  "jp": "蛋白石の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@85875",
+  "offset": 85875,
+  "jp": "幻想的な色のオパールで飾られたリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@86142",
+  "offset": 86142,
+  "jp": "水晶の指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@86469",
+  "offset": 86469,
+  "jp": "加工しにくいクリスタルのリング。光が差し込むととても綺麗。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@86736",
+  "offset": 86736,
+  "jp": "雲の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@87063",
+  "offset": 87063,
+  "jp": "雲の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@87330",
+  "offset": 87330,
+  "jp": "稲妻の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@87657",
+  "offset": 87657,
+  "jp": "稲妻の文様が刻まれている腕輪。混乱を防ぐ効果がある。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@87924",
+  "offset": 87924,
+  "jp": "雪の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@88251",
+  "offset": 88251,
+  "jp": "雪の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@88518",
+  "offset": 88518,
+  "jp": "風の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@88845",
+  "offset": 88845,
+  "jp": "風の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@89112",
+  "offset": 89112,
+  "jp": "太陽の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@89439",
+  "offset": 89439,
+  "jp": "太陽の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@89706",
+  "offset": 89706,
+  "jp": "天の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@90033",
+  "offset": 90033,
+  "jp": "天の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@90300",
+  "offset": 90300,
+  "jp": "大地の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@90627",
+  "offset": 90627,
+  "jp": "大地の文様が刻まれている腕輪。石化を防ぐ効果がある。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@90894",
+  "offset": 90894,
+  "jp": "泰山の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@91221",
+  "offset": 91221,
+  "jp": "泰山の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@91488",
+  "offset": 91488,
+  "jp": "長江の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@91815",
+  "offset": 91815,
+  "jp": "長江の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@92082",
+  "offset": 92082,
+  "jp": "銀河の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@92409",
+  "offset": 92409,
+  "jp": "銀河の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@92676",
+  "offset": 92676,
+  "jp": "台風の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@93003",
+  "offset": 93003,
+  "jp": "台風の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@93270",
+  "offset": 93270,
+  "jp": "荒野の腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@93597",
+  "offset": 93597,
+  "jp": "荒野の文様が刻まれている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@93864",
+  "offset": 93864,
+  "jp": "約束のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@94191",
+  "offset": 94191,
+  "jp": "約束の証として作られたイヤリング。恋人同士がよく身に着けている。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@94458",
+  "offset": 94458,
+  "jp": "天上のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@94785",
+  "offset": 94785,
+  "jp": "天上の伝説が刻まれたイヤリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@95052",
+  "offset": 95052,
+  "jp": "恩義のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@95379",
+  "offset": 95379,
+  "jp": "人から人へお礼として次々と渡されてきたイヤリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@95646",
+  "offset": 95646,
+  "jp": "千年のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@95973",
+  "offset": 95973,
+  "jp": "時代を越えた長い愛で育まれたイヤリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@96240",
+  "offset": 96240,
+  "jp": "生命のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@96567",
+  "offset": 96567,
+  "jp": "生命の神秘について記されたイヤリング。その謎を解いた者はいない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@96834",
+  "offset": 96834,
+  "jp": "天才のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@97161",
+  "offset": 97161,
+  "jp": "天才魔法師が作成したイヤリング。魔法を使用するのに最適。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@97428",
+  "offset": 97428,
+  "jp": "慟哭のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@97755",
+  "offset": 97755,
+  "jp": "持ち主を守ってくれるという伝説があるイヤリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@98022",
+  "offset": 98022,
+  "jp": "歓喜のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@98349",
+  "offset": 98349,
+  "jp": "所有者の願いをきいてくれるという伝説のイヤリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@98616",
+  "offset": 98616,
+  "jp": "三日月のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@98943",
+  "offset": 98943,
+  "jp": "三日月の形をしたイヤリング。三日月が少し笑っており可愛らしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@99210",
+  "offset": 99210,
+  "jp": "涙のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@99537",
+  "offset": 99537,
+  "jp": "水滴の形をしたイヤリング。持ち主は涙もろくなる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@99804",
+  "offset": 99804,
+  "jp": "伝承のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@100131",
+  "offset": 100131,
+  "jp": "代々の所有者の名前が刻まれたイヤリング。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@100398",
+  "offset": 100398,
+  "jp": "地獄のイヤリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@100725",
+  "offset": 100725,
+  "jp": "地獄で作られたイヤリング。亡者の悲痛な叫び声が聞こえてくる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@100992",
+  "offset": 100992,
+  "jp": "火の欠片",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@101319",
+  "offset": 101319,
+  "jp": "透明な球体の中で火が燃えている/救援の光の一つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@101586",
+  "offset": 101586,
+  "jp": "雷の欠片",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@101913",
+  "offset": 101913,
+  "jp": "宝石の中に小さな稲妻が走っている/救援の光の一つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@102180",
+  "offset": 102180,
+  "jp": "プノセンのペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@102507",
+  "offset": 102507,
+  "jp": "プノセンのペンダント。カギのような形だが、なんに使うんだろう？",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@102774",
+  "offset": 102774,
+  "jp": "ミスリル",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@103101",
+  "offset": 103101,
+  "jp": "軽くて丈夫なので、特別な武器を作る時に使う。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@103368",
+  "offset": 103368,
+  "jp": "鉄鉱石",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@103695",
+  "offset": 103695,
+  "jp": "加工して、鉄を作ることができる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@103962",
+  "offset": 103962,
+  "jp": "銅の塊",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@104289",
+  "offset": 104289,
+  "jp": "銅を溶かして作った塊。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@104556",
+  "offset": 104556,
+  "jp": "黄金の塊",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@104883",
+  "offset": 104883,
+  "jp": "黄金の塊、当然値段が高い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@105150",
+  "offset": 105150,
+  "jp": "銀の塊",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@105477",
+  "offset": 105477,
+  "jp": "色々な使い道がある、銀の塊。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@105744",
+  "offset": 105744,
+  "jp": "巨大な爪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@106071",
+  "offset": 106071,
+  "jp": "巨大なモンスターの爪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@106338",
+  "offset": 106338,
+  "jp": "赤い眼",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@106665",
+  "offset": 106665,
+  "jp": "不吉な赤い瞳だが、ステータス異常をおこすときに役立つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@106932",
+  "offset": 106932,
+  "jp": "猛獣の牙",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@107259",
+  "offset": 107259,
+  "jp": "猛獣の鋭い牙。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@107526",
+  "offset": 107526,
+  "jp": "朱色の角",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@107853",
+  "offset": 107853,
+  "jp": "モンスターから取れる、朱色を帯びた角。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@108120",
+  "offset": 108120,
+  "jp": "黄色の尾",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@108447",
+  "offset": 108447,
+  "jp": "モンスターから取れる尻尾で、大した価値はない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@108714",
+  "offset": 108714,
+  "jp": "紅の翼",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@109041",
+  "offset": 109041,
+  "jp": "モンスターの羽で、魔法具を作る時に役に立つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@109308",
+  "offset": 109308,
+  "jp": "馬の尾",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@109635",
+  "offset": 109635,
+  "jp": "山の属性を与えたい時に使う。洒落た飾りにもなる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@109902",
+  "offset": 109902,
+  "jp": "ガラスの原石",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@110229",
+  "offset": 110229,
+  "jp": "ガラスを作る材料で、魔法具を作る時に使う。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@110496",
+  "offset": 110496,
+  "jp": "褐色の毛皮",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@110823",
+  "offset": 110823,
+  "jp": "武器を飾ったり丈夫にするために使う。加工するとスベスベ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@111090",
+  "offset": 111090,
+  "jp": "魚の尾",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@111417",
+  "offset": 111417,
+  "jp": "珍奇な魚の尾ひれ。武器を鍛えるために使う。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@111684",
+  "offset": 111684,
+  "jp": "玉",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@112011",
+  "offset": 112011,
+  "jp": "真珠でできた玉。色々な使い道がある。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@112278",
+  "offset": 112278,
+  "jp": "王の盾",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@112605",
+  "offset": 112605,
+  "jp": "滅亡した国の王が使っていた盾。魔法具を作る時に使う。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@112872",
+  "offset": 112872,
+  "jp": "胸の触角",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@113199",
+  "offset": 113199,
+  "jp": "モンスターの触角。わりと簡単に手に入る。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@113466",
+  "offset": 113466,
+  "jp": "空中エラ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@113793",
+  "offset": 113793,
+  "jp": "空飛ぶエラ。物を乗せると浮遊する奇妙なエラ。珍品。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@114060",
+  "offset": 114060,
+  "jp": "快速くちばし",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@114387",
+  "offset": 114387,
+  "jp": "風の属性をもったモンスターから取れるくちばし。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@114654",
+  "offset": 114654,
+  "jp": "天使の羽根",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@114981",
+  "offset": 114981,
+  "jp": "天使の落し物。強力な風の属性を得られるらしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@115248",
+  "offset": 115248,
+  "jp": "古木の葉っぱ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@115575",
+  "offset": 115575,
+  "jp": "古い木は強い山のカンを帯びており、色々な使い道がある。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@115842",
+  "offset": 115842,
+  "jp": "古ぼけた車輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@116169",
+  "offset": 116169,
+  "jp": "長年地面を走り続けた車輪は、地の属性をもっている。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@116436",
+  "offset": 116436,
+  "jp": "魔法の糸",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@116763",
+  "offset": 116763,
+  "jp": "魔法で作られた糸なので、とても丈夫でなかなか切れない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@117030",
+  "offset": 117030,
+  "jp": "空のひれ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@117357",
+  "offset": 117357,
+  "jp": "モンスターのひれ。何に使うかはよくわからない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@117624",
+  "offset": 117624,
+  "jp": "地の足裏",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@117951",
+  "offset": 117951,
+  "jp": "モンスターの足の裏をそぎ落としたもの。少しにおう。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@118218",
+  "offset": 118218,
+  "jp": "折れた翼",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@118545",
+  "offset": 118545,
+  "jp": "モンスターから取れるが、なかなか手に入らない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@118812",
+  "offset": 118812,
+  "jp": "勇者の甲冑",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@119139",
+  "offset": 119139,
+  "jp": "ある勇敢な若者の甲冑で、勇者の魂が宿っているらしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@119406",
+  "offset": 119406,
+  "jp": "毒茸",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@119733",
+  "offset": 119733,
+  "jp": "いわゆる毒キノコ。毒性の武器を作る時に使う。食べられません。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@120000",
+  "offset": 120000,
+  "jp": "植物の棘",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@120327",
+  "offset": 120327,
+  "jp": "猛毒を含んだ植物のトゲで、武器を作るのに使う。暗殺者愛用の品。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@120594",
+  "offset": 120594,
+  "jp": "黒い灯火",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@120921",
+  "offset": 120921,
+  "jp": "天の属性をもたせるための材料。黒く塗ったような灯火の形をしている。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@121188",
+  "offset": 121188,
+  "jp": "灰色の釜",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@121515",
+  "offset": 121515,
+  "jp": "耐熱性に優れた灰色の粉を作り出すお釜。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@121782",
+  "offset": 121782,
+  "jp": "青い眼",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@122109",
+  "offset": 122109,
+  "jp": "瞳のような青い石で、川辺でたまに見つかる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@122376",
+  "offset": 122376,
+  "jp": "猛烈な火花",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@122703",
+  "offset": 122703,
+  "jp": "衝撃を与えると燃え上がる石で、武器を作るのに使う。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@122970",
+  "offset": 122970,
+  "jp": "緑の皮",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@123297",
+  "offset": 123297,
+  "jp": "緑色の丈夫な皮で、防具を作る時に役立つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@123564",
+  "offset": 123564,
+  "jp": "厚い殻",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@123891",
+  "offset": 123891,
+  "jp": "正体不明の殻で、とても硬くて軽い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@124158",
+  "offset": 124158,
+  "jp": "透明の水晶",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@124485",
+  "offset": 124485,
+  "jp": "魔法具を作る時に、材料として使う事がある。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@124752",
+  "offset": 124752,
+  "jp": "オーマレブの羽根",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@125079",
+  "offset": 125079,
+  "jp": "モンスターのオーマレブから得られる羽根。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@125346",
+  "offset": 125346,
+  "jp": "黄金のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@125673",
+  "offset": 125673,
+  "jp": "黄金のペンダント。装飾も豪華で値がはる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@125940",
+  "offset": 125940,
+  "jp": "純銀のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@126267",
+  "offset": 126267,
+  "jp": "魔を払うとされる純銀で出来たペンダント。魔よけになる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@126534",
+  "offset": 126534,
+  "jp": "銅のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@126861",
+  "offset": 126861,
+  "jp": "ありふれたアクセサリー。安物。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@127128",
+  "offset": 127128,
+  "jp": "翠玉のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@127455",
+  "offset": 127455,
+  "jp": "エメラルドがちりばめられているので、高値で取引されている貴重品。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@127722",
+  "offset": 127722,
+  "jp": "紅玉のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@128049",
+  "offset": 128049,
+  "jp": "ルビーがちりばめられているので、値段が高いアクセサリー。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@128316",
+  "offset": 128316,
+  "jp": "黄玉のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@128643",
+  "offset": 128643,
+  "jp": "手に入れるのが難しいトパーズをはめたペンダント。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@128910",
+  "offset": 128910,
+  "jp": "青玉のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@129237",
+  "offset": 129237,
+  "jp": "サファイアがちりばめられているため、華麗で高い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@129504",
+  "offset": 129504,
+  "jp": "風信子石のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@129831",
+  "offset": 129831,
+  "jp": "とても珍しいジルコンのアクセサリー。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@130098",
+  "offset": 130098,
+  "jp": "金剛石のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@130425",
+  "offset": 130425,
+  "jp": "ダイヤモンドは加工がむずかしいので、とても高い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@130692",
+  "offset": 130692,
+  "jp": "珊瑚のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@131019",
+  "offset": 131019,
+  "jp": "珊瑚をつかったペンダントは、なかなかお目にかかれない珍品。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@131286",
+  "offset": 131286,
+  "jp": "蛋白石のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@131613",
+  "offset": 131613,
+  "jp": "オパールのアクセサリーは、魔法の属性を与えることもあるらしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@131880",
+  "offset": 131880,
+  "jp": "水晶のペンダント",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@132207",
+  "offset": 132207,
+  "jp": "クリスタルのアクセサリーは、魔法を使う能力を高めてくれるらしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@132474",
+  "offset": 132474,
+  "jp": "少女の手紙",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@132801",
+  "offset": 132801,
+  "jp": "少女の切ない心がこもっている。読むとキュンとなる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@133068",
+  "offset": 133068,
+  "jp": "古時計",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@133395",
+  "offset": 133395,
+  "jp": "いつ作られたのかもわからない古い時計。おじいさんの時計。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@133662",
+  "offset": 133662,
+  "jp": "高級望遠鏡",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@133989",
+  "offset": 133989,
+  "jp": "レンズを作るのはむずかしいので、値段が高い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@134256",
+  "offset": 134256,
+  "jp": "銀色の三角定規",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@134583",
+  "offset": 134583,
+  "jp": "ほしがる人はあまりいない、銀メッキの三角定規。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@134850",
+  "offset": 134850,
+  "jp": "精密羅針盤",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@135177",
+  "offset": 135177,
+  "jp": "精度の高い羅針盤で、高い値段で取引される。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@135444",
+  "offset": 135444,
+  "jp": "黄金の羅針盤",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@135771",
+  "offset": 135771,
+  "jp": "黄金の飾りがついた羅針盤で、実用性よりインテリアの意味が強い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@136038",
+  "offset": 136038,
+  "jp": "鋼のスプリング",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@136365",
+  "offset": 136365,
+  "jp": "鋼でできたバネ。意外に使う事が多いかも…？",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@136632",
+  "offset": 136632,
+  "jp": "羽毛のペン",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@136959",
+  "offset": 136959,
+  "jp": "年に一度やってくる渡り鳥の羽根で作られたペン。大作家愛用の品。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@137226",
+  "offset": 137226,
+  "jp": "銀縁のメガネ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@137553",
+  "offset": 137553,
+  "jp": "銀縁なので、アクセサリーとしてもなかなか立派。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@137820",
+  "offset": 137820,
+  "jp": "万物図鑑",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@138147",
+  "offset": 138147,
+  "jp": "ぼう大な知識がつめこまれている百科事典。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@138414",
+  "offset": 138414,
+  "jp": "星座の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@138741",
+  "offset": 138741,
+  "jp": "星座の伝説が載っている本。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@139008",
+  "offset": 139008,
+  "jp": "神秘の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@139335",
+  "offset": 139335,
+  "jp": "不思議な現象を研究した本。読み物としても面白い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@139602",
+  "offset": 139602,
+  "jp": "戦闘の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@139929",
+  "offset": 139929,
+  "jp": "過去の戦闘の記録がのっているので、戦闘技術が得られるかも…？",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@140196",
+  "offset": 140196,
+  "jp": "地理の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@140523",
+  "offset": 140523,
+  "jp": "イフェリアの地理図鑑。足で測ったのであまり正確ではない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@140790",
+  "offset": 140790,
+  "jp": "気象の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@141117",
+  "offset": 141117,
+  "jp": "天気に関する研究書。読んでも天気予報は出来ない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@141384",
+  "offset": 141384,
+  "jp": "天災の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@141711",
+  "offset": 141711,
+  "jp": "天災について記された本。読んでも天災をさける事はできない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@141978",
+  "offset": 141978,
+  "jp": "心理の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@142305",
+  "offset": 142305,
+  "jp": "持っていると心理戦に強くなり、幻影にだまされにくくなる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@142572",
+  "offset": 142572,
+  "jp": "魔法の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@142899",
+  "offset": 142899,
+  "jp": "魔法の原理が説明されている、入門書。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@143166",
+  "offset": 143166,
+  "jp": "ゆで卵",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@143493",
+  "offset": 143493,
+  "jp": "塩をかけるとおいしい。半熟が好きな人も多い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@143760",
+  "offset": 143760,
+  "jp": "麦のパン",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@144087",
+  "offset": 144087,
+  "jp": "麦をこねて焼いたパン、香ばしい匂いがたまらない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@144354",
+  "offset": 144354,
+  "jp": "星のキャンディ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@144681",
+  "offset": 144681,
+  "jp": "こんぺいとうによく似た、星の形をしたキャンディ。甘くておいしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@144948",
+  "offset": 144948,
+  "jp": "米のお菓子",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@145275",
+  "offset": 145275,
+  "jp": "米で作ったお菓子は、小腹が空いた時にちょうどよい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@145542",
+  "offset": 145542,
+  "jp": "乾燥肉",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@145869",
+  "offset": 145869,
+  "jp": "味付けした肉を良く干したもので、長持ちする。でも少し固い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@146136",
+  "offset": 146136,
+  "jp": "くんせい鴨肉",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@146463",
+  "offset": 146463,
+  "jp": "鴨をくんせいにした長期保存用の肉。おつまみに最適。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@146730",
+  "offset": 146730,
+  "jp": "銀の丸薬",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@147057",
+  "offset": 147057,
+  "jp": "いろいろな効き目がある、万能丸薬。ちょっとくさい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@147324",
+  "offset": 147324,
+  "jp": "リンゴ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@147651",
+  "offset": 147651,
+  "jp": "甘くておいしいリンゴ。握りつぶすのは少し難しい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@147918",
+  "offset": 147918,
+  "jp": "スイカ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@148245",
+  "offset": 148245,
+  "jp": "果汁たっぷりの甘いスイカ。素手で割るのは少し難しい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@148512",
+  "offset": 148512,
+  "jp": "ミルキー・ジュース",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@148839",
+  "offset": 148839,
+  "jp": "牛乳風味の飲み物。飲みやすいので子供に大人気。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@149106",
+  "offset": 149106,
+  "jp": "オレンジ・ジュース",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@149433",
+  "offset": 149433,
+  "jp": "すっぱいオレンジをしぼった飲み物。すっぱいので多少、人を選ぶ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@149700",
+  "offset": 149700,
+  "jp": "カボチャ・ジュース",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@150027",
+  "offset": 150027,
+  "jp": "カボチャを裏ごしして作ったジュース。とても体に良いので女性に人気。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@150294",
+  "offset": 150294,
+  "jp": "ブドウ・ジュース",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@150621",
+  "offset": 150621,
+  "jp": "ブドウをしぼって作ったジュース。老若男女誰もが大好きなジュース。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@150888",
+  "offset": 150888,
+  "jp": "教えの書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@151215",
+  "offset": 151215,
+  "jp": "賢くなるための教えが書かれている本。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@151482",
+  "offset": 151482,
+  "jp": "信心の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@151809",
+  "offset": 151809,
+  "jp": "信じることについて書かれた本で、信仰心が高まる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@152076",
+  "offset": 152076,
+  "jp": "純潔の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@152403",
+  "offset": 152403,
+  "jp": "心のもやもやを消して純粋な気持ちにしてくれる本。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@152670",
+  "offset": 152670,
+  "jp": "犠牲の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@152997",
+  "offset": 152997,
+  "jp": "これを持っていると、仲間が命がけでつくしてくれるかも…？",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@153264",
+  "offset": 153264,
+  "jp": "聖霊の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@153591",
+  "offset": 153591,
+  "jp": "聖なる存在についての考察をまとめた本。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@153858",
+  "offset": 153858,
+  "jp": "退魔の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@154185",
+  "offset": 154185,
+  "jp": "邪悪な存在を退治する方法を集めた本。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@154452",
+  "offset": 154452,
+  "jp": "同情の涙",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@154779",
+  "offset": 154779,
+  "jp": "究極の犠牲をはたした者の事を記録した本。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@155046",
+  "offset": 155046,
+  "jp": "シマ模様の植木鉢",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@155373",
+  "offset": 155373,
+  "jp": "シマ模様の華やかな鉢植え。見ているといやされる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@155640",
+  "offset": 155640,
+  "jp": "ピンクのテーブルかけ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@155967",
+  "offset": 155967,
+  "jp": "ピンクのひらひらレースでできた、テーブルかけ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@156234",
+  "offset": 156234,
+  "jp": "黄色いハンカチ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@156561",
+  "offset": 156561,
+  "jp": "黄色いハンカチだが、幸せをよんでくれるわけではない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@156828",
+  "offset": 156828,
+  "jp": "クリスタルのグラス",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@157155",
+  "offset": 157155,
+  "jp": "クリスタルでできたグラスは珍しいので、値段が高い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@157422",
+  "offset": 157422,
+  "jp": "花模様の皿",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@157749",
+  "offset": 157749,
+  "jp": "花模様の皿は細工が細かいので、値段が高い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@158016",
+  "offset": 158016,
+  "jp": "白いポット",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@158343",
+  "offset": 158343,
+  "jp": "白くて美しい陶磁器。とても高くて、割れやすいのでご注意。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@158610",
+  "offset": 158610,
+  "jp": "緑のリボン",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@158937",
+  "offset": 158937,
+  "jp": "鮮やかな緑色のリボン。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@159204",
+  "offset": 159204,
+  "jp": "金貨",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@159531",
+  "offset": 159531,
+  "jp": "古代人が使ったとされる金貨。好事家にはたまらないアイテム。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@159798",
+  "offset": 159798,
+  "jp": "宝物の地図",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@160125",
+  "offset": 160125,
+  "jp": "宝物の隠し場所が示されているという地図。冒険者がよくだまされる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@160392",
+  "offset": 160392,
+  "jp": "黄金の玉",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@160719",
+  "offset": 160719,
+  "jp": "黄金でできた玉。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@160986",
+  "offset": 160986,
+  "jp": "純銀の玉",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@161313",
+  "offset": 161313,
+  "jp": "純銀でできた玉。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@161580",
+  "offset": 161580,
+  "jp": "銅の玉",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@161907",
+  "offset": 161907,
+  "jp": "銅でできた玉。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@162174",
+  "offset": 162174,
+  "jp": "ムチ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@162501",
+  "offset": 162501,
+  "jp": "冒険者がよく使うムチ。何かと便利だが、当たると痛い。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@162768",
+  "offset": 162768,
+  "jp": "革のカバン",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@163095",
+  "offset": 163095,
+  "jp": "革でできた丈夫なカバン。ものがたくさん入る。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@163362",
+  "offset": 163362,
+  "jp": "羽根の帽子",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@163689",
+  "offset": 163689,
+  "jp": "羽根飾りのついた帽子。風にとばされないようご注意を。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@163956",
+  "offset": 163956,
+  "jp": "太いロープ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@164283",
+  "offset": 164283,
+  "jp": "太くて丈夫なロープ。さまざまな事に用いられる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@164550",
+  "offset": 164550,
+  "jp": "火炎の結晶",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@164877",
+  "offset": 164877,
+  "jp": "古代人が精製したと思われる、火のカンを凝縮した結晶。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@165144",
+  "offset": 165144,
+  "jp": "電撃の結晶",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@165471",
+  "offset": 165471,
+  "jp": "古代人が精製したと思われる、雷のカンを凝縮した結晶。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@165738",
+  "offset": 165738,
+  "jp": "大地の結晶",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@166065",
+  "offset": 166065,
+  "jp": "古代人が精製したと思われる、地のカンを凝縮した結晶。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@166332",
+  "offset": 166332,
+  "jp": "泰山の結晶",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@166659",
+  "offset": 166659,
+  "jp": "古代人が精製したと思われる、山のカンを凝縮した結晶。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@166926",
+  "offset": 166926,
+  "jp": "青天の結晶",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@167253",
+  "offset": 167253,
+  "jp": "古代人が精製したと思われる、天のカンを凝縮した結晶。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@167520",
+  "offset": 167520,
+  "jp": "西風の結晶",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@167847",
+  "offset": 167847,
+  "jp": "古代人が精製したと思われる、風のカンを凝縮した結晶。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@168114",
+  "offset": 168114,
+  "jp": "南江の結晶",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@168441",
+  "offset": 168441,
+  "jp": "古代人が精製したと思われる、江のカンを凝縮した結晶。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@168708",
+  "offset": 168708,
+  "jp": "静水の結晶",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@169035",
+  "offset": 169035,
+  "jp": "古代人が精製したと思われる、水のカンを凝縮した結晶。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@169302",
+  "offset": 169302,
+  "jp": "修練者の勇気",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@169629",
+  "offset": 169629,
+  "jp": "戦いを挑む者に勇気を与えてくれる宝石。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@169896",
+  "offset": 169896,
+  "jp": "修練者の涙",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@170223",
+  "offset": 170223,
+  "jp": "修練者の悲しみが宿っており、一瞬だけ、能力を上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@170490",
+  "offset": 170490,
+  "jp": "勇者のベルト",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@170817",
+  "offset": 170817,
+  "jp": "猛獣が象られたベルト留めが印象的。仲間にカリスマを発揮しやすくなる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@171084",
+  "offset": 171084,
+  "jp": "純白のガントレット",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@171411",
+  "offset": 171411,
+  "jp": "純粋な魂を持った者を守ってくれるという防具。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@171678",
+  "offset": 171678,
+  "jp": "拘束の針",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@172005",
+  "offset": 172005,
+  "jp": "因果の束縛を決める針。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@172272",
+  "offset": 172272,
+  "jp": "運命のサイコロ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@172599",
+  "offset": 172599,
+  "jp": "運命を定めるサイコロ。賭けに使うと大変な事になるかも…？",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@172866",
+  "offset": 172866,
+  "jp": "霊魂の水晶球",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@173193",
+  "offset": 173193,
+  "jp": "魂を吸い込むという水晶球。ジロジロのぞくのはやめておくべき。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@173460",
+  "offset": 173460,
+  "jp": "霊魂の金の粉",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@173787",
+  "offset": 173787,
+  "jp": "霊魂が宿っているという粉。怪しい霊能者がよく売っている。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@174054",
+  "offset": 174054,
+  "jp": "予言の書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@174381",
+  "offset": 174381,
+  "jp": "未来の予言が書かれている本。誤った解読をする者が続出した。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@174648",
+  "offset": 174648,
+  "jp": "カエルのアラーム",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@174975",
+  "offset": 174975,
+  "jp": "カエルの鳴き声がする、やかましいオモチャ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@175242",
+  "offset": 175242,
+  "jp": "七色爆竹",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@175569",
+  "offset": 175569,
+  "jp": "お祭りに使う爆竹。にぎやかに騒げるが、ちょっと危ないかも。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@175836",
+  "offset": 175836,
+  "jp": "シマ模様の三角帽子",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@176163",
+  "offset": 176163,
+  "jp": "お祭りの時にかぶる、シマ模様の三角帽子。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@176430",
+  "offset": 176430,
+  "jp": "ピエロの仮面",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@176757",
+  "offset": 176757,
+  "jp": "ピエロがかぶる仮面。ユーモラスな表情をしている。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@177024",
+  "offset": 177024,
+  "jp": "ぬいぐるみ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@177351",
+  "offset": 177351,
+  "jp": "完全受注生産のぬいぐるみ。手作りのあたたかみが感じられる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@177618",
+  "offset": 177618,
+  "jp": "おもちゃの宝石",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@177945",
+  "offset": 177945,
+  "jp": "おもちゃの宝石。いかにも安っぽい輝きが魅力的。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@178212",
+  "offset": 178212,
+  "jp": "信号弾",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@178539",
+  "offset": 178539,
+  "jp": "紅の旋風を含む、連合軍の内部で使われる信号用の発火ポット。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@178806",
+  "offset": 178806,
+  "jp": "短剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@179133",
+  "offset": 179133,
+  "jp": "高価な装飾が施された鋭い短剣。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@179400",
+  "offset": 179400,
+  "jp": "雷の欠片",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@179727",
+  "offset": 179727,
+  "jp": "雷のカンの集合体。鉱石のようにも見えるがまったく異なるもの。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@179994",
+  "offset": 179994,
+  "jp": "聖女の涙",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@180321",
+  "offset": 180321,
+  "jp": "クリスタルのような宝石。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@180588",
+  "offset": 180588,
+  "jp": "火の欠片",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@180915",
+  "offset": 180915,
+  "jp": "火のカンの集合体。なぜ自然界のカンがこれほど集まったのかは不明。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@181182",
+  "offset": 181182,
+  "jp": "氷の世界",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@181509",
+  "offset": 181509,
+  "jp": "冷たい氷の塊。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@181776",
+  "offset": 181776,
+  "jp": "山の欠片",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@182103",
+  "offset": 182103,
+  "jp": "緑色に輝く岩。救援の光の一つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@182370",
+  "offset": 182370,
+  "jp": "手紙",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@182697",
+  "offset": 182697,
+  "jp": "封がしてあるため読む事はできない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@182964",
+  "offset": 182964,
+  "jp": "アスタルの指輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@183291",
+  "offset": 183291,
+  "jp": "アスタルの結婚指輪。リアンナへの気持ちが伝わってくる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@183558",
+  "offset": 183558,
+  "jp": "疑問の小包",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@183885",
+  "offset": 183885,
+  "jp": "何か書類が入っているらしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@184152",
+  "offset": 184152,
+  "jp": "江の欠片",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@184479",
+  "offset": 184479,
+  "jp": "透明な球体の中で水が渦巻いている。救援の光の一つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@184746",
+  "offset": 184746,
+  "jp": "天の欠片",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@185073",
+  "offset": 185073,
+  "jp": "透明な球体の中で蒼い気が漂っている。救援の光の一つ。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@185340",
+  "offset": 185340,
+  "jp": "月の欠片",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@185667",
+  "offset": 185667,
+  "jp": "人を安眠に導くという欠片。加工に失敗し永遠の不眠症にかかる事も。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@185934",
+  "offset": 185934,
+  "jp": "泥",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@186261",
+  "offset": 186261,
+  "jp": "言葉通り、ただの泥。お肌にいいかは不明。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@186528",
+  "offset": 186528,
+  "jp": "ジェギュラの骨",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@186855",
+  "offset": 186855,
+  "jp": "モンスターの骨。薬の材料だが、正確な効能は知られていない。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@187122",
+  "offset": 187122,
+  "jp": "流星道場・初伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@187449",
+  "offset": 187449,
+  "jp": "流星道場の初伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@187716",
+  "offset": 187716,
+  "jp": "流星道場・中伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@188043",
+  "offset": 188043,
+  "jp": "流星道場の中伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@188310",
+  "offset": 188310,
+  "jp": "流星道場・奥伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@188637",
+  "offset": 188637,
+  "jp": "流星道場の奥伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@188904",
+  "offset": 188904,
+  "jp": "流星道場・皆伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@189231",
+  "offset": 189231,
+  "jp": "流星道場の皆伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@189498",
+  "offset": 189498,
+  "jp": "阿羅道場・初伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@189825",
+  "offset": 189825,
+  "jp": "阿羅道場の初伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@190092",
+  "offset": 190092,
+  "jp": "阿羅道場・中伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@190419",
+  "offset": 190419,
+  "jp": "阿羅道場の中伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@190686",
+  "offset": 190686,
+  "jp": "阿羅道場・奥伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@191013",
+  "offset": 191013,
+  "jp": "阿羅道場の奥伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@191280",
+  "offset": 191280,
+  "jp": "阿羅道場・皆伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@191607",
+  "offset": 191607,
+  "jp": "阿羅道場の皆伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@191874",
+  "offset": 191874,
+  "jp": "天道道場・初伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@192201",
+  "offset": 192201,
+  "jp": "天道道場の初伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@192468",
+  "offset": 192468,
+  "jp": "天道道場・中伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@192795",
+  "offset": 192795,
+  "jp": "天道道場の中伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@193062",
+  "offset": 193062,
+  "jp": "天道道場・奥伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@193389",
+  "offset": 193389,
+  "jp": "天道道場の奥伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@193656",
+  "offset": 193656,
+  "jp": "天道道場・皆伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@193983",
+  "offset": 193983,
+  "jp": "天道道場の皆伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@194250",
+  "offset": 194250,
+  "jp": "太坤道場・初伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@194577",
+  "offset": 194577,
+  "jp": "太坤道場の初伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@194844",
+  "offset": 194844,
+  "jp": "太坤道場・中伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@195171",
+  "offset": 195171,
+  "jp": "太坤道場の中伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@195438",
+  "offset": 195438,
+  "jp": "太坤道場・奥伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@195765",
+  "offset": 195765,
+  "jp": "太坤道場の奥伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@196032",
+  "offset": 196032,
+  "jp": "太坤道場・皆伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@196359",
+  "offset": 196359,
+  "jp": "太坤道場の皆伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@196626",
+  "offset": 196626,
+  "jp": "黒雲道場・初伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@196953",
+  "offset": 196953,
+  "jp": "黒雲道場の初伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@197220",
+  "offset": 197220,
+  "jp": "黒雲道場・中伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@197547",
+  "offset": 197547,
+  "jp": "黒雲道場の中伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@197814",
+  "offset": 197814,
+  "jp": "黒雲道場・奥伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@198141",
+  "offset": 198141,
+  "jp": "黒雲道場の奥伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@198408",
+  "offset": 198408,
+  "jp": "黒雲道場・皆伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@198735",
+  "offset": 198735,
+  "jp": "黒雲道場の皆伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@199002",
+  "offset": 199002,
+  "jp": "破邪道場・初伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@199329",
+  "offset": 199329,
+  "jp": "破邪道場の初伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@199596",
+  "offset": 199596,
+  "jp": "破邪道場・中伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@199923",
+  "offset": 199923,
+  "jp": "破邪道場の中伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@200190",
+  "offset": 200190,
+  "jp": "破邪道場・奥伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@200517",
+  "offset": 200517,
+  "jp": "破邪道場の奥伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@200784",
+  "offset": 200784,
+  "jp": "破邪道場・皆伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@201111",
+  "offset": 201111,
+  "jp": "破邪道場の皆伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@201378",
+  "offset": 201378,
+  "jp": "晴陰道場・初伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@201705",
+  "offset": 201705,
+  "jp": "晴陰道場の初伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@201972",
+  "offset": 201972,
+  "jp": "晴陰道場・中伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@202299",
+  "offset": 202299,
+  "jp": "晴陰道場の中伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@202566",
+  "offset": 202566,
+  "jp": "晴陰道場・奥伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@202893",
+  "offset": 202893,
+  "jp": "晴陰道場の奥伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@203160",
+  "offset": 203160,
+  "jp": "晴陰道場・皆伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@203487",
+  "offset": 203487,
+  "jp": "晴陰道場の皆伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@203754",
+  "offset": 203754,
+  "jp": "拍周道場・初伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@204081",
+  "offset": 204081,
+  "jp": "拍周道場の初伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@204348",
+  "offset": 204348,
+  "jp": "拍周道場・中伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@204675",
+  "offset": 204675,
+  "jp": "拍周道場の中伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@204942",
+  "offset": 204942,
+  "jp": "拍周道場・奥伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@205269",
+  "offset": 205269,
+  "jp": "拍周道場の奥伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@205536",
+  "offset": 205536,
+  "jp": "拍周道場・皆伝免許",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@205863",
+  "offset": 205863,
+  "jp": "拍周道場の皆伝免許。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@206130",
+  "offset": 206130,
+  "jp": "0",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@206457",
+  "offset": 206457,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@206724",
+  "offset": 206724,
+  "jp": "流星一光流・改・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@207051",
+  "offset": 207051,
+  "jp": "流星一光流・改・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@207318",
+  "offset": 207318,
+  "jp": "天雷激掌流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@207645",
+  "offset": 207645,
+  "jp": "天雷激掌流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@207912",
+  "offset": 207912,
+  "jp": "雷電流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@208239",
+  "offset": 208239,
+  "jp": "雷電流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@208506",
+  "offset": 208506,
+  "jp": "天燕翔舞流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@208833",
+  "offset": 208833,
+  "jp": "天燕翔舞流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@209100",
+  "offset": 209100,
+  "jp": "乱火翔烈流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@209427",
+  "offset": 209427,
+  "jp": "乱火翔烈流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@209694",
+  "offset": 209694,
+  "jp": "大地強破流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@210021",
+  "offset": 210021,
+  "jp": "大地強破流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@210288",
+  "offset": 210288,
+  "jp": "青天活性流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@210615",
+  "offset": 210615,
+  "jp": "青天活性流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@210882",
+  "offset": 210882,
+  "jp": "方旋周還流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@211209",
+  "offset": 211209,
+  "jp": "方旋周還流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@211476",
+  "offset": 211476,
+  "jp": "極撃流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@211803",
+  "offset": 211803,
+  "jp": "極撃流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@212070",
+  "offset": 212070,
+  "jp": "大地脈動流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@212397",
+  "offset": 212397,
+  "jp": "大地脈動流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@212664",
+  "offset": 212664,
+  "jp": "天命継心流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@212991",
+  "offset": 212991,
+  "jp": "天命継心流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@213258",
+  "offset": 213258,
+  "jp": "無弓双破流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@213585",
+  "offset": 213585,
+  "jp": "無弓双破流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@213852",
+  "offset": 213852,
+  "jp": "水連流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@214179",
+  "offset": 214179,
+  "jp": "水連流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@214446",
+  "offset": 214446,
+  "jp": "天燕翔舞流・改・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@214773",
+  "offset": 214773,
+  "jp": "天燕翔舞流・改・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@215040",
+  "offset": 215040,
+  "jp": "大破邪道流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@215367",
+  "offset": 215367,
+  "jp": "大破邪道流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@215634",
+  "offset": 215634,
+  "jp": "泰山激層流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@215961",
+  "offset": 215961,
+  "jp": "泰山激層流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@216228",
+  "offset": 216228,
+  "jp": "真・風月流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@216555",
+  "offset": 216555,
+  "jp": "真・風月流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@216822",
+  "offset": 216822,
+  "jp": "幻凍流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@217149",
+  "offset": 217149,
+  "jp": "幻凍流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@217416",
+  "offset": 217416,
+  "jp": "クロー・ビーストの肉",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@217743",
+  "offset": 217743,
+  "jp": "狼に似たクロー・ビーストの肉。肉が柔らかく素晴らしい食料になる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@218010",
+  "offset": 218010,
+  "jp": "青雲流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@218337",
+  "offset": 218337,
+  "jp": "青雲流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@218604",
+  "offset": 218604,
+  "jp": "八雲電撃流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@218931",
+  "offset": 218931,
+  "jp": "八雲電撃流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@219198",
+  "offset": 219198,
+  "jp": "夜旋神掌流・秘伝書",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@219525",
+  "offset": 219525,
+  "jp": "夜旋神掌流・秘伝書",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@219792",
+  "offset": 219792,
+  "jp": "天・意気揚々",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@220119",
+  "offset": 220119,
+  "jp": "味方一人の物攻を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@220386",
+  "offset": 220386,
+  "jp": "天・気分は上々",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@220713",
+  "offset": 220713,
+  "jp": "味方全員の物攻を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@220980",
+  "offset": 220980,
+  "jp": "天・迷いの袋小路",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@221307",
+  "offset": 221307,
+  "jp": "敵全体の物攻を下げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@221574",
+  "offset": 221574,
+  "jp": "地・精神統一",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@221901",
+  "offset": 221901,
+  "jp": "味方一人の魔攻を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@222168",
+  "offset": 222168,
+  "jp": "水・一人は皆のために",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@222495",
+  "offset": 222495,
+  "jp": "味方全員の魔攻を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@222762",
+  "offset": 222762,
+  "jp": "雷・揺れる心",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@223089",
+  "offset": 223089,
+  "jp": "敵全体の魔攻を下げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@223356",
+  "offset": 223356,
+  "jp": "地・いざゆかん！",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@223683",
+  "offset": 223683,
+  "jp": "味方全員の物攻と魔攻を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@223950",
+  "offset": 223950,
+  "jp": "雷・自分を守る力",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@224277",
+  "offset": 224277,
+  "jp": "味方一人の物防を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@224544",
+  "offset": 224544,
+  "jp": "雷・皆を守る力",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@224871",
+  "offset": 224871,
+  "jp": "味方全員の物防を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@225138",
+  "offset": 225138,
+  "jp": "火・苦しみの結末",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@225465",
+  "offset": 225465,
+  "jp": "敵全体の物防を下げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@225732",
+  "offset": 225732,
+  "jp": "山・究極の孤独",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@226059",
+  "offset": 226059,
+  "jp": "味方一人の魔防を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@226326",
+  "offset": 226326,
+  "jp": "山・接触禁止",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@226653",
+  "offset": 226653,
+  "jp": "味方全員の魔防を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@226920",
+  "offset": 226920,
+  "jp": "山・悲しみの連鎖",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@227247",
+  "offset": 227247,
+  "jp": "敵全体の魔防を下げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@227514",
+  "offset": 227514,
+  "jp": "火・我らの願うままに",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@227841",
+  "offset": 227841,
+  "jp": "味方全員の物防と魔防を上げる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@228108",
+  "offset": 228108,
+  "jp": "天・空かける雲",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@228435",
+  "offset": 228435,
+  "jp": "天のカンを増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@228702",
+  "offset": 228702,
+  "jp": "風・風のささやき",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@229029",
+  "offset": 229029,
+  "jp": "風のカンを増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@229296",
+  "offset": 229296,
+  "jp": "山・山のこだま",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@229623",
+  "offset": 229623,
+  "jp": "山のカンを増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@229890",
+  "offset": 229890,
+  "jp": "地・地の響き",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@230217",
+  "offset": 230217,
+  "jp": "地のカンを増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@230484",
+  "offset": 230484,
+  "jp": "江・江のうるおい",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@230811",
+  "offset": 230811,
+  "jp": "江のカンを増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@231078",
+  "offset": 231078,
+  "jp": "水・水のせせらぎ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@231405",
+  "offset": 231405,
+  "jp": "水のカンを増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@231672",
+  "offset": 231672,
+  "jp": "火・火の激情",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@231999",
+  "offset": 231999,
+  "jp": "火のカンを増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@232266",
+  "offset": 232266,
+  "jp": "雷・雷鳴のとどろき",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@232593",
+  "offset": 232593,
+  "jp": "雷のカンを増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@232860",
+  "offset": 232860,
+  "jp": "雷・満ちる心",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@233187",
+  "offset": 233187,
+  "jp": "全属性のカンを増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@233454",
+  "offset": 233454,
+  "jp": "火・満たされた世界",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@233781",
+  "offset": 233781,
+  "jp": "全属性のカンを満タンにする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@234048",
+  "offset": 234048,
+  "jp": "天・まばゆい陽光",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@234375",
+  "offset": 234375,
+  "jp": "味方のカリスマを少し上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@234642",
+  "offset": 234642,
+  "jp": "風・麗しき薫風",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@234969",
+  "offset": 234969,
+  "jp": "味方のカリスマをある程度上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@235236",
+  "offset": 235236,
+  "jp": "江・消えゆく火",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@235563",
+  "offset": 235563,
+  "jp": "敵のカリスマを少し下げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@235830",
+  "offset": 235830,
+  "jp": "水・届かない光",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@236157",
+  "offset": 236157,
+  "jp": "敵のカリスマをある程度下げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@236424",
+  "offset": 236424,
+  "jp": "山・暗黒の空",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@236751",
+  "offset": 236751,
+  "jp": "トリニティ・ドライブを２０％上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@237018",
+  "offset": 237018,
+  "jp": "地・とらわれた風",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@237345",
+  "offset": 237345,
+  "jp": "トリニティ・ドライブを３０％上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@237612",
+  "offset": 237612,
+  "jp": "火・干上がった江",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@237939",
+  "offset": 237939,
+  "jp": "トリニティ・ドライブを４０％上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@238206",
+  "offset": 238206,
+  "jp": "雷・荒れ狂う水",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@238533",
+  "offset": 238533,
+  "jp": "トリニティ・ドライブを５０％上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@238800",
+  "offset": 238800,
+  "jp": "山・あべこべな世界",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@239127",
+  "offset": 239127,
+  "jp": "トリニティ・ドライブを６０％上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@239394",
+  "offset": 239394,
+  "jp": "風・静かな世界",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@239721",
+  "offset": 239721,
+  "jp": "トリニティ・ドライブを７０％上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@239988",
+  "offset": 239988,
+  "jp": "天・自分の殻",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@240315",
+  "offset": 240315,
+  "jp": "味方一人の全ての状態異常を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@240582",
+  "offset": 240582,
+  "jp": "水・絆の力",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@240909",
+  "offset": 240909,
+  "jp": "範囲内の味方の全ての状態異常を解除し、ＨＰを少量回復する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@241176",
+  "offset": 241176,
+  "jp": "江・柔らかな肌",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@241503",
+  "offset": 241503,
+  "jp": "範囲内の味方の全ての状態異常を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@241770",
+  "offset": 241770,
+  "jp": "江・侵食する毒",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@242097",
+  "offset": 242097,
+  "jp": "敵一体を毒状態にする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@242364",
+  "offset": 242364,
+  "jp": "山・金しばり",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@242691",
+  "offset": 242691,
+  "jp": "敵一体を麻痺状態にする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@242958",
+  "offset": 242958,
+  "jp": "地・石像の瞳",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@243285",
+  "offset": 243285,
+  "jp": "敵一体を石化状態にする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@243552",
+  "offset": 243552,
+  "jp": "火・霊魂分離",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@243879",
+  "offset": 243879,
+  "jp": "範囲内にいる敵に毒をかける。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@244146",
+  "offset": 244146,
+  "jp": "雷・戻って来た時間",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@244473",
+  "offset": 244473,
+  "jp": "味方一人の戦闘不能を解除する上、ＨＰが少量回復する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@244740",
+  "offset": 244740,
+  "jp": "風・風の疾走",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@245067",
+  "offset": 245067,
+  "jp": "範囲内にいる敵を麻痺状態にする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@245334",
+  "offset": 245334,
+  "jp": "江・怒りの鉄拳",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@245661",
+  "offset": 245661,
+  "jp": "一定の確率で味方一人をパワーアップ状態にする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@245928",
+  "offset": 245928,
+  "jp": "山・動かざる抵抗",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@246255",
+  "offset": 246255,
+  "jp": "一定の確率で味方一人をディフェンスアップ状態にする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@246522",
+  "offset": 246522,
+  "jp": "水・薄れゆく毒",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@246849",
+  "offset": 246849,
+  "jp": "味方一人の毒状態を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@247116",
+  "offset": 247116,
+  "jp": "天・動いてごらん",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@247443",
+  "offset": 247443,
+  "jp": "味方一人の麻痺状態を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@247710",
+  "offset": 247710,
+  "jp": "天・壊れた石",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@248037",
+  "offset": 248037,
+  "jp": "味方一人の石化状態を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@248304",
+  "offset": 248304,
+  "jp": "地・一糸乱れず",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@248631",
+  "offset": 248631,
+  "jp": "味方一人の混乱状態を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@248898",
+  "offset": 248898,
+  "jp": "風・束縛からの自由",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@249225",
+  "offset": 249225,
+  "jp": "味方一人の毒と麻痺の状態を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@249492",
+  "offset": 249492,
+  "jp": "雷・おきざりの時間",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@249819",
+  "offset": 249819,
+  "jp": "敵一体を毒と麻痺の状態にする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@250086",
+  "offset": 250086,
+  "jp": "火・あばかれた力",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@250413",
+  "offset": 250413,
+  "jp": "敵全体のディフェンスアップ状態を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@250680",
+  "offset": 250680,
+  "jp": "水・脱がされた鎧",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@251007",
+  "offset": 251007,
+  "jp": "敵一体のディフェンスアップ状態を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@251274",
+  "offset": 251274,
+  "jp": "火・動き出す心臓",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@251601",
+  "offset": 251601,
+  "jp": "味方一人の戦闘不能状態を解除する。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@251868",
+  "offset": 251868,
+  "jp": "江・全ては元に",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@252195",
+  "offset": 252195,
+  "jp": "敵のカリスマを大きく下げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@252462",
+  "offset": 252462,
+  "jp": "水・小さなありがとう",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@252789",
+  "offset": 252789,
+  "jp": "味方一人のＨＰを少し回復させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@253056",
+  "offset": 253056,
+  "jp": "風・傷は消える",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@253383",
+  "offset": 253383,
+  "jp": "味方一人のＨＰをある程度回復させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@253650",
+  "offset": 253650,
+  "jp": "江・祝福の声",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@253977",
+  "offset": 253977,
+  "jp": "味方一人のＨＰを完全に回復させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@254244",
+  "offset": 254244,
+  "jp": "水・若葉のように",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@254571",
+  "offset": 254571,
+  "jp": "味方全員のＨＰを少し回復させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@254838",
+  "offset": 254838,
+  "jp": "天・今こそ立ち上がれ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@255165",
+  "offset": 255165,
+  "jp": "味方全員のＨＰをある程度回復させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@255432",
+  "offset": 255432,
+  "jp": "水・天上の響き",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@255759",
+  "offset": 255759,
+  "jp": "味方全員のＨＰを大きく回復させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@256026",
+  "offset": 256026,
+  "jp": "地・我につづけ！",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@256353",
+  "offset": 256353,
+  "jp": "味方の統率力を大きく増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@256620",
+  "offset": 256620,
+  "jp": "地・守れない命令",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@256947",
+  "offset": 256947,
+  "jp": "敵の統率力を大きく減少させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@257214",
+  "offset": 257214,
+  "jp": "火・燃え上がる心",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@257541",
+  "offset": 257541,
+  "jp": "味方一人の物攻を大きく増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@257808",
+  "offset": 257808,
+  "jp": "風・天使の声",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@258135",
+  "offset": 258135,
+  "jp": "味方全員の物防を大きく増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@258402",
+  "offset": 258402,
+  "jp": "風・悲しき咆吼",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@258729",
+  "offset": 258729,
+  "jp": "味方一人の魔攻を大きく増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@258996",
+  "offset": 258996,
+  "jp": "江・堕落の恐怖",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@259323",
+  "offset": 259323,
+  "jp": "味方一人の魔防を大きく増加させる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@259590",
+  "offset": 259590,
+  "jp": "江・当然の見返り",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@259917",
+  "offset": 259917,
+  "jp": "獲得する経験値を少し増やす。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@260184",
+  "offset": 260184,
+  "jp": "地・ささやかな幸せ",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@260511",
+  "offset": 260511,
+  "jp": "獲得する経験値を１．２５倍にする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@260778",
+  "offset": 260778,
+  "jp": "山・まれにみる幸運",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@261105",
+  "offset": 261105,
+  "jp": "獲得する経験値を１．５倍にする。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@261372",
+  "offset": 261372,
+  "jp": "風・大脱走",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@261699",
+  "offset": 261699,
+  "jp": "戦闘フィールドから、全員で逃げ出す。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@261966",
+  "offset": 261966,
+  "jp": "雷・無敵最強",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@262293",
+  "offset": 262293,
+  "jp": "味方のカリスマを大きく上げてくれる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@262560",
+  "offset": 262560,
+  "jp": "オルハの剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@262887",
+  "offset": 262887,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@263154",
+  "offset": 263154,
+  "jp": "npcsword",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@263481",
+  "offset": 263481,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@263748",
+  "offset": 263748,
+  "jp": "yasonstaff",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@264075",
+  "offset": 264075,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@264342",
+  "offset": 264342,
+  "jp": "npc_rod",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@264669",
+  "offset": 264669,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@264936",
+  "offset": 264936,
+  "jp": "monweaponpoi",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@265263",
+  "offset": 265263,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@265530",
+  "offset": 265530,
+  "jp": "monweaponmabi",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@265857",
+  "offset": 265857,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@266124",
+  "offset": 266124,
+  "jp": "monweaponstone",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@266451",
+  "offset": 266451,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@266718",
+  "offset": 266718,
+  "jp": "黒い鍵",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@267045",
+  "offset": 267045,
+  "jp": "紅の旋風の隊員からもらった鍵。どこに使えばいいのかな？",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@267312",
+  "offset": 267312,
+  "jp": "月の魔法師",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@267639",
+  "offset": 267639,
+  "jp": "置いておくと寝付きがよくなるとされる彫刻。でも壊してしまうと…",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@267906",
+  "offset": 267906,
+  "jp": "Key",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@268233",
+  "offset": 268233,
+  "jp": "This is a key for locked box.",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@268500",
+  "offset": 268500,
+  "jp": "江のカンの珠",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@268827",
+  "offset": 268827,
+  "jp": "江のカンで満たされている珠。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@269094",
+  "offset": 269094,
+  "jp": "砂の風",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@269421",
+  "offset": 269421,
+  "jp": "強い風のカンが封じ込められており、砂漠の風をコントロールできる。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@269688",
+  "offset": 269688,
+  "jp": "0",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@270015",
+  "offset": 270015,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@270282",
+  "offset": 270282,
+  "jp": "Laul",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@270609",
+  "offset": 270609,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@270876",
+  "offset": 270876,
+  "jp": "poison sword",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@271203",
+  "offset": 271203,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@271470",
+  "offset": 271470,
+  "jp": "mabi sword",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@271797",
+  "offset": 271797,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@272064",
+  "offset": 272064,
+  "jp": "poisonglove",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@272391",
+  "offset": 272391,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@272658",
+  "offset": 272658,
+  "jp": "confusionglove",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@272985",
+  "offset": 272985,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@273252",
+  "offset": 273252,
+  "jp": "monsterglove",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@273579",
+  "offset": 273579,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@273846",
+  "offset": 273846,
+  "jp": "monstersword",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@274173",
+  "offset": 274173,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@274440",
+  "offset": 274440,
+  "jp": "monsterred",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@274767",
+  "offset": 274767,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@275034",
+  "offset": 275034,
+  "jp": "monsterbow",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@275361",
+  "offset": 275361,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@275628",
+  "offset": 275628,
+  "jp": "monsterwand",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@275955",
+  "offset": 275955,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@276222",
+  "offset": 276222,
+  "jp": "Amila's Wand",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@276549",
+  "offset": 276549,
+  "jp": "IMSIRO MANDEUM.",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@276816",
+  "offset": 276816,
+  "jp": "Astal's Sward",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@277143",
+  "offset": 277143,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@277410",
+  "offset": 277410,
+  "jp": "KleiBuster",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@277737",
+  "offset": 277737,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@278004",
+  "offset": 278004,
+  "jp": "黄金の鍵",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@278331",
+  "offset": 278331,
+  "jp": "黄金でできた鍵。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@278598",
+  "offset": 278598,
+  "jp": "純銀の鍵",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@278925",
+  "offset": 278925,
+  "jp": "純銀でできた鍵。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@279192",
+  "offset": 279192,
+  "jp": "銅の鍵",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@279519",
+  "offset": 279519,
+  "jp": "銅でできた、ありふれた鍵。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@279786",
+  "offset": 279786,
+  "jp": "ラドリンヌの腕輪",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@280113",
+  "offset": 280113,
+  "jp": "カリンツが持っていたものと同じ形をしている腕輪。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@280380",
+  "offset": 280380,
+  "jp": "0",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@280707",
+  "offset": 280707,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@280974",
+  "offset": 280974,
+  "jp": "0",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@281301",
+  "offset": 281301,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@281568",
+  "offset": 281568,
+  "jp": "0",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@281895",
+  "offset": 281895,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@282162",
+  "offset": 282162,
+  "jp": "Tur-Bo",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@282489",
+  "offset": 282489,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@282756",
+  "offset": 282756,
+  "jp": "Rod of Socerror",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@283083",
+  "offset": 283083,
+  "jp": "0",
+  "en": "",
+  "box": "item_detail",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@283350",
+  "offset": 283350,
+  "jp": "アクレイアンの剣",
+  "en": "",
+  "box": "item",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@283677",
+  "offset": 283677,
+  "jp": "アくレイアンの剣",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "953@283944",
+  "offset": 283944,
+  "jp": "ZecartoSword",
+  "en": "",
+  "box": "item",
+  "status": "data",
+  "max": 254,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "953@284271",
+  "offset": 284271,
+  "jp": "風月林の秘伝が全て凝縮された御神刀。風月流を極めし者にふさわしい。",
+  "en": "",
+  "box": "item_detail",
+  "status": "todo",
+  "max": 254
+ }
+]

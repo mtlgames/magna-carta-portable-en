@@ -1,0 +1,26 @@
+[
+ {
+  "id": "11081:0",
+  "offset": 44,
+  "jp": "わたし達も急いで出発しましょう！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11081:1",
+  "offset": 78,
+  "jp": "エモンに行かなきゃ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11081:2",
+  "offset": 98,
+  "jp": "いまは…エモンに行くんだよね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

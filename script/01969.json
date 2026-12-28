@@ -1,0 +1,34 @@
+[
+ {
+  "id": "1969:0",
+  "offset": 56,
+  "jp": "逃がしはしない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1969:1",
+  "offset": 72,
+  "jp": "四天王か！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1969:2",
+  "offset": 82,
+  "jp": "スチール・ハート…！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1969:3",
+  "offset": 104,
+  "jp": "（奴の重さで、橋が崩れそうだ…）",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

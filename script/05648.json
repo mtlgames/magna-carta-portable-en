@@ -1,0 +1,74 @@
+[
+ {
+  "id": "5648:0",
+  "offset": 116,
+  "jp": "これは…？　レハスさんっ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5648:1",
+  "offset": 142,
+  "jp": "来るな…危険だ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5648:2",
+  "offset": 158,
+  "jp": "てめえ、なにもんだ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5648:3",
+  "offset": 180,
+  "jp": "あなた方は$nリースというお嬢さんをご存知ですよね？$nどこにいますか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5648:4",
+  "offset": 248,
+  "jp": "お前は…ヤソンか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5648:5",
+  "offset": 266,
+  "jp": "ま、そんな感じです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5648:6",
+  "offset": 286,
+  "jp": "なぜリースを探しているんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5648:7",
+  "offset": 314,
+  "jp": "あなたには関係ないことです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5648:8",
+  "offset": 342,
+  "jp": "この野郎！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "7455:0",
+  "offset": 92,
+  "jp": "あのビンディ！$nひょっとして、隊長が捜していた男じゃ…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7455:1",
+  "offset": 148,
+  "jp": "クソッ！$nなんでいままで気づかなかったんだ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7455:2",
+  "offset": 192,
+  "jp": "お前だったのか？$n俺をだまし、風月林を滅ぼしたヤソンは…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7455:3",
+  "offset": 248,
+  "jp": "あぁ…言ってなかったか？　悪いな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7455:4",
+  "offset": 282,
+  "jp": "謝る事ないさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7455:5",
+  "offset": 296,
+  "jp": "お前の人生も、ここで終わりだからな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7455:6",
+  "offset": 332,
+  "jp": "ほう、そいつは楽しみだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "2144:0",
+  "offset": 128,
+  "jp": "ちっくしょう…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2144:1",
+  "offset": 142,
+  "jp": "アゼル！　アゼル…しっかりして！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2144:2",
+  "offset": 174,
+  "jp": "…隊長は…？　みんな、無事ですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2144:3",
+  "offset": 208,
+  "jp": "…ああ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2144:4",
+  "offset": 216,
+  "jp": "よかったぁ…$n僕も、少しは役に立つようになったでしょう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2144:5",
+  "offset": 272,
+  "jp": "お前は、いつも役に立っているよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2144:6",
+  "offset": 304,
+  "jp": "レスターに戻って、きちんと治療を受ければ$nすぐによくなるわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2144:7",
+  "offset": 364,
+  "jp": "はい…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2144:8",
+  "offset": 370,
+  "jp": "ヤソンどもめ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2144:9",
+  "offset": 384,
+  "jp": "戻ろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

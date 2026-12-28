@@ -1,0 +1,27 @@
+[
+ {
+  "id": "7597:0",
+  "offset": 44,
+  "jp": "汚くて醜い人間のくせに。$nお前はただの虫けらのような存在だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7597:1",
+  "offset": 104,
+  "jp": "虫けらだと言われようと、構わないさ。$n俺はこれから自分のために生きていく。$n汚れた過去もすべて受け入れる。 $nもうこれ以上、心が揺れる事はないだろう！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7597:2",
+  "offset": 253,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

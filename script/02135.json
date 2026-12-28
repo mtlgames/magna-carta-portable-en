@@ -1,0 +1,18 @@
+[
+ {
+  "id": "2135:0",
+  "offset": 32,
+  "jp": "ああっ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2135:1",
+  "offset": 42,
+  "jp": "くっ、ううっ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

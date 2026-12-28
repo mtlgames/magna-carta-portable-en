@@ -1,0 +1,5379 @@
+[
+ {
+  "id": "466@12",
+  "offset": 12,
+  "jp": "一真斬",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@72",
+  "offset": 72,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@204",
+  "offset": 204,
+  "jp": "一真斬・連",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@264",
+  "offset": 264,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@396",
+  "offset": 396,
+  "jp": "霊斬剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@456",
+  "offset": 456,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@588",
+  "offset": 588,
+  "jp": "霊斬剣・連",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@648",
+  "offset": 648,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@780",
+  "offset": 780,
+  "jp": "空破剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@972",
+  "offset": 972,
+  "jp": "狂風連剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@1032",
+  "offset": 1032,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@1164",
+  "offset": 1164,
+  "jp": "風天双撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@1224",
+  "offset": 1224,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@1356",
+  "offset": 1356,
+  "jp": "竜牙虎爪剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@1416",
+  "offset": 1416,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@1548",
+  "offset": 1548,
+  "jp": "閃紅剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@1608",
+  "offset": 1608,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@1740",
+  "offset": 1740,
+  "jp": "蒼天十文字斬",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@1800",
+  "offset": 1800,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@1932",
+  "offset": 1932,
+  "jp": "蒼天真剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@1992",
+  "offset": 1992,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@2124",
+  "offset": 2124,
+  "jp": "六省十剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@2184",
+  "offset": 2184,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@2316",
+  "offset": 2316,
+  "jp": "爪破刻印剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@2376",
+  "offset": 2376,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@2508",
+  "offset": 2508,
+  "jp": "北風豪雪剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@2568",
+  "offset": 2568,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@2700",
+  "offset": 2700,
+  "jp": "飛燕乱舞斬",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@2760",
+  "offset": 2760,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@2892",
+  "offset": 2892,
+  "jp": "狂風連剣・改",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@2952",
+  "offset": 2952,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@3084",
+  "offset": 3084,
+  "jp": "風天双撃・改",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@3144",
+  "offset": 3144,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@3276",
+  "offset": 3276,
+  "jp": "竜牙虎爪剣・改",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@3336",
+  "offset": 3336,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@3468",
+  "offset": 3468,
+  "jp": "閃紅剣・改",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@3528",
+  "offset": 3528,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@3660",
+  "offset": 3660,
+  "jp": "至善剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@3720",
+  "offset": 3720,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@3852",
+  "offset": 3852,
+  "jp": "天降雷撃剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@3912",
+  "offset": 3912,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@4044",
+  "offset": 4044,
+  "jp": "進羅奇撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@4104",
+  "offset": 4104,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@4236",
+  "offset": 4236,
+  "jp": "飛英華霞斬",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@4296",
+  "offset": 4296,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@4428",
+  "offset": 4428,
+  "jp": "光針烈風剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@4488",
+  "offset": 4488,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@4620",
+  "offset": 4620,
+  "jp": "無極剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@4680",
+  "offset": 4680,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@4812",
+  "offset": 4812,
+  "jp": "天降黎明剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@4872",
+  "offset": 4872,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@5004",
+  "offset": 5004,
+  "jp": "熱風無双連",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@5064",
+  "offset": 5064,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@5196",
+  "offset": 5196,
+  "jp": "追想幻舞剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@5256",
+  "offset": 5256,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@5388",
+  "offset": 5388,
+  "jp": "柔互劍",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@5448",
+  "offset": 5448,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@5580",
+  "offset": 5580,
+  "jp": "熱火地獄剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@5640",
+  "offset": 5640,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@5772",
+  "offset": 5772,
+  "jp": "天地炎獄剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@5832",
+  "offset": 5832,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@5964",
+  "offset": 5964,
+  "jp": "蒼天真剣・改",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@6024",
+  "offset": 6024,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@6156",
+  "offset": 6156,
+  "jp": "六省十剣・改",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@6216",
+  "offset": 6216,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@6348",
+  "offset": 6348,
+  "jp": "爪破刻印剣・改",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@6408",
+  "offset": 6408,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@6540",
+  "offset": 6540,
+  "jp": "回流嵐撃破",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@6600",
+  "offset": 6600,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@6732",
+  "offset": 6732,
+  "jp": "虚空剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@6792",
+  "offset": 6792,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@6924",
+  "offset": 6924,
+  "jp": "昇将剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@6984",
+  "offset": 6984,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@7116",
+  "offset": 7116,
+  "jp": "独我飛翔剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@7176",
+  "offset": 7176,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@7308",
+  "offset": 7308,
+  "jp": "雄飛剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@7368",
+  "offset": 7368,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@7500",
+  "offset": 7500,
+  "jp": "群牙斬",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@7560",
+  "offset": 7560,
+  "jp": "????? ?? ?????. ???? ???...",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@7692",
+  "offset": 7692,
+  "jp": "極意・唯我剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@7752",
+  "offset": 7752,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@7884",
+  "offset": 7884,
+  "jp": "森羅天昇",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@7944",
+  "offset": 7944,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@8076",
+  "offset": 8076,
+  "jp": "蒼天竜爪剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@8136",
+  "offset": 8136,
+  "jp": "? ??? ?? ????.",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@8268",
+  "offset": 8268,
+  "jp": "天地震破陣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@8328",
+  "offset": 8328,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@8460",
+  "offset": 8460,
+  "jp": "天下一剣陣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@8520",
+  "offset": 8520,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@8652",
+  "offset": 8652,
+  "jp": "天嶺爆裂陣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@8712",
+  "offset": 8712,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@8844",
+  "offset": 8844,
+  "jp": "黒狼破岩",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@8904",
+  "offset": 8904,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@9036",
+  "offset": 9036,
+  "jp": "五峰終破",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@9096",
+  "offset": 9096,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@9228",
+  "offset": 9228,
+  "jp": "浮動岳震拳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@9288",
+  "offset": 9288,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@9420",
+  "offset": 9420,
+  "jp": "狼牙闘破撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@9480",
+  "offset": 9480,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@9612",
+  "offset": 9612,
+  "jp": "英雄降臨",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@9672",
+  "offset": 9672,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@9804",
+  "offset": 9804,
+  "jp": "高天飛鷹",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@9864",
+  "offset": 9864,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@9996",
+  "offset": 9996,
+  "jp": "鳳凰佳翼",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@10056",
+  "offset": 10056,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@10188",
+  "offset": 10188,
+  "jp": "進拓暁来",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@10248",
+  "offset": 10248,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@10380",
+  "offset": 10380,
+  "jp": "招暁爆砕拳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@10440",
+  "offset": 10440,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@10572",
+  "offset": 10572,
+  "jp": "流星五掌",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@10632",
+  "offset": 10632,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@10764",
+  "offset": 10764,
+  "jp": "雷電滅殺",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@10824",
+  "offset": 10824,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@10956",
+  "offset": 10956,
+  "jp": "武豪一星",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@11016",
+  "offset": 11016,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@11148",
+  "offset": 11148,
+  "jp": "万象滅砕拳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@11208",
+  "offset": 11208,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@11340",
+  "offset": 11340,
+  "jp": "鳴動拳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@11400",
+  "offset": 11400,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@11532",
+  "offset": 11532,
+  "jp": "一気散華",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@11592",
+  "offset": 11592,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@11724",
+  "offset": 11724,
+  "jp": "金剛破掌",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@11784",
+  "offset": 11784,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@11916",
+  "offset": 11916,
+  "jp": "地蹴乱撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@11976",
+  "offset": 11976,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@12108",
+  "offset": 12108,
+  "jp": "流転惑乱掌",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@12168",
+  "offset": 12168,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@12300",
+  "offset": 12300,
+  "jp": "瞬空連掌撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@12360",
+  "offset": 12360,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@12492",
+  "offset": 12492,
+  "jp": "虎鷹乱闘撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@12552",
+  "offset": 12552,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@12684",
+  "offset": 12684,
+  "jp": "狩獣乱手",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@12744",
+  "offset": 12744,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@12876",
+  "offset": 12876,
+  "jp": "武豪一星",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@12936",
+  "offset": 12936,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@13068",
+  "offset": 13068,
+  "jp": "護霊雄者",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@13128",
+  "offset": 13128,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@13260",
+  "offset": 13260,
+  "jp": "地甲不破",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@13320",
+  "offset": 13320,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@13452",
+  "offset": 13452,
+  "jp": "天地激震拳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@13512",
+  "offset": 13512,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@13644",
+  "offset": 13644,
+  "jp": "退魔拳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@13704",
+  "offset": 13704,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@13836",
+  "offset": 13836,
+  "jp": "壊魂拳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@13896",
+  "offset": 13896,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@14028",
+  "offset": 14028,
+  "jp": "無限烈弾拳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@14088",
+  "offset": 14088,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@14220",
+  "offset": 14220,
+  "jp": "五裂山壊",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@14280",
+  "offset": 14280,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@14412",
+  "offset": 14412,
+  "jp": "双虎激闘掌",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@14472",
+  "offset": 14472,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@14604",
+  "offset": 14604,
+  "jp": "暗魂招炎",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@14664",
+  "offset": 14664,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@14796",
+  "offset": 14796,
+  "jp": "六頭大竜",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@14856",
+  "offset": 14856,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@14988",
+  "offset": 14988,
+  "jp": "天上竜鳳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@15048",
+  "offset": 15048,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@15180",
+  "offset": 15180,
+  "jp": "無生一心",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@15240",
+  "offset": 15240,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@15372",
+  "offset": 15372,
+  "jp": "無心撃孔拳",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@15432",
+  "offset": 15432,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@15564",
+  "offset": 15564,
+  "jp": "火炎撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@15624",
+  "offset": 15624,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@15756",
+  "offset": 15756,
+  "jp": "火炎嵐舞",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@15816",
+  "offset": 15816,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@15948",
+  "offset": 15948,
+  "jp": "火炎乱流",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@16008",
+  "offset": 16008,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@16140",
+  "offset": 16140,
+  "jp": "火球翔撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@16200",
+  "offset": 16200,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@16332",
+  "offset": 16332,
+  "jp": "雷球撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@16392",
+  "offset": 16392,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@16524",
+  "offset": 16524,
+  "jp": "雷星強震",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@16584",
+  "offset": 16584,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@16716",
+  "offset": 16716,
+  "jp": "十字雷電",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@16776",
+  "offset": 16776,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@16908",
+  "offset": 16908,
+  "jp": "雷星電撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@16968",
+  "offset": 16968,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@17100",
+  "offset": 17100,
+  "jp": "飛越強撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@17160",
+  "offset": 17160,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@17292",
+  "offset": 17292,
+  "jp": "無敵昇砂",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@17352",
+  "offset": 17352,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@17484",
+  "offset": 17484,
+  "jp": "連星地輪",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@17544",
+  "offset": 17544,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@17676",
+  "offset": 17676,
+  "jp": "九拍地盤",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@17736",
+  "offset": 17736,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@17868",
+  "offset": 17868,
+  "jp": "天風波",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@17928",
+  "offset": 17928,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@18060",
+  "offset": 18060,
+  "jp": "破魔光流",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@18120",
+  "offset": 18120,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@18252",
+  "offset": 18252,
+  "jp": "悪鬼昇天",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@18312",
+  "offset": 18312,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@18444",
+  "offset": 18444,
+  "jp": "天霊至宝",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@18504",
+  "offset": 18504,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@18636",
+  "offset": 18636,
+  "jp": "羅漢烈破",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@18696",
+  "offset": 18696,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@18828",
+  "offset": 18828,
+  "jp": "八極雷撃陣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@18888",
+  "offset": 18888,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@19020",
+  "offset": 19020,
+  "jp": "雷帝響地撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@19080",
+  "offset": 19080,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@19212",
+  "offset": 19212,
+  "jp": "十文字火炎",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@19272",
+  "offset": 19272,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@19404",
+  "offset": 19404,
+  "jp": "烈火光来",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@19464",
+  "offset": 19464,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@19596",
+  "offset": 19596,
+  "jp": "破邪炎雷陣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@19656",
+  "offset": 19656,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@19788",
+  "offset": 19788,
+  "jp": "応援",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@19848",
+  "offset": 19848,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@19980",
+  "offset": 19980,
+  "jp": "癒しのそよ風",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@20040",
+  "offset": 20040,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@20172",
+  "offset": 20172,
+  "jp": "癒しのひとしずく",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@20232",
+  "offset": 20232,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@20364",
+  "offset": 20364,
+  "jp": "癒しの波紋",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@20424",
+  "offset": 20424,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@20556",
+  "offset": 20556,
+  "jp": "氷針飛来",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@20616",
+  "offset": 20616,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@20748",
+  "offset": 20748,
+  "jp": "水晶針撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@20808",
+  "offset": 20808,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@20940",
+  "offset": 20940,
+  "jp": "落霞凍流",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@21000",
+  "offset": 21000,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@21132",
+  "offset": 21132,
+  "jp": "巨氷一撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@21192",
+  "offset": 21192,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@21324",
+  "offset": 21324,
+  "jp": "解呪のさざなみ",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@21384",
+  "offset": 21384,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@21516",
+  "offset": 21516,
+  "jp": "復活の流呪",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@21576",
+  "offset": 21576,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@21708",
+  "offset": 21708,
+  "jp": "Ongoliant Attack",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@21768",
+  "offset": 21768,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@21900",
+  "offset": 21900,
+  "jp": "Boss Attack",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@21960",
+  "offset": 21960,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@22092",
+  "offset": 22092,
+  "jp": "全至福陣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@22152",
+  "offset": 22152,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@22284",
+  "offset": 22284,
+  "jp": "真元小礼",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@22344",
+  "offset": 22344,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@22476",
+  "offset": 22476,
+  "jp": "保身中礼",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@22536",
+  "offset": 22536,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@22668",
+  "offset": 22668,
+  "jp": "真報大礼",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@22728",
+  "offset": 22728,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@22860",
+  "offset": 22860,
+  "jp": "回復大陣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@22920",
+  "offset": 22920,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@23052",
+  "offset": 23052,
+  "jp": "霧境爆波",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@23112",
+  "offset": 23112,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@23244",
+  "offset": 23244,
+  "jp": "幻天鬼陣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@23304",
+  "offset": 23304,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@23436",
+  "offset": 23436,
+  "jp": "純水直撃",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@23496",
+  "offset": 23496,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@23628",
+  "offset": 23628,
+  "jp": "激水竜昇波",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@23688",
+  "offset": 23688,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@23820",
+  "offset": 23820,
+  "jp": "水晶凍波",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@23880",
+  "offset": 23880,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@24012",
+  "offset": 24012,
+  "jp": "氷河襲来",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@24072",
+  "offset": 24072,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@24204",
+  "offset": 24204,
+  "jp": "氷結止鏡",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@24264",
+  "offset": 24264,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@24396",
+  "offset": 24396,
+  "jp": "君のハートを頂き！",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@24588",
+  "offset": 24588,
+  "jp": "愛の狩人",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@24780",
+  "offset": 24780,
+  "jp": "愛の猛アタック",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@24972",
+  "offset": 24972,
+  "jp": "彗星落射",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@25164",
+  "offset": 25164,
+  "jp": "急激力射",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@25356",
+  "offset": 25356,
+  "jp": "快速声射",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@25548",
+  "offset": 25548,
+  "jp": "?声至弾",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@25740",
+  "offset": 25740,
+  "jp": "水晶破弾",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@25932",
+  "offset": 25932,
+  "jp": "五光襲来弾",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@26124",
+  "offset": 26124,
+  "jp": "久遠一将弾",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@26316",
+  "offset": 26316,
+  "jp": "特急流星弾",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@26508",
+  "offset": 26508,
+  "jp": "???_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@26568",
+  "offset": 26568,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@26700",
+  "offset": 26700,
+  "jp": "???_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@26892",
+  "offset": 26892,
+  "jp": "???_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@27084",
+  "offset": 27084,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@27276",
+  "offset": 27276,
+  "jp": "????_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@27336",
+  "offset": 27336,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@27468",
+  "offset": 27468,
+  "jp": "????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@27660",
+  "offset": 27660,
+  "jp": "????_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@27852",
+  "offset": 27852,
+  "jp": "???_??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@28044",
+  "offset": 28044,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@28104",
+  "offset": 28104,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@28236",
+  "offset": 28236,
+  "jp": "??_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@28428",
+  "offset": 28428,
+  "jp": "??_???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@28488",
+  "offset": 28488,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@28620",
+  "offset": 28620,
+  "jp": "??_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@28812",
+  "offset": 28812,
+  "jp": "??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@28872",
+  "offset": 28872,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@29004",
+  "offset": 29004,
+  "jp": "?????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@29196",
+  "offset": 29196,
+  "jp": "????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@29256",
+  "offset": 29256,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@29388",
+  "offset": 29388,
+  "jp": "????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@29580",
+  "offset": 29580,
+  "jp": "????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@29640",
+  "offset": 29640,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@29772",
+  "offset": 29772,
+  "jp": "??????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@29964",
+  "offset": 29964,
+  "jp": "????????(?)",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@30024",
+  "offset": 30024,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@30156",
+  "offset": 30156,
+  "jp": "????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@30348",
+  "offset": 30348,
+  "jp": "????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@30408",
+  "offset": 30408,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@30540",
+  "offset": 30540,
+  "jp": "???????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@30732",
+  "offset": 30732,
+  "jp": "???????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@30792",
+  "offset": 30792,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@30924",
+  "offset": 30924,
+  "jp": "???????(?)",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@31116",
+  "offset": 31116,
+  "jp": "?????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@31176",
+  "offset": 31176,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@31308",
+  "offset": 31308,
+  "jp": "?????(?)",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@31500",
+  "offset": 31500,
+  "jp": "??_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@31560",
+  "offset": 31560,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@31692",
+  "offset": 31692,
+  "jp": "??_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@31752",
+  "offset": 31752,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@31884",
+  "offset": 31884,
+  "jp": "????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@31944",
+  "offset": 31944,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@32076",
+  "offset": 32076,
+  "jp": "????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@32268",
+  "offset": 32268,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@32328",
+  "offset": 32328,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@32460",
+  "offset": 32460,
+  "jp": "???????(?)",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@32652",
+  "offset": 32652,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@32712",
+  "offset": 32712,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@32844",
+  "offset": 32844,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@32904",
+  "offset": 32904,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@33036",
+  "offset": 33036,
+  "jp": "??????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@33096",
+  "offset": 33096,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@33228",
+  "offset": 33228,
+  "jp": "??_??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@33288",
+  "offset": 33288,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@33420",
+  "offset": 33420,
+  "jp": "??_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@33612",
+  "offset": 33612,
+  "jp": "??_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@33672",
+  "offset": 33672,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@33804",
+  "offset": 33804,
+  "jp": "??_????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@33996",
+  "offset": 33996,
+  "jp": "?????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@34056",
+  "offset": 34056,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@34188",
+  "offset": 34188,
+  "jp": "?????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@34248",
+  "offset": 34248,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@34380",
+  "offset": 34380,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@34572",
+  "offset": 34572,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@34632",
+  "offset": 34632,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@34764",
+  "offset": 34764,
+  "jp": "???_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@34956",
+  "offset": 34956,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@35148",
+  "offset": 35148,
+  "jp": "????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@35208",
+  "offset": 35208,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@35340",
+  "offset": 35340,
+  "jp": "????_??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@35532",
+  "offset": 35532,
+  "jp": "???_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@35592",
+  "offset": 35592,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@35724",
+  "offset": 35724,
+  "jp": "???_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@35784",
+  "offset": 35784,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@35916",
+  "offset": 35916,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@35976",
+  "offset": 35976,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36108",
+  "offset": 36108,
+  "jp": "???????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36168",
+  "offset": 36168,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36300",
+  "offset": 36300,
+  "jp": "???????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36360",
+  "offset": 36360,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36492",
+  "offset": 36492,
+  "jp": "??????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36552",
+  "offset": 36552,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36684",
+  "offset": 36684,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36744",
+  "offset": 36744,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36876",
+  "offset": 36876,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@36936",
+  "offset": 36936,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@37068",
+  "offset": 37068,
+  "jp": "????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@37128",
+  "offset": 37128,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@37260",
+  "offset": 37260,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@37320",
+  "offset": 37320,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@37452",
+  "offset": 37452,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@37644",
+  "offset": 37644,
+  "jp": "??????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@37704",
+  "offset": 37704,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@37836",
+  "offset": 37836,
+  "jp": "??????2",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@37896",
+  "offset": 37896,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38028",
+  "offset": 38028,
+  "jp": "???????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38088",
+  "offset": 38088,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38220",
+  "offset": 38220,
+  "jp": "???????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38280",
+  "offset": 38280,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38412",
+  "offset": 38412,
+  "jp": "????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38472",
+  "offset": 38472,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38604",
+  "offset": 38604,
+  "jp": "????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38664",
+  "offset": 38664,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38796",
+  "offset": 38796,
+  "jp": "????_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@38988",
+  "offset": 38988,
+  "jp": "??????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39048",
+  "offset": 39048,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39180",
+  "offset": 39180,
+  "jp": "??????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39240",
+  "offset": 39240,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39372",
+  "offset": 39372,
+  "jp": "??????2",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39432",
+  "offset": 39432,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39564",
+  "offset": 39564,
+  "jp": "????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39624",
+  "offset": 39624,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39756",
+  "offset": 39756,
+  "jp": "????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39816",
+  "offset": 39816,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@39948",
+  "offset": 39948,
+  "jp": "????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40140",
+  "offset": 40140,
+  "jp": "???????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40200",
+  "offset": 40200,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40332",
+  "offset": 40332,
+  "jp": "???????2",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40392",
+  "offset": 40392,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40524",
+  "offset": 40524,
+  "jp": "????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40584",
+  "offset": 40584,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40716",
+  "offset": 40716,
+  "jp": "????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40776",
+  "offset": 40776,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40908",
+  "offset": 40908,
+  "jp": "????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@40968",
+  "offset": 40968,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41100",
+  "offset": 41100,
+  "jp": "????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41160",
+  "offset": 41160,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41292",
+  "offset": 41292,
+  "jp": "????_??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41352",
+  "offset": 41352,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41484",
+  "offset": 41484,
+  "jp": "????_??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41544",
+  "offset": 41544,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41676",
+  "offset": 41676,
+  "jp": "??????_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41736",
+  "offset": 41736,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41868",
+  "offset": 41868,
+  "jp": "??????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@41928",
+  "offset": 41928,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42060",
+  "offset": 42060,
+  "jp": "??????_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42120",
+  "offset": 42120,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42252",
+  "offset": 42252,
+  "jp": "?????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42312",
+  "offset": 42312,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42444",
+  "offset": 42444,
+  "jp": "????????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42504",
+  "offset": 42504,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42636",
+  "offset": 42636,
+  "jp": "????????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42696",
+  "offset": 42696,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42828",
+  "offset": 42828,
+  "jp": "????????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@42888",
+  "offset": 42888,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@43020",
+  "offset": 43020,
+  "jp": "????????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@43080",
+  "offset": 43080,
+  "jp": "?? ???",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@43212",
+  "offset": 43212,
+  "jp": "winmain's skill",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@43404",
+  "offset": 43404,
+  "jp": "Crazy",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@43464",
+  "offset": 43464,
+  "jp": "Crazy Skill",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@43596",
+  "offset": 43596,
+  "jp": "破撃眞氣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@43656",
+  "offset": 43656,
+  "jp": "?? ??",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@43788",
+  "offset": 43788,
+  "jp": "旋氣護領劍",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@43848",
+  "offset": 43848,
+  "jp": "?? ??",
+  "en": "",
+  "box": "ability_detail",
+  "status": "data",
+  "max": 127,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@43980",
+  "offset": 43980,
+  "jp": "???????(?)",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@44172",
+  "offset": 44172,
+  "jp": "???????(?)",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@44364",
+  "offset": 44364,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@44556",
+  "offset": 44556,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@44748",
+  "offset": 44748,
+  "jp": "????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@44940",
+  "offset": 44940,
+  "jp": "????????(?)",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@45132",
+  "offset": 45132,
+  "jp": "??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@45324",
+  "offset": 45324,
+  "jp": "??2",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@45516",
+  "offset": 45516,
+  "jp": "??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@45708",
+  "offset": 45708,
+  "jp": "???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@45900",
+  "offset": 45900,
+  "jp": "???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@46092",
+  "offset": 46092,
+  "jp": "????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@46284",
+  "offset": 46284,
+  "jp": "????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@46476",
+  "offset": 46476,
+  "jp": "???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@46668",
+  "offset": 46668,
+  "jp": "???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@46860",
+  "offset": 46860,
+  "jp": "yaz_test",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@47052",
+  "offset": 47052,
+  "jp": "????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@47244",
+  "offset": 47244,
+  "jp": "??????1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@47436",
+  "offset": 47436,
+  "jp": "??????2",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@47628",
+  "offset": 47628,
+  "jp": "Test??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@47820",
+  "offset": 47820,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@48012",
+  "offset": 48012,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@48204",
+  "offset": 48204,
+  "jp": "?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@48396",
+  "offset": 48396,
+  "jp": "OneinCircle",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@48588",
+  "offset": 48588,
+  "jp": "AllinCircle",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@48780",
+  "offset": 48780,
+  "jp": "OneinMap",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@48972",
+  "offset": 48972,
+  "jp": "AllinMap",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@49164",
+  "offset": 49164,
+  "jp": "SecondCircle",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@49356",
+  "offset": 49356,
+  "jp": "???????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@49548",
+  "offset": 49548,
+  "jp": "???????_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@49740",
+  "offset": 49740,
+  "jp": "???????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@49932",
+  "offset": 49932,
+  "jp": "??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@50124",
+  "offset": 50124,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@50316",
+  "offset": 50316,
+  "jp": "????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@50508",
+  "offset": 50508,
+  "jp": "?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@50700",
+  "offset": 50700,
+  "jp": "?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@50892",
+  "offset": 50892,
+  "jp": "?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@51084",
+  "offset": 51084,
+  "jp": "?????2",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@51276",
+  "offset": 51276,
+  "jp": "?????2",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@51468",
+  "offset": 51468,
+  "jp": "??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@51660",
+  "offset": 51660,
+  "jp": "????(?)",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@51852",
+  "offset": 51852,
+  "jp": "????(?)",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@52044",
+  "offset": 52044,
+  "jp": "極死血烏劍",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@52236",
+  "offset": 52236,
+  "jp": "?????3",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@52428",
+  "offset": 52428,
+  "jp": "?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@52620",
+  "offset": 52620,
+  "jp": "?????_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@52812",
+  "offset": 52812,
+  "jp": "?????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@53004",
+  "offset": 53004,
+  "jp": "?????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@53196",
+  "offset": 53196,
+  "jp": "虚空剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@53388",
+  "offset": 53388,
+  "jp": "昇将剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@53580",
+  "offset": 53580,
+  "jp": "独我飛翔剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@53772",
+  "offset": 53772,
+  "jp": "雄飛剣",
+  "en": "",
+  "box": "ability",
+  "status": "todo",
+  "max": 39
+ },
+ {
+  "id": "466@53964",
+  "offset": 53964,
+  "jp": "??????05",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@54156",
+  "offset": 54156,
+  "jp": "??????11",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@54348",
+  "offset": 54348,
+  "jp": "??????12",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@54540",
+  "offset": 54540,
+  "jp": "??????13",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@54732",
+  "offset": 54732,
+  "jp": "??????14",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@54924",
+  "offset": 54924,
+  "jp": "??????15",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@55116",
+  "offset": 55116,
+  "jp": "??????01",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@55308",
+  "offset": 55308,
+  "jp": "??????02",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@55500",
+  "offset": 55500,
+  "jp": "??????03",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@55692",
+  "offset": 55692,
+  "jp": "??????04",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@55884",
+  "offset": 55884,
+  "jp": "??????11",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@56076",
+  "offset": 56076,
+  "jp": "??????12",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@56268",
+  "offset": 56268,
+  "jp": "??????13",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@56460",
+  "offset": 56460,
+  "jp": "??????14",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@56652",
+  "offset": 56652,
+  "jp": "??????15",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@56844",
+  "offset": 56844,
+  "jp": "??????16",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@57036",
+  "offset": 57036,
+  "jp": "???????01",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@57228",
+  "offset": 57228,
+  "jp": "???????02",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@57420",
+  "offset": 57420,
+  "jp": "???????03",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@57612",
+  "offset": 57612,
+  "jp": "???????04",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@57804",
+  "offset": 57804,
+  "jp": "???????11",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@57996",
+  "offset": 57996,
+  "jp": "???????12",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@58188",
+  "offset": 58188,
+  "jp": "???????13",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@58380",
+  "offset": 58380,
+  "jp": "???????14",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@58572",
+  "offset": 58572,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@58764",
+  "offset": 58764,
+  "jp": "??????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@58956",
+  "offset": 58956,
+  "jp": "?????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@59148",
+  "offset": 59148,
+  "jp": "??????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@59340",
+  "offset": 59340,
+  "jp": "??????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@59532",
+  "offset": 59532,
+  "jp": "???????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@59724",
+  "offset": 59724,
+  "jp": "??????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@59916",
+  "offset": 59916,
+  "jp": "?????_????_?",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@60108",
+  "offset": 60108,
+  "jp": "?????_????_?",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@60300",
+  "offset": 60300,
+  "jp": "???_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@60492",
+  "offset": 60492,
+  "jp": "Amila_Magic_Attack",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@60684",
+  "offset": 60684,
+  "jp": "Summon_Test_Ready",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@60876",
+  "offset": 60876,
+  "jp": "Summon_Test_Finish",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@61068",
+  "offset": 61068,
+  "jp": "Summon_Test_Ready_Carian",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@61260",
+  "offset": 61260,
+  "jp": "Summon_Test_Finish_S.Eyes",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@61452",
+  "offset": 61452,
+  "jp": "Summon_Test_Ready_Orha",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@61644",
+  "offset": 61644,
+  "jp": "Summon_Test_Finish_D.Raven",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@61836",
+  "offset": 61836,
+  "jp": "Summon_Test_Ready_Loty",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@62028",
+  "offset": 62028,
+  "jp": "Summon_Test_Finish_S.Heart",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@62220",
+  "offset": 62220,
+  "jp": "???_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@62412",
+  "offset": 62412,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@62604",
+  "offset": 62604,
+  "jp": "???_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@62796",
+  "offset": 62796,
+  "jp": "??_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@62988",
+  "offset": 62988,
+  "jp": "???_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@63180",
+  "offset": 63180,
+  "jp": "??_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@63372",
+  "offset": 63372,
+  "jp": "?????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@63564",
+  "offset": 63564,
+  "jp": "???_????_?",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@63756",
+  "offset": 63756,
+  "jp": "???_????_?",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@63948",
+  "offset": 63948,
+  "jp": "????????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@64140",
+  "offset": 64140,
+  "jp": "????_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@64332",
+  "offset": 64332,
+  "jp": "????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@64524",
+  "offset": 64524,
+  "jp": "????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@64716",
+  "offset": 64716,
+  "jp": "????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@64908",
+  "offset": 64908,
+  "jp": "????_???",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@65100",
+  "offset": 65100,
+  "jp": "??_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@65292",
+  "offset": 65292,
+  "jp": "??_?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@65484",
+  "offset": 65484,
+  "jp": "??_??_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@65676",
+  "offset": 65676,
+  "jp": "??_??_?",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@65868",
+  "offset": 65868,
+  "jp": "???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@66060",
+  "offset": 66060,
+  "jp": "?????_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@66252",
+  "offset": 66252,
+  "jp": "?????_????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@66444",
+  "offset": 66444,
+  "jp": "?????_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@66636",
+  "offset": 66636,
+  "jp": "???????_?",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@66828",
+  "offset": 66828,
+  "jp": "???????_?",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@67020",
+  "offset": 67020,
+  "jp": "????????_?",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@67212",
+  "offset": 67212,
+  "jp": "????????_?",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@67404",
+  "offset": 67404,
+  "jp": "??_??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@67596",
+  "offset": 67596,
+  "jp": "??_???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@67788",
+  "offset": 67788,
+  "jp": "??_????????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@67980",
+  "offset": 67980,
+  "jp": "??_???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@68172",
+  "offset": 68172,
+  "jp": "??_???????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@68364",
+  "offset": 68364,
+  "jp": "????_??",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@68556",
+  "offset": 68556,
+  "jp": "??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@68748",
+  "offset": 68748,
+  "jp": "????_1",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@68940",
+  "offset": 68940,
+  "jp": "??????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@69132",
+  "offset": 69132,
+  "jp": "?????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "466@69324",
+  "offset": 69324,
+  "jp": "???_PSP????",
+  "en": "",
+  "box": "ability",
+  "status": "data",
+  "max": 39,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

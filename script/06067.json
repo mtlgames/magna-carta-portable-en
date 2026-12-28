@@ -1,0 +1,82 @@
+[
+ {
+  "id": "6067:0",
+  "offset": 128,
+  "jp": "止まれ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6067:1",
+  "offset": 138,
+  "jp": "水の英雄で足りず、今度はアグレイアン将軍を$n暗殺するつもりか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6067:2",
+  "offset": 200,
+  "jp": "俺達は、やってないって言ってんだろ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6067:3",
+  "offset": 236,
+  "jp": "他人の腹の中なんて、わからないもんだからなぁ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6067:4",
+  "offset": 282,
+  "jp": "誰かいないのか？　侵入者だ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6067:5",
+  "offset": 310,
+  "jp": "アグレイアン…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6067:6",
+  "offset": 326,
+  "jp": "みんな、準備しろ！$n行くぞ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6067:7",
+  "offset": 354,
+  "jp": "何の音だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6067:8",
+  "offset": 364,
+  "jp": "うわっ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6067:9",
+  "offset": 374,
+  "jp": "戦いってもんを知らないアホタレが！$nとりあえず、動くんだよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

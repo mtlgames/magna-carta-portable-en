@@ -1,0 +1,122 @@
+[
+ {
+  "id": "7554:0",
+  "offset": 188,
+  "jp": "カリンツ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:1",
+  "offset": 198,
+  "jp": "ここまでよく持ったものだ。$nしかしそろそろ終わりにしよう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:2",
+  "offset": 256,
+  "jp": "どうやってあんなのを…！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:3",
+  "offset": 282,
+  "jp": "さらばだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:4",
+  "offset": 292,
+  "jp": "隊長！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:5",
+  "offset": 300,
+  "jp": "あっ…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:6",
+  "offset": 308,
+  "jp": "だめぇーーーっ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:7",
+  "offset": 326,
+  "jp": "そんな…！$nファミリアが主人に逆らうなんて！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:8",
+  "offset": 372,
+  "jp": "チャーンス！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:9",
+  "offset": 384,
+  "jp": "天下のオルハ様までやられるとは、$n一大事だわね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:10",
+  "offset": 432,
+  "jp": "貴官はいつからそのような口を$nきくようになったんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:11",
+  "offset": 484,
+  "jp": "こやつを呼び出す度に新鮮な肉を与えるのだが…$n貴官も餌になりたいか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:12",
+  "offset": 552,
+  "jp": "あの男…$n素性も知らず、守ろうとするとはな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:13",
+  "offset": 596,
+  "jp": "どうやって割り込んだか知らぬが$nこれ以上首を突っ込むのはやめろ。$n貴官には他の任務を与えたはずだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7554:14",
+  "offset": 694,
+  "jp": "フン。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

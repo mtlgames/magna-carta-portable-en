@@ -1,0 +1,389 @@
+[
+ {
+  "id": "15237:0",
+  "offset": 584,
+  "jp": "エフォートの底力をなめるなよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:1",
+  "offset": 614,
+  "jp": "俺らは、どんな困難な状況も乗り越えてきたぜ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:2",
+  "offset": 658,
+  "jp": "連合軍の将軍ごときが暴れ出そうが$n俺には関係ないさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:3",
+  "offset": 710,
+  "jp": "マグナカルタ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:4",
+  "offset": 724,
+  "jp": "さあ、こんな田舎にそれに関する$n情報なんかあるのかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:5",
+  "offset": 778,
+  "jp": "おれはないと思うけど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:6",
+  "offset": 800,
+  "jp": "四天王の内部でもめてるって、本当かな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:7",
+  "offset": 838,
+  "jp": "それが本当だったら、連合軍は$nなぜ静観してるんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:8",
+  "offset": 888,
+  "jp": "いまこそ、総攻撃に出るチャンスではないか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:9",
+  "offset": 930,
+  "jp": "賢者の話なら、私も聞いた事があるわよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:10",
+  "offset": 968,
+  "jp": "北の氷原にいるって。$nでも変わってるみたいね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:11",
+  "offset": 1014,
+  "jp": "普通なら北の氷原なんかに住まないでしょうに。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:12",
+  "offset": 1058,
+  "jp": "紅の旋風も運がないわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:13",
+  "offset": 1080,
+  "jp": "罪のない人達が連合軍によって$n反逆者扱いされるのは珍しくないけど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:14",
+  "offset": 1146,
+  "jp": "連合軍から反逆者呼ばわりされる人の大半は$n無罪のはずよ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:15",
+  "offset": 1202,
+  "jp": "この戦争が終われば、人間とヤソンは$n共存できるかしら？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:16",
+  "offset": 1256,
+  "jp": "お互いが血にまみれたこの状態で、$n和解なんかできるかしら？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:17",
+  "offset": 1314,
+  "jp": "どうして戦争が終わった時の事を$n気にする人は誰もいないのよ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:18",
+  "offset": 1374,
+  "jp": "英雄とは、一般人の支持がないと$n英雄ではなくなる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:19",
+  "offset": 1424,
+  "jp": "追われる身であっても、$n他人の支持さえ得られれば英雄となれる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:20",
+  "offset": 1486,
+  "jp": "君はどっちなのだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:21",
+  "offset": 1504,
+  "jp": "気候が不安定になってきたのう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:22",
+  "offset": 1534,
+  "jp": "こりゃ、間違いなくカンの異変じゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:23",
+  "offset": 1568,
+  "jp": "問題は誰がカンを操ってるのかって事じゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:24",
+  "offset": 1608,
+  "jp": "命令に従うだけ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:25",
+  "offset": 1624,
+  "jp": "服従あるのみ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:26",
+  "offset": 1638,
+  "jp": "何も考えずに行動するってのが、$n連合軍の兵士のモットーなのさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:27",
+  "offset": 1700,
+  "jp": "勝利の祝杯をあげる事ができるのは、$n勇敢な兵士ではない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:28",
+  "offset": 1756,
+  "jp": "勝利の美酒を飲めるのは、慎重な兵士だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:29",
+  "offset": 1794,
+  "jp": "勇敢な兵士には、素敵な墓が用意されているけどな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:33",
+  "offset": 1842,
+  "jp": "はやくオトナになって$nヤソンをぶっ潰す連合軍に入りたいなぁ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:34",
+  "offset": 1902,
+  "jp": "ま、ボクはいまでもヤソンに勝てるけどね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:35",
+  "offset": 1942,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15237:36",
+  "offset": 1943,
+  "jp": "僕は、大人になんてなりたくない！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:37",
+  "offset": 1975,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15237:38",
+  "offset": 1976,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15237:39",
+  "offset": 1977,
+  "jp": "エフォートの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:40",
+  "offset": 1995,
+  "jp": "いらっしゃいませ。$nどのような装備をお求めでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:41",
+  "offset": 2049,
+  "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:42",
+  "offset": 2109,
+  "jp": "マラカットのエフォートの$n装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:43",
+  "offset": 2141,
+  "jp": "エフォートの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:44",
+  "offset": 2159,
+  "jp": "いらっしゃいませ。$nうちは品揃えには自信がありますよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:45",
+  "offset": 2213,
+  "jp": "ぜひまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:46",
+  "offset": 2239,
+  "jp": "マラカットのエフォートの$n道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:47",
+  "offset": 2271,
+  "jp": "エフォートの工房",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:48",
+  "offset": 2287,
+  "jp": "ワシがエフォートの工房の主人だ。$nアップグレードならワシに任せろ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:49",
+  "offset": 2353,
+  "jp": "強力な装備が必要なら、いつでも来な。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15237:50",
+  "offset": 2389,
+  "jp": "マラカットのエフォートの$n工房の主人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

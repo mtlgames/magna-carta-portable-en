@@ -1,0 +1,375 @@
+[
+ {
+  "id": "15216:0",
+  "offset": 560,
+  "jp": "不思議な現象が起きる場所には、$n必ず正体不明の存在が現れる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:1",
+  "offset": 620,
+  "jp": "ひょっとして…$nあんた達もかかわってるんじゃないか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:2",
+  "offset": 672,
+  "jp": "何か知ってるんなら、教えてくれよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:3",
+  "offset": 706,
+  "jp": "紅の旋風が裏切ったってのは本当か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:4",
+  "offset": 740,
+  "jp": "本当の事を教えてくれよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:5",
+  "offset": 764,
+  "jp": "とても信じられないんだよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:6",
+  "offset": 790,
+  "jp": "連合軍の動きがあわただしくなったようだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:7",
+  "offset": 830,
+  "jp": "何か企んでるのかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:8",
+  "offset": 850,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15216:9",
+  "offset": 851,
+  "jp": "いまは何も話したくないのよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:10",
+  "offset": 879,
+  "jp": "私にかまわないで。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:11",
+  "offset": 897,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15216:12",
+  "offset": 898,
+  "jp": "ある巫女様から聞いた秘密情報を教えてあげる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:13",
+  "offset": 942,
+  "jp": "連合軍がマグナカルタを用意してるんだって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:14",
+  "offset": 984,
+  "jp": "最近のカンの異常現象は、$nマグナカルタを用意してる証拠なんですって。$nすごい情報でしょう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:15",
+  "offset": 1074,
+  "jp": "何か用？　アンタ達と話したくなんかないわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:16",
+  "offset": 1116,
+  "jp": "死んだ彼を返してよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:17",
+  "offset": 1136,
+  "jp": "アンタ達には、$nヤソンを非難する資格なんかないわよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:18",
+  "offset": 1188,
+  "jp": "マグナカルタは、本当にすごい威力を持つ$n最終兵器なのかのう？　なぜかそれを$n心配する者は、誰もいないようじゃが。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:19",
+  "offset": 1300,
+  "jp": "万が一、マグナカルタが世の中を$n滅亡させるくらいの威力を持っていなかったら、$nどうするつもりなのじゃ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:20",
+  "offset": 1402,
+  "jp": "別に、わしが心配する事でもなさそうじゃが。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:21",
+  "offset": 1444,
+  "jp": "北氷原に隠れ住んでいる者？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:22",
+  "offset": 1470,
+  "jp": "そのような者がいれば、珍しさ故に$nあっという間にウワサが広がったはず。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:23",
+  "offset": 1540,
+  "jp": "結局、ただの作り話なのかも知れん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:24",
+  "offset": 1574,
+  "jp": "ラドリンヌ様直々に$n何かを準備してらっしゃるようですが…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:25",
+  "offset": 1630,
+  "jp": "大魔法作戦をまた試すってわけでも$nなさそうですし…一体なんでしょう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:26",
+  "offset": 1698,
+  "jp": "それにしても、あなた達はもしかして…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:27",
+  "offset": 1734,
+  "jp": "アグレイアン将軍の事を思って目をつむってやる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:28",
+  "offset": 1780,
+  "jp": "だから、早くこの村から消えろ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:29",
+  "offset": 1810,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15216:30",
+  "offset": 1811,
+  "jp": "べーだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:31",
+  "offset": 1819,
+  "jp": "ひぃー！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:32",
+  "offset": 1827,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15216:33",
+  "offset": 1828,
+  "jp": "…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:34",
+  "offset": 1830,
+  "jp": "こわいよ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:35",
+  "offset": 1840,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15216:36",
+  "offset": 1841,
+  "jp": "いらっしゃいませ。何をお探しでしょうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:37",
+  "offset": 1881,
+  "jp": "ありがとうございました。$nぜひまたお越し下さい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:38",
+  "offset": 1929,
+  "jp": "レスターの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:39",
+  "offset": 1945,
+  "jp": "ガルート南部の最大の都市$nレスターの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:40",
+  "offset": 1987,
+  "jp": "ガルート南部でこれより良質の装備は$nお目にかかれないと思います。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:41",
+  "offset": 2051,
+  "jp": "ぜひまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:42",
+  "offset": 2077,
+  "jp": "レスターの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:43",
+  "offset": 2093,
+  "jp": "ガルート南部の最大の都市$nレスターの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:44",
+  "offset": 2135,
+  "jp": "いらっしゃいませ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15216:45",
+  "offset": 2153,
+  "jp": "ありがとうございました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

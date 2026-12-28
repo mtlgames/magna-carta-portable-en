@@ -1,0 +1,66 @@
+[
+ {
+  "id": "1972:0",
+  "offset": 104,
+  "jp": "お前達は…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1972:1",
+  "offset": 116,
+  "jp": "…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1972:2",
+  "offset": 118,
+  "jp": "あら！$nみなさんも、道に迷ってしまったの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1972:3",
+  "offset": 160,
+  "jp": "間違いない、人間だぜ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1972:4",
+  "offset": 182,
+  "jp": "あのぉ～…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1972:5",
+  "offset": 192,
+  "jp": "やめろ、リース！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1972:6",
+  "offset": 208,
+  "jp": "…どうしたの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1972:7",
+  "offset": 222,
+  "jp": "奴らは、俺達を狙っているんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

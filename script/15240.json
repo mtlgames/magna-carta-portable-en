@@ -1,0 +1,384 @@
+[
+ {
+  "id": "15240:0",
+  "offset": 572,
+  "jp": "人間？！　こんなとこに？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:1",
+  "offset": 596,
+  "jp": "なぜだ？！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:2",
+  "offset": 606,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15240:3",
+  "offset": 607,
+  "jp": "てめえらを生かしておく事を感謝しな！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:4",
+  "offset": 643,
+  "jp": "本当は八つ裂きにしてやりたいところだが…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:5",
+  "offset": 683,
+  "jp": "さっさと失せろ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:6",
+  "offset": 699,
+  "jp": "てめえらを生かしておく事を感謝しな！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:7",
+  "offset": 735,
+  "jp": "本当は八つ裂きにしてやりたいところだが…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:8",
+  "offset": 775,
+  "jp": "さっさと失せろ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:9",
+  "offset": 791,
+  "jp": "汚らわしい者達め！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:10",
+  "offset": 811,
+  "jp": "オマエ達は私達を滅ぼす気よね？！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:11",
+  "offset": 843,
+  "jp": "早くしなさいよ！$nそうしたいんでしょ？！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:12",
+  "offset": 883,
+  "jp": "助けて！　こっちに来ないで！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:13",
+  "offset": 911,
+  "jp": "私はまだ死にたくないのよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:26",
+  "offset": 937,
+  "jp": "お願いだから来ないで！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:27",
+  "offset": 959,
+  "jp": "夫を返してよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:28",
+  "offset": 973,
+  "jp": "あんたらが私から夫を奪ったのよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:29",
+  "offset": 1005,
+  "jp": "なんで？　あの人が何したって言うの？$n私から夫を奪って楽しい？　$nねえ、どうなの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:14",
+  "offset": 1087,
+  "jp": "わしゃ、すべてを失ったさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:15",
+  "offset": 1113,
+  "jp": "もうこれ以上、何も残ってない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:16",
+  "offset": 1143,
+  "jp": "お主ら人間は、これ以上わしからは$n何も奪えん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:17",
+  "offset": 1189,
+  "jp": "人間もヤソンも、この崩壊への歯車を$n止められはしない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:18",
+  "offset": 1243,
+  "jp": "お互い、自分が流した血の量だけは$n覚えているだろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:19",
+  "offset": 1295,
+  "jp": "相手が流した血を気にする連中が$nいるかのう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:20",
+  "offset": 1339,
+  "jp": "人間よ！　うあああああん！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:21",
+  "offset": 1367,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15240:22",
+  "offset": 1368,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15240:23",
+  "offset": 1369,
+  "jp": "わ、わたしを食べるつもりなの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:24",
+  "offset": 1399,
+  "jp": "人間がヤソンを食べるってことぐらい、$n知ってるんだから！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:25",
+  "offset": 1455,
+  "jp": "お母さんがそう言ってたもん！$n人間はヤソンを食べ尽くす気だって！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:30",
+  "offset": 1519,
+  "jp": "エペンタードの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:31",
+  "offset": 1539,
+  "jp": "あなた達…すごいですね、ここまで来るなんて。$nいい品物がありますので、見てみませんか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:32",
+  "offset": 1625,
+  "jp": "できるだけ早くここから出た方がいいですよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:33",
+  "offset": 1667,
+  "jp": "ヤソンロベンの首都、$nエペンタードの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:34",
+  "offset": 1709,
+  "jp": "エペンタードの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:35",
+  "offset": 1729,
+  "jp": "お…人間族なのに無事に入れましたね。$nま、自分は商人なので気にしませんが。$nさあ、いいものがありますから見て下さいね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:36",
+  "offset": 1847,
+  "jp": "気をつけて下さいね。$n人間がここにいるとわかったら、$n大変な事になるかもしれません。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:37",
+  "offset": 1931,
+  "jp": "ヤソンロベンの首都、$nエペンタードの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:38",
+  "offset": 1973,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15240:39",
+  "offset": 1974,
+  "jp": "…いらっしゃいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:40",
+  "offset": 1994,
+  "jp": "…ありがとうございました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:41",
+  "offset": 2020,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15240:42",
+  "offset": 2021,
+  "jp": "…いらっしゃいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:43",
+  "offset": 2041,
+  "jp": "…ありがとうございました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:44",
+  "offset": 2067,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15240:45",
+  "offset": 2068,
+  "jp": "…いらっしゃいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15240:46",
+  "offset": 2088,
+  "jp": "…ありがとうございました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

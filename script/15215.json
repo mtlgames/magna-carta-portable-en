@@ -1,0 +1,349 @@
+[
+ {
+  "id": "15215:0",
+  "offset": 524,
+  "jp": "ヤソンのスパイがいるってウワサを聞いたぜ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:1",
+  "offset": 566,
+  "jp": "なにやら外見は人間とまったく同じだそうだ。$nでもな、スパイを見わける方法があるんだよ。$nスパイを見わけるためにはな……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:2",
+  "offset": 684,
+  "jp": "えーと…見わけるには…？　$nたしか…ああっ！　思い出せねえ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:3",
+  "offset": 746,
+  "jp": "前からずっと気になってた事なんだけど…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:4",
+  "offset": 784,
+  "jp": "巫者の神力、バイエルの魔法、ヤソンの能力、$n全部おかしいと思わないか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:5",
+  "offset": 854,
+  "jp": "そういった力って一体どこから湧いてくるんだ？$n彼等はどうしてそういう力を使えるのさ？$n誰にもわかんないんだぜ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:6",
+  "offset": 964,
+  "jp": "テュルボのこと、知ってるか？$nまあ、君達なら奴らを見た事があるかも知れんが。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:7",
+  "offset": 1040,
+  "jp": "なんと、あのテュルボが人間とつるんでるって情報があるんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:8",
+  "offset": 1098,
+  "jp": "一体、なぜテュルボが人間の肩を持つのだ？$n理由がわからんよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:9",
+  "offset": 1158,
+  "jp": "ウワサによれば、$n北氷原にとても強い人が隠居してるそうよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:10",
+  "offset": 1216,
+  "jp": "一撃でヤソンの一部隊を全滅させられるくらいの、$nすごい実力を持つ方なんですって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:11",
+  "offset": 1296,
+  "jp": "でもどうしてその方は$n人間のために戦ってくれないのかしら？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:12",
+  "offset": 1354,
+  "jp": "バイエルに行った事がありますか？$nぜひ行ってみてください。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:13",
+  "offset": 1412,
+  "jp": "あそこにはまだ水の英雄が生きてると$n信じてる者がたくさんいます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:14",
+  "offset": 1476,
+  "jp": "ここ、レスターにも八英雄の中の誰かが$n住んでらっしゃらないかしら？$n自分の正体を隠してね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:15",
+  "offset": 1566,
+  "jp": "いつもヤソンの事を気にしなきゃいけないなんて、$nこんな生活、もううんざりするわ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:16",
+  "offset": 1646,
+  "jp": "ヤソンが勝とうが、人間が勝とうが、$nとにかくこの戦争を終わらせて欲しいわよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:17",
+  "offset": 1722,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15215:18",
+  "offset": 1723,
+  "jp": "近頃、なぜか風月林の事をよく思い出すんじゃ。$n昔、その近くで住んでたせいかのう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:19",
+  "offset": 1803,
+  "jp": "ある少年がヤソンの罠に引っかかり、$n風月林は滅亡したんじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:20",
+  "offset": 1863,
+  "jp": "あの少年は、いま頃どこで何をしてるのやら。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:21",
+  "offset": 1905,
+  "jp": "八英雄は確かに、英雄として称えられておる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:22",
+  "offset": 1947,
+  "jp": "しかし、彼らもまた不幸な者ばかり。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:23",
+  "offset": 1981,
+  "jp": "誰もが愛を知らずに、自分を犠牲にしたからじゃよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:24",
+  "offset": 2029,
+  "jp": "アグレイアン将軍を中心に、$n何か大規模な作戦が動いてるって話だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:25",
+  "offset": 2093,
+  "jp": "そろそろ、俺達の反撃が行われるって事さ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:26",
+  "offset": 2133,
+  "jp": "目指すのはヤソンの本拠地、エペンタード！　$n始まったら、俺は先陣を切って突っ込むぞ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:27",
+  "offset": 2217,
+  "jp": "バカな話かも知れないけど、$nアグレイアン将軍と大巫女様って$n本当に親子なのかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:28",
+  "offset": 2297,
+  "jp": "なんか、違うって気がしねえか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:29",
+  "offset": 2327,
+  "jp": "いや！　ただの独り言だ。気にするなよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:30",
+  "offset": 2365,
+  "jp": "もぐもぐ……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:31",
+  "offset": 2377,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15215:32",
+  "offset": 2378,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15215:33",
+  "offset": 2379,
+  "jp": "ふえーん、ママに怒られちゃったよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:34",
+  "offset": 2413,
+  "jp": "もうレンゴウグンのヘイシになれるって$n言っただけなのに。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:35",
+  "offset": 2469,
+  "jp": "ボクはもう子供じゃないんだよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:44",
+  "offset": 2499,
+  "jp": "あなたの未来をお教えいたしますよ。$nどうです？　占ってみませんか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:45",
+  "offset": 2565,
+  "jp": "神の御加護をお祈りいたします。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:46",
+  "offset": 2595,
+  "jp": "レスターの占い屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:47",
+  "offset": 2611,
+  "jp": "ガルート南部の最大の工房。$nワシがそこの主人だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:48",
+  "offset": 2659,
+  "jp": "強力な装備が必要ならいつでも来な！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:49",
+  "offset": 2693,
+  "jp": "レスターの工房",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15215:50",
+  "offset": 2707,
+  "jp": "ガルート南部の最大の都市$nレスターの工房の主人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

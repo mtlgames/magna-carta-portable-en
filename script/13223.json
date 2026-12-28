@@ -1,0 +1,50 @@
+[
+ {
+  "id": "13223:0",
+  "offset": 80,
+  "jp": "リース！　リースはどこだっ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13223:1",
+  "offset": 110,
+  "jp": "アミラ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13223:2",
+  "offset": 118,
+  "jp": "アミラは未練なく背を向けブラストワームがいるところに消える。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13223:3",
+  "offset": 178,
+  "jp": "これで、$n先程の答えになったかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13223:4",
+  "offset": 212,
+  "jp": "お前らはっ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13223:5",
+  "offset": 226,
+  "jp": "このままでは危険だ！　いったん退却しよう！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

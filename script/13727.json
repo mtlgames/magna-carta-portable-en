@@ -1,0 +1,106 @@
+[
+ {
+  "id": "13727:0",
+  "offset": 164,
+  "jp": "アサドを倒したのか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:1",
+  "offset": 184,
+  "jp": "お前も、俺達と戦うのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:2",
+  "offset": 208,
+  "jp": "ふん、すごい顔ぶれね。人間側についたの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:3",
+  "offset": 248,
+  "jp": "利用されているお前に、言われたくないわ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:4",
+  "offset": 288,
+  "jp": "あら、アグレイアンとの関係は、$nお互いに利用し合ってるのよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:5",
+  "offset": 348,
+  "jp": "ヤソンロベンが滅びても構わないの？$nこのままでは、すべてが終わってしまうわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:6",
+  "offset": 424,
+  "jp": "うるさいわね。武器をとりなさいよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:7",
+  "offset": 458,
+  "jp": "カリンツ、早く行って。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:8",
+  "offset": 480,
+  "jp": "セリナ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:9",
+  "offset": 488,
+  "jp": "あなたの役に立ちたいの。$n終わったら、すぐに追いかけるわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:10",
+  "offset": 546,
+  "jp": "カリンツ、先に行け。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:11",
+  "offset": 566,
+  "jp": "オルハ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13727:12",
+  "offset": 574,
+  "jp": "…すまない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "7453:0",
+  "offset": 116,
+  "jp": "やはり、お前達が追ってきたか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7453:1",
+  "offset": 146,
+  "jp": "そんなに命を縮めたいのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7453:2",
+  "offset": 172,
+  "jp": "その台詞、そっくり返そう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7453:3",
+  "offset": 198,
+  "jp": "罪の代償を支払わせてやる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7453:4",
+  "offset": 224,
+  "jp": "罪の代償？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7453:5",
+  "offset": 234,
+  "jp": "虐げられ、生きる場所を奪われた者達には、$n誰が支払ってくれるんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7453:6",
+  "offset": 300,
+  "jp": "何が言いたいんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7453:7",
+  "offset": 318,
+  "jp": "どうせわからんだろう。$n存在さえ闇に葬られた者達の悲しみなど…$nお前達は知ろうともしない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7453:8",
+  "offset": 408,
+  "jp": "墓場で反省するんだな！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

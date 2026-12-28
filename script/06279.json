@@ -1,0 +1,114 @@
+[
+ {
+  "id": "6279:0",
+  "offset": 176,
+  "jp": "いないじゃない。$nもしかして、何かあったんじゃ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:1",
+  "offset": 224,
+  "jp": "すぐに来るわよ。そんなにあせらないで。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:2",
+  "offset": 262,
+  "jp": "あせっちゃいないよ！　クソ、また約束に遅れて！$n来たら一発殴ってやるからな！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:3",
+  "offset": 338,
+  "jp": "見張りもいないし、まぁ特に問題はなさそうだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:4",
+  "offset": 382,
+  "jp": "何を期待していたの？　あなたは何者？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:5",
+  "offset": 418,
+  "jp": "何の事だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:6",
+  "offset": 428,
+  "jp": "目的が何だろうと構いません。$nただ、私がアマバトの一員だってこと、$n忘れないでくださいね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:7",
+  "offset": 518,
+  "jp": "はいはい、覚えときます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:8",
+  "offset": 542,
+  "jp": "無事だったんだ！　心配してたのよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:9",
+  "offset": 576,
+  "jp": "どうしてひとりで来なかったんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:10",
+  "offset": 608,
+  "jp": "えっ…どうしてって…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:11",
+  "offset": 630,
+  "jp": "カリンツ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:12",
+  "offset": 640,
+  "jp": "あれ？　リース？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6279:13",
+  "offset": 656,
+  "jp": "ちっ、もう嗅ぎつけたのかっ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

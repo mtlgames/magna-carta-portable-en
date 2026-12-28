@@ -1,0 +1,380 @@
+[
+ {
+  "id": "15238:0",
+  "offset": 572,
+  "jp": "あなた達がここに来てから、$nすべてが変わった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:1",
+  "offset": 618,
+  "jp": "私達は、いままでどおりの暮らしが$n続けられる事を望んでただけなのに。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:2",
+  "offset": 686,
+  "jp": "なんで余計な事をしたんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:7",
+  "offset": 712,
+  "jp": "ウワサでは、ヤソンは急激に衰退しているそうだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:8",
+  "offset": 758,
+  "jp": "人間とヤソンの戦争が、$nヤソンの没落という結果に終わるのは嫌だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:9",
+  "offset": 822,
+  "jp": "なぜみんな、よりいい形で終わらせようと$nしないんだろうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:10",
+  "offset": 880,
+  "jp": "なんといったかな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:11",
+  "offset": 898,
+  "jp": "アグレイアンとかいう連合軍の将軍のせいで、$n戦況が急激に変わったらしい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:12",
+  "offset": 970,
+  "jp": "戦線では、状況が日ごとに急変しているらしい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:3",
+  "offset": 1014,
+  "jp": "私達はみんな戦争が嫌でここに暮らしています。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:4",
+  "offset": 1058,
+  "jp": "なのに戦争は、よりひどくなっています。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:5",
+  "offset": 1096,
+  "jp": "連合軍のアグレイアン将軍が、$n急に強力な力を手に入れたと聞きました。$nまさか、マグナカルタじゃ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:6",
+  "offset": 1192,
+  "jp": "あんた達、連合軍に追われてるんだろ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:13",
+  "offset": 1228,
+  "jp": "こんなとこでうろちょろして、$nあたし達にまで被害を与えるつもり？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:14",
+  "offset": 1292,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15238:15",
+  "offset": 1293,
+  "jp": "日ごとにカンの流れがおかしくなっています。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:16",
+  "offset": 1335,
+  "jp": "まるで激しい嵐が訪れるような、$nそんな感じです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:17",
+  "offset": 1383,
+  "jp": "決して手に入れてはいけない$nマグナカルタの力を誰かが$n手に入れた証拠ではないでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:18",
+  "offset": 1471,
+  "jp": "戦争が終われば我ら光の園エモンが$n正しかったという事がわかるであろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:19",
+  "offset": 1541,
+  "jp": "だが、わかるのが遅すぎるというのは$n不幸でしかない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:20",
+  "offset": 1593,
+  "jp": "この戦争が終わればわかるじゃろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:21",
+  "offset": 1627,
+  "jp": "ヤソンも人間も愚かだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:22",
+  "offset": 1649,
+  "jp": "こんなに殺し合って、すべてを壊して$n何を得るのだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:23",
+  "offset": 1699,
+  "jp": "新しい墓が増えるだけだろうが？$nこの愚かもんが…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:24",
+  "offset": 1747,
+  "jp": "ボク、腹ペコ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:25",
+  "offset": 1763,
+  "jp": "なんか食うもん、ない？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:26",
+  "offset": 1785,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15238:27",
+  "offset": 1786,
+  "jp": "何が知りたいんですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:28",
+  "offset": 1808,
+  "jp": "僕、頭いいってほめてもらいました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:29",
+  "offset": 1842,
+  "jp": "何でもぜ～んぶ知ってますよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:30",
+  "offset": 1870,
+  "jp": "光の園エモンの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:31",
+  "offset": 1890,
+  "jp": "こんな野蛮な装備が無くなる時代に$nなってほしいです。$nでもその前に商品は売りつくさなくちゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:32",
+  "offset": 1982,
+  "jp": "いつかこんな装備を売らなくてもすむ時代に$nなってほしいです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:33",
+  "offset": 2042,
+  "jp": "光の園エモンの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:34",
+  "offset": 2062,
+  "jp": "光の園エモンの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:35",
+  "offset": 2082,
+  "jp": "いらっしゃいませ。$nエモンの道具屋にございます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:36",
+  "offset": 2130,
+  "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:37",
+  "offset": 2190,
+  "jp": "光の園エモンの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:38",
+  "offset": 2210,
+  "jp": "光の園エモンの占い屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:39",
+  "offset": 2230,
+  "jp": "私の占いはよく当たると評判ですよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:40",
+  "offset": 2264,
+  "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:41",
+  "offset": 2326,
+  "jp": "光の園エモンの工房",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:42",
+  "offset": 2344,
+  "jp": "ここエモンでも武器は必要でね。$nあんた達はどんなものが欲しいんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:43",
+  "offset": 2410,
+  "jp": "良い装備がほしければ、いつでもどうぞ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:44",
+  "offset": 2448,
+  "jp": "光の園エモンの工房の主人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:45",
+  "offset": 2472,
+  "jp": "いらっしゃいませ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15238:46",
+  "offset": 2490,
+  "jp": "ありがとうございました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

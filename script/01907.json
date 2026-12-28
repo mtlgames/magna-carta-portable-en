@@ -1,0 +1,140 @@
+[
+ {
+  "id": "1907:0",
+  "offset": 212,
+  "jp": "くだらん騒ぎは終わった  出てもいいぞ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:1",
+  "offset": 248,
+  "jp": "暗いところは苦手なようだな…すまなかった",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:2",
+  "offset": 288,
+  "jp": "あのヤソンたちは？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:3",
+  "offset": 306,
+  "jp": "まだ、ヤソンなんかを気にかけているのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:4",
+  "offset": 346,
+  "jp": "…もう逃がしてはやれないぞ$n激しく抵抗したんでな…始末した",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:5",
+  "offset": 404,
+  "jp": "どうしてそんなことを…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:6",
+  "offset": 426,
+  "jp": "敵だからだ$nお前が泣いたところで、やつらが俺たちの味方になるわけじゃない$n人質にまでされたのに、よくそんなことが言えるな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:7",
+  "offset": 548,
+  "jp": "ごめんなさい$nでも、わたしは…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:8",
+  "offset": 578,
+  "jp": "謝るくらいなら、この世の中がどう動いているのか、自分の目で確かめてみろ$n記憶をなくしたからって泣き落としは通じないからな",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:9",
+  "offset": 698,
+  "jp": "カリンツは、ヤソンはみんな死ぬべきだと思っているの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:10",
+  "offset": 750,
+  "jp": "当たり前だ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:11",
+  "offset": 760,
+  "jp": "子供でも？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:12",
+  "offset": 770,
+  "jp": "その子供が大きくなれば、必ず人間に剣を向ける",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:13",
+  "offset": 814,
+  "jp": "どうして決めつけるの!?　敵になるとは限らないのに",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:14",
+  "offset": 862,
+  "jp": "きれいごとはよしてくれ  お前はヤソンに奪われたものがないから、そんなふうに言えるんだろうな",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1907:15",
+  "offset": 952,
+  "jp": "",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1907:16",
+  "offset": 952,
+  "jp": "",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

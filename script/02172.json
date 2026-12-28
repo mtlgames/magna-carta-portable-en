@@ -1,0 +1,74 @@
+[
+ {
+  "id": "2172:0",
+  "offset": 116,
+  "jp": "もう一度だけ聞く…女はどこだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2172:1",
+  "offset": 146,
+  "jp": "ど、洞窟の中に…$nだが、もう捕まってるだろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2172:2",
+  "offset": 192,
+  "jp": "貴様らは彼女を捕らえるために、$nここまで来たのか？$n誰の命令だ？ ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2172:3",
+  "offset": 257,
+  "jp": "し、知らん…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2172:4",
+  "offset": 269,
+  "jp": "答えろ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2172:5",
+  "offset": 277,
+  "jp": "ほ、本当に…知らないんだ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2172:6",
+  "offset": 303,
+  "jp": "しゃべりたくないなら、$nてめえのアゴを砕いてやろうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2172:7",
+  "offset": 357,
+  "jp": "うっ…$nロ…ロッシィ様だ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2172:8",
+  "offset": 383,
+  "jp": "ロッシィ？$nあいつが来てるのか？$n…ちょうどいい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

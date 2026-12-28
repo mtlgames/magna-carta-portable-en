@@ -1,0 +1,42 @@
+[
+ {
+  "id": "5659:0",
+  "offset": 68,
+  "jp": "こちらリース。$nどうしたんですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5659:1",
+  "offset": 102,
+  "jp": "…ほんぶ…が…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5659:2",
+  "offset": 116,
+  "jp": "はい？ よく聞こえないんですけど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5659:3",
+  "offset": 149,
+  "jp": "はや…く…きて…さい…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5659:4",
+  "offset": 171,
+  "jp": "何かあったんですか！？$n今すぐそちらに向かいます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

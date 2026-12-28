@@ -1,0 +1,371 @@
+[
+ {
+  "id": "5177@28",
+  "offset": 28,
+  "jp": "リースさん達は大丈夫でしょうか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@560",
+  "offset": 560,
+  "jp": "大丈夫だろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@1092",
+  "offset": 1092,
+  "jp": "まぁ、ジャスティーナさんがいますからね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@1624",
+  "offset": 1624,
+  "jp": "おお、ちょっとは気にしてたのか、カリンツ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@2156",
+  "offset": 2156,
+  "jp": "また、始まったよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@2688",
+  "offset": 2688,
+  "jp": "俺達は任務にだけ注意を払ってればいい。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@3220",
+  "offset": 3220,
+  "jp": "…はい。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@3752",
+  "offset": 3752,
+  "jp": "どうせこれから、あっちの事を気にする$n暇なんてなくなるさ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@4284",
+  "offset": 4284,
+  "jp": "レハス、元気かなぁ。$nたまに連絡はしたりするんだけど。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@4816",
+  "offset": 4816,
+  "jp": "あいつは強い…大丈夫さ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@5348",
+  "offset": 5348,
+  "jp": "あら、レハスだって女の子よ？$n強がっているだけなの。$nあなたが思うほど女って強くないのよ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@5880",
+  "offset": 5880,
+  "jp": "やっぱ、お前は女を知らない。カリンツ、$nお前がちゃんとした恋愛をするためには…$n$n恋愛のすべてを知りつくした$nこのクリス様の手ほどきを受けないと…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@6412",
+  "offset": 6412,
+  "jp": "黙れ、フラれ王のくせに。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@6944",
+  "offset": 6944,
+  "jp": "な、なんだとぉ！？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@7476",
+  "offset": 7476,
+  "jp": "こないだ酔って言った事を忘れたのか？$n今まで２４７回は、フラれたんだってな？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@8008",
+  "offset": 8008,
+  "jp": "こ、このっ！！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@8540",
+  "offset": 8540,
+  "jp": "あいつを信じてる…だから…大丈夫だろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@9072",
+  "offset": 9072,
+  "jp": "普段からそういうこと言ってあげなさいよ。$nあなたとレハスの会話を聞いてると、味気なくて$nまるで砂をかんでるみたいな気分になるのよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@9604",
+  "offset": 9604,
+  "jp": "ふたりは似てますからね。$nでもふたりとも、どこかしら優しいところも$nあったりするんですよね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@10136",
+  "offset": 10136,
+  "jp": "…おしゃべりはこれくらいにしよう。$n任務だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@10668",
+  "offset": 10668,
+  "jp": "ああやって、照れるところも似てますよね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@11200",
+  "offset": 11200,
+  "jp": "ふう…マラカットか…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@11732",
+  "offset": 11732,
+  "jp": "大丈夫か？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@12264",
+  "offset": 12264,
+  "jp": "俺がそんなヤワな男だと思うか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@12796",
+  "offset": 12796,
+  "jp": "フェリシアの墓参りはしなくていいのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@13328",
+  "offset": 13328,
+  "jp": "やめておく。古傷をえぐりたくはない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@13860",
+  "offset": 13860,
+  "jp": "俺様ってば、昔からモテモテで$nたくさんの女性からファンレターを$nもらっちゃったりしたんだよね。$nうるわしきテオ嬢、$n清純なエンジュ嬢、$nセクシーなマコティーヌ嬢…$nあぁ～思い出すなぁ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@14392",
+  "offset": 14392,
+  "jp": "…………（無視する）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@14924",
+  "offset": 14924,
+  "jp": "おーい、俺の話聞いてるのかぁ？$n無視しないでぇ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@15456",
+  "offset": 15456,
+  "jp": "もしかしてそれ、フラれた女達じゃないのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@15988",
+  "offset": 15988,
+  "jp": "やめて下さい。$n隊長が聞くのも嫌だって、顔してるじゃないですか。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@16520",
+  "offset": 16520,
+  "jp": "お前の頭のなかは隊長一色だな。$nだからその年になっても、$n彼女のひとりもできないんだよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@17052",
+  "offset": 17052,
+  "jp": "へぇ？　$nじゃ、そういうクリスさんにはいるんですか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@17584",
+  "offset": 17584,
+  "jp": "……",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@18116",
+  "offset": 18116,
+  "jp": "あら、痛いとこつかれたわね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@18648",
+  "offset": 18648,
+  "jp": "…………（ガマンして聞いてやる）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@19180",
+  "offset": 19180,
+  "jp": "やっぱカリンツしかいないよ。$n俺の話をまじめに聞いてくれるのは。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@19712",
+  "offset": 19712,
+  "jp": "隊長、大丈夫ですか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@20244",
+  "offset": 20244,
+  "jp": "貴様の話をこれ以上聞いていると、耳が腐る。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@20776",
+  "offset": 20776,
+  "jp": "……（すごいなーという表情）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5177@21308",
+  "offset": 21308,
+  "jp": "マヤ、やっぱりあなたからみても$nすごいと思うのね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

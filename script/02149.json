@@ -1,0 +1,124 @@
+[
+ {
+  "id": "2149:0",
+  "offset": 188,
+  "jp": "アゼルのケガの事、$nどうして教えてくれなかったの？$nびっくりして飛んできちゃった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:1",
+  "offset": 270,
+  "jp": "…さっきの事は謝る。本当はお前に…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:2",
+  "offset": 304,
+  "jp": "エオニスが全部話してくれたわ。$nカリンツは変な人ね。わざわざ自分の事を$n悪い人だと思わせたいみたい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:3",
+  "offset": 404,
+  "jp": "カリンツ…わたしね、$nわたしにできる事をやってみようと思うの。$n$n今のわたしにできる事は$nただこうしてケガした人を助けるぐらい。$nでも、わたしは戦争を終わらせる方法を探したいの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:4",
+  "offset": 582,
+  "jp": "今のわたしにできることは$nただこうして怪我した人を助けるぐらい。$nでも、わたしは戦争を終わらせる方法を探したいの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:5",
+  "offset": 696,
+  "jp": "綺麗事だと思う？$nやっぱり、無理かな…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:6",
+  "offset": 736,
+  "jp": "さぁね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:7",
+  "offset": 744,
+  "jp": "えー？　何よ、その返事？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:8",
+  "offset": 768,
+  "jp": "あ…でも、お前らしいよ。$nそれはお前にしかできない事だろうな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:9",
+  "offset": 830,
+  "jp": "じゃあわたし、$nがんばるね…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:10",
+  "offset": 858,
+  "jp": "う…くうぅっ…ダメだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:11",
+  "offset": 880,
+  "jp": "あ、アゼル…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:12",
+  "offset": 894,
+  "jp": "いいムードだったのにすみません。$n寝てばかりで背中にきちゃって。$nあはは…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2149:13",
+  "offset": 968,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "2149:15",
+  "offset": 969,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

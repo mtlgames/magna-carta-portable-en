@@ -1,0 +1,34 @@
+[
+ {
+  "id": "14378:0",
+  "offset": 56,
+  "jp": "それでは、これで失礼します。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14378:1",
+  "offset": 84,
+  "jp": "そうか。$nどんな知らせが届くか、楽しみにしているぞ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14378:2",
+  "offset": 136,
+  "jp": "うまくいった？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14378:3",
+  "offset": 150,
+  "jp": "まぁ、そうだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "1620:0",
+  "offset": 176,
+  "jp": "さぁ、乗ってみろ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:1",
+  "offset": 194,
+  "jp": "父さんが乗ってみたら？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:2",
+  "offset": 216,
+  "jp": "いや、お前が乗れ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:3",
+  "offset": 234,
+  "jp": "落ちたらどうするんだよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:4",
+  "offset": 258,
+  "jp": "親が乗れって言うんだから、$nつべこべ言わずに乗れ！$nこれは、絶対に落ちない！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:5",
+  "offset": 334,
+  "jp": "…じゃあ、自分が乗ればいいじゃん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:6",
+  "offset": 368,
+  "jp": "おーい！　だれか一緒に乗らない？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:7",
+  "offset": 400,
+  "jp": "また、お前と一緒に落ちろってのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:8",
+  "offset": 434,
+  "jp": "俺が乗ろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:9",
+  "offset": 446,
+  "jp": "隊長！？　ダメですよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:10",
+  "offset": 468,
+  "jp": "…アゼル、お前なぁ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:11",
+  "offset": 488,
+  "jp": "私も乗るわ。$n今度のは、ちゃんと飛びそうだし。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:12",
+  "offset": 534,
+  "jp": "隊長が乗るなら…僕も乗ります。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1620:13",
+  "offset": 564,
+  "jp": "なんだよ…$n俺だけ乗らないわけにゃいかないだろ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

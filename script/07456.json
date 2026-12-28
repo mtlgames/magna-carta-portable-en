@@ -1,0 +1,50 @@
+[
+ {
+  "id": "7456:0",
+  "offset": 80,
+  "jp": "隊長！　大丈夫ですか！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7456:1",
+  "offset": 104,
+  "jp": "これからどうするの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7456:2",
+  "offset": 124,
+  "jp": "後を追うに決まっている！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7456:3",
+  "offset": 148,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7456:4",
+  "offset": 160,
+  "jp": "貴様の行く先なら…$n地獄までも追いかけてやる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7456:5",
+  "offset": 206,
+  "jp": "追跡する。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

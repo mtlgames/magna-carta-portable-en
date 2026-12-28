@@ -1,0 +1,50 @@
+[
+ {
+  "id": "2139:0",
+  "offset": 80,
+  "jp": "リース、もう大丈夫よ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2139:1",
+  "offset": 102,
+  "jp": "ごめんなさい、わたしのせいで。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2139:2",
+  "offset": 132,
+  "jp": "謝って済む事かよ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2139:3",
+  "offset": 152,
+  "jp": "ハレンさん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2139:4",
+  "offset": 164,
+  "jp": "ふう…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2139:5",
+  "offset": 170,
+  "jp": "みんな、帰るぞ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

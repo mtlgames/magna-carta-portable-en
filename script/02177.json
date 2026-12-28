@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2177:0",
+  "offset": 92,
+  "jp": "言え！　彼女はどこだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2177:1",
+  "offset": 114,
+  "jp": "なぜそこまでして、あの女を…？$n貴様らの…仲間か？ ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2177:2",
+  "offset": 165,
+  "jp": "質問に答えろ。$n彼女をどうするつもりだ！？ ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2177:3",
+  "offset": 208,
+  "jp": "知らん…$nめ、命令だ…命令に従っただけだ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2177:4",
+  "offset": 250,
+  "jp": "どうしてヤソンがリースさんを$n狙ってるんでしょうか？ ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2177:5",
+  "offset": 303,
+  "jp": "なーんか、ありそうだな。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2177:6",
+  "offset": 328,
+  "jp": "別のヤソンがラエデ山へ向かったな。$n奴を追うぞ。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

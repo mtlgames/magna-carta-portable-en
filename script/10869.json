@@ -1,0 +1,58 @@
+[
+ {
+  "id": "10869:0",
+  "offset": 92,
+  "jp": "いまのお前の目には、$n世界の真実が見えているんだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "10869:1",
+  "offset": 144,
+  "jp": "カリンツ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "10869:2",
+  "offset": 154,
+  "jp": "どうして…ここへ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "10869:3",
+  "offset": 172,
+  "jp": "どうしてって？　心配だからに決まってるでしょう！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "10869:4",
+  "offset": 220,
+  "jp": "あなたを心配してくれる人達がいるでしょう？$nだから……生きて。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "10869:5",
+  "offset": 282,
+  "jp": "何ぼーっとしてるの！　たいへんなのよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "10869:6",
+  "offset": 320,
+  "jp": "…何の話だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

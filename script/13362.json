@@ -1,0 +1,42 @@
+[
+ {
+  "id": "13362:0",
+  "offset": 68,
+  "jp": "どうしたの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13362:1",
+  "offset": 80,
+  "jp": "これは、あいつに渡した…$nいや、色が違う。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13362:2",
+  "offset": 122,
+  "jp": "どういう事なんだ…ヒューゴ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13362:3",
+  "offset": 150,
+  "jp": "カリンツ、どうしたの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13362:4",
+  "offset": 172,
+  "jp": "いや、なんでもない。$nアスティネ湖へ急ごう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

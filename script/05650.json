@@ -1,0 +1,82 @@
+[
+ {
+  "id": "5650:0",
+  "offset": 128,
+  "jp": "カリンツ！　何があったの！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5650:1",
+  "offset": 156,
+  "jp": "お前…$nお前は一体何者なんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5650:2",
+  "offset": 186,
+  "jp": "カリンツ…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5650:3",
+  "offset": 198,
+  "jp": "ヤソンが執拗にお前を探している理由を$n本当に知らないのか？$n本当に記憶を無くしたままなのか？$n答えろ、リース！　お前は何者なんだ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5650:4",
+  "offset": 330,
+  "jp": "隊長…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5650:5",
+  "offset": 336,
+  "jp": "ごめんなさい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5650:6",
+  "offset": 350,
+  "jp": "何があったのか、まず事実関係の説明を$nお願いできるかしら？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5650:7",
+  "offset": 408,
+  "jp": "わかったわ。リースさんは$n当分ここに来ない方がいいわね。$n大寺院へ連れていくわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5650:8",
+  "offset": 488,
+  "jp": "ごめんなさい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5650:9",
+  "offset": 502,
+  "jp": "あなたが謝る事じゃないわ。$n状況は理解できたから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

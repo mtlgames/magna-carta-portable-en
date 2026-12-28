@@ -1,0 +1,50 @@
+[
+ {
+  "id": "5677:0",
+  "offset": 80,
+  "jp": "大丈夫ですか、リースさん？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5677:1",
+  "offset": 106,
+  "jp": "どうしたんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5677:2",
+  "offset": 120,
+  "jp": "記憶を取り戻しているのでしょう。$n私達にはよくわかりませんが、$nリースさんには何か見えているようです。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5677:3",
+  "offset": 223,
+  "jp": "次は…あの森。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5677:4",
+  "offset": 238,
+  "jp": "リース？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5677:5",
+  "offset": 246,
+  "jp": "なんだか、とても妙な記憶…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,1015 @@
+[
+ {
+  "id": "1643@12",
+  "offset": 12,
+  "jp": "ジェカルトの家",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@53",
+  "offset": 53,
+  "jp": "???? ??? ????? ?. ",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@144",
+  "offset": 144,
+  "jp": "北氷原",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@185",
+  "offset": 185,
+  "jp": "???? ??? ??, ??? ? ? ?? ??? ?.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@276",
+  "offset": 276,
+  "jp": "山の遺跡",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@317",
+  "offset": 317,
+  "jp": "?? ??? ??? ???? ?. ",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@408",
+  "offset": 408,
+  "jp": "浮遊城",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@449",
+  "offset": 449,
+  "jp": "?? ??? ???? ??? ?",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@540",
+  "offset": 540,
+  "jp": "浮遊島(亜空間)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@581",
+  "offset": 581,
+  "jp": "???? ??? ???. ??????.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@672",
+  "offset": 672,
+  "jp": "浮遊島(火)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@713",
+  "offset": 713,
+  "jp": "???? ??? ???. ??????.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@804",
+  "offset": 804,
+  "jp": "浮遊島(水)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@845",
+  "offset": 845,
+  "jp": "???? ??? ???. ??????.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@936",
+  "offset": 936,
+  "jp": "バイルックス",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@977",
+  "offset": 977,
+  "jp": "自然が豊かで、知られざる魔法の発達した空中都市。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@1068",
+  "offset": 1068,
+  "jp": "アマバト",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@1109",
+  "offset": 1109,
+  "jp": "アマバト大寺院がある聖地。巫者と巫女が住む都市。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@1200",
+  "offset": 1200,
+  "jp": "ラエデ山(北部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@1241",
+  "offset": 1241,
+  "jp": "?? ??? ??? ?? ??? ?? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@1332",
+  "offset": 1332,
+  "jp": "雷の遺跡",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@1373",
+  "offset": 1373,
+  "jp": "??? ?? ??? ??? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@1464",
+  "offset": 1464,
+  "jp": "ラエデ山(南部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@1505",
+  "offset": 1505,
+  "jp": "?? ??? ??? ?? ??? ?? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@1596",
+  "offset": 1596,
+  "jp": "セルトン山脈",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@1637",
+  "offset": 1637,
+  "jp": "???? ??? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@1728",
+  "offset": 1728,
+  "jp": "天の遺跡",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@1769",
+  "offset": 1769,
+  "jp": "??? ??? ??? ?? ???.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@1860",
+  "offset": 1860,
+  "jp": "オルボンの森",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@1901",
+  "offset": 1901,
+  "jp": "??? ??? ?.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@1992",
+  "offset": 1992,
+  "jp": "ランス",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@2033",
+  "offset": 2033,
+  "jp": "???? ??? ?? ??. ??? ? ??? ?? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@2124",
+  "offset": 2124,
+  "jp": "ランスの森",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@2165",
+  "offset": 2165,
+  "jp": "?? ??? ??? ??? ?.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@2256",
+  "offset": 2256,
+  "jp": "レミエ",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@2297",
+  "offset": 2297,
+  "jp": "マラカットで一番活気があり、商業で栄えている村。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@2388",
+  "offset": 2388,
+  "jp": "アスティネ沼(北部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@2429",
+  "offset": 2429,
+  "jp": "????? ??? ??? ???? ?? ??? ? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@2520",
+  "offset": 2520,
+  "jp": "アスティネ湖",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@2561",
+  "offset": 2561,
+  "jp": "????? ??? ???? ??. ",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@2652",
+  "offset": 2652,
+  "jp": "アスティネ沼(南部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@2693",
+  "offset": 2693,
+  "jp": "????? ??? ??? ???? ?? ??? ? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@2784",
+  "offset": 2784,
+  "jp": "エントレス砂漠",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@2825",
+  "offset": 2825,
+  "jp": "???? ??? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@2916",
+  "offset": 2916,
+  "jp": "プノセン図書館",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@2957",
+  "offset": 2957,
+  "jp": "?? ???? ?? ??? ???",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@3048",
+  "offset": 3048,
+  "jp": "エフォート(西部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@3089",
+  "offset": 3089,
+  "jp": "砂漠地帯にある村。最高の飛行艇を生み出している。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@3180",
+  "offset": 3180,
+  "jp": "マブレス",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@3221",
+  "offset": 3221,
+  "jp": "?? ?? ??? ?? ??",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@3312",
+  "offset": 3312,
+  "jp": "アマバト街道",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@3353",
+  "offset": 3353,
+  "jp": "????? ??? ?? ?",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@3444",
+  "offset": 3444,
+  "jp": "ノティア(北部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@3485",
+  "offset": 3485,
+  "jp": "ガルートで一番の大都市。飛空艇で各地をつないでいる。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@3576",
+  "offset": 3576,
+  "jp": "カスカ平野",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@3617",
+  "offset": 3617,
+  "jp": "??? ??? ??. ????? ???? ???? ??",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@3708",
+  "offset": 3708,
+  "jp": "ドレン遺跡",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@3749",
+  "offset": 3749,
+  "jp": "?? ??? ??? ??? ??? ?? ?. ????? ???? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@3840",
+  "offset": 3840,
+  "jp": "エレスティン",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@3881",
+  "offset": 3881,
+  "jp": "??? ???? ???? ???? ??. ??? ??? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@3972",
+  "offset": 3972,
+  "jp": "リッドの森",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@4013",
+  "offset": 4013,
+  "jp": "??? ??? ??? ???? ????? ?? ?.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@4104",
+  "offset": 4104,
+  "jp": "フェルブレン平野",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@4145",
+  "offset": 4145,
+  "jp": "??? ??? ??. ??? ?? ? ??? ?.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@4236",
+  "offset": 4236,
+  "jp": "ミルナ街道",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@4277",
+  "offset": 4277,
+  "jp": "????? ???? ? ? ???? ?? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@4368",
+  "offset": 4368,
+  "jp": "ランカ山脈",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@4409",
+  "offset": 4409,
+  "jp": "????? ?? ??? ?? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@4500",
+  "offset": 4500,
+  "jp": "風月林",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@4541",
+  "offset": 4541,
+  "jp": "??? ????? ???? ??. ",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@4632",
+  "offset": 4632,
+  "jp": "レスター(西部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@4673",
+  "offset": 4673,
+  "jp": "連合軍の要塞都市。民間人の立ち入りは制限されている。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@4764",
+  "offset": 4764,
+  "jp": "レスターの森",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@4805",
+  "offset": 4805,
+  "jp": "??? ??? ?. ",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@4896",
+  "offset": 4896,
+  "jp": "レスター渓谷",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@4937",
+  "offset": 4937,
+  "jp": "???? ??? ??? ?? ??? ?.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@5028",
+  "offset": 5028,
+  "jp": "紅の旋風本部",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@5069",
+  "offset": 5069,
+  "jp": "紅の旋風の本部。結界で敵の侵入を防いでいる。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@5160",
+  "offset": 5160,
+  "jp": "グレイトン山脈",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@5201",
+  "offset": 5201,
+  "jp": "?????? ???? ?? ??? ?? ??",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@5292",
+  "offset": 5292,
+  "jp": "アムロンドの森",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@5333",
+  "offset": 5333,
+  "jp": "????? ?. ",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@5424",
+  "offset": 5424,
+  "jp": "疑問の洞窟",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@5465",
+  "offset": 5465,
+  "jp": "????? ?? ???? ?? ????? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@5556",
+  "offset": 5556,
+  "jp": "火山地帯",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@5597",
+  "offset": 5597,
+  "jp": "?? ????? ???? ?? 2? ????.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@5688",
+  "offset": 5688,
+  "jp": "火の遺跡",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@5729",
+  "offset": 5729,
+  "jp": "???? ????? ?? ??? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@5820",
+  "offset": 5820,
+  "jp": "アセラの森",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@5861",
+  "offset": 5861,
+  "jp": "???? ??? ?. ??? ???? ???.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@5952",
+  "offset": 5952,
+  "jp": "アレモリ山",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@5993",
+  "offset": 5993,
+  "jp": "?????? ???? ????",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@6084",
+  "offset": 6084,
+  "jp": "大魔法陣",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@6125",
+  "offset": 6125,
+  "jp": "???? ???? ??? ?? ???? ??? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1643@6216",
+  "offset": 6216,
+  "jp": "エペンタード",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@6257",
+  "offset": 6257,
+  "jp": "ヤソンロベンの首都。人間にとっては未知の世界。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@6348",
+  "offset": 6348,
+  "jp": "光の園エモン",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@6389",
+  "offset": 6389,
+  "jp": "人間とヤソンの共存を実現した理想郷と呼ばれる。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@6480",
+  "offset": 6480,
+  "jp": "レスター(東部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@6521",
+  "offset": 6521,
+  "jp": "連合軍の要塞都市。民間人の立ち入りは制限されている。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@6612",
+  "offset": 6612,
+  "jp": "ノティア(東部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@6653",
+  "offset": 6653,
+  "jp": "ガルートで一番の大都市。飛空艇で各地をつないでいる。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@6744",
+  "offset": 6744,
+  "jp": "ノティア(南部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@6785",
+  "offset": 6785,
+  "jp": "ガルートで一番の大都市。飛空艇で各地をつないでいる。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@6876",
+  "offset": 6876,
+  "jp": "エフォート(東部)",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@6917",
+  "offset": 6917,
+  "jp": "砂漠地帯にある村。最高の飛行艇を生み出している。",
+  "en": "",
+  "box": "location_detail",
+  "status": "todo",
+  "max": 86
+ },
+ {
+  "id": "1643@7008",
+  "offset": 7008,
+  "jp": "プノセン図書館迷路",
+  "en": "",
+  "box": "location",
+  "status": "todo",
+  "max": 24
+ },
+ {
+  "id": "1643@7049",
+  "offset": 7049,
+  "jp": "??? ????? ???? ??.",
+  "en": "",
+  "box": "location_detail",
+  "status": "data",
+  "max": 86,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

@@ -1,0 +1,267 @@
+[
+ {
+  "id": "2140:0",
+  "offset": 404,
+  "jp": "間違いありません！$nあの女が、牢屋の扉を開けたのです！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:1",
+  "offset": 458,
+  "jp": "これは明白な軍法違反です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:2",
+  "offset": 484,
+  "jp": "また始まったか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:3",
+  "offset": 500,
+  "jp": "連合軍ってのは、うらやましいねえ。$n規則だけ守ってりゃ勤まるんだぁ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:4",
+  "offset": 568,
+  "jp": "この者達によると$n君が連れている女がヤソンを逃したと言うが$n本当か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:5",
+  "offset": 636,
+  "jp": "どういう事でしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:6",
+  "offset": 658,
+  "jp": "シラを切るつもりですか？$nこの目で確かに見ました。$n牢屋の扉を開けてヤソンを逃したのは、この女です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:7",
+  "offset": 758,
+  "jp": "へぇ…将軍達の前だと、$nずいぶん態度が違うんですね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:8",
+  "offset": 810,
+  "jp": "カリンツ、説明してくれ。$n彼女がヤソンを逃したというウワサが$n広まっている。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:9",
+  "offset": 886,
+  "jp": "本当なのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:10",
+  "offset": 898,
+  "jp": "お前…正気なのか！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:11",
+  "offset": 918,
+  "jp": "ヤソンを信じるなと言っただろう。$nなのにどうして！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:12",
+  "offset": 968,
+  "jp": "カリンツ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:13",
+  "offset": 978,
+  "jp": "アグレイアン将軍、$n即刻逮捕すべきですな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:14",
+  "offset": 1020,
+  "jp": "お待ちください。$n彼女は大魔法作戦に投入された巫女です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:15",
+  "offset": 1076,
+  "jp": "いまは記憶を失っており、自分が何者なのか$nひいては、ヤソンが敵だという事も$n忘れているだけなのです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:16",
+  "offset": 1176,
+  "jp": "証拠があるのか？$n逃したブラストワームは、四天王直属で$n貴重な情報を持っていたはずだ。$nわざわざそれを逃してやるなど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:17",
+  "offset": 1294,
+  "jp": "リースを逮捕しろ。彼女が巫女なら$nそれこそアマバトで処理すべき問題だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:18",
+  "offset": 1364,
+  "jp": "でも…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:19",
+  "offset": 1370,
+  "jp": "黙れ！！　$n貴様ら傭兵どもを逮捕しないだけありがたく思え。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:20",
+  "offset": 1428,
+  "jp": "さあ、こちらへどうぞ。$n巫女様。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:21",
+  "offset": 1460,
+  "jp": "…いや。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:22",
+  "offset": 1468,
+  "jp": "ヒ、ヒッ、なんて事を！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:23",
+  "offset": 1490,
+  "jp": "ヤソン兵は、まだそれほど遠くへは$n逃げていないはず。私が捕らえてくれば、$nこの件はなかった事にして頂けますか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:24",
+  "offset": 1600,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "2140:25",
+  "offset": 1601,
+  "jp": "…君がそこまで言うとは意外だな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:26",
+  "offset": 1633,
+  "jp": "命の恩人に、$nその借りを返すだけの事です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:27",
+  "offset": 1675,
+  "jp": "いいだろう。$nそのヤソンを捕まえてきたら、彼女を釈放しよう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:28",
+  "offset": 1735,
+  "jp": "こんなたわごとに耳を貸すつもりか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:29",
+  "offset": 1769,
+  "jp": "彼女は記憶喪失のうえに、$n年齢退行症状まで見受けられます。$n今回の事を罪とするには無理があるでしょう。$nうまく解決した暁には、$nどうか目をつぶって下さい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:30",
+  "offset": 1923,
+  "jp": "ふん、貴官はいつまで、$nこいつらをかばうつもりかね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:31",
+  "offset": 1975,
+  "jp": "ありがとうございます、アグレイアン将軍。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2140:32",
+  "offset": 2015,
+  "jp": "ここで待ってろ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "2217:0",
+  "offset": 56,
+  "jp": "どうしたの？ ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2217:1",
+  "offset": 69,
+  "jp": "そう…将軍にちゃんとわかってもらえて$nよかったわね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2217:2",
+  "offset": 121,
+  "jp": "リースの事が終わったら、すぐ本部に戻るよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2217:3",
+  "offset": 163,
+  "jp": "了解。それでは。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

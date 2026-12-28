@@ -1,0 +1,106 @@
+[
+ {
+  "id": "14291:0",
+  "offset": 164,
+  "jp": "紅の旋風か！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:1",
+  "offset": 178,
+  "jp": "お待ちなさい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:2",
+  "offset": 192,
+  "jp": "カリンツ、無事でよかったわ。$n私がここにいる事が、よくわかりましたね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:3",
+  "offset": 262,
+  "jp": "えっ、ラドリンヌ様こそ…$nさらわれたのかと…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:4",
+  "offset": 306,
+  "jp": "私がどうかしましたか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:5",
+  "offset": 328,
+  "jp": "カリンツ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:6",
+  "offset": 338,
+  "jp": "例の奴らが、大巫女様を人質に取ったと、$n江の欠片を要求してきた。$nそれで大寺院に忍び込んだんだが。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:7",
+  "offset": 436,
+  "jp": "江の欠片を手に入れたのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:8",
+  "offset": 462,
+  "jp": "だが、盗んだ形になってしまった。$n俺達は、騙されていたようだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:9",
+  "offset": 524,
+  "jp": "後は任せろ。私が処理する。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:10",
+  "offset": 550,
+  "jp": "いけない！$nそれを渡しては…っ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:11",
+  "offset": 582,
+  "jp": "アミラ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14291:12",
+  "offset": 590,
+  "jp": "何をするのですか！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "6278:0",
+  "offset": 44,
+  "jp": "カリンツ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6278:1",
+  "offset": 54,
+  "jp": "あれ？　リース？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6278:2",
+  "offset": 70,
+  "jp": "ちっ！　もう追いついたのか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "11955:0",
+  "offset": 68,
+  "jp": "心を空にして、カンの流れを感じろ。$nそうすれば相手の攻撃が予測できるだろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11955:1",
+  "offset": 144,
+  "jp": "あせらない事だ。$nお前ならアグレイアンに勝てる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11955:2",
+  "offset": 192,
+  "jp": "過去から逃れる準備はできたか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11955:3",
+  "offset": 222,
+  "jp": "はい",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11955:4",
+  "offset": 226,
+  "jp": "いいえ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

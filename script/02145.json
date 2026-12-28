@@ -1,0 +1,74 @@
+[
+ {
+  "id": "2145:0",
+  "offset": 116,
+  "jp": "エクラン！？　エクランなの？ ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2145:1",
+  "offset": 145,
+  "jp": "ミネ？　$n…どうして、おまえが？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2145:2",
+  "offset": 177,
+  "jp": "無事だったのね？$nよかったわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2145:3",
+  "offset": 207,
+  "jp": "こんなところまで何をしに来た？$n俺を助けに来たわけじゃないだろう。$n…また新しい任務でも？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2145:4",
+  "offset": 297,
+  "jp": "私達は…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2145:5",
+  "offset": 305,
+  "jp": "ん…この女性は？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2145:6",
+  "offset": 321,
+  "jp": "人質だ。$nアマバトの巫女らしい。$n追っ手さえ振り切れれば、解放してやるつもりだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2145:7",
+  "offset": 401,
+  "jp": "そう…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2145:10",
+  "offset": 407,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

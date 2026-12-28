@@ -1,0 +1,650 @@
+[
+ {
+  "id": "12050@28",
+  "offset": 28,
+  "jp": "相変わらず無謀な戦いに挑むのね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@560",
+  "offset": 560,
+  "jp": "残っても構わないぞ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@1092",
+  "offset": 1092,
+  "jp": "なにバカなこと言ってるの？$nそんな事をいってるわけじゃないのよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@1624",
+  "offset": 1624,
+  "jp": "俺達が無謀なのは事実だが、だからって$nアグレイアンを放っておくわけにはいかないだろ。$n$nどうにかしなきゃなんないなら、$n逆にいまがチャンスなのかもしれない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@2156",
+  "offset": 2156,
+  "jp": "でも…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@2688",
+  "offset": 2688,
+  "jp": "ん？　どうした？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@3220",
+  "offset": 3220,
+  "jp": "なんだかリースがいなくなってから、$nカリンツが無茶してるような感じがして…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@3752",
+  "offset": 3752,
+  "jp": "大丈夫だよ。あいつはそんなバカじゃない。$nなにはともあれ、あいつは乗り越えたじゃないか。 ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@4284",
+  "offset": 4284,
+  "jp": "うん…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@4816",
+  "offset": 4816,
+  "jp": "無謀か…確かにそうかもしれないな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@5348",
+  "offset": 5348,
+  "jp": "わかってるのね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@5880",
+  "offset": 5880,
+  "jp": "かといって、ヒューゴをそのままにして$nおくわけにはいかない。俺の命が尽きようとも、$nあいつだけは絶対に倒してやる。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@6412",
+  "offset": 6412,
+  "jp": "やっぱり…どうしようもならないのね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@6944",
+  "offset": 6944,
+  "jp": "すまん。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@7476",
+  "offset": 7476,
+  "jp": "ううん、みんなで一緒に行こうって$n決めたじゃない。私も最後まで付き合うわ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@8008",
+  "offset": 8008,
+  "jp": "アグレイアンの野郎、ボコボコにしてやらないとな。$nおまえも存分にやり返せよ。 ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@8540",
+  "offset": 8540,
+  "jp": "望むところだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@9072",
+  "offset": 9072,
+  "jp": "そうこなくちゃな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@9604",
+  "offset": 9604,
+  "jp": "風月林が滅んだのも…$nラドリンヌ様があんな風になってしまったのも、$n全部奴のせいだ。$nみんなをだまして、裏で操っていた報いは$n必ず受けさせてやる。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@10136",
+  "offset": 10136,
+  "jp": "もちろんだ。$n俺もこのままでは腹の虫がおさまらねえよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@10668",
+  "offset": 10668,
+  "jp": "やめとけ、ヒューゴとは…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@11200",
+  "offset": 11200,
+  "jp": "何を言ってるんだ？$n復讐する気がないって事か？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@11732",
+  "offset": 11732,
+  "jp": "いや。ただ、奴だって結局、$n闇のヤソンの復讐のためにした事だろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@12264",
+  "offset": 12264,
+  "jp": "……",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@12796",
+  "offset": 12796,
+  "jp": "それにまた報復するのは、気が進まないだけだ…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@13328",
+  "offset": 13328,
+  "jp": "で？　だからって止めるとは言わないだろうな？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@13860",
+  "offset": 13860,
+  "jp": "隊長…リースさんは…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@14392",
+  "offset": 14392,
+  "jp": "リースは、もう俺の心の中に埋めたよ。 ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@14924",
+  "offset": 14924,
+  "jp": "それはどういう意味ですか？$nリースさんを忘れるって事ですか？$nどうして？　ヤソンだからですか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@15456",
+  "offset": 15456,
+  "jp": "アゼル、誰よりもつらいのはカリンツなの。$nまだカリンツの心の傷は癒えてないの。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@15988",
+  "offset": 15988,
+  "jp": "……すみません、ムキになってしまって。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@16520",
+  "offset": 16520,
+  "jp": "大丈夫だ。リースはちゃんと俺の心の中にいる。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@17052",
+  "offset": 17052,
+  "jp": "…やはり忘れられないわよね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@17584",
+  "offset": 17584,
+  "jp": "忘れようとしても忘れられないだろうな。$n俺の誤解のせいで、リースがあんなことに…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@18116",
+  "offset": 18116,
+  "jp": "知らなかっただけじゃないですか。$nあれは仕方のないこと…事故だったんです。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@18648",
+  "offset": 18648,
+  "jp": "リースとは何も話せなかった。$nあれが最後だったなんて。たくさん傷つけたのに、$nリースは俺を救ってくれた。 ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@19180",
+  "offset": 19180,
+  "jp": "だから、私達もみんなリースのこと、$n忘れないわ。いつまでも。 ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@19712",
+  "offset": 19712,
+  "jp": "もう大丈夫なのか?　あの時はホント焦ったよ。$nまるで抜け殻みたいに…ぼーっとして、$n自分が誰なのかもわかってないみたいだった。 ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@20244",
+  "offset": 20244,
+  "jp": "お前…お前はだれだ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@20776",
+  "offset": 20776,
+  "jp": "？！　おい、どうしたんだ？$nまたおかしくなっちまったのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@21308",
+  "offset": 21308,
+  "jp": "…………$n$n$nウソだよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@21840",
+  "offset": 21840,
+  "jp": "は、はぁっ？？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@22372",
+  "offset": 22372,
+  "jp": "よし、よくやった。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@22904",
+  "offset": 22904,
+  "jp": "このやろー…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@23436",
+  "offset": 23436,
+  "jp": "心配するな。俺はもう大丈夫だから。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@23968",
+  "offset": 23968,
+  "jp": "ふん、俺は心配なんかしてないぜ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@24500",
+  "offset": 24500,
+  "jp": "すねたな…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@25032",
+  "offset": 25032,
+  "jp": "違うわい！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@25564",
+  "offset": 25564,
+  "jp": "もう大丈夫だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@26096",
+  "offset": 26096,
+  "jp": "そうか、よかった。$nみんな心配してたんだぞ、隊長殿。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@26628",
+  "offset": 26628,
+  "jp": "ほんとにすまなかった。$n情けない姿を見せてしまったようだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@27160",
+  "offset": 27160,
+  "jp": "もう二度とお前が戻ってこないんじゃないかって$n…マジでそう思ったよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@27692",
+  "offset": 27692,
+  "jp": "自分は、隊長は絶対戻ってくるって信じてました！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@28224",
+  "offset": 28224,
+  "jp": "へぇ～。$n一番元気がなかったのは誰だったっけかな…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@28756",
+  "offset": 28756,
+  "jp": "……",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@29288",
+  "offset": 29288,
+  "jp": "心配かけてすまない。最後まで一緒に戦ってくれ。 ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@29820",
+  "offset": 29820,
+  "jp": "……（嬉しい様子。うなずく）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@30352",
+  "offset": 30352,
+  "jp": "あぁ、一緒に戦おう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@30884",
+  "offset": 30884,
+  "jp": "今回だけは、待っててくれないか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@31416",
+  "offset": 31416,
+  "jp": "……（首を勢い良く横に振る）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@31948",
+  "offset": 31948,
+  "jp": "無駄だよ。俺もカリンツと同じ$n意見なんだけどさ。このお姫様はガンコでね。$n一度心に決めたら絶対に折れないぜ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@32480",
+  "offset": 32480,
+  "jp": "姉さんの事、好きだったの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@33012",
+  "offset": 33012,
+  "jp": "好きだった、本気で。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@33544",
+  "offset": 33544,
+  "jp": "そう…そうなのね。姉さんとわたしはね、$n風月林で暮らしてたの。$n$nわたしが初めてあなたを見たとき$n驚いたのは、あなたの事を知っていたから。$n$n名前は変わっちゃったけど、$nあなたがマノだってことがわかったから。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@34076",
+  "offset": 34076,
+  "jp": "そうだったのか…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@34608",
+  "offset": 34608,
+  "jp": "姉さんはあなたに剣術を教えてあげたわよね。$nその様子も、見守っていたわ。$n遠くからだったけど。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@35140",
+  "offset": 35140,
+  "jp": "……",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@35672",
+  "offset": 35672,
+  "jp": "うらやましかった…$nわたしもホントは…いや、やめときましょう。$nすぎてしまった事ですもの。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@36204",
+  "offset": 36204,
+  "jp": "わからない…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@36736",
+  "offset": 36736,
+  "jp": "じゃあ、わたしにもチャンスはあるの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@37268",
+  "offset": 37268,
+  "jp": "チャンス？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "12050@37800",
+  "offset": 37800,
+  "jp": "…なんでもないわ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

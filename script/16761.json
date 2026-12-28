@@ -1,0 +1,218 @@
+[
+ {
+  "id": "16761@28",
+  "offset": 28,
+  "jp": "隊長！　$n今回の作戦の内容はどういうものなのですか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@560",
+  "offset": 560,
+  "jp": "それはまだ言えない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@1092",
+  "offset": 1092,
+  "jp": "あっ…すみません！　$n任地に赴いてからですよね？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@1624",
+  "offset": 1624,
+  "jp": "アグレイアン将軍からの重要な任務だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@2156",
+  "offset": 2156,
+  "jp": "わあ！　すごいですね！！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@2688",
+  "offset": 2688,
+  "jp": "ケッ！　$nどうせ連合軍の下働きのようなもんじゃねえのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@3220",
+  "offset": 3220,
+  "jp": "隊長は、出発前に女性には会わないんですか？$nクリスさんは出発前に必ず女性と会っているとか…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@3752",
+  "offset": 3752,
+  "jp": "任務で忙しい毎日だ。そんな暇はない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@4284",
+  "offset": 4284,
+  "jp": "さすが隊長ですね～。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@4816",
+  "offset": 4816,
+  "jp": "邪魔なだけだ。好きじゃない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@5348",
+  "offset": 5348,
+  "jp": "えっ…本当ですか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@5880",
+  "offset": 5880,
+  "jp": "クリスの野郎と比べるまでもないな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@6412",
+  "offset": 6412,
+  "jp": "今度の作戦ではヤソンの奴らに、$nデカイ一発を食らわす事ができるんだろ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@6944",
+  "offset": 6944,
+  "jp": "成功すれば、致命的な被害を与えられるだろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@7476",
+  "offset": 7476,
+  "jp": "うっしゃあ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@8008",
+  "offset": 8008,
+  "jp": "それは、まだ言えない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@8540",
+  "offset": 8540,
+  "jp": "ふん、仲間にまで情報統制か。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@9072",
+  "offset": 9072,
+  "jp": "隊長の立場も理解して下さい、ハレンさん。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@9604",
+  "offset": 9604,
+  "jp": "バイエルでは、重要な作戦の前日には$n星の動きを通じて占いをするの。$n今回の占いの結果は…ちょっと不吉だわ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@10136",
+  "offset": 10136,
+  "jp": "占いを信じているとは…本当に変わっているな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@10668",
+  "offset": 10668,
+  "jp": "ふふ、物質的なものを求めるガルートの人達には$n私達バイエルの人を理解できないでしょうね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@11200",
+  "offset": 11200,
+  "jp": "占いにでもすがりたい気持ちも理解はできるが…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@11732",
+  "offset": 11732,
+  "jp": "あら、バイエルの占星術を疑うの？　$nすごい的中率なのよ。まあ、ガルートの人達は$n占いを信じたりしないから仕方ないだろうけど。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16761@12264",
+  "offset": 12264,
+  "jp": "ガルートでは、重要な事を控えた前日には、$nむしろ何もせずに一日を過ごす。$nいらぬ雑念を避けるためにな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

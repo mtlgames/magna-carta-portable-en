@@ -1,0 +1,1298 @@
+[
+ {
+  "id": "6460@16",
+  "offset": 16,
+  "jp": "天・意気揚々",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@279",
+  "offset": 279,
+  "jp": "気分を高揚させ、もっと$n精一杯戦えるようにさせる$n呪符。使いすぎると体に障る。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@542",
+  "offset": 542,
+  "jp": "天・空かける雲",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@805",
+  "offset": 805,
+  "jp": "天のカンを増加させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@1068",
+  "offset": 1068,
+  "jp": "天・動いてごらん",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@1331",
+  "offset": 1331,
+  "jp": "麻痺した人を動けるように$nする。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@1594",
+  "offset": 1594,
+  "jp": "天・迷いの袋小路",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@1857",
+  "offset": 1857,
+  "jp": "周りにいる者を迷わせて$nしまう呪符。$n敵にだけ使うように。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@2120",
+  "offset": 2120,
+  "jp": "天・まばゆい陽光",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@2383",
+  "offset": 2383,
+  "jp": "天からのまばゆい陽光が、$n味方のカリスマを少し上げて$nくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@2646",
+  "offset": 2646,
+  "jp": "天・壊れた石",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@2909",
+  "offset": 2909,
+  "jp": "石化した体を正常に戻して$nくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@3172",
+  "offset": 3172,
+  "jp": "天・気分は上々",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@3435",
+  "offset": 3435,
+  "jp": "仲間達の気分を高潮させて、$n一生懸命に戦わせる呪符。$nこれも使いすぎると体に障る。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@3698",
+  "offset": 3698,
+  "jp": "天・自分の殻",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@3961",
+  "offset": 3961,
+  "jp": "全ての状態異常を治して$nくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@4224",
+  "offset": 4224,
+  "jp": "天・今こそ立ち上がれ",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@4487",
+  "offset": 4487,
+  "jp": "どんな逆境の中でも$nあきらめないように、みんなの$nＨＰをそこそこ回復させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@4750",
+  "offset": 4750,
+  "jp": "風・風のささやき",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@5013",
+  "offset": 5013,
+  "jp": "風のカンを増加させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@5276",
+  "offset": 5276,
+  "jp": "風・風の疾走",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@5539",
+  "offset": 5539,
+  "jp": "風のカンで相手を捕らえ、$n範囲内の敵を麻痺状態にする。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@5802",
+  "offset": 5802,
+  "jp": "風・悲しき咆吼",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@6065",
+  "offset": 6065,
+  "jp": "悲痛な叫びは聞く者の心を$nふるわせ、魔法攻撃力が$n上昇する。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@6328",
+  "offset": 6328,
+  "jp": "風・麗しき薫風",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@6591",
+  "offset": 6591,
+  "jp": "かんばしい風が吹き、$n味方のカリスマをある程度$n上げてくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@6854",
+  "offset": 6854,
+  "jp": "風・束縛からの自由",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@7117",
+  "offset": 7117,
+  "jp": "毒と麻痺が同時に治る。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@7380",
+  "offset": 7380,
+  "jp": "風・傷は消える",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@7643",
+  "offset": 7643,
+  "jp": "傷が消え、苦痛が無くなり$nＨＰがある程度回復される。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@7906",
+  "offset": 7906,
+  "jp": "風・静かな世界",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@8169",
+  "offset": 8169,
+  "jp": "風のカンを捕まえ、$nトリニティ・ドライブを$n７０％上昇させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@8432",
+  "offset": 8432,
+  "jp": "風・大脱走",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@8695",
+  "offset": 8695,
+  "jp": "みんなが一時的に逃げて$nしまう。借金取りに追われる時$nにも役に立つ。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@8958",
+  "offset": 8958,
+  "jp": "風・天使の声",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@9221",
+  "offset": 9221,
+  "jp": "天使のような声で味方の心の琴$n線に触れる。死にたくなくな$nり必死に防御するようになる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@9484",
+  "offset": 9484,
+  "jp": "江・江のうるおい",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@9747",
+  "offset": 9747,
+  "jp": "江のカンを増加させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@10010",
+  "offset": 10010,
+  "jp": "江・侵食する毒",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@10273",
+  "offset": 10273,
+  "jp": "徐々に毒に侵され、$nＨＰが減少する。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@10536",
+  "offset": 10536,
+  "jp": "江・堕落の恐怖",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@10799",
+  "offset": 10799,
+  "jp": "みずからの墜ちていく姿を$n想像させ、魔法防御力が$n上昇する。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@11062",
+  "offset": 11062,
+  "jp": "江・消えゆく火",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@11325",
+  "offset": 11325,
+  "jp": "火が消えるように$n魅力を削ぎ、敵のカリスマを$n少し下げてくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@11588",
+  "offset": 11588,
+  "jp": "江・怒りの鉄拳",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@11851",
+  "offset": 11851,
+  "jp": "敵に与えるダメージが$nアップする。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@12114",
+  "offset": 12114,
+  "jp": "江・祝福の声",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@12377",
+  "offset": 12377,
+  "jp": "祝福を受けて$nすべての傷と苦痛が消え、$nＨＰが完全に回復される。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@12640",
+  "offset": 12640,
+  "jp": "江・柔らかな肌",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@12903",
+  "offset": 12903,
+  "jp": "みんなを全ての状態異常から$n治してくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@13166",
+  "offset": 13166,
+  "jp": "江・全ては元に",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@13429",
+  "offset": 13429,
+  "jp": "化粧をはがすと、あら不思議。$nカリスマを大きく減退させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@13692",
+  "offset": 13692,
+  "jp": "江・当然の見返り",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@13955",
+  "offset": 13955,
+  "jp": "よりたくさんの経験が出来る$nようにする。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@14218",
+  "offset": 14218,
+  "jp": "水・薄れゆく毒",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@14481",
+  "offset": 14481,
+  "jp": "中毒を治してくれる。$n変な薬も無効化する$n頼もしい呪符。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@14744",
+  "offset": 14744,
+  "jp": "水・水のせせらぎ",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@15007",
+  "offset": 15007,
+  "jp": "水のカンを増加させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@15270",
+  "offset": 15270,
+  "jp": "水・小さなありがとう",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@15533",
+  "offset": 15533,
+  "jp": "ＨＰが少し回復され、$nありがたい気持ちになるように$nする。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@15796",
+  "offset": 15796,
+  "jp": "水・脱がされた鎧",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@16059",
+  "offset": 16059,
+  "jp": "敵一体をディフェンス・アップ$n以前の状態に戻し、ダメージを$nモロに受けさせる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@16322",
+  "offset": 16322,
+  "jp": "水・届かない光",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@16585",
+  "offset": 16585,
+  "jp": "光が届かない場所ではどんな$n魅力も役に立たない。敵のカリ$nスマをある程度下げてくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@16848",
+  "offset": 16848,
+  "jp": "水・若葉のように",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@17111",
+  "offset": 17111,
+  "jp": "若い芽の強い生命力を利用して$nみんなのＨＰを少し回復させて$nくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@17374",
+  "offset": 17374,
+  "jp": "水・一人は皆のために",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@17637",
+  "offset": 17637,
+  "jp": "効果範囲内のみんなの精神を$n集中させる。試験期間には$n使わないように。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@17900",
+  "offset": 17900,
+  "jp": "水・絆の力",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@18163",
+  "offset": 18163,
+  "jp": "みんなを全ての状態異常から$n治してくれる上に、ＨＰが$n少量回復する。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@18426",
+  "offset": 18426,
+  "jp": "水・天上の響き",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@18689",
+  "offset": 18689,
+  "jp": "天上の響きの様に、$n祝福された力がみんなのＨＰを$nほとんど回復させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@18952",
+  "offset": 18952,
+  "jp": "山・究極の孤独",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@19215",
+  "offset": 19215,
+  "jp": "真の孤独だけが自分を守れる$nという信念を持った魔法師が$n作った。魔法防御力が増える。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@19478",
+  "offset": 19478,
+  "jp": "山・山のこだま",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@19741",
+  "offset": 19741,
+  "jp": "山のカンを増加させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@20004",
+  "offset": 20004,
+  "jp": "山・金しばり",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@20267",
+  "offset": 20267,
+  "jp": "体中を麻痺させ動けなくする。$n女性には使用禁止！",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@20530",
+  "offset": 20530,
+  "jp": "山・悲しみの連鎖",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@20793",
+  "offset": 20793,
+  "jp": "繰り返す悲しみにおとしいれ、$n魔法防御力を下げる。味方に使$nうと絶望するので注意しよう。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@21056",
+  "offset": 21056,
+  "jp": "山・暗黒の空",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@21319",
+  "offset": 21319,
+  "jp": "山のカンを集め、$nトリニティ・ドライブを$n２０％上昇させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@21582",
+  "offset": 21582,
+  "jp": "山・動かざる抵抗",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@21845",
+  "offset": 21845,
+  "jp": "敵に攻撃された時のダメージを$n半分に減らしてくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@22108",
+  "offset": 22108,
+  "jp": "山・接触禁止",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@22371",
+  "offset": 22371,
+  "jp": "範囲内にいる者に接触を許さな$nくする。魔法防御力を高めるが$n恋人に使用してはいけない。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@22634",
+  "offset": 22634,
+  "jp": "山・あべこべな世界",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@22897",
+  "offset": 22897,
+  "jp": "山のカンを集め、$nトリニティ・ドライブを$n６０％上昇させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@23160",
+  "offset": 23160,
+  "jp": "山・まれにみる幸運",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@23423",
+  "offset": 23423,
+  "jp": "何をやっても上手くいく。$n何をやっても経験になる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@23686",
+  "offset": 23686,
+  "jp": "地・地の響き",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@23949",
+  "offset": 23949,
+  "jp": "地のカンを増加させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@24212",
+  "offset": 24212,
+  "jp": "地・精神統一",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@24475",
+  "offset": 24475,
+  "jp": "精神を集中させて、もっと$n強力で精巧な魔法が使える。$n試験勉強の時にもよい。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@24738",
+  "offset": 24738,
+  "jp": "地・石像の瞳",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@25001",
+  "offset": 25001,
+  "jp": "体中を石化させて、動けない$nようにする。坂道で馬車を$n固定させる時に便利。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@25264",
+  "offset": 25264,
+  "jp": "地・とらわれた風",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@25527",
+  "offset": 25527,
+  "jp": "地のカンを集め、$nトリニティ・ドライブを$n３０％上昇させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@25790",
+  "offset": 25790,
+  "jp": "地・守れない命令",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@26053",
+  "offset": 26053,
+  "jp": "みんなが命令に反発して$n統率力が大量に減少するし、$n命令を拒否する者が出て来る。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@26316",
+  "offset": 26316,
+  "jp": "地・一糸乱れず",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@26579",
+  "offset": 26579,
+  "jp": "味方が一糸乱れずに行動をし、$n混乱状態を打破する。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@26842",
+  "offset": 26842,
+  "jp": "地・いざゆかん！",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@27105",
+  "offset": 27105,
+  "jp": "みんなが危険な状況も$n乗り越えられる能力をくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@27368",
+  "offset": 27368,
+  "jp": "地・我につづけ！",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@27631",
+  "offset": 27631,
+  "jp": "みんなが一つになって従うため$n統率力が増加する。$nおまけに遠足にも役に立つ。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@27894",
+  "offset": 27894,
+  "jp": "地・ささやかな幸せ",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@28157",
+  "offset": 28157,
+  "jp": "些細な事でも新しい事を$n経験したようにしてくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@28420",
+  "offset": 28420,
+  "jp": "火・燃え上がる心",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@28683",
+  "offset": 28683,
+  "jp": "味方の心を燃え上がらせて、$n物理攻撃力を高める。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@28946",
+  "offset": 28946,
+  "jp": "火・火の激情",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@29209",
+  "offset": 29209,
+  "jp": "火のカンを増加させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@29472",
+  "offset": 29472,
+  "jp": "火・霊魂分離",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@29735",
+  "offset": 29735,
+  "jp": "霊魂に対しゆさぶりをかけ、$n範囲内にいる敵を毒状態にする。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@29998",
+  "offset": 29998,
+  "jp": "火・苦しみの結末",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@30261",
+  "offset": 30261,
+  "jp": "苦痛と苦痛を怖れる心まで$nぬぐってくれる。$n敵に使うとよい。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@30524",
+  "offset": 30524,
+  "jp": "火・干上がった江",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@30787",
+  "offset": 30787,
+  "jp": "火のカンの力で、$nトリニティ・ドライブを$n４０％上昇させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@31050",
+  "offset": 31050,
+  "jp": "火・あばかれた力",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@31313",
+  "offset": 31313,
+  "jp": "敵全体をディフェンス・アップ$n以前の状態に戻し、ダメージを$nモロに受けさせる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@31576",
+  "offset": 31576,
+  "jp": "火・我らの願うままに",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@31839",
+  "offset": 31839,
+  "jp": "どんな苦しい状況も$n耐えていける能力をくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@32102",
+  "offset": 32102,
+  "jp": "火・満たされた世界",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@32365",
+  "offset": 32365,
+  "jp": "全てのカンを限りまで満たし$n力があふれる世界にする。$n敵も恩恵があるかも知れない。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@32628",
+  "offset": 32628,
+  "jp": "火・動き出す心臓",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@32891",
+  "offset": 32891,
+  "jp": "死んだ人も蘇らせるという$n珍奇な呪符。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@33154",
+  "offset": 33154,
+  "jp": "雷・おきざりの時間",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@33417",
+  "offset": 33417,
+  "jp": "毒と麻痺を同時にかけ敵を$n自滅させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@33680",
+  "offset": 33680,
+  "jp": "雷・自分を守る力",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@33943",
+  "offset": 33943,
+  "jp": "未知の力が守ってくれる。$nしかし、あまり頼りすぎると$n命取りになるかも。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@34206",
+  "offset": 34206,
+  "jp": "雷・雷鳴のとどろき",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@34469",
+  "offset": 34469,
+  "jp": "雷のカンを増加させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@34732",
+  "offset": 34732,
+  "jp": "雷・揺れる心",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@34995",
+  "offset": 34995,
+  "jp": "みんなの精神を散漫にする$n呪符。試験の時、$nライバルに使ってみよう。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@35258",
+  "offset": 35258,
+  "jp": "雷・戻って来た時間",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@35521",
+  "offset": 35521,
+  "jp": "力尽き倒れる瞬間まで$n時間を戻してくれる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@35784",
+  "offset": 35784,
+  "jp": "雷・荒れ狂う水",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@36047",
+  "offset": 36047,
+  "jp": "雷の力を借り、$nトリニティ・ドライブを$n５０％上昇させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@36310",
+  "offset": 36310,
+  "jp": "雷・無敵最強",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@36573",
+  "offset": 36573,
+  "jp": "強き者には魅力がある。$nカリスマが上昇する。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@36836",
+  "offset": 36836,
+  "jp": "雷・皆を守る力",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@37099",
+  "offset": 37099,
+  "jp": "みんなを守護してくれる呪符。$n防御力を高めるのに限界が$nあるため、頼りすぎると困る。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@37362",
+  "offset": 37362,
+  "jp": "雷・満ちる心",
+  "en": "",
+  "box": "index",
+  "status": "todo",
+  "max": 254
+ },
+ {
+  "id": "6460@37625",
+  "offset": 37625,
+  "jp": "全属性のカンを増加させる。",
+  "en": "",
+  "box": "index_detail",
+  "status": "todo",
+  "max": 254
+ }
+]

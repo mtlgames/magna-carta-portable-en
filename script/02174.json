@@ -1,0 +1,98 @@
+[
+ {
+  "id": "2174:0",
+  "offset": 152,
+  "jp": "カリンツ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:1",
+  "offset": 162,
+  "jp": "リース、無事だったのね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:2",
+  "offset": 186,
+  "jp": "もう…会えないと思ってた…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:3",
+  "offset": 212,
+  "jp": "ケガはないか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:4",
+  "offset": 226,
+  "jp": "うん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:5",
+  "offset": 232,
+  "jp": "オイオイ、ちょっといい感じじゃない？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:6",
+  "offset": 268,
+  "jp": "そうなんですよね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:7",
+  "offset": 286,
+  "jp": "カリンツが来てくれるといいなって$n思ったら、本当に来てくれるんだもの。$nびっくりしたわ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:8",
+  "offset": 374,
+  "jp": "連合軍の兵士が、お前が捕まった事を$n本部まで知らせてくれたんだ。$n一体何があったんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:9",
+  "offset": 460,
+  "jp": "わたしもよくわからないの。$nいきなりヤソン達に襲われて…$n$n夢中でここに隠れたんだけど…$n見つかっちゃったの…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:10",
+  "offset": 570,
+  "jp": "もう大丈夫だ。$n早くここから出よう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2174:11",
+  "offset": 606,
+  "jp": "リース！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

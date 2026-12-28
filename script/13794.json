@@ -1,0 +1,58 @@
+[
+ {
+  "id": "13794:0",
+  "offset": 92,
+  "jp": "もう行くの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13794:1",
+  "offset": 104,
+  "jp": "ああ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13794:2",
+  "offset": 110,
+  "jp": "行ってらっしゃい。お土産忘れないでね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13794:3",
+  "offset": 148,
+  "jp": "…遊びに行くんじゃないんだぞ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13794:4",
+  "offset": 178,
+  "jp": "冗談よ。本気にしたの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13794:5",
+  "offset": 200,
+  "jp": "……まぁいい。行ってくるよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13794:6",
+  "offset": 228,
+  "jp": "気をつけて…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

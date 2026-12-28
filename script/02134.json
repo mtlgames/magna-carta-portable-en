@@ -1,0 +1,26 @@
+[
+ {
+  "id": "2134:0",
+  "offset": 44,
+  "jp": "今日は、ここまでにしましょう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2134:1",
+  "offset": 74,
+  "jp": "ありがとうございました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2134:2",
+  "offset": 98,
+  "jp": "ありがとうございましたー！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

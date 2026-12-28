@@ -1,0 +1,353 @@
+[
+ {
+  "id": "3583@28",
+  "offset": 28,
+  "jp": "この大魔法作戦、成功するといいですね。$n紅の旋風のためにも。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@560",
+  "offset": 560,
+  "jp": "作戦は必ず成功させる。戦争を終わらせるんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@1092",
+  "offset": 1092,
+  "jp": "がんばりましょう！　隊長！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@1624",
+  "offset": 1624,
+  "jp": "どうせ成功させても、手柄は連合軍のものさ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@2156",
+  "offset": 2156,
+  "jp": "だよなぁ…$n奴らの鼻高々な態度を思うと、ムカムカしてくるぜ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@2688",
+  "offset": 2688,
+  "jp": "でも…$nせっかく請け負った大きな仕事なのに…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@3220",
+  "offset": 3220,
+  "jp": "今回の作戦について、隊長はどう思いますか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@3752",
+  "offset": 3752,
+  "jp": "もちろん、とても重要な作戦だと思ってる。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@4284",
+  "offset": 4284,
+  "jp": "そうですよね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@4816",
+  "offset": 4816,
+  "jp": "けっ、$nどうせ得する奴は他にいるんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@5348",
+  "offset": 5348,
+  "jp": "さぁ…俺達には関係がないように感じるけどな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@5880",
+  "offset": 5880,
+  "jp": "確かに、みんな連合軍の手柄みたいに$n言いますよね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@6412",
+  "offset": 6412,
+  "jp": "カリンツの言うとおりだ。$n俺達には、関係ないぜ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@6944",
+  "offset": 6944,
+  "jp": "魔法師どもを守るだけだろう？$nさっさと終わらせようぜ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@7476",
+  "offset": 7476,
+  "jp": "軽く見てると痛い目にあうぞ。気をつけるんだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@8008",
+  "offset": 8008,
+  "jp": "なんだぁ？$n俺に説教してんのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@8540",
+  "offset": 8540,
+  "jp": "ハレン、隊長の言う事を聞いて。$n相手が何をしでかすかわからないんだから…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@9072",
+  "offset": 9072,
+  "jp": "お前のその勢いなら、すぐ終わるだろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@9604",
+  "offset": 9604,
+  "jp": "あったり前だろう！$nヤソン達め、今度こそ決着をつけてやるぞ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@10136",
+  "offset": 10136,
+  "jp": "それで、本部の方は大丈夫か？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@10668",
+  "offset": 10668,
+  "jp": "お前が本部の心配をするなんて珍しいな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@11200",
+  "offset": 11200,
+  "jp": "何いってやがる！$n俺だって、紅の旋風の一員だっつー$n自覚くらいあるぜ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@11732",
+  "offset": 11732,
+  "jp": "へぇ～、ハレンさんにも、$n意外な一面があったんですね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@12264",
+  "offset": 12264,
+  "jp": "迷いの結界で守られているから大丈夫だろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@12796",
+  "offset": 12796,
+  "jp": "結界内に入ろうとしても、中で迷うのがオチだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@13328",
+  "offset": 13328,
+  "jp": "はぁ、そうだろうな…$n実際、迷ったバカがここにいるし…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@13860",
+  "offset": 13860,
+  "jp": "なに、すねてるの？　カリンツは、$nそういう意味で言ったわけじゃないでしょ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@14392",
+  "offset": 14392,
+  "jp": "作戦も大事だけど、もっと大事なのは$nみんなが無事に戻る事よ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@14924",
+  "offset": 14924,
+  "jp": "わかってるさ。君も心配性だな…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@15456",
+  "offset": 15456,
+  "jp": "そう？$n年寄りみたいに、心配性で悪かったわね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@15988",
+  "offset": 15988,
+  "jp": "そんな風に言えるのも、俺達の仲だからだろ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@16520",
+  "offset": 16520,
+  "jp": "心配するな。必ず、みんな無事に帰還させる。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@17052",
+  "offset": 17052,
+  "jp": "自信たっぷりね。$n信じてもいいのね？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@17584",
+  "offset": 17584,
+  "jp": "大魔法でヤソンを攻撃したら、$nエペンタードが崩壊するかもしれない。$n$n一般人も多いエペンタードを攻撃する事が、$nはたして正しい事なのかしら。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@18116",
+  "offset": 18116,
+  "jp": "俺達もヤソンと変わらない…とでも言いたいのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@18648",
+  "offset": 18648,
+  "jp": "そうじゃない。大魔法は禁呪（きんじゅ）として、$nずっと封印されていたのよ。みんな、大魔法に$nどれほどの威力があるのかを知らないじゃない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@19180",
+  "offset": 19180,
+  "jp": "俺達は、いままでの「借り」を返すだけだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@19712",
+  "offset": 19712,
+  "jp": "それはそうよ。私達は、$nみな少なからずヤソンに恨みがあるんだから。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3583@20244",
+  "offset": 20244,
+  "jp": "そうさ。$nこの機会にいままでの恨みを晴らしてやるぜ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

@@ -1,0 +1,138 @@
+[
+ {
+  "id": "2161:0",
+  "offset": 212,
+  "jp": "う、うるさい！$nモンスターと戦うのは初めてだったんだ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:1",
+  "offset": 266,
+  "jp": "バカだな、ホント。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:2",
+  "offset": 284,
+  "jp": "バカバカ言うな！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:3",
+  "offset": 300,
+  "jp": "モンスターと戦ったこともないくせに$n森に来たんだから、バカだろ？　$nお前、なにしに来たんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:4",
+  "offset": 392,
+  "jp": "…うっ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:5",
+  "offset": 400,
+  "jp": "なんだよ、なんで急に泣くんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:6",
+  "offset": 430,
+  "jp": "バーカ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:7",
+  "offset": 438,
+  "jp": "なにぃ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:8",
+  "offset": 446,
+  "jp": "ケガするのが怖いんだろう？　$nだから、強くなれないんだよ。$n「傷なくして得るものナシ」ってことさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:9",
+  "offset": 544,
+  "jp": "教えてやろうか？　$nギャフンといわせたいヤツは誰だ？　$nひと月でそいつを倒せるように特訓してやるよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:10",
+  "offset": 644,
+  "jp": "待ってたんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:11",
+  "offset": 658,
+  "jp": "わたしを？　…ホントに？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:12",
+  "offset": 682,
+  "jp": "うん、お前がこないだ教えてくれた技、 $nすごかった。 $nヒューゴもびっくりしてたよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:13",
+  "offset": 764,
+  "jp": "かなり上達したな。怖いぐらいだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:14",
+  "offset": 796,
+  "jp": "じゃあ、名前を教えてくれよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:15",
+  "offset": 824,
+  "jp": "いいよ。…お前が勝ったらな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2161:16",
+  "offset": 852,
+  "jp": "どうしちゃったのかな…$nいまなら、勝てる自信があるのに…$nいったいどこに行っちゃったんだろう…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

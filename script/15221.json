@@ -1,0 +1,349 @@
+[
+ {
+  "id": "15221:0",
+  "offset": 524,
+  "jp": "バイエルの中途半端な姿勢が、$n連合軍同士の争いの種になってるのさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:1",
+  "offset": 590,
+  "jp": "自分達だけヤソンからの被害を受けてない$nからって、あんな態度じゃ困るんだよね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:2",
+  "offset": 668,
+  "jp": "ヤソンのせいで家族を失った人の気持ちは$nどうしろっていうんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:3",
+  "offset": 730,
+  "jp": "光の園エモンを非難する人達に$n言っておきたい事がある。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:4",
+  "offset": 784,
+  "jp": "連中を追い出したのは、俺達だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:5",
+  "offset": 814,
+  "jp": "なぜいまさら、彼らが協力してくれない事を$n悪く言うんだ？　当たり前じゃないか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:6",
+  "offset": 892,
+  "jp": "どこ行っても、スパイ事件で大騒ぎだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:7",
+  "offset": 930,
+  "jp": "何の罪もない人も、$nスパイだと決めつけたりしてたけど…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:8",
+  "offset": 984,
+  "jp": "ヤソンは俺達の中でずっと長い間$n潜んでいたってわけだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:9",
+  "offset": 1038,
+  "jp": "酷い話だわ。隣の人がヤソンのスパイなのかも$n知れないって事でしょう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:10",
+  "offset": 1106,
+  "jp": "こうなったら誰を信じればいいのか、$nまったくわからないわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:43",
+  "offset": 1164,
+  "jp": "旦那も信じられない世の中なのね…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:11",
+  "offset": 1196,
+  "jp": "大巫女様は人間の唯一の支えとなって下さる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:12",
+  "offset": 1238,
+  "jp": "大巫女様がいらっしゃらなかったら、$n人間はもう内紛でバラバラになってたはず。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:13",
+  "offset": 1314,
+  "jp": "私はそう思うわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:14",
+  "offset": 1330,
+  "jp": "戦場でケガをして帰ってきた人達の$n酷い現実をよく見てごらん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:15",
+  "offset": 1390,
+  "jp": "これじゃ、戦場で必死になって$n戦わないのもよくわかるわよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:16",
+  "offset": 1448,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15221:17",
+  "offset": 1449,
+  "jp": "我等は、歴史を記録するべきなのじゃ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:18",
+  "offset": 1485,
+  "jp": "ご先祖様の歴史を失ったから、$nいまだにヤソンとなぜ戦ってるのかすら$nよくわからんのじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:19",
+  "offset": 1573,
+  "jp": "ただ昔からずっと戦ってきたから戦う$nというのは、本当に愚かな事じゃろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:20",
+  "offset": 1645,
+  "jp": "元々、この大地はヤソン達の所有物$nだったんじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:21",
+  "offset": 1693,
+  "jp": "誰が何と言おうと、それが真実なのじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:22",
+  "offset": 1731,
+  "jp": "我々が、彼らを追い出したのじゃ。$n後から来たにもかかわらずな…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:23",
+  "offset": 1793,
+  "jp": "巫者や巫女達もエリュネド聖会を嫌ってます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:24",
+  "offset": 1835,
+  "jp": "一度会ってみれば、すぐわかるはずです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:25",
+  "offset": 1873,
+  "jp": "この世で最も嫌悪する存在となるはずです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:26",
+  "offset": 1913,
+  "jp": "エリュネド聖会は、$n弱き存在をしいたげる事で有名です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:27",
+  "offset": 1967,
+  "jp": "もし彼らに追われてるのなら、$nあなた達は善良な存在だという証拠でしょう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:28",
+  "offset": 2039,
+  "jp": "私はそう言い切れます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:29",
+  "offset": 2061,
+  "jp": "ママがね、北の方へ引っ越すかも知れないって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:30",
+  "offset": 2105,
+  "jp": "ボクは行きたくないのに。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:31",
+  "offset": 2129,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15221:32",
+  "offset": 2130,
+  "jp": "最近、友達がいなくなってつまんないよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:33",
+  "offset": 2168,
+  "jp": "なんでボクと遊んでくれないのかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:34",
+  "offset": 2202,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15221:35",
+  "offset": 2203,
+  "jp": "あなた方の未来について占って$n差し上げましょうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:36",
+  "offset": 2253,
+  "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:37",
+  "offset": 2315,
+  "jp": "ノティアの占い屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:39",
+  "offset": 2331,
+  "jp": "ワシがここノティアの工房の主人だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:40",
+  "offset": 2365,
+  "jp": "強力な装備が必要ならいつでも来な。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:41",
+  "offset": 2399,
+  "jp": "ノティアの工房",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15221:42",
+  "offset": 2413,
+  "jp": "ガルートの首都$nノティアの工房の主人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

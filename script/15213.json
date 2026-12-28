@@ -1,0 +1,387 @@
+[
+ {
+  "id": "15213:0",
+  "offset": 584,
+  "jp": "俺になんか用か？　$n用が無いなら話しかけるな！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:1",
+  "offset": 630,
+  "jp": "別に、お前が元気だろうがどうだろうが$n俺のしったこっちゃない！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:2",
+  "offset": 692,
+  "jp": "…すいません。$nムシャクシャしてて、八つ当たりしちゃいました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:3",
+  "offset": 754,
+  "jp": "神力でさえ世の中を救えられないなら…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:4",
+  "offset": 790,
+  "jp": "アマバトは一体なんのために存在するんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:5",
+  "offset": 830,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15213:6",
+  "offset": 831,
+  "jp": "砂漠がもっと広くなったような気がするなぁ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:7",
+  "offset": 873,
+  "jp": "たんなる錯覚かな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:8",
+  "offset": 891,
+  "jp": "でもやっぱり砂漠が広くなったような$n気がするんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:9",
+  "offset": 941,
+  "jp": "誰かを愛するって事は、自分自身が$n傷つけられる準備ができたという意味ですよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:10",
+  "offset": 1017,
+  "jp": "あなたはあなたの愛する人の裏切りを$n受け入れる覚悟ができてますか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:11",
+  "offset": 1083,
+  "jp": "そんな覚悟がないのなら愛を語らないでちょうだい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:12",
+  "offset": 1131,
+  "jp": "あたしの夢？　平凡な夢よ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:13",
+  "offset": 1157,
+  "jp": "ハンサムで金持ちでいい男と巡り合うの。$nそしてその人の妻になって…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:14",
+  "offset": 1223,
+  "jp": "おいしい料理を食べて…綺麗な服を着て…$n子供は２人くらいで…愛情あふれる生活をして…$nそれがあたしのささやかな夢なの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:15",
+  "offset": 1341,
+  "jp": "夢をみたんです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:16",
+  "offset": 1357,
+  "jp": "大きい鳥が悲しく鳴いている夢を…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:17",
+  "offset": 1389,
+  "jp": "怒りに包まれて悲しく鳴いている鳥の姿を…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:18",
+  "offset": 1429,
+  "jp": "生は死に結ばれた双子なのじゃよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:19",
+  "offset": 1461,
+  "jp": "生の側にはいつも死があるもんじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:20",
+  "offset": 1495,
+  "jp": "人間もヤソンも彼ら双子の導いている道を$n歩むだけなのじゃよ。ほーっほっほ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:21",
+  "offset": 1569,
+  "jp": "炎は自分さえ燃やして消えてしまうんじゃが…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:22",
+  "offset": 1611,
+  "jp": "詩は人々の心の中で永久に残るんじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:23",
+  "offset": 1647,
+  "jp": "あんたは炎か？　$nそれとも詩か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:24",
+  "offset": 1679,
+  "jp": "連合軍が力を合わせて戦っていた頃が懐かしいな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:25",
+  "offset": 1725,
+  "jp": "最近はひでえもんだね。補給もメチャクチャだし。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:26",
+  "offset": 1771,
+  "jp": "こんな状況で俺達にどうやって戦えって$nいうんだよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:27",
+  "offset": 1821,
+  "jp": "必ず生きて故郷に帰るつもりです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:28",
+  "offset": 1853,
+  "jp": "そして幼なじみのエルマと結婚しますよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:29",
+  "offset": 1891,
+  "jp": "エルマとふたりで羊でも飼いながら$n人生をすごしたいんです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:30",
+  "offset": 1949,
+  "jp": "ヤソンなんていくらでもかかってこい！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:31",
+  "offset": 1985,
+  "jp": "ボクがこの豆鉄砲で全部倒すんだ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:32",
+  "offset": 2017,
+  "jp": "バキューン！　バキュバキューン！！$n…うわあ、弾切れだぁ～！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:33",
+  "offset": 2077,
+  "jp": "やい！　マグナカルタを受けてみろ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:34",
+  "offset": 2111,
+  "jp": "プッシュウ～！　ドカン！！　…クハアッ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:35",
+  "offset": 2151,
+  "jp": "ボクはマグナカルタ将軍だ！$n悪いヤソンどもをやっつけろ！　とつげーき！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:36",
+  "offset": 2221,
+  "jp": "エフォートの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:37",
+  "offset": 2239,
+  "jp": "いらっしゃいませ。$nどのような装備をお求めでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:38",
+  "offset": 2293,
+  "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:39",
+  "offset": 2353,
+  "jp": "マラカットのエフォートの$n装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:40",
+  "offset": 2385,
+  "jp": "エフォートの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:41",
+  "offset": 2403,
+  "jp": "いらっしゃいませ。$nうちは品揃えには自信がありますよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:42",
+  "offset": 2457,
+  "jp": "ぜひまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:43",
+  "offset": 2483,
+  "jp": "マラカットのエフォートの$n道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:44",
+  "offset": 2515,
+  "jp": "エフォートの工房",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:45",
+  "offset": 2531,
+  "jp": "ワシがエフォートの工房の主人だ。$nアップグレードならワシに任せろ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:46",
+  "offset": 2597,
+  "jp": "強力な装備が必要なら、いつでも来な。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15213:47",
+  "offset": 2633,
+  "jp": "マラカットのエフォートの$n工房の主人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

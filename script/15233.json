@@ -1,0 +1,348 @@
+[
+ {
+  "id": "15233:0",
+  "offset": 524,
+  "jp": "このままヤソンを滅ぼしてやれ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:1",
+  "offset": 556,
+  "jp": "アグレイアン将軍、万歳！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:2",
+  "offset": 582,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15233:3",
+  "offset": 583,
+  "jp": "カンを特別な方法で集められるらしいんですが、$nご存知ですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:4",
+  "offset": 643,
+  "jp": "神器とか言うらしいですよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:5",
+  "offset": 669,
+  "jp": "では、マグナカルタは神器を全部集めたら$n使えるようになるのではないでしょうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:6",
+  "offset": 747,
+  "jp": "ちょっとおかしなウワサを聞いたんですけど…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:7",
+  "offset": 789,
+  "jp": "いままでおとなしくしていたヤソンが$nなんで急激に北上し始めたのでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:8",
+  "offset": 863,
+  "jp": "そして急に実権を握ったアグレイアン将軍は$nヤソンを圧倒できるほどの力を見せてくれる$nのでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:9",
+  "offset": 961,
+  "jp": "いつも自分のそばにいてくれる$n仲間がいるというのは、大事ですよね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:10",
+  "offset": 1027,
+  "jp": "そのためにはまず…$n仲間を信じなければなりませんよね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:11",
+  "offset": 1081,
+  "jp": "その信じる心は、最後にはあなたのもとに$n戻って来ると思います。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:12",
+  "offset": 1143,
+  "jp": "私、カンのことはよくわかりませんが…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:13",
+  "offset": 1179,
+  "jp": "カンが自然界の根本的な力というのならば$nマグナカルタも同じなのではないでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:14",
+  "offset": 1261,
+  "jp": "では、マグナカルタも結局のところ$n自然界のある法則に依存するという$n意味じゃないでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:15",
+  "offset": 1353,
+  "jp": "私の夫も子供達も…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:16",
+  "offset": 1371,
+  "jp": "みなヤソンの手で…$n私にはもう何も残ってないんです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:17",
+  "offset": 1423,
+  "jp": "でも私はヤソンを憎んだりしません。$n私達も同じ事をヤソンにしたんですから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:18",
+  "offset": 1497,
+  "jp": "出来物が痛いと言ってほっとくと$nそこから腐ってしまうんじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:19",
+  "offset": 1557,
+  "jp": "ヤソンは、わしら人間にとって$n出来物のような存在だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:20",
+  "offset": 1609,
+  "jp": "この機会に、全てを潰してしまうのじゃ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:21",
+  "offset": 1647,
+  "jp": "マグナカルタがカンを利用して$n出来るものだとしたら…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:22",
+  "offset": 1699,
+  "jp": "やはり大巫女様のように、特異な力を持って$n生まれた者だけが使えるもんかのう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:35",
+  "offset": 1775,
+  "jp": "普通の人間に、そんな力が$nあるはずもないしのう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:23",
+  "offset": 1823,
+  "jp": "アマバトの全ての者がアグレイアン将軍に$n従うわけではありません。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:24",
+  "offset": 1887,
+  "jp": "ただあの方が大巫女様の息子である事は$n尊重しています。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:25",
+  "offset": 1941,
+  "jp": "あまりにも酷い命令でなければ、$n私達はあの方の命令に従います。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:26",
+  "offset": 2003,
+  "jp": "一つだけ、はっきりしてる事があります。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:27",
+  "offset": 2041,
+  "jp": "アグレイアン様は物凄いカリスマの$n持ち主であるということです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:28",
+  "offset": 2103,
+  "jp": "あの方に従う兵士が多いのも、$nその高い統率力に圧倒されたからでしょう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:29",
+  "offset": 2173,
+  "jp": "僕を好きになってくれる女の子はいないのかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:30",
+  "offset": 2217,
+  "jp": "そんな子がいれば優しくしてあげるのに…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:31",
+  "offset": 2255,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15233:32",
+  "offset": 2256,
+  "jp": "本当に変な夢を見たんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:33",
+  "offset": 2280,
+  "jp": "白い花びらで世界中がいっぱいになる夢。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:34",
+  "offset": 2318,
+  "jp": "すごく綺麗なお姉さんが…$nその花びらの真ん中に立ってたんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:36",
+  "offset": 2378,
+  "jp": "あなた方の未来について占って$n差し上げましょうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:37",
+  "offset": 2428,
+  "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:38",
+  "offset": 2490,
+  "jp": "ノティアの占い屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:39",
+  "offset": 2506,
+  "jp": "ワシがここノティアの工房の主人だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:40",
+  "offset": 2540,
+  "jp": "強力な装備が必要ならいつでも来な。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:41",
+  "offset": 2574,
+  "jp": "ノティアの工房",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15233:42",
+  "offset": 2588,
+  "jp": "ガルートの首都$nノティアの工房の主人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

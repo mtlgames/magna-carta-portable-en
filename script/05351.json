@@ -1,0 +1,26 @@
+[
+ {
+  "id": "5351:0",
+  "offset": 44,
+  "jp": "ついに見つけましたね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5351:1",
+  "offset": 66,
+  "jp": "でもなんか、$nいや～な雰囲気になってきたぞ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5351:2",
+  "offset": 110,
+  "jp": "ふん、予想通りだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

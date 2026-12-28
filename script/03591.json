@@ -1,0 +1,398 @@
+[
+ {
+  "id": "3591@12",
+  "offset": 12,
+  "jp": "カリンツ、はやく行こう！",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@524",
+  "offset": 524,
+  "jp": "このぐらい軽い！　軽い！",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@1036",
+  "offset": 1036,
+  "jp": "わたしは大丈夫！",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@1548",
+  "offset": 1548,
+  "jp": "ほっといてほしい。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@2064",
+  "offset": 2064,
+  "jp": "はい！　今日もがんばりましょう！",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@2576",
+  "offset": 2576,
+  "jp": "ええ、いい調子です。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@3088",
+  "offset": 3088,
+  "jp": "まぁまぁです。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@3600",
+  "offset": 3600,
+  "jp": "今日は気が向きません。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@4116",
+  "offset": 4116,
+  "jp": "よっしゃ、俺に任せな！",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@4628",
+  "offset": 4628,
+  "jp": "今日はどこで戦えばいいんだ？",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@5140",
+  "offset": 5140,
+  "jp": "とっとと行こうぜ。俺ぁノロマは嫌いなんだ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@5652",
+  "offset": 5652,
+  "jp": "俺にかまわないでくれ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@6168",
+  "offset": 6168,
+  "jp": "あなたについていくわ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@6680",
+  "offset": 6680,
+  "jp": "あら、今日はどこにいくのかしら？",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@7192",
+  "offset": 7192,
+  "jp": "みんなと一緒なら平気よ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@7704",
+  "offset": 7704,
+  "jp": "ちょっと気が進まないわ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@8220",
+  "offset": 8220,
+  "jp": "この偉大なるクリス様が必要なら、$nこころよくお供しようぞ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@8732",
+  "offset": 8732,
+  "jp": "いつでも遊びに行けるけど、どこに行く？",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@9244",
+  "offset": 9244,
+  "jp": "ハハハ、今日も気分爽快だなぁ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@9756",
+  "offset": 9756,
+  "jp": "いまの俺に可愛い子以外は$n話しかけないでくれ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@10272",
+  "offset": 10272,
+  "jp": "いまがまさにふさわしい時ね。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@10784",
+  "offset": 10784,
+  "jp": "任務のためなら仕方ありませんわ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@11296",
+  "offset": 11296,
+  "jp": "問題ありませんわ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@11808",
+  "offset": 11808,
+  "jp": "気分がすぐれないの。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@12324",
+  "offset": 12324,
+  "jp": "今日は何食べる？　出発するぞ！",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@12836",
+  "offset": 12836,
+  "jp": "腹もいっぱいだし、運動するか。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@13348",
+  "offset": 13348,
+  "jp": "そろそろ腹が減ってきたな。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@13860",
+  "offset": 13860,
+  "jp": "あぁ、腹が減ってもうダメだ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@14376",
+  "offset": 14376,
+  "jp": "よし、今日はどこにでもついてく！",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@14888",
+  "offset": 14888,
+  "jp": "ねえねえ、次はなにすんの？",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@15400",
+  "offset": 15400,
+  "jp": "暇だから、大丈夫よ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@15912",
+  "offset": 15912,
+  "jp": "知らん。あんたがやりなよ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@16428",
+  "offset": 16428,
+  "jp": "今日の気分は最高よ！",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@16940",
+  "offset": 16940,
+  "jp": "いい気分よ。$n気にしてくれてありがとう。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@17452",
+  "offset": 17452,
+  "jp": "まだ大丈夫、なんとか平気。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@17964",
+  "offset": 17964,
+  "jp": "ごめん…もうだめ…",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@18480",
+  "offset": 18480,
+  "jp": "いっしょに行くとしよう。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@18992",
+  "offset": 18992,
+  "jp": "あきらめるときじゃない。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@19504",
+  "offset": 19504,
+  "jp": "…よくない予感がする。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@20016",
+  "offset": 20016,
+  "jp": "…今日は最悪だ。",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@20532",
+  "offset": 20532,
+  "jp": "……$n（どこにでもついてく！　という表情をしている）",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@21044",
+  "offset": 21044,
+  "jp": "……$n（ほんのり上機嫌のような表情だ）",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@21556",
+  "offset": 21556,
+  "jp": "……$n（いつもどおり無表情だ）",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3591@22068",
+  "offset": 22068,
+  "jp": "……$n（口を利きたくないという表情だ）",
+  "en": "",
+  "box": "friendship",
+  "status": "todo",
+  "max": 511
+ }
+]

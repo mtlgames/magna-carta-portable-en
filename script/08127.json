@@ -1,0 +1,722 @@
+[
+ {
+  "id": "8127@28",
+  "offset": 28,
+  "jp": "ジョシュアって、どんな人だったのかな？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@560",
+  "offset": 560,
+  "jp": "八英雄のひとりにして聖者と呼ばれていたらしい。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@1092",
+  "offset": 1092,
+  "jp": "本当にそれで全部かな？$n回顧録を読むと、なんだか他にもまだ何か$nあるような気がして…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@1624",
+  "offset": 1624,
+  "jp": "回顧録の救援の光についての記述が気になる。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@2156",
+  "offset": 2156,
+  "jp": "そうよね？　精神が崩壊する前に、$n大巫者の座を譲らなくてはいけないなんて…$n救援の光のせいで、悪い事でもあったのかしら？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@2688",
+  "offset": 2688,
+  "jp": "リースのこと、心配にならないの？$nこの前ヤソンに連れさられた時には、$nずいぶんあわててたじゃない？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@3220",
+  "offset": 3220,
+  "jp": "ジャスティーナがそばにいるから大丈夫だろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@3752",
+  "offset": 3752,
+  "jp": "あら、なんだか無責任な感じ。$nカリンツの愛情って、その程度？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@4284",
+  "offset": 4284,
+  "jp": "……",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@4816",
+  "offset": 4816,
+  "jp": "まぁ、いいんじゃねえか？$nあいつは、あれこれと問題ばかり起こすからな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@5348",
+  "offset": 5348,
+  "jp": "心配だがいつも俺が付いている訳にもいかない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@5880",
+  "offset": 5880,
+  "jp": "フフフ…$nじゃあ、本音は一緒にいたいんだ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@6412",
+  "offset": 6412,
+  "jp": "……",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@6944",
+  "offset": 6944,
+  "jp": "お～ぉ、照れてる、照れてる。$nあはははっ～。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@7476",
+  "offset": 7476,
+  "jp": "まったく…隊長をからかわないでください！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@8008",
+  "offset": 8008,
+  "jp": "冗談じゃないぜ。よりによって北氷原だなんて。$nあんなところに行って、無事に帰れると思うのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@8540",
+  "offset": 8540,
+  "jp": "怖気づいたというわけではないのだろう？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@9072",
+  "offset": 9072,
+  "jp": "バ、バカにしてんのか！？$nただ、寒いのが嫌いなだけだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@9604",
+  "offset": 9604,
+  "jp": "ふ～ん、燃えてきたみたいね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@10136",
+  "offset": 10136,
+  "jp": "ここまで来てやめる訳にはいかない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@10668",
+  "offset": 10668,
+  "jp": "当たり前な事を言って、カッコつけるなよ。$n北氷原なんて、たいしたこと…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@11200",
+  "offset": 11200,
+  "jp": "お前こそ、ハッタリはやめようぜ。$nあそこが、どれほどキビしい寒さかって事くらい$nわかってるだろう？$nま、いまさら、どうしようもないから行くけどさ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@11732",
+  "offset": 11732,
+  "jp": "バイエルの女の子達が、可愛いから$n行くんじゃなかったっけ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@12264",
+  "offset": 12264,
+  "jp": "あれっ、ばれてる？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@12796",
+  "offset": 12796,
+  "jp": "将軍は何を考えているんだろうな？$n救援の光を探す事に、本当に意味が$nあるんだろうか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@13328",
+  "offset": 13328,
+  "jp": "ヒューゴは、信じられる奴だよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@13860",
+  "offset": 13860,
+  "jp": "そりゃ、お前にとってはそうかもな。$nしかし、俺はそうじゃない。$n何か企んでるのかもしれないぜ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@14392",
+  "offset": 14392,
+  "jp": "僕は隊長を信じてます！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@14924",
+  "offset": 14924,
+  "jp": "ハッ…脳みその中に「隊長」しか入ってない$n奴の話は、もっと信頼ができねぇけどな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@15456",
+  "offset": 15456,
+  "jp": "俺を信じられないって事なのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@15988",
+  "offset": 15988,
+  "jp": "そういうわけじゃねえ。$nただ、今度の仕事はなんかいい感じが$nしないだけだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@16520",
+  "offset": 16520,
+  "jp": "危険は承知の上じゃないか。$nそれとも、怖気づいたんじゃないのぉ？$nガラにもなくさ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@17052",
+  "offset": 17052,
+  "jp": "…北氷原のガケの前で、$nおんなじ事を俺に言ってみろ！　ン？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@17584",
+  "offset": 17584,
+  "jp": "先日、紅の旋風の悪口を聞きました。$n連合軍の飼い犬だって…$nなぜ、そんなひどい事を言われるのでしょうか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@18116",
+  "offset": 18116,
+  "jp": "お前が違うとわかっていれば、それでいい事だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@18648",
+  "offset": 18648,
+  "jp": "すみません…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@19180",
+  "offset": 19180,
+  "jp": "お前を責めてる訳じゃない。$nその若さで、こんな仕事をする$nお前のつらさも、わかっているつもりだ。$nたしかに悪口を言われるのは気分は悪いが、$nかといって、褒めてもらいたいから$n仕事をしている訳でもない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@19712",
+  "offset": 19712,
+  "jp": "…はい。$nおっしゃるとおりです。隊長。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@20244",
+  "offset": 20244,
+  "jp": "なぜ、他人の言う事をそんなに気にする？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@20776",
+  "offset": 20776,
+  "jp": "僕は…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@21308",
+  "offset": 21308,
+  "jp": "「よくやりました」と、$n褒め言葉でも聞きたかったのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@21840",
+  "offset": 21840,
+  "jp": "違います！$nそんな言葉が、欲しい訳ではありません…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@22372",
+  "offset": 22372,
+  "jp": "しかも、$n「自分は弱いです」って全身で主張しているような$n奴らから言われたら腹が立つよな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@22904",
+  "offset": 22904,
+  "jp": "誰だって、気分がいいはずないでしょう？$nでもカリンツはそういう事を、$nあなた方よりも、もっと経験しているはずよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@23436",
+  "offset": 23436,
+  "jp": "隊長、アマバト街道に僕が倒れてた時、$n僕が生きていると、どうしてわかったんですか？$nあの時、僕は意識がなかったのに…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@23968",
+  "offset": 23968,
+  "jp": "お前が死ぬはずがないって…そう感じたんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@24500",
+  "offset": 24500,
+  "jp": "ア…ハハハ…なんかそんな事を聞いたら、$n恥ずかしくなりますね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@25032",
+  "offset": 25032,
+  "jp": "なんだ、顔まで赤くなって喜んでるのか、お前。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@25564",
+  "offset": 25564,
+  "jp": "本当は、確信なんてなかった。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@26096",
+  "offset": 26096,
+  "jp": "あ、そうだったんですね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@26628",
+  "offset": 26628,
+  "jp": "しかし、賭けてみたかったんだ。$n生きている方に。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@27160",
+  "offset": 27160,
+  "jp": "…そうですか。ありがとうございます。$n僕は隊長のおかげで、生きていられるんですね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@27692",
+  "offset": 27692,
+  "jp": "うちの親父…とんでもないヤツだろ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@28224",
+  "offset": 28224,
+  "jp": "あぁ、ちょっと驚いたよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@28756",
+  "offset": 28756,
+  "jp": "そうだろう？　アハハ…$nそれに、あの年にして女に目がないしな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@29288",
+  "offset": 29288,
+  "jp": "お前もだろうがよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@29820",
+  "offset": 29820,
+  "jp": "お前にちょっと似てたよな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@30352",
+  "offset": 30352,
+  "jp": "アハハハ、そうそう、似てん…うわああっ！？$nどこが似てるんだよっ！？$n$n浮気者で中年太りのオヤジと、$n俺様のどこが似ているって？？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@30884",
+  "offset": 30884,
+  "jp": "すべてがそっくりなんだよ！$nこの間抜け野郎。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@31416",
+  "offset": 31416,
+  "jp": "クリス、本当はあなただって、$nそれを認めてるから、$nそんなに興奮するんじゃないの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@31948",
+  "offset": 31948,
+  "jp": "ジャスティーナって、彼氏いるんだろうなぁ？$nかなり可愛い顔しているし、おしとやかだし。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@32480",
+  "offset": 32480,
+  "jp": "お前、また何を考えてるんだ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@33012",
+  "offset": 33012,
+  "jp": "何って…？$n俺はただ好意を持っているだけさ。$n勝手に誤解しないでくれよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@33544",
+  "offset": 33544,
+  "jp": "女と見ればすぐコレだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@34076",
+  "offset": 34076,
+  "jp": "な、なんだよ！？$nそうやって、誤解するなって。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@34608",
+  "offset": 34608,
+  "jp": "……（クリスをじ～っとにらんでいる）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@35140",
+  "offset": 35140,
+  "jp": "あ～ぁ、マヤ。$nちがうってば！$nそんなんじゃないんだから。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@35672",
+  "offset": 35672,
+  "jp": "…巫女は結婚してはいけないって事もないからな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@36204",
+  "offset": 36204,
+  "jp": "そうだよね？$n彼氏ができても、いいんだよね？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@36736",
+  "offset": 36736,
+  "jp": "この間抜けが！$nすでに彼氏がいるかもしれねぇっていう$n意味なのが、わからねぇのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@37268",
+  "offset": 37268,
+  "jp": "……",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@37800",
+  "offset": 37800,
+  "jp": "……",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@38332",
+  "offset": 38332,
+  "jp": "どうした？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@38864",
+  "offset": 38864,
+  "jp": "……（ほほえんでいる）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@39396",
+  "offset": 39396,
+  "jp": "がんばってって意味だよね。そのほほえみ。$nいままでは俺にしか見せなかったんだけどなぁ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@39928",
+  "offset": 39928,
+  "jp": "錯覚するのは勝手だが、$nまったく見てられねーな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@40460",
+  "offset": 40460,
+  "jp": "紅の旋風での生活に不自由はないか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@40992",
+  "offset": 40992,
+  "jp": "……（うなずく）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@41524",
+  "offset": 41524,
+  "jp": "あったり前さ！$n俺様が、そばについて守ってあげてんだからな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "8127@42056",
+  "offset": 42056,
+  "jp": "まさに、女とみれば誰でも$n鼻の下をのばす奴の言う台詞だな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "2119:0",
+  "offset": 44,
+  "jp": "やはり、ラエデ山に…$n我々が探すモノがあるようだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2119:1",
+  "offset": 96,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2119:2",
+  "offset": 100,
+  "jp": "奪われる心配はない。安心しろ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

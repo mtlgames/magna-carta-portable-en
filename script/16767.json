@@ -1,0 +1,434 @@
+[
+ {
+  "id": "16767@28",
+  "offset": 28,
+  "jp": "チッ。$nこんなくだらない任務なんか引き受けやがって。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@560",
+  "offset": 560,
+  "jp": "人の命に関わることだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@1092",
+  "offset": 1092,
+  "jp": "ふん。さすがだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@1624",
+  "offset": 1624,
+  "jp": "あら、皮肉ね。$nもし私達のうちの一人が関わっていた$nとしてもそうなの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@2156",
+  "offset": 2156,
+  "jp": "状況が違うじゃねえか！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@2688",
+  "offset": 2688,
+  "jp": "そうよ、でもどんな状況でも人の命って、$n大切なものじゃないかしら？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@3220",
+  "offset": 3220,
+  "jp": "仕方ないだろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@3752",
+  "offset": 3752,
+  "jp": "まあ…それはそうだけどよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@4284",
+  "offset": 4284,
+  "jp": "隊長…でも人命に関わることなので…$n重要な任務じゃないでしょうか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@4816",
+  "offset": 4816,
+  "jp": "そうかも知れないな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@5348",
+  "offset": 5348,
+  "jp": "違うんでしょうか…すみません。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@5880",
+  "offset": 5880,
+  "jp": "最近カンの流れが不安定になってきてるわ。$n大魔法作戦の失敗と関連があるのかしら…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@6412",
+  "offset": 6412,
+  "jp": "アミラが大魔法を防いだ事と関連があるはずだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@6944",
+  "offset": 6944,
+  "jp": "あなたは、何もかもヤソンのせいにするのね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@7476",
+  "offset": 7476,
+  "jp": "ヤソンをかばおうとするな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@8008",
+  "offset": 8008,
+  "jp": "ヤソンは俺達の敵だ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@8540",
+  "offset": 8540,
+  "jp": "ヤソンをかばっているわけじゃないわ。$nなんでそんなに神経質なの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@9072",
+  "offset": 9072,
+  "jp": "カリンツ…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@9604",
+  "offset": 9604,
+  "jp": "思い当たる事でもあるのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@10136",
+  "offset": 10136,
+  "jp": "やはり…前回の大魔法をアミラが防いだため、$n何らかの力が働きカンの流れを不安定に$nしているみたいよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@10668",
+  "offset": 10668,
+  "jp": "何か複雑だね～。じゃあアミラがマグナカルタを$n起こしたっていうのは、本当なのかな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@11200",
+  "offset": 11200,
+  "jp": "そんなはずはない！　$nマグナカルタであるわけがないんだ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@11732",
+  "offset": 11732,
+  "jp": "カリンツ…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@12264",
+  "offset": 12264,
+  "jp": "…急ごう。我々は任務遂行中だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@12796",
+  "offset": 12796,
+  "jp": "今度はどこに行くの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@13328",
+  "offset": 13328,
+  "jp": "君の仲間である、巫者を捜しに行くんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@13860",
+  "offset": 13860,
+  "jp": "仲間…？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@14392",
+  "offset": 14392,
+  "jp": "一緒に戦う人のことだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@14924",
+  "offset": 14924,
+  "jp": "一緒に？　じゃあ…わたし達も仲間なのね？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@15456",
+  "offset": 15456,
+  "jp": "…そうだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@15988",
+  "offset": 15988,
+  "jp": "あら、ほおが赤くなってるわよ。$nカリンツにも可愛いところがあったのね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@16520",
+  "offset": 16520,
+  "jp": "うるさい。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@17052",
+  "offset": 17052,
+  "jp": "さっき話しただろう？　巫者を捜しに行くんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@17584",
+  "offset": 17584,
+  "jp": "ご…ごめん…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@18116",
+  "offset": 18116,
+  "jp": "あら…可愛いお嬢さんに冷たすぎるんじゃないの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@18648",
+  "offset": 18648,
+  "jp": "まさか、リースの事が気になって$nわざと冷たい態度を取ってたりして～。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@19180",
+  "offset": 19180,
+  "jp": "それもありえるわね～。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@19712",
+  "offset": 19712,
+  "jp": "…うるさいな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@20244",
+  "offset": 20244,
+  "jp": "予定より結構遅れたから…$nレハス、怒っているだろうな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@20776",
+  "offset": 20776,
+  "jp": "ほお、レハスの事もちゃんと考えているとはな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@21308",
+  "offset": 21308,
+  "jp": "何を言ってる！　$n俺は紅の旋風の全員の事を考えると、$n心配で夜も眠れない優しい人なんだよ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@21840",
+  "offset": 21840,
+  "jp": "ハッ？　まさか。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@22372",
+  "offset": 22372,
+  "jp": "女性隊員限定ですよね？　クリスさん？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@22904",
+  "offset": 22904,
+  "jp": "ああ…$nみんなこの俺の真心をわかってくれない…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@23436",
+  "offset": 23436,
+  "jp": "仕方ないだろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@23968",
+  "offset": 23968,
+  "jp": "ああ…やっぱりカリンツって冷た～い。$nこの繊細なクリス様の心はもうズタズタだあ～。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@24500",
+  "offset": 24500,
+  "jp": "俺の拳で本当にズタズタにしてやろうか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16767@25032",
+  "offset": 25032,
+  "jp": "ううっ…カリンツより冷たいハレンだ…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

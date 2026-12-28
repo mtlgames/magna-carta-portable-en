@@ -1,0 +1,20 @@
+[
+ {
+  "id": "4567:0",
+  "offset": 32,
+  "jp": "back in the days MODE(?? ?? ?? ??) ",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "4567:1",
+  "offset": 67,
+  "jp": "----- MOVIE playing now-_-(???) ----- ",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

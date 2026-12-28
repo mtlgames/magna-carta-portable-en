@@ -1,0 +1,3096 @@
+[
+ {
+  "id": "468@12",
+  "offset": 12,
+  "jp": "風月流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@192",
+  "offset": 192,
+  "jp": "清風と名月を象徴とし、神速の斬撃を用いる流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@263",
+  "offset": 263,
+  "jp": "流星一光流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@443",
+  "offset": 443,
+  "jp": "天を流れる星の動きから編み出されたとされる流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@514",
+  "offset": 514,
+  "jp": "天燕翔舞流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@694",
+  "offset": 694,
+  "jp": "水面を飛ぶ燕の動きを取り入れた流派。精妙な剣さばきが特徴。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@765",
+  "offset": 765,
+  "jp": "流星一光流・改",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@945",
+  "offset": 945,
+  "jp": "流星一光流の改式流派。技に電撃をともなうのが特徴。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@1016",
+  "offset": 1016,
+  "jp": "方旋周還流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@1196",
+  "offset": 1196,
+  "jp": "渦巻いて流れる水のように変化する流派。鋭さと柔らかさを併せ持つ。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@1267",
+  "offset": 1267,
+  "jp": "無霊鎮魂流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@1447",
+  "offset": 1447,
+  "jp": "さまよえる魂を火炎で浄化する、鎮魂の流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@1518",
+  "offset": 1518,
+  "jp": "天燕翔舞流・改",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@1698",
+  "offset": 1698,
+  "jp": "天燕翔舞流の改式流派。技に旋風をともなうのが特徴。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@1769",
+  "offset": 1769,
+  "jp": "天命継心流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@1949",
+  "offset": 1949,
+  "jp": "剣を通じて天の志と意思を受け継ぐ事を目指す流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@2020",
+  "offset": 2020,
+  "jp": "真・風月流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@2200",
+  "offset": 2200,
+  "jp": "隠されていた風月流の精髄。すべてを悟った者だけが到達できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@2271",
+  "offset": 2271,
+  "jp": "撃掌震山流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@2451",
+  "offset": 2451,
+  "jp": "山が震えるほどの力強い技で敵を打倒せしめる流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@2522",
+  "offset": 2522,
+  "jp": "夜旋神掌流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@2702",
+  "offset": 2702,
+  "jp": "夜の闇を斬り裂くような鋭い技法を用いる流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@2773",
+  "offset": 2773,
+  "jp": "天雷激掌流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@2953",
+  "offset": 2953,
+  "jp": "雷の轟きのような音をたてながら強烈な打撃を放つ流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@3024",
+  "offset": 3024,
+  "jp": "乱火翔烈流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@3204",
+  "offset": 3204,
+  "jp": "無数にはじけ飛ぶ火の粉のように、連続攻撃を繰り出す流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@3275",
+  "offset": 3275,
+  "jp": "発破烈風流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@3455",
+  "offset": 3455,
+  "jp": "嵐のような風圧で敵を制圧する流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@3526",
+  "offset": 3526,
+  "jp": "大地脈動流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@3706",
+  "offset": 3706,
+  "jp": "大地から無限の力を引き出す流派。相手の魂をも砕くという。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@3777",
+  "offset": 3777,
+  "jp": "泰山激層流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@3957",
+  "offset": 3957,
+  "jp": "五つの山が砕け散るほどの強大な破壊力を誇る流派。武の極致。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@4028",
+  "offset": 4028,
+  "jp": "火球魔道流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@4208",
+  "offset": 4208,
+  "jp": "紅蓮の炎で敵を焼き尽くす流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@4279",
+  "offset": 4279,
+  "jp": "雷電流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@4459",
+  "offset": 4459,
+  "jp": "強烈な雷撃を自由自在に用いる流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@4530",
+  "offset": 4530,
+  "jp": "大地強破流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@4710",
+  "offset": 4710,
+  "jp": "大地を操り圧倒的な力で敵を蹴散らす流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@4781",
+  "offset": 4781,
+  "jp": "天明流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@4961",
+  "offset": 4961,
+  "jp": "天のカンを借りて敵を攻撃する流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@5032",
+  "offset": 5032,
+  "jp": "八雲電撃流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@5212",
+  "offset": 5212,
+  "jp": "八つの雲を操り雷を発生させ攻撃する流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@5283",
+  "offset": 5283,
+  "jp": "大破邪道流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@5463",
+  "offset": 5463,
+  "jp": "破邪の炎で邪悪なる者を滅する流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@5534",
+  "offset": 5534,
+  "jp": "救生流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@5714",
+  "offset": 5714,
+  "jp": "癒しの力で人々を救済する慈愛の流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@5785",
+  "offset": 5785,
+  "jp": "青雲流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@5965",
+  "offset": 5965,
+  "jp": "青空よりしたたる水を氷結させ、利用する流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@6036",
+  "offset": 6036,
+  "jp": "青天活性流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@6216",
+  "offset": 6216,
+  "jp": "体中のカンの流れを正して活性化させ、異常を癒す流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@6287",
+  "offset": 6287,
+  "jp": "水帝招命流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@6467",
+  "offset": 6467,
+  "jp": "全ての味方を回復させる流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@6538",
+  "offset": 6538,
+  "jp": "水連流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@6718",
+  "offset": 6718,
+  "jp": "カンの流れを読み、流水の形を自在に変え使用する流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@6789",
+  "offset": 6789,
+  "jp": "幻凍流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@6969",
+  "offset": 6969,
+  "jp": "大気を操り強烈な冷気を用いる流派。使いこなす者は希少である。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@7040",
+  "offset": 7040,
+  "jp": "妙齢流 ",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@7220",
+  "offset": 7220,
+  "jp": "クリスが自分で発明した流派。愛をうたう技が多い。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@7291",
+  "offset": 7291,
+  "jp": "極撃流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@7471",
+  "offset": 7471,
+  "jp": "急所を狙う事のみに特化した流派。一射必倒を狙う。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@7542",
+  "offset": 7542,
+  "jp": "高弓真流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@7722",
+  "offset": 7722,
+  "jp": "特殊な矢を利用して敵に大きなダメージを与える流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@7793",
+  "offset": 7793,
+  "jp": "無弓双破流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@7973",
+  "offset": 7973,
+  "jp": "弓を持たずとも矢が射てるという、弓を扱う者にとって究極の流派。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@8044",
+  "offset": 8044,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@8295",
+  "offset": 8295,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@8546",
+  "offset": 8546,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@8797",
+  "offset": 8797,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@9048",
+  "offset": 9048,
+  "jp": "?????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@9299",
+  "offset": 9299,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@9550",
+  "offset": 9550,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@9801",
+  "offset": 9801,
+  "jp": "???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@10052",
+  "offset": 10052,
+  "jp": "???2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@10303",
+  "offset": 10303,
+  "jp": "???3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@10554",
+  "offset": 10554,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@10805",
+  "offset": 10805,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@11056",
+  "offset": 11056,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@11307",
+  "offset": 11307,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@11558",
+  "offset": 11558,
+  "jp": "???????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@11809",
+  "offset": 11809,
+  "jp": "???????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@12060",
+  "offset": 12060,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@12311",
+  "offset": 12311,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@12562",
+  "offset": 12562,
+  "jp": "???????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@12813",
+  "offset": 12813,
+  "jp": "???????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@13064",
+  "offset": 13064,
+  "jp": "??????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@13315",
+  "offset": 13315,
+  "jp": "??????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@13566",
+  "offset": 13566,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@13817",
+  "offset": 13817,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@14068",
+  "offset": 14068,
+  "jp": "???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@14319",
+  "offset": 14319,
+  "jp": "???2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@14570",
+  "offset": 14570,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@14821",
+  "offset": 14821,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@15072",
+  "offset": 15072,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@15323",
+  "offset": 15323,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@15574",
+  "offset": 15574,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@15825",
+  "offset": 15825,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@16076",
+  "offset": 16076,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@16327",
+  "offset": 16327,
+  "jp": "???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@16578",
+  "offset": 16578,
+  "jp": "???2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@16829",
+  "offset": 16829,
+  "jp": "???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@17080",
+  "offset": 17080,
+  "jp": "???2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@17331",
+  "offset": 17331,
+  "jp": "????1",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@17582",
+  "offset": 17582,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@17833",
+  "offset": 17833,
+  "jp": "????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@18084",
+  "offset": 18084,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@18335",
+  "offset": 18335,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@18586",
+  "offset": 18586,
+  "jp": "????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@18837",
+  "offset": 18837,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@19088",
+  "offset": 19088,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@19339",
+  "offset": 19339,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@19590",
+  "offset": 19590,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@19841",
+  "offset": 19841,
+  "jp": "????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@20092",
+  "offset": 20092,
+  "jp": "??????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@20343",
+  "offset": 20343,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@20594",
+  "offset": 20594,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@20845",
+  "offset": 20845,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@21096",
+  "offset": 21096,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@21347",
+  "offset": 21347,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@21598",
+  "offset": 21598,
+  "jp": "?????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@21849",
+  "offset": 21849,
+  "jp": "?????1",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@22100",
+  "offset": 22100,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@22351",
+  "offset": 22351,
+  "jp": "?????1",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@22602",
+  "offset": 22602,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@22853",
+  "offset": 22853,
+  "jp": "?????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@23104",
+  "offset": 23104,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@23355",
+  "offset": 23355,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@23606",
+  "offset": 23606,
+  "jp": "?????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@23857",
+  "offset": 23857,
+  "jp": "?????1",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@24108",
+  "offset": 24108,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@24359",
+  "offset": 24359,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@24610",
+  "offset": 24610,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@24861",
+  "offset": 24861,
+  "jp": "?????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@25112",
+  "offset": 25112,
+  "jp": "??????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@25363",
+  "offset": 25363,
+  "jp": "?????1",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@25614",
+  "offset": 25614,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@25865",
+  "offset": 25865,
+  "jp": "?????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@26116",
+  "offset": 26116,
+  "jp": "?????1",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@26367",
+  "offset": 26367,
+  "jp": "???????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@26618",
+  "offset": 26618,
+  "jp": "???????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@26869",
+  "offset": 26869,
+  "jp": "???????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@27120",
+  "offset": 27120,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@27371",
+  "offset": 27371,
+  "jp": "?????????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@27622",
+  "offset": 27622,
+  "jp": "?????????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@27873",
+  "offset": 27873,
+  "jp": "?????????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@28124",
+  "offset": 28124,
+  "jp": "?????????4",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@28375",
+  "offset": 28375,
+  "jp": "?????????5",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@28626",
+  "offset": 28626,
+  "jp": "winmain's style",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@28877",
+  "offset": 28877,
+  "jp": "窮身破烏流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@29128",
+  "offset": 29128,
+  "jp": "二身烏翔流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@29379",
+  "offset": 29379,
+  "jp": "三身乱烏流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@29630",
+  "offset": 29630,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@29881",
+  "offset": 29881,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@30132",
+  "offset": 30132,
+  "jp": "??????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@30383",
+  "offset": 30383,
+  "jp": "??????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@30634",
+  "offset": 30634,
+  "jp": "??",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@30885",
+  "offset": 30885,
+  "jp": "??",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@31136",
+  "offset": 31136,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@31387",
+  "offset": 31387,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@31638",
+  "offset": 31638,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@31889",
+  "offset": 31889,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@32140",
+  "offset": 32140,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@32391",
+  "offset": 32391,
+  "jp": "?????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@32642",
+  "offset": 32642,
+  "jp": "?????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@32893",
+  "offset": 32893,
+  "jp": "yaz_test?",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@33144",
+  "offset": 33144,
+  "jp": "??????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@33395",
+  "offset": 33395,
+  "jp": "??_???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@33646",
+  "offset": 33646,
+  "jp": "??_???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@33897",
+  "offset": 33897,
+  "jp": "??_???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@34148",
+  "offset": 34148,
+  "jp": "???????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@34399",
+  "offset": 34399,
+  "jp": "????????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@34650",
+  "offset": 34650,
+  "jp": "????????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@34901",
+  "offset": 34901,
+  "jp": "????????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@35152",
+  "offset": 35152,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@35403",
+  "offset": 35403,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@35654",
+  "offset": 35654,
+  "jp": "????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@35905",
+  "offset": 35905,
+  "jp": "????4",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@36156",
+  "offset": 36156,
+  "jp": "????????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@36407",
+  "offset": 36407,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@36658",
+  "offset": 36658,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@36909",
+  "offset": 36909,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@37160",
+  "offset": 37160,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@37411",
+  "offset": 37411,
+  "jp": "????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@37662",
+  "offset": 37662,
+  "jp": "??????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@37913",
+  "offset": 37913,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@38164",
+  "offset": 38164,
+  "jp": "??????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@38415",
+  "offset": 38415,
+  "jp": "??????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@38666",
+  "offset": 38666,
+  "jp": "??????1",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@38917",
+  "offset": 38917,
+  "jp": "??????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@39168",
+  "offset": 39168,
+  "jp": "??????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@39419",
+  "offset": 39419,
+  "jp": "天命継心流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@39670",
+  "offset": 39670,
+  "jp": "天命継心流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@39921",
+  "offset": 39921,
+  "jp": "泰山激層掌流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@40172",
+  "offset": 40172,
+  "jp": "泰山激層掌流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@40423",
+  "offset": 40423,
+  "jp": "大破邪道流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@40674",
+  "offset": 40674,
+  "jp": "大破邪道流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@40925",
+  "offset": 40925,
+  "jp": "水連流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@41176",
+  "offset": 41176,
+  "jp": "無弓双破流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@41427",
+  "offset": 41427,
+  "jp": "方旋周還流(??_???1)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@41607",
+  "offset": 41607,
+  "jp": "渦巻いて流れる水のように、柔軟な動きの流派。複数の敵を攻撃できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@41678",
+  "offset": 41678,
+  "jp": "方旋周還流(??_???2)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@41858",
+  "offset": 41858,
+  "jp": "渦巻いて流れる水のように、柔軟な動きの流派。複数の敵を攻撃できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@41929",
+  "offset": 41929,
+  "jp": "方旋周還流(??_???3)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@42109",
+  "offset": 42109,
+  "jp": "渦巻いて流れる水のように、柔軟な動きの流派。複数の敵を攻撃できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@42180",
+  "offset": 42180,
+  "jp": "方旋周還流(??_???4)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@42360",
+  "offset": 42360,
+  "jp": "渦巻いて流れる水のように、柔軟な動きの流派。複数の敵を攻撃できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@42431",
+  "offset": 42431,
+  "jp": "方旋周還流(??_??)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@42611",
+  "offset": 42611,
+  "jp": "渦巻いて流れる水のように、柔軟な動きの流派。複数の敵を攻撃できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@42682",
+  "offset": 42682,
+  "jp": "?星一光流・改(??_???1)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@42862",
+  "offset": 42862,
+  "jp": "?星一光流の改式流派。電撃をともなうのが特徴。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@42933",
+  "offset": 42933,
+  "jp": "?星一光流・改(??_???2)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@43113",
+  "offset": 43113,
+  "jp": "?星一光流の改式流派。電撃をともなうのが特徴。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@43184",
+  "offset": 43184,
+  "jp": "?星一光流・改(??_???3)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@43364",
+  "offset": 43364,
+  "jp": "?星一光流の改式流派。電撃をともなうのが特徴。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@43435",
+  "offset": 43435,
+  "jp": "?星一光流・改(??_???4)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@43615",
+  "offset": 43615,
+  "jp": "?星一光流の改式流派。電撃をともなうのが特徴。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@43686",
+  "offset": 43686,
+  "jp": "?星一光流・改(??_??)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@43866",
+  "offset": 43866,
+  "jp": "?星一光流の改式流派。電撃をともなうのが特徴。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@43937",
+  "offset": 43937,
+  "jp": "大地強破流(??_???1)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@44117",
+  "offset": 44117,
+  "jp": "地のカンで強力な物理攻撃を加える",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@44188",
+  "offset": 44188,
+  "jp": "大地強破流(??_???2)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@44368",
+  "offset": 44368,
+  "jp": "地のカンで強力な物理攻撃を加える",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@44439",
+  "offset": 44439,
+  "jp": "大地強破流(??_???3)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@44619",
+  "offset": 44619,
+  "jp": "地のカンで強力な物理攻撃を加える",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@44690",
+  "offset": 44690,
+  "jp": "大地強破流(??_???4)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@44870",
+  "offset": 44870,
+  "jp": "地のカンで強力な物理攻撃を加える",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@44941",
+  "offset": 44941,
+  "jp": "大地強破流(??_??)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@45121",
+  "offset": 45121,
+  "jp": "地のカンで強力な物理攻撃を加える",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@45192",
+  "offset": 45192,
+  "jp": "真・風月流(??_???1)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@45372",
+  "offset": 45372,
+  "jp": "風月流の究極奥義。すべてを悟ったものだけが到達できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@45443",
+  "offset": 45443,
+  "jp": "真・風月流(??_???2)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@45623",
+  "offset": 45623,
+  "jp": "風月流の究極奥義。すべてを悟ったものだけが到達できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@45694",
+  "offset": 45694,
+  "jp": "真・風月流(??_???3)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@45874",
+  "offset": 45874,
+  "jp": "風月流の究極奥義。すべてを悟ったものだけが到達できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@45945",
+  "offset": 45945,
+  "jp": "真・風月流(??_???4)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@46125",
+  "offset": 46125,
+  "jp": "風月流の究極奥義。すべてを悟ったものだけが到達できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@46196",
+  "offset": 46196,
+  "jp": "真・風月流(??_??)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@46376",
+  "offset": 46376,
+  "jp": "風月流の究極奥義。すべてを悟ったものだけが到達できる。",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@46447",
+  "offset": 46447,
+  "jp": "乱火翔烈掌流(??_???1)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@46627",
+  "offset": 46627,
+  "jp": "無数にはじけ飛ぶ火の粉のように、強烈な流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@46698",
+  "offset": 46698,
+  "jp": "乱火翔烈掌流(??_???2)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@46878",
+  "offset": 46878,
+  "jp": "無数にはじけ飛ぶ火の粉のように、強烈な流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@46949",
+  "offset": 46949,
+  "jp": "乱火翔烈掌流(??_???3)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@47129",
+  "offset": 47129,
+  "jp": "無数にはじけ飛ぶ火の粉のように、強烈な流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@47200",
+  "offset": 47200,
+  "jp": "乱火翔烈掌流(??_???4)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@47380",
+  "offset": 47380,
+  "jp": "無数にはじけ飛ぶ火の粉のように、強烈な流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@47451",
+  "offset": 47451,
+  "jp": "乱火翔烈掌流(??_??)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@47631",
+  "offset": 47631,
+  "jp": "無数にはじけ飛ぶ火の粉のように、強烈な流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@47702",
+  "offset": 47702,
+  "jp": "大地脈動掌流(??_???1)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@47882",
+  "offset": 47882,
+  "jp": "大地が揺れるほど、極限の力を引き出す流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@47953",
+  "offset": 47953,
+  "jp": "大地脈動掌流(??_???2)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@48133",
+  "offset": 48133,
+  "jp": "大地が揺れるほど、極限の力を引き出す流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@48204",
+  "offset": 48204,
+  "jp": "大地脈動掌流(??_???3)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@48384",
+  "offset": 48384,
+  "jp": "大地が揺れるほど、極限の力を引き出す流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@48455",
+  "offset": 48455,
+  "jp": "大地脈動掌流(??_???4)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@48635",
+  "offset": 48635,
+  "jp": "大地が揺れるほど、極限の力を引き出す流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@48706",
+  "offset": 48706,
+  "jp": "大地脈動掌流(??_??)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@48886",
+  "offset": 48886,
+  "jp": "大地が揺れるほど、極限の力を引き出す流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@48957",
+  "offset": 48957,
+  "jp": "泰山激層掌流(??_???1)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@49137",
+  "offset": 49137,
+  "jp": "五つの山が揺れるほど強大な、究極の流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@49208",
+  "offset": 49208,
+  "jp": "泰山激層掌流(??_???2)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@49388",
+  "offset": 49388,
+  "jp": "五つの山が揺れるほど強大な、究極の流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@49459",
+  "offset": 49459,
+  "jp": "泰山激層掌流(??_???3)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@49639",
+  "offset": 49639,
+  "jp": "五つの山が揺れるほど強大な、究極の流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@49710",
+  "offset": 49710,
+  "jp": "泰山激層掌流(??_???4)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@49890",
+  "offset": 49890,
+  "jp": "五つの山が揺れるほど強大な、究極の流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@49961",
+  "offset": 49961,
+  "jp": "泰山激層掌流(??_??)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@50141",
+  "offset": 50141,
+  "jp": "五つの山が揺れるほど強大な、究極の流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@50212",
+  "offset": 50212,
+  "jp": "水連流(??_???1)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@50392",
+  "offset": 50392,
+  "jp": "江のカンで攻撃する流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@50463",
+  "offset": 50463,
+  "jp": "水連流(??_???2)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@50643",
+  "offset": 50643,
+  "jp": "江のカンで攻撃する流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@50714",
+  "offset": 50714,
+  "jp": "水連流(??_???3)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@50894",
+  "offset": 50894,
+  "jp": "江のカンで攻撃する流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@50965",
+  "offset": 50965,
+  "jp": "水連流(??_???4)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@51145",
+  "offset": 51145,
+  "jp": "江のカンで攻撃する流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@51216",
+  "offset": 51216,
+  "jp": "水連流(??_??)",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@51396",
+  "offset": 51396,
+  "jp": "江のカンで攻撃する流派",
+  "en": "",
+  "box": "style_detail",
+  "status": "todo",
+  "max": 66
+ },
+ {
+  "id": "468@51467",
+  "offset": 51467,
+  "jp": "??????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@51718",
+  "offset": 51718,
+  "jp": "??????3",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@51969",
+  "offset": 51969,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@52220",
+  "offset": 52220,
+  "jp": "Amila_Side",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@52471",
+  "offset": 52471,
+  "jp": "Summon_First",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@52722",
+  "offset": 52722,
+  "jp": "Summon_Second",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@52973",
+  "offset": 52973,
+  "jp": "Summon_First_Carian",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@53224",
+  "offset": 53224,
+  "jp": "Summon_Second_S.Eyes",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@53475",
+  "offset": 53475,
+  "jp": "Summon_First_Orha",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@53726",
+  "offset": 53726,
+  "jp": "Summon_Second_D.Raven",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@53977",
+  "offset": 53977,
+  "jp": "Summon_First_Lothy",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@54228",
+  "offset": 54228,
+  "jp": "Summon_Second_S.Heart",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@54479",
+  "offset": 54479,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@54730",
+  "offset": 54730,
+  "jp": "????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@54981",
+  "offset": 54981,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@55232",
+  "offset": 55232,
+  "jp": "???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@55483",
+  "offset": 55483,
+  "jp": "????2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@55734",
+  "offset": 55734,
+  "jp": "???2",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@55985",
+  "offset": 55985,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@56236",
+  "offset": 56236,
+  "jp": "???_????_?",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@56487",
+  "offset": 56487,
+  "jp": "???_????_?",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@56738",
+  "offset": 56738,
+  "jp": "風月流",
+  "en": "",
+  "box": "style",
+  "status": "todo",
+  "max": 99
+ },
+ {
+  "id": "468@56989",
+  "offset": 56989,
+  "jp": "????_???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@57240",
+  "offset": 57240,
+  "jp": "????_???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@57491",
+  "offset": 57491,
+  "jp": "????_???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@57742",
+  "offset": 57742,
+  "jp": "????_???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@57993",
+  "offset": 57993,
+  "jp": "????_?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@58244",
+  "offset": 58244,
+  "jp": "????_??",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@58495",
+  "offset": 58495,
+  "jp": "??_?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@58746",
+  "offset": 58746,
+  "jp": "??_?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@58997",
+  "offset": 58997,
+  "jp": "??_???_??",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@59248",
+  "offset": 59248,
+  "jp": "??_???_??",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@59499",
+  "offset": 59499,
+  "jp": "?????_??",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@59750",
+  "offset": 59750,
+  "jp": "?????_????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@60001",
+  "offset": 60001,
+  "jp": "?????_??",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@60252",
+  "offset": 60252,
+  "jp": "???????_?",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@60503",
+  "offset": 60503,
+  "jp": "???????_?",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@60754",
+  "offset": 60754,
+  "jp": "????????_?",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@61005",
+  "offset": 61005,
+  "jp": "????????_?",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@61256",
+  "offset": 61256,
+  "jp": "???????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@61507",
+  "offset": 61507,
+  "jp": "????????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@61758",
+  "offset": 61758,
+  "jp": "?????????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@62009",
+  "offset": 62009,
+  "jp": "?????????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@62260",
+  "offset": 62260,
+  "jp": "?????????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@62511",
+  "offset": 62511,
+  "jp": "???",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@62762",
+  "offset": 62762,
+  "jp": "???????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@63013",
+  "offset": 63013,
+  "jp": "?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "468@63264",
+  "offset": 63264,
+  "jp": "???_PSP?????",
+  "en": "",
+  "box": "style",
+  "status": "data",
+  "max": 99,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

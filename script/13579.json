@@ -1,0 +1,58 @@
+[
+ {
+  "id": "13579:0",
+  "offset": 92,
+  "jp": "痛い！　いや……っ、やめてぇっ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13579:1",
+  "offset": 126,
+  "jp": "もしかして記憶が…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13579:2",
+  "offset": 146,
+  "jp": "まさか、ここの何かがきっかけになったの……？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13579:3",
+  "offset": 190,
+  "jp": "残念だが、それを探り当てる余裕はなさそうだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13579:4",
+  "offset": 234,
+  "jp": "人間だ！　捕まえろ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13579:5",
+  "offset": 256,
+  "jp": "へっ！　返り討ちにしてやるぜ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13579:6",
+  "offset": 286,
+  "jp": "リースを後ろへ！　みんな持ち場を守って！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "6068:0",
+  "offset": 164,
+  "jp": "真っ先に…お前を殺しておくべきだった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:1",
+  "offset": 202,
+  "jp": "アグレイアン！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:2",
+  "offset": 216,
+  "jp": "アグレイアン！　大丈夫か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:3",
+  "offset": 242,
+  "jp": "あぁ、大丈夫だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:4",
+  "offset": 258,
+  "jp": "男のプロポーズなんてごめんだと言ったら$n殺されそうになったよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:5",
+  "offset": 320,
+  "jp": "うひゃあ、ふられ男の暴れっぷりはスゴイねぇ。$nところで最近、大寺院はブラストワームも$n受け入れてるのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:6",
+  "offset": 424,
+  "jp": "バカ、そんなわけないだろうが！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:7",
+  "offset": 454,
+  "jp": "奴を捕まえてくる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:8",
+  "offset": 472,
+  "jp": "あいつは…知っていた。マグナカルタの事を。$n俺達がなぜ救援の光を$n集めようとしているかを。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:9",
+  "offset": 562,
+  "jp": "わかった。ならば永遠に口をふさいでやる。$n奴はヤソンロベンに帰れないだろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:10",
+  "offset": 638,
+  "jp": "xxxxx",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6068:11",
+  "offset": 643,
+  "jp": "カリンツ…無理はするなよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6068:12",
+  "offset": 669,
+  "jp": "お前がやられた分、必ず返してやる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "5671:0",
+  "offset": 80,
+  "jp": "あなたはっ…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5671:1",
+  "offset": 94,
+  "jp": "こんなところで会うとは、妙な縁ね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5671:2",
+  "offset": 128,
+  "jp": "それはこっちの台詞よ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5671:3",
+  "offset": 150,
+  "jp": "じゃあ、いいわね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5671:4",
+  "offset": 168,
+  "jp": "なんでまた四天王なんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5671:5",
+  "offset": 192,
+  "jp": "あたしに聞かないでよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

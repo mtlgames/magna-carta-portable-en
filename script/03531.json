@@ -1,0 +1,8275 @@
+[
+ {
+  "id": "3531@16",
+  "offset": 16,
+  "jp": "本当にもらっていいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@90",
+  "offset": 90,
+  "jp": "わぁ、欲しかったんです、これ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@164",
+  "offset": 164,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@238",
+  "offset": 238,
+  "jp": "すごいじゃない。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@312",
+  "offset": 312,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@386",
+  "offset": 386,
+  "jp": "うひょ～いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@460",
+  "offset": 460,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@534",
+  "offset": 534,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@608",
+  "offset": 608,
+  "jp": "こんなものまでくれるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@682",
+  "offset": 682,
+  "jp": "あ、ありがとう…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@756",
+  "offset": 756,
+  "jp": "Orha1",
+  "en": "",
+  "box": "gift",
+  "status": "data",
+  "max": 69,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "3531@838",
+  "offset": 838,
+  "jp": "あはっ、おもしろそう！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@912",
+  "offset": 912,
+  "jp": "おもしろいおもちゃですね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@986",
+  "offset": 986,
+  "jp": "ン？　ガキのおもちゃをどうしろと？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1060",
+  "offset": 1060,
+  "jp": "……可愛い…かな？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1134",
+  "offset": 1134,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1208",
+  "offset": 1208,
+  "jp": "誰に使おうかな～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1282",
+  "offset": 1282,
+  "jp": "……くだらないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1356",
+  "offset": 1356,
+  "jp": "あのさ、これをくれる理由って何？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1430",
+  "offset": 1430,
+  "jp": "どこに使おうか…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1504",
+  "offset": 1504,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1578",
+  "offset": 1578,
+  "jp": "Orha2",
+  "en": "",
+  "box": "gift",
+  "status": "data",
+  "max": 69,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "3531@1660",
+  "offset": 1660,
+  "jp": "どこかに、飾っておかなくちゃ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1734",
+  "offset": 1734,
+  "jp": "ありがとうございます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1808",
+  "offset": 1808,
+  "jp": "ガラクタを片付けようとしてるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1882",
+  "offset": 1882,
+  "jp": "これは私がもらうもんじゃないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@1956",
+  "offset": 1956,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2030",
+  "offset": 2030,
+  "jp": "おぉ、これこそ選ばれし俺様のために存在するもの！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2104",
+  "offset": 2104,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2178",
+  "offset": 2178,
+  "jp": "これ、本当にプレゼントのつもりか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2252",
+  "offset": 2252,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2326",
+  "offset": 2326,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2482",
+  "offset": 2482,
+  "jp": "ありがとう、大事にするね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2556",
+  "offset": 2556,
+  "jp": "ありがとうございます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2630",
+  "offset": 2630,
+  "jp": "ありがとよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2704",
+  "offset": 2704,
+  "jp": "あら、綺麗な金貨ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2778",
+  "offset": 2778,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2852",
+  "offset": 2852,
+  "jp": "ありがと～！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@2926",
+  "offset": 2926,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3000",
+  "offset": 3000,
+  "jp": "ダンナが知ったらやきもち焼きそうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3074",
+  "offset": 3074,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3148",
+  "offset": 3148,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3304",
+  "offset": 3304,
+  "jp": "ありがと。$nたまにはゆっくり本でも読みたいわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3378",
+  "offset": 3378,
+  "jp": "おもしろそうですね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3452",
+  "offset": 3452,
+  "jp": "本なんか頭痛がするだけだぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3526",
+  "offset": 3526,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3600",
+  "offset": 3600,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3674",
+  "offset": 3674,
+  "jp": "本は研究にとても役に立つんだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3748",
+  "offset": 3748,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3822",
+  "offset": 3822,
+  "jp": "何これ？　つまんなさそうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3896",
+  "offset": 3896,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@3970",
+  "offset": 3970,
+  "jp": "ありがとう。うれしいわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4126",
+  "offset": 4126,
+  "jp": "ちょっと苦手かも…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4200",
+  "offset": 4200,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4274",
+  "offset": 4274,
+  "jp": "おぉ！　ちょうど腹が減ってたとこだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4348",
+  "offset": 4348,
+  "jp": "えっ…いまは食欲が…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4422",
+  "offset": 4422,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4496",
+  "offset": 4496,
+  "jp": "おいしそうだな～じゅる～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4570",
+  "offset": 4570,
+  "jp": "ごめん、ちょっと口に合わないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4644",
+  "offset": 4644,
+  "jp": "わぁ、何これ？　食べてもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4718",
+  "offset": 4718,
+  "jp": "口の中でとろけるようだ。天上の味だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4792",
+  "offset": 4792,
+  "jp": "おいしいわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@4948",
+  "offset": 4948,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5022",
+  "offset": 5022,
+  "jp": "ありがとうございます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5096",
+  "offset": 5096,
+  "jp": "ありがとよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5170",
+  "offset": 5170,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5244",
+  "offset": 5244,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5318",
+  "offset": 5318,
+  "jp": "ありがと～！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5392",
+  "offset": 5392,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5466",
+  "offset": 5466,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5540",
+  "offset": 5540,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5614",
+  "offset": 5614,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5770",
+  "offset": 5770,
+  "jp": "本当にありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5844",
+  "offset": 5844,
+  "jp": "ありがとうございます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5918",
+  "offset": 5918,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@5992",
+  "offset": 5992,
+  "jp": "使えそうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6066",
+  "offset": 6066,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6140",
+  "offset": 6140,
+  "jp": "くれるならさ、もらっておくけど。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6214",
+  "offset": 6214,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6288",
+  "offset": 6288,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6362",
+  "offset": 6362,
+  "jp": "ふむ……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6436",
+  "offset": 6436,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6592",
+  "offset": 6592,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6666",
+  "offset": 6666,
+  "jp": "…遠慮します。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6740",
+  "offset": 6740,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6814",
+  "offset": 6814,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6888",
+  "offset": 6888,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@6962",
+  "offset": 6962,
+  "jp": "ありがと～！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7036",
+  "offset": 7036,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7110",
+  "offset": 7110,
+  "jp": "読ませてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7184",
+  "offset": 7184,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7258",
+  "offset": 7258,
+  "jp": "読んでみるね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7414",
+  "offset": 7414,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7488",
+  "offset": 7488,
+  "jp": "気に入りました。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7562",
+  "offset": 7562,
+  "jp": "ありがとよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7636",
+  "offset": 7636,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7710",
+  "offset": 7710,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7784",
+  "offset": 7784,
+  "jp": "いやー、俺が欲しかったものなんだ。$n目ざといなぁ～お前さんは。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7858",
+  "offset": 7858,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@7932",
+  "offset": 7932,
+  "jp": "サンキュー、サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8006",
+  "offset": 8006,
+  "jp": "こんなものまでくれるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8236",
+  "offset": 8236,
+  "jp": "ううん…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8310",
+  "offset": 8310,
+  "jp": "これはちょっと…すみません。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8384",
+  "offset": 8384,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8458",
+  "offset": 8458,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8532",
+  "offset": 8532,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8606",
+  "offset": 8606,
+  "jp": "くれるならさ、もらっておくけど。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8680",
+  "offset": 8680,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8754",
+  "offset": 8754,
+  "jp": "サンキュー、サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8828",
+  "offset": 8828,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@8902",
+  "offset": 8902,
+  "jp": "こういうのはくれなくても…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9058",
+  "offset": 9058,
+  "jp": "どこかに飾っておかなくちゃ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9132",
+  "offset": 9132,
+  "jp": "これはちょっと…すみません。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9206",
+  "offset": 9206,
+  "jp": "サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9280",
+  "offset": 9280,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9354",
+  "offset": 9354,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9428",
+  "offset": 9428,
+  "jp": "いやー、俺が欲しかったものなんだ。$n目ざといなぁ～お前さんは。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9502",
+  "offset": 9502,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9576",
+  "offset": 9576,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9650",
+  "offset": 9650,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9724",
+  "offset": 9724,
+  "jp": "大事にするね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9880",
+  "offset": 9880,
+  "jp": "ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@9954",
+  "offset": 9954,
+  "jp": "気に入りました。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10028",
+  "offset": 10028,
+  "jp": "ありがとよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10102",
+  "offset": 10102,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10176",
+  "offset": 10176,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10250",
+  "offset": 10250,
+  "jp": "くれるならさ、もらっておくけど。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10324",
+  "offset": 10324,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10398",
+  "offset": 10398,
+  "jp": "サンキュー、サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10472",
+  "offset": 10472,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10546",
+  "offset": 10546,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10702",
+  "offset": 10702,
+  "jp": "ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10776",
+  "offset": 10776,
+  "jp": "気に入りました。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10850",
+  "offset": 10850,
+  "jp": "これは、使えそうだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10924",
+  "offset": 10924,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@10998",
+  "offset": 10998,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11072",
+  "offset": 11072,
+  "jp": "いろいろ助かりそうだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11146",
+  "offset": 11146,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11220",
+  "offset": 11220,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11294",
+  "offset": 11294,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11524",
+  "offset": 11524,
+  "jp": "ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11598",
+  "offset": 11598,
+  "jp": "これはちょっと…すみません。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11672",
+  "offset": 11672,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11746",
+  "offset": 11746,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11820",
+  "offset": 11820,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11894",
+  "offset": 11894,
+  "jp": "くれるならさ、もらっておくけど。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@11968",
+  "offset": 11968,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12042",
+  "offset": 12042,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12116",
+  "offset": 12116,
+  "jp": "ふむ……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12346",
+  "offset": 12346,
+  "jp": "おいしそう！　これ大好きなの！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12420",
+  "offset": 12420,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12494",
+  "offset": 12494,
+  "jp": "ふむ、いいにおいだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12568",
+  "offset": 12568,
+  "jp": "私が好きなもの、どうしてわかったの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12642",
+  "offset": 12642,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12716",
+  "offset": 12716,
+  "jp": "おいしそうだな～じゅる～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12790",
+  "offset": 12790,
+  "jp": "おいしそう、いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12864",
+  "offset": 12864,
+  "jp": "わぁ、何これ？　食べてもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@12938",
+  "offset": 12938,
+  "jp": "これうまいな。最高だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13012",
+  "offset": 13012,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13168",
+  "offset": 13168,
+  "jp": "すごく綺麗…$n本当にもらっちゃっていいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13242",
+  "offset": 13242,
+  "jp": "あの…これは自分にはあまり役に立たないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13316",
+  "offset": 13316,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13390",
+  "offset": 13390,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13464",
+  "offset": 13464,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13538",
+  "offset": 13538,
+  "jp": "いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13612",
+  "offset": 13612,
+  "jp": "ふふ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13686",
+  "offset": 13686,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13760",
+  "offset": 13760,
+  "jp": "気持ちはありがたいが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13834",
+  "offset": 13834,
+  "jp": "本当にもらっていいの？　うれしい。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@13990",
+  "offset": 13990,
+  "jp": "すごく綺麗…$n本当にもらっちゃっていいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14064",
+  "offset": 14064,
+  "jp": "あの…これは自分にはあまり役に立たないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14138",
+  "offset": 14138,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14212",
+  "offset": 14212,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14286",
+  "offset": 14286,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14360",
+  "offset": 14360,
+  "jp": "いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14434",
+  "offset": 14434,
+  "jp": "ふふ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14508",
+  "offset": 14508,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14582",
+  "offset": 14582,
+  "jp": "気持ちはありがたいが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14656",
+  "offset": 14656,
+  "jp": "大事にするね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14812",
+  "offset": 14812,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14886",
+  "offset": 14886,
+  "jp": "あの…これは自分にはあまり役に立たないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@14960",
+  "offset": 14960,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15034",
+  "offset": 15034,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15108",
+  "offset": 15108,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15182",
+  "offset": 15182,
+  "jp": "ははっ、これっておもちゃじゃないか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15256",
+  "offset": 15256,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15330",
+  "offset": 15330,
+  "jp": "あのさ、これをくれる理由って何？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15404",
+  "offset": 15404,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15478",
+  "offset": 15478,
+  "jp": "わたしをからかってるの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15634",
+  "offset": 15634,
+  "jp": "おいしそう！　これ大好きなの！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15708",
+  "offset": 15708,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15782",
+  "offset": 15782,
+  "jp": "ふむ、いいにおいだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15856",
+  "offset": 15856,
+  "jp": "私が好きなもの、どうしてわかったの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@15930",
+  "offset": 15930,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16004",
+  "offset": 16004,
+  "jp": "おいしそうだな～じゅる～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16078",
+  "offset": 16078,
+  "jp": "おいしそう、いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16152",
+  "offset": 16152,
+  "jp": "わぁ、何これ？　食べてもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16226",
+  "offset": 16226,
+  "jp": "これうまいな。最高だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16300",
+  "offset": 16300,
+  "jp": "いいにおい。$nイフェリア料理は食べたことないの。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16456",
+  "offset": 16456,
+  "jp": "いただきま～す。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16530",
+  "offset": 16530,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16604",
+  "offset": 16604,
+  "jp": "ふむ、いいにおいだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16678",
+  "offset": 16678,
+  "jp": "私が好きなもの、どうしてわかったの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16752",
+  "offset": 16752,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16826",
+  "offset": 16826,
+  "jp": "おいしそうだな～じゅる～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16900",
+  "offset": 16900,
+  "jp": "おいしそう、いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@16974",
+  "offset": 16974,
+  "jp": "わぁ、何これ？　食べてもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17048",
+  "offset": 17048,
+  "jp": "これうまいな。最高だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17122",
+  "offset": 17122,
+  "jp": "ごめん、食べられない…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17278",
+  "offset": 17278,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17352",
+  "offset": 17352,
+  "jp": "うーん、微妙だけど、いただいときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17426",
+  "offset": 17426,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17500",
+  "offset": 17500,
+  "jp": "綺麗なグラスね。$nもらってもいいのかしら？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17574",
+  "offset": 17574,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17648",
+  "offset": 17648,
+  "jp": "いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17722",
+  "offset": 17722,
+  "jp": "いいじゃない。頂いとくわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17796",
+  "offset": 17796,
+  "jp": "あのさ、これをくれる理由って何？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17870",
+  "offset": 17870,
+  "jp": "ふむ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@17944",
+  "offset": 17944,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18100",
+  "offset": 18100,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18174",
+  "offset": 18174,
+  "jp": "あの…これは自分にはあまり役に立たないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18248",
+  "offset": 18248,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18322",
+  "offset": 18322,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18396",
+  "offset": 18396,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18470",
+  "offset": 18470,
+  "jp": "いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18544",
+  "offset": 18544,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18618",
+  "offset": 18618,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18692",
+  "offset": 18692,
+  "jp": "気持ちはありがたいが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18766",
+  "offset": 18766,
+  "jp": "あ、ありがとう…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18922",
+  "offset": 18922,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@18996",
+  "offset": 18996,
+  "jp": "あの…これは自分にはあまり役に立たないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19070",
+  "offset": 19070,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19144",
+  "offset": 19144,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19218",
+  "offset": 19218,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19292",
+  "offset": 19292,
+  "jp": "いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19366",
+  "offset": 19366,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19440",
+  "offset": 19440,
+  "jp": "あたしサファイアって嫌いなの。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19514",
+  "offset": 19514,
+  "jp": "気持ちはありがたいが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19588",
+  "offset": 19588,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19744",
+  "offset": 19744,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19818",
+  "offset": 19818,
+  "jp": "これはちょっと…すみません。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19892",
+  "offset": 19892,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@19966",
+  "offset": 19966,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20040",
+  "offset": 20040,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20114",
+  "offset": 20114,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20188",
+  "offset": 20188,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20262",
+  "offset": 20262,
+  "jp": "あのさ、これをくれる理由って何？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20336",
+  "offset": 20336,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20410",
+  "offset": 20410,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20566",
+  "offset": 20566,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20640",
+  "offset": 20640,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20714",
+  "offset": 20714,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20788",
+  "offset": 20788,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20862",
+  "offset": 20862,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@20936",
+  "offset": 20936,
+  "jp": "いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21010",
+  "offset": 21010,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21084",
+  "offset": 21084,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21158",
+  "offset": 21158,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21232",
+  "offset": 21232,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21388",
+  "offset": 21388,
+  "jp": "本当にもらっていいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21462",
+  "offset": 21462,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21536",
+  "offset": 21536,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21610",
+  "offset": 21610,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21684",
+  "offset": 21684,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21758",
+  "offset": 21758,
+  "jp": "うおお！　すげー気に入った！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21832",
+  "offset": 21832,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21906",
+  "offset": 21906,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@21980",
+  "offset": 21980,
+  "jp": "気持ちはありがたいが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22054",
+  "offset": 22054,
+  "jp": "大事にするね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22210",
+  "offset": 22210,
+  "jp": "本当にもらっていいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22284",
+  "offset": 22284,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22358",
+  "offset": 22358,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22432",
+  "offset": 22432,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22506",
+  "offset": 22506,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22580",
+  "offset": 22580,
+  "jp": "いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22654",
+  "offset": 22654,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22728",
+  "offset": 22728,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22802",
+  "offset": 22802,
+  "jp": "気持ちはありがたいが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@22876",
+  "offset": 22876,
+  "jp": "カリンツがこんなものをくれるなんて…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23032",
+  "offset": 23032,
+  "jp": "あはっ、かわいい！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23106",
+  "offset": 23106,
+  "jp": "不思議ですね～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23180",
+  "offset": 23180,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23254",
+  "offset": 23254,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23328",
+  "offset": 23328,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23402",
+  "offset": 23402,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23476",
+  "offset": 23476,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23550",
+  "offset": 23550,
+  "jp": "あのさ、これをくれる理由って何？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23624",
+  "offset": 23624,
+  "jp": "いいじゃないか、うん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23698",
+  "offset": 23698,
+  "jp": "可愛い。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23854",
+  "offset": 23854,
+  "jp": "へぇ、何これ？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@23928",
+  "offset": 23928,
+  "jp": "不思議ですね～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24002",
+  "offset": 24002,
+  "jp": "ガキのもんをどうしろと？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24076",
+  "offset": 24076,
+  "jp": "いま、私をからかってるのかしら？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24150",
+  "offset": 24150,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24224",
+  "offset": 24224,
+  "jp": "誰に使おうかな～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24298",
+  "offset": 24298,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24372",
+  "offset": 24372,
+  "jp": "ははは、何これ？　面白いじゃない。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24446",
+  "offset": 24446,
+  "jp": "ふふ、昔を思い出すな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24520",
+  "offset": 24520,
+  "jp": "ひどい！　$nこんなものをくれるなんて！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24676",
+  "offset": 24676,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24750",
+  "offset": 24750,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24824",
+  "offset": 24824,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24898",
+  "offset": 24898,
+  "jp": "かわいい。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@24972",
+  "offset": 24972,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25046",
+  "offset": 25046,
+  "jp": "くれるならもらっておくが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25120",
+  "offset": 25120,
+  "jp": "いいじゃない。頂いとくわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25194",
+  "offset": 25194,
+  "jp": "まあ、たまにはこういうのもいいかな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25268",
+  "offset": 25268,
+  "jp": "ふむ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25342",
+  "offset": 25342,
+  "jp": "可愛い。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25498",
+  "offset": 25498,
+  "jp": "ちょっと苦手かも…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25572",
+  "offset": 25572,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25646",
+  "offset": 25646,
+  "jp": "ふむ、いいにおいだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25720",
+  "offset": 25720,
+  "jp": "私が好きなもの、どうしてわかったの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25794",
+  "offset": 25794,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25868",
+  "offset": 25868,
+  "jp": "くはっ…それだけは勘弁…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@25942",
+  "offset": 25942,
+  "jp": "おいしそう、いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26016",
+  "offset": 26016,
+  "jp": "ホントおいしそうだわー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26090",
+  "offset": 26090,
+  "jp": "これうまいな。最高だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26164",
+  "offset": 26164,
+  "jp": "ごめん、食べれない…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26320",
+  "offset": 26320,
+  "jp": "いただきま～す。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26394",
+  "offset": 26394,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26468",
+  "offset": 26468,
+  "jp": "ふむ、いいにおいだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26542",
+  "offset": 26542,
+  "jp": "私が好きなもの、どうしてわかったの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26616",
+  "offset": 26616,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26690",
+  "offset": 26690,
+  "jp": "くはっ…それだけは勘弁…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26764",
+  "offset": 26764,
+  "jp": "おいしそう、いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26838",
+  "offset": 26838,
+  "jp": "ホントおいしそうだわー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26912",
+  "offset": 26912,
+  "jp": "これうまいな。最高だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@26986",
+  "offset": 26986,
+  "jp": "おいしいわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27142",
+  "offset": 27142,
+  "jp": "わたしにはあまり似合わないかも…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27216",
+  "offset": 27216,
+  "jp": "こんなものを頂けるなんて、嬉しいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27290",
+  "offset": 27290,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27364",
+  "offset": 27364,
+  "jp": "すごいじゃない。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27438",
+  "offset": 27438,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27512",
+  "offset": 27512,
+  "jp": "うおお！　すげー気に入った！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27586",
+  "offset": 27586,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27660",
+  "offset": 27660,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27734",
+  "offset": 27734,
+  "jp": "気持ちはありがたいが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27808",
+  "offset": 27808,
+  "jp": "ありがとう…カリンツ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@27964",
+  "offset": 27964,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28038",
+  "offset": 28038,
+  "jp": "気に入りました。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28112",
+  "offset": 28112,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28186",
+  "offset": 28186,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28260",
+  "offset": 28260,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28334",
+  "offset": 28334,
+  "jp": "いやー、俺が欲しかったものなんだ。$n目ざといなぁ～お前さんは。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28408",
+  "offset": 28408,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28482",
+  "offset": 28482,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28556",
+  "offset": 28556,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28630",
+  "offset": 28630,
+  "jp": "…ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28786",
+  "offset": 28786,
+  "jp": "ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28860",
+  "offset": 28860,
+  "jp": "気に入りました。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@28934",
+  "offset": 28934,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29008",
+  "offset": 29008,
+  "jp": "使えそうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29082",
+  "offset": 29082,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29156",
+  "offset": 29156,
+  "jp": "いやー、俺が欲しかったものなんだ。$n目ざといなぁ～お前さんは。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29230",
+  "offset": 29230,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29304",
+  "offset": 29304,
+  "jp": "何じゃこれ？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29378",
+  "offset": 29378,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29452",
+  "offset": 29452,
+  "jp": "使わせてもらうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29608",
+  "offset": 29608,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29682",
+  "offset": 29682,
+  "jp": "これはちょっと…すみません。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29756",
+  "offset": 29756,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29830",
+  "offset": 29830,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29904",
+  "offset": 29904,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@29978",
+  "offset": 29978,
+  "jp": "くれるならもらっておくが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30052",
+  "offset": 30052,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30126",
+  "offset": 30126,
+  "jp": "何じゃこれ？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30200",
+  "offset": 30200,
+  "jp": "ふむ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30274",
+  "offset": 30274,
+  "jp": "使わせてもらうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30430",
+  "offset": 30430,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30504",
+  "offset": 30504,
+  "jp": "ありがとうございます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30578",
+  "offset": 30578,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30652",
+  "offset": 30652,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30726",
+  "offset": 30726,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30800",
+  "offset": 30800,
+  "jp": "おお、これこそ選ばれし者のために存在するもの！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30874",
+  "offset": 30874,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@30948",
+  "offset": 30948,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31022",
+  "offset": 31022,
+  "jp": "ふむ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31096",
+  "offset": 31096,
+  "jp": "ありがとう…カリンツ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31252",
+  "offset": 31252,
+  "jp": "すごく綺麗…$n本当にもらっちゃっていいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31326",
+  "offset": 31326,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31400",
+  "offset": 31400,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31474",
+  "offset": 31474,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31548",
+  "offset": 31548,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31622",
+  "offset": 31622,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31696",
+  "offset": 31696,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31770",
+  "offset": 31770,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31844",
+  "offset": 31844,
+  "jp": "いいじゃないか、うん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@31918",
+  "offset": 31918,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32074",
+  "offset": 32074,
+  "jp": "ありがとう、大事にするね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32148",
+  "offset": 32148,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32222",
+  "offset": 32222,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32296",
+  "offset": 32296,
+  "jp": "あら、いいわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32370",
+  "offset": 32370,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32444",
+  "offset": 32444,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32518",
+  "offset": 32518,
+  "jp": "いいじゃない。頂いとくわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32592",
+  "offset": 32592,
+  "jp": "あのさ、これをくれる理由って何？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32666",
+  "offset": 32666,
+  "jp": "ふむ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32740",
+  "offset": 32740,
+  "jp": "可愛い。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32896",
+  "offset": 32896,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@32970",
+  "offset": 32970,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33044",
+  "offset": 33044,
+  "jp": "サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33118",
+  "offset": 33118,
+  "jp": "高価な革で出来ているわね。$n悪くないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33192",
+  "offset": 33192,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33266",
+  "offset": 33266,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33340",
+  "offset": 33340,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33414",
+  "offset": 33414,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33488",
+  "offset": 33488,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33562",
+  "offset": 33562,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33718",
+  "offset": 33718,
+  "jp": "固いのってちょっと苦手かも…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33792",
+  "offset": 33792,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33866",
+  "offset": 33866,
+  "jp": "ふむ、いいにおいだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@33940",
+  "offset": 33940,
+  "jp": "えっと…今は食欲が…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34014",
+  "offset": 34014,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34088",
+  "offset": 34088,
+  "jp": "おいしそうだな～じゅる～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34162",
+  "offset": 34162,
+  "jp": "ごめん、ちょっと口に合わないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34236",
+  "offset": 34236,
+  "jp": "わぁ、何これ？　食べてもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34310",
+  "offset": 34310,
+  "jp": "これうまいな。最高だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34384",
+  "offset": 34384,
+  "jp": "ごめん、食べれない…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34540",
+  "offset": 34540,
+  "jp": "これ面白そうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34614",
+  "offset": 34614,
+  "jp": "自分は…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34688",
+  "offset": 34688,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34762",
+  "offset": 34762,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34836",
+  "offset": 34836,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34910",
+  "offset": 34910,
+  "jp": "本は研究にとても役に立つんだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@34984",
+  "offset": 34984,
+  "jp": "これ、有名な本なのよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35058",
+  "offset": 35058,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35132",
+  "offset": 35132,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35206",
+  "offset": 35206,
+  "jp": "あなたなら、読むのかしら？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35362",
+  "offset": 35362,
+  "jp": "これ面白そうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35436",
+  "offset": 35436,
+  "jp": "自分は…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35510",
+  "offset": 35510,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35584",
+  "offset": 35584,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35658",
+  "offset": 35658,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35732",
+  "offset": 35732,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35806",
+  "offset": 35806,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35880",
+  "offset": 35880,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@35954",
+  "offset": 35954,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36028",
+  "offset": 36028,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36184",
+  "offset": 36184,
+  "jp": "ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36258",
+  "offset": 36258,
+  "jp": "こういうの、苦手なんで…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36332",
+  "offset": 36332,
+  "jp": "犬にでもくれてやってくれ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36406",
+  "offset": 36406,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36480",
+  "offset": 36480,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36554",
+  "offset": 36554,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36628",
+  "offset": 36628,
+  "jp": "あまり…。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36702",
+  "offset": 36702,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36776",
+  "offset": 36776,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@36850",
+  "offset": 36850,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37006",
+  "offset": 37006,
+  "jp": "これ何？　よくわからない…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37080",
+  "offset": 37080,
+  "jp": "遠慮します。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37154",
+  "offset": 37154,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37228",
+  "offset": 37228,
+  "jp": "これは私がもらうもんじゃないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37302",
+  "offset": 37302,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37376",
+  "offset": 37376,
+  "jp": "おお、これこそ選ばれし者のために存在するもの！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37450",
+  "offset": 37450,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37524",
+  "offset": 37524,
+  "jp": "何じゃこれ？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37598",
+  "offset": 37598,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37672",
+  "offset": 37672,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37828",
+  "offset": 37828,
+  "jp": "これ何？　よくわからない…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37902",
+  "offset": 37902,
+  "jp": "遠慮します。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@37976",
+  "offset": 37976,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38050",
+  "offset": 38050,
+  "jp": "これは私がもらうもんじゃないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38124",
+  "offset": 38124,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38198",
+  "offset": 38198,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38272",
+  "offset": 38272,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38346",
+  "offset": 38346,
+  "jp": "何じゃこれ？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38420",
+  "offset": 38420,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38494",
+  "offset": 38494,
+  "jp": "使わせてもらうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38650",
+  "offset": 38650,
+  "jp": "これ何？　よくわからない…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38724",
+  "offset": 38724,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38798",
+  "offset": 38798,
+  "jp": "使えそうだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38872",
+  "offset": 38872,
+  "jp": "これは私がもらうもんじゃないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@38946",
+  "offset": 38946,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39020",
+  "offset": 39020,
+  "jp": "おお、これこそ選ばれし者のために存在するもの！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39094",
+  "offset": 39094,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39168",
+  "offset": 39168,
+  "jp": "何じゃこれ？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39242",
+  "offset": 39242,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39316",
+  "offset": 39316,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39472",
+  "offset": 39472,
+  "jp": "これ何？　よくわからない…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39546",
+  "offset": 39546,
+  "jp": "自分は子供じゃないですよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39620",
+  "offset": 39620,
+  "jp": "ガキのもんをどうしろと？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39694",
+  "offset": 39694,
+  "jp": "これは私がもらうもんじゃないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39768",
+  "offset": 39768,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39842",
+  "offset": 39842,
+  "jp": "誰に使おうかな～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39916",
+  "offset": 39916,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@39990",
+  "offset": 39990,
+  "jp": "何じゃこれ？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40064",
+  "offset": 40064,
+  "jp": "ふむ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40138",
+  "offset": 40138,
+  "jp": "ひどい！　$nこんなものをくれるなんて！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40294",
+  "offset": 40294,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40368",
+  "offset": 40368,
+  "jp": "あの…これは自分にはあまり役に立たないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40442",
+  "offset": 40442,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40516",
+  "offset": 40516,
+  "jp": "これはちょっといらないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40590",
+  "offset": 40590,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40664",
+  "offset": 40664,
+  "jp": "うおお！　すげー気に入った！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40738",
+  "offset": 40738,
+  "jp": "ふふ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40812",
+  "offset": 40812,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40886",
+  "offset": 40886,
+  "jp": "気持ちはありがたいが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@40960",
+  "offset": 40960,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41116",
+  "offset": 41116,
+  "jp": "あはっ、おもしろそう！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41190",
+  "offset": 41190,
+  "jp": "不思議ですね～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41264",
+  "offset": 41264,
+  "jp": "ガキのもんをどうしろと？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41338",
+  "offset": 41338,
+  "jp": "いま、私をからかってるのかしら？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41412",
+  "offset": 41412,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41486",
+  "offset": 41486,
+  "jp": "誰に使おうかな～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41560",
+  "offset": 41560,
+  "jp": "私をからかいたいなら、$nやめといた方がいいわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41634",
+  "offset": 41634,
+  "jp": "ははは、何これ？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41708",
+  "offset": 41708,
+  "jp": "おいおい、こりゃひどすぎないか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41782",
+  "offset": 41782,
+  "jp": "可愛い。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@41938",
+  "offset": 41938,
+  "jp": "ううん…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42012",
+  "offset": 42012,
+  "jp": "ありがとうございます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42086",
+  "offset": 42086,
+  "jp": "サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42160",
+  "offset": 42160,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42234",
+  "offset": 42234,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42308",
+  "offset": 42308,
+  "jp": "くれるならもらっておくが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42382",
+  "offset": 42382,
+  "jp": "いいじゃない。頂いとくわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42456",
+  "offset": 42456,
+  "jp": "サンキュー、サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42530",
+  "offset": 42530,
+  "jp": "ふむ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42604",
+  "offset": 42604,
+  "jp": "使わせてもらうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42760",
+  "offset": 42760,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42834",
+  "offset": 42834,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42908",
+  "offset": 42908,
+  "jp": "サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@42982",
+  "offset": 42982,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43056",
+  "offset": 43056,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43130",
+  "offset": 43130,
+  "jp": "くれるならもらっておくが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43204",
+  "offset": 43204,
+  "jp": "いいじゃない。頂いとくわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43278",
+  "offset": 43278,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43352",
+  "offset": 43352,
+  "jp": "ふむ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43426",
+  "offset": 43426,
+  "jp": "大事にするね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43582",
+  "offset": 43582,
+  "jp": "わたしにはあまり似合わないかも…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43656",
+  "offset": 43656,
+  "jp": "あの…これは自分にはあまり役に立たないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43730",
+  "offset": 43730,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43804",
+  "offset": 43804,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43878",
+  "offset": 43878,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@43952",
+  "offset": 43952,
+  "jp": "いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44026",
+  "offset": 44026,
+  "jp": "ふふ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44100",
+  "offset": 44100,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44174",
+  "offset": 44174,
+  "jp": "ふむ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44248",
+  "offset": 44248,
+  "jp": "ありがとう…カリンツ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44404",
+  "offset": 44404,
+  "jp": "ううん…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44478",
+  "offset": 44478,
+  "jp": "これはちょっと…すみません。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44552",
+  "offset": 44552,
+  "jp": "サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44626",
+  "offset": 44626,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44700",
+  "offset": 44700,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44774",
+  "offset": 44774,
+  "jp": "くれるならもらっておくが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44848",
+  "offset": 44848,
+  "jp": "ふふ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44922",
+  "offset": 44922,
+  "jp": "サンキュー、サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@44996",
+  "offset": 44996,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45070",
+  "offset": 45070,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45226",
+  "offset": 45226,
+  "jp": "わたしにはよくわかんないや…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45300",
+  "offset": 45300,
+  "jp": "へ～面白そうですね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45374",
+  "offset": 45374,
+  "jp": "なんだ。$nこれは山羊にでも食べさせればいいのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45448",
+  "offset": 45448,
+  "jp": "なんだかこそばゆい手紙ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45522",
+  "offset": 45522,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45596",
+  "offset": 45596,
+  "jp": "うおお！　こ、これは…$nああ、若き日の思い出がよみがえる～！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45670",
+  "offset": 45670,
+  "jp": "…興味ないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45744",
+  "offset": 45744,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45818",
+  "offset": 45818,
+  "jp": "ふふ、昔を思い出すな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@45892",
+  "offset": 45892,
+  "jp": "わたしを馬鹿にしてるの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46048",
+  "offset": 46048,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46122",
+  "offset": 46122,
+  "jp": "自分は…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46196",
+  "offset": 46196,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46270",
+  "offset": 46270,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46344",
+  "offset": 46344,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46418",
+  "offset": 46418,
+  "jp": "うむ、これも読んでみないとな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46492",
+  "offset": 46492,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46566",
+  "offset": 46566,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46640",
+  "offset": 46640,
+  "jp": "本か…たまには読むのもいいかもな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46714",
+  "offset": 46714,
+  "jp": "読んでみるね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46870",
+  "offset": 46870,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@46944",
+  "offset": 46944,
+  "jp": "自分は…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47018",
+  "offset": 47018,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47092",
+  "offset": 47092,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47166",
+  "offset": 47166,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47240",
+  "offset": 47240,
+  "jp": "うむ、これも読んでみないとな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47314",
+  "offset": 47314,
+  "jp": "これ、有名な本なのよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47388",
+  "offset": 47388,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47462",
+  "offset": 47462,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47536",
+  "offset": 47536,
+  "jp": "読んでみるね。面白そうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47692",
+  "offset": 47692,
+  "jp": "いただきま～す。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47766",
+  "offset": 47766,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47840",
+  "offset": 47840,
+  "jp": "ちょうど腹が減ってたとこだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47914",
+  "offset": 47914,
+  "jp": "私が好きなもの、どうしてわかったの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@47988",
+  "offset": 47988,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48062",
+  "offset": 48062,
+  "jp": "おいしそうだな～じゅる～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48136",
+  "offset": 48136,
+  "jp": "いいにおいだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48210",
+  "offset": 48210,
+  "jp": "う…ごめん、これはちょっと苦手なの。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48284",
+  "offset": 48284,
+  "jp": "口の中でとろけるようだ。天上の味だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48358",
+  "offset": 48358,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48514",
+  "offset": 48514,
+  "jp": "あ…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48588",
+  "offset": 48588,
+  "jp": "面白そうですね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48662",
+  "offset": 48662,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48736",
+  "offset": 48736,
+  "jp": "久しぶりに読書でもしようかしら。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48810",
+  "offset": 48810,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48884",
+  "offset": 48884,
+  "jp": "本は研究にとても役に立つんだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@48958",
+  "offset": 48958,
+  "jp": "これ、有名な本なのよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49032",
+  "offset": 49032,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49106",
+  "offset": 49106,
+  "jp": "本か…たまには読むのもいいかもな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49180",
+  "offset": 49180,
+  "jp": "読んでみるね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49336",
+  "offset": 49336,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49410",
+  "offset": 49410,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49484",
+  "offset": 49484,
+  "jp": "サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49558",
+  "offset": 49558,
+  "jp": "どこに使おうかな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49632",
+  "offset": 49632,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49706",
+  "offset": 49706,
+  "jp": "おお、これこそ選ばれし者のために存在するもの！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49780",
+  "offset": 49780,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49854",
+  "offset": 49854,
+  "jp": "気に入ったわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@49928",
+  "offset": 49928,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50002",
+  "offset": 50002,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50158",
+  "offset": 50158,
+  "jp": "あ…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50232",
+  "offset": 50232,
+  "jp": "自分は…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50306",
+  "offset": 50306,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50380",
+  "offset": 50380,
+  "jp": "こういう本は、私の趣味じゃないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50454",
+  "offset": 50454,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50528",
+  "offset": 50528,
+  "jp": "おいおい、こんな本を読むのは時間の無駄だよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50602",
+  "offset": 50602,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50676",
+  "offset": 50676,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50750",
+  "offset": 50750,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50824",
+  "offset": 50824,
+  "jp": "読んでみるね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@50980",
+  "offset": 50980,
+  "jp": "いただきま～す。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51054",
+  "offset": 51054,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51128",
+  "offset": 51128,
+  "jp": "ちょうど腹が減ってたとこだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51202",
+  "offset": 51202,
+  "jp": "えっと…今は食欲が…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51276",
+  "offset": 51276,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51350",
+  "offset": 51350,
+  "jp": "おいしそうだな～じゅる～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51424",
+  "offset": 51424,
+  "jp": "いいにおいだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51498",
+  "offset": 51498,
+  "jp": "わぁ、何これ？　食べてもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51572",
+  "offset": 51572,
+  "jp": "口の中でとろけるようだ。天上の味だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51646",
+  "offset": 51646,
+  "jp": "おいしいわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51802",
+  "offset": 51802,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51876",
+  "offset": 51876,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@51950",
+  "offset": 51950,
+  "jp": "使えそうだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52024",
+  "offset": 52024,
+  "jp": "ふふ、ありがと。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52098",
+  "offset": 52098,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52172",
+  "offset": 52172,
+  "jp": "いろいろ助かりそうだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52246",
+  "offset": 52246,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52320",
+  "offset": 52320,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52394",
+  "offset": 52394,
+  "jp": "ふむ……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52468",
+  "offset": 52468,
+  "jp": "使わせてもらうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52624",
+  "offset": 52624,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52698",
+  "offset": 52698,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52772",
+  "offset": 52772,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52846",
+  "offset": 52846,
+  "jp": "使えそうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52920",
+  "offset": 52920,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@52994",
+  "offset": 52994,
+  "jp": "いろいろ助かりそうだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53068",
+  "offset": 53068,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53142",
+  "offset": 53142,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53216",
+  "offset": 53216,
+  "jp": "ふむ……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53290",
+  "offset": 53290,
+  "jp": "ありがとう…カリンツ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53446",
+  "offset": 53446,
+  "jp": "あ…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53520",
+  "offset": 53520,
+  "jp": "本かあ…読んでみますね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53594",
+  "offset": 53594,
+  "jp": "読み甲斐のありそうな本だな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53668",
+  "offset": 53668,
+  "jp": "こういう本は、私の趣味じゃないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53742",
+  "offset": 53742,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53816",
+  "offset": 53816,
+  "jp": "うむ、これも読んでみないとな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53890",
+  "offset": 53890,
+  "jp": "これ、有名な本なのよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@53964",
+  "offset": 53964,
+  "jp": "本かぁ…あまり読まないけど、これは面白そうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54038",
+  "offset": 54038,
+  "jp": "本か…たまには読むのもいいかもな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54112",
+  "offset": 54112,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54268",
+  "offset": 54268,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54342",
+  "offset": 54342,
+  "jp": "ありがとうございます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54416",
+  "offset": 54416,
+  "jp": "サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54490",
+  "offset": 54490,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54564",
+  "offset": 54564,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54638",
+  "offset": 54638,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54712",
+  "offset": 54712,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54786",
+  "offset": 54786,
+  "jp": "ありがとう。結構見る目があるのね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54860",
+  "offset": 54860,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@54934",
+  "offset": 54934,
+  "jp": "ありがとう…カリンツ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55090",
+  "offset": 55090,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55164",
+  "offset": 55164,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55238",
+  "offset": 55238,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55312",
+  "offset": 55312,
+  "jp": "使えそうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55386",
+  "offset": 55386,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55460",
+  "offset": 55460,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55534",
+  "offset": 55534,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55608",
+  "offset": 55608,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55682",
+  "offset": 55682,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55756",
+  "offset": 55756,
+  "jp": "使わせてもらうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55912",
+  "offset": 55912,
+  "jp": "あ…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@55986",
+  "offset": 55986,
+  "jp": "本かあ…読んでみますね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56060",
+  "offset": 56060,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56134",
+  "offset": 56134,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56208",
+  "offset": 56208,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56282",
+  "offset": 56282,
+  "jp": "おいおい、こんな本を読むのは時間の無駄だよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56356",
+  "offset": 56356,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56430",
+  "offset": 56430,
+  "jp": "読ませてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56504",
+  "offset": 56504,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56578",
+  "offset": 56578,
+  "jp": "あなたなら、読むのかしら？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56734",
+  "offset": 56734,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56808",
+  "offset": 56808,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56882",
+  "offset": 56882,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@56956",
+  "offset": 56956,
+  "jp": "使えそうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57030",
+  "offset": 57030,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57104",
+  "offset": 57104,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57178",
+  "offset": 57178,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57252",
+  "offset": 57252,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57326",
+  "offset": 57326,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57400",
+  "offset": 57400,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57556",
+  "offset": 57556,
+  "jp": "これ面白そうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57630",
+  "offset": 57630,
+  "jp": "本かあ…読んでみますね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57704",
+  "offset": 57704,
+  "jp": "面白そうだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57778",
+  "offset": 57778,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57852",
+  "offset": 57852,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@57926",
+  "offset": 57926,
+  "jp": "本は研究にとても役に立つんだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58000",
+  "offset": 58000,
+  "jp": "これ、有名な本なのよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58074",
+  "offset": 58074,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58148",
+  "offset": 58148,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58222",
+  "offset": 58222,
+  "jp": "わたしをからかってるの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58378",
+  "offset": 58378,
+  "jp": "これ面白そうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58452",
+  "offset": 58452,
+  "jp": "面白そうですね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58526",
+  "offset": 58526,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58600",
+  "offset": 58600,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58674",
+  "offset": 58674,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58748",
+  "offset": 58748,
+  "jp": "本は研究にとても役に立つんだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58822",
+  "offset": 58822,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58896",
+  "offset": 58896,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@58970",
+  "offset": 58970,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59044",
+  "offset": 59044,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59200",
+  "offset": 59200,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59274",
+  "offset": 59274,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59348",
+  "offset": 59348,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59422",
+  "offset": 59422,
+  "jp": "使えそうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59496",
+  "offset": 59496,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59570",
+  "offset": 59570,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59644",
+  "offset": 59644,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59718",
+  "offset": 59718,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59792",
+  "offset": 59792,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@59866",
+  "offset": 59866,
+  "jp": "使わせてもらうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60022",
+  "offset": 60022,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60096",
+  "offset": 60096,
+  "jp": "遠慮します。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60170",
+  "offset": 60170,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60244",
+  "offset": 60244,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60318",
+  "offset": 60318,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60392",
+  "offset": 60392,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60466",
+  "offset": 60466,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60540",
+  "offset": 60540,
+  "jp": "あのさ、これをくれる理由って何？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60614",
+  "offset": 60614,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60688",
+  "offset": 60688,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60844",
+  "offset": 60844,
+  "jp": "わたしにはあまり似合わないかも…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60918",
+  "offset": 60918,
+  "jp": "あの…これは自分にはあまり役に立たないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@60992",
+  "offset": 60992,
+  "jp": "おい！　俺をからかってるのか？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61066",
+  "offset": 61066,
+  "jp": "これはちょっといらないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61140",
+  "offset": 61140,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61214",
+  "offset": 61214,
+  "jp": "いいぞ、いいぞ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61288",
+  "offset": 61288,
+  "jp": "ふふ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61362",
+  "offset": 61362,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61436",
+  "offset": 61436,
+  "jp": "気持ちはありがたいが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61510",
+  "offset": 61510,
+  "jp": "いらないわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61666",
+  "offset": 61666,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61740",
+  "offset": 61740,
+  "jp": "遠慮します。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61814",
+  "offset": 61814,
+  "jp": "使えそうだな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61888",
+  "offset": 61888,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@61962",
+  "offset": 61962,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62036",
+  "offset": 62036,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62110",
+  "offset": 62110,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62184",
+  "offset": 62184,
+  "jp": "うちの旦那より悪趣味じゃん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62258",
+  "offset": 62258,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62332",
+  "offset": 62332,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62488",
+  "offset": 62488,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62562",
+  "offset": 62562,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62636",
+  "offset": 62636,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62710",
+  "offset": 62710,
+  "jp": "使えそうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62784",
+  "offset": 62784,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62858",
+  "offset": 62858,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@62932",
+  "offset": 62932,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63006",
+  "offset": 63006,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63080",
+  "offset": 63080,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63154",
+  "offset": 63154,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63310",
+  "offset": 63310,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63384",
+  "offset": 63384,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63458",
+  "offset": 63458,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63532",
+  "offset": 63532,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63606",
+  "offset": 63606,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63680",
+  "offset": 63680,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63754",
+  "offset": 63754,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63828",
+  "offset": 63828,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63902",
+  "offset": 63902,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@63976",
+  "offset": 63976,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64132",
+  "offset": 64132,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64206",
+  "offset": 64206,
+  "jp": "わぁ、よだれがでそう！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64280",
+  "offset": 64280,
+  "jp": "焼き上がりが気に食わんな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64354",
+  "offset": 64354,
+  "jp": "えっと…今は食欲が…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64428",
+  "offset": 64428,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64502",
+  "offset": 64502,
+  "jp": "おいしそうだな～じゅる～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64576",
+  "offset": 64576,
+  "jp": "いいにおいだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64650",
+  "offset": 64650,
+  "jp": "う…ごめん、これはちょっと苦手なの。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64724",
+  "offset": 64724,
+  "jp": "口の中でとろけるようだ。天上の味だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64798",
+  "offset": 64798,
+  "jp": "ごめん、食べれない…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@64954",
+  "offset": 64954,
+  "jp": "おいしそう！　これ大好きなの！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65028",
+  "offset": 65028,
+  "jp": "わぁ、よだれがでそう！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65102",
+  "offset": 65102,
+  "jp": "ちょうど腹が減ってたとこだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65176",
+  "offset": 65176,
+  "jp": "えっと…今は食欲が…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65250",
+  "offset": 65250,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65324",
+  "offset": 65324,
+  "jp": "おいしそうだな～じゅる～。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65398",
+  "offset": 65398,
+  "jp": "いいにおいだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65472",
+  "offset": 65472,
+  "jp": "ホントおいしそうだわー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65546",
+  "offset": 65546,
+  "jp": "これうまいな。最高だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65620",
+  "offset": 65620,
+  "jp": "いいにおい。$nイフェリア料理は食べたことないの。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65776",
+  "offset": 65776,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65850",
+  "offset": 65850,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65924",
+  "offset": 65924,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@65998",
+  "offset": 65998,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66072",
+  "offset": 66072,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66146",
+  "offset": 66146,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66220",
+  "offset": 66220,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66294",
+  "offset": 66294,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66368",
+  "offset": 66368,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66442",
+  "offset": 66442,
+  "jp": "ひどい！　$nこんなものをくれるなんて！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66598",
+  "offset": 66598,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66672",
+  "offset": 66672,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66746",
+  "offset": 66746,
+  "jp": "うさんくせえ地図だな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66820",
+  "offset": 66820,
+  "jp": "あら、面白そうね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66894",
+  "offset": 66894,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@66968",
+  "offset": 66968,
+  "jp": "いやー、俺が欲しかったものなんだ。$n目ざといなぁ～お前さんは。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67042",
+  "offset": 67042,
+  "jp": "あまり…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67116",
+  "offset": 67116,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67190",
+  "offset": 67190,
+  "jp": "ふむ……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67264",
+  "offset": 67264,
+  "jp": "これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67420",
+  "offset": 67420,
+  "jp": "ありがとう。$nたまにはゆっくり本でも読みたいわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67494",
+  "offset": 67494,
+  "jp": "自分は…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67568",
+  "offset": 67568,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67642",
+  "offset": 67642,
+  "jp": "久しぶりに読書でもしようかしら。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67716",
+  "offset": 67716,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67790",
+  "offset": 67790,
+  "jp": "おいおい、こんな本を読むのは時間の無駄だよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67864",
+  "offset": 67864,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@67938",
+  "offset": 67938,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68012",
+  "offset": 68012,
+  "jp": "本か…たまには読むのもいいかもな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68086",
+  "offset": 68086,
+  "jp": "読んでみるね。面白そうだわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68242",
+  "offset": 68242,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68316",
+  "offset": 68316,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68390",
+  "offset": 68390,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68464",
+  "offset": 68464,
+  "jp": "久しぶりに読書でもしようかしら。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68538",
+  "offset": 68538,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68612",
+  "offset": 68612,
+  "jp": "いやー、俺が欲しかったものなんだ。$n目ざといなぁ～お前さんは。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68686",
+  "offset": 68686,
+  "jp": "いいじゃない。頂いとくわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68760",
+  "offset": 68760,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68834",
+  "offset": 68834,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@68908",
+  "offset": 68908,
+  "jp": "読んでみるね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69064",
+  "offset": 69064,
+  "jp": "えっと…これはちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69138",
+  "offset": 69138,
+  "jp": "うーん、微妙だけど頂いときます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69212",
+  "offset": 69212,
+  "jp": "サンキュー。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69286",
+  "offset": 69286,
+  "jp": "こういうのはちょっと…ね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69360",
+  "offset": 69360,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69434",
+  "offset": 69434,
+  "jp": "くれるならもらっておくが…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69508",
+  "offset": 69508,
+  "jp": "いいじゃない。頂いとくわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69582",
+  "offset": 69582,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69656",
+  "offset": 69656,
+  "jp": "ありがとうな、気遣ってくれて。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69730",
+  "offset": 69730,
+  "jp": "わたしを馬鹿にしてるの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69886",
+  "offset": 69886,
+  "jp": "あ…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@69960",
+  "offset": 69960,
+  "jp": "自分は…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70034",
+  "offset": 70034,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70108",
+  "offset": 70108,
+  "jp": "久しぶりに読書でもしようかしら。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70182",
+  "offset": 70182,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70256",
+  "offset": 70256,
+  "jp": "おいおい、こんな本を読むのは時間の無駄だよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70330",
+  "offset": 70330,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70404",
+  "offset": 70404,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70478",
+  "offset": 70478,
+  "jp": "こんな本を薦めるなんて、ひどいじゃないか。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70552",
+  "offset": 70552,
+  "jp": "読んでみるね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70708",
+  "offset": 70708,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70782",
+  "offset": 70782,
+  "jp": "これはちょっと…すみません。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70856",
+  "offset": 70856,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@70930",
+  "offset": 70930,
+  "jp": "かわいい。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71004",
+  "offset": 71004,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71078",
+  "offset": 71078,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71152",
+  "offset": 71152,
+  "jp": "ありがとう。いいリボンね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71226",
+  "offset": 71226,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71300",
+  "offset": 71300,
+  "jp": "ふむ……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71374",
+  "offset": 71374,
+  "jp": "可愛い。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71530",
+  "offset": 71530,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71604",
+  "offset": 71604,
+  "jp": "これはちょっと…すみません。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71678",
+  "offset": 71678,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71752",
+  "offset": 71752,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71826",
+  "offset": 71826,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71900",
+  "offset": 71900,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@71974",
+  "offset": 71974,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72048",
+  "offset": 72048,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72122",
+  "offset": 72122,
+  "jp": "ふむ……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72196",
+  "offset": 72196,
+  "jp": "ありがとう…カリンツ…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72352",
+  "offset": 72352,
+  "jp": "もらってもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72426",
+  "offset": 72426,
+  "jp": "こんなものを頂けるなんて、うれしいです。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72500",
+  "offset": 72500,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72574",
+  "offset": 72574,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72648",
+  "offset": 72648,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72722",
+  "offset": 72722,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72796",
+  "offset": 72796,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72870",
+  "offset": 72870,
+  "jp": "何これ？？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@72944",
+  "offset": 72944,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73018",
+  "offset": 73018,
+  "jp": "大事にするね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73174",
+  "offset": 73174,
+  "jp": "ちょっと苦手かも…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73248",
+  "offset": 73248,
+  "jp": "いただきます。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73322",
+  "offset": 73322,
+  "jp": "ちょうど腹が減ってたとこだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73396",
+  "offset": 73396,
+  "jp": "えっと…今は食欲が…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73470",
+  "offset": 73470,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73544",
+  "offset": 73544,
+  "jp": "ちょうど腹の虫が騒いでたとこなんだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73618",
+  "offset": 73618,
+  "jp": "ごめん、ちょっと口に合わないかも。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73692",
+  "offset": 73692,
+  "jp": "わぁ、何これ？食べてもいいの？",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73766",
+  "offset": 73766,
+  "jp": "口の中でとろけるようだ。天上の味だ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73840",
+  "offset": 73840,
+  "jp": "ごめん、食べられない…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@73996",
+  "offset": 73996,
+  "jp": "ありがとう、本当に。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74070",
+  "offset": 74070,
+  "jp": "わぁ、欲しかったんです、これ！",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74144",
+  "offset": 74144,
+  "jp": "こんなもんいらん。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74218",
+  "offset": 74218,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74292",
+  "offset": 74292,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74366",
+  "offset": 74366,
+  "jp": "ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74440",
+  "offset": 74440,
+  "jp": "使わせてもらうわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74514",
+  "offset": 74514,
+  "jp": "うーん、悪くないわね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74588",
+  "offset": 74588,
+  "jp": "使わせてもらうよ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74662",
+  "offset": 74662,
+  "jp": "こういうのはくれなくても…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74818",
+  "offset": 74818,
+  "jp": "ありがとう。$nたまにはゆっくり本でも読みたいわ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74892",
+  "offset": 74892,
+  "jp": "自分は…こういう本はちょっと…",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@74966",
+  "offset": 74966,
+  "jp": "本なんか頭痛がするぜ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@75040",
+  "offset": 75040,
+  "jp": "久しぶりに読書でもしようかしら。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@75114",
+  "offset": 75114,
+  "jp": "……",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@75188",
+  "offset": 75188,
+  "jp": "うむ、これも読んでみないとな。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@75262",
+  "offset": 75262,
+  "jp": "とっても本が読みたかったの。ありがとう。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@75336",
+  "offset": 75336,
+  "jp": "うへっ…こういう本は嫌いだ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@75410",
+  "offset": 75410,
+  "jp": "お前も読んでみろ。いい本だぞ。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ },
+ {
+  "id": "3531@75484",
+  "offset": 75484,
+  "jp": "読んでみるね。",
+  "en": "",
+  "box": "gift",
+  "status": "todo",
+  "max": 69
+ }
+]

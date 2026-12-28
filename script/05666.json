@@ -1,0 +1,195 @@
+[
+ {
+  "id": "5666:0",
+  "offset": 296,
+  "jp": "気がついた？　良かった…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:1",
+  "offset": 320,
+  "jp": "リアンナ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:2",
+  "offset": 330,
+  "jp": "大丈夫。$n手当ても終わったし、もう痛くないわよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:3",
+  "offset": 378,
+  "jp": "リース？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:4",
+  "offset": 386,
+  "jp": "うっ…ううっ…うっ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:5",
+  "offset": 406,
+  "jp": "うん…うん、思い切り泣きな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:6",
+  "offset": 434,
+  "jp": "あたしはさ、あんたがヤソンを助けた事、$n悪い事じゃないと思う。ビビッて見て見ぬフリする$n輩達よりよっぽどマシさ。$nそれに、スデイを助けたのはあんただけじゃない。$nあたしやジャスティーナも一緒にいただろ。$n$nリースひとりで罪の意識を背負う必要、$nないんだよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:7",
+  "offset": 690,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "5666:8",
+  "offset": 691,
+  "jp": "うん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:9",
+  "offset": 697,
+  "jp": "でさ、あのね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:10",
+  "offset": 711,
+  "jp": "ん？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:11",
+  "offset": 715,
+  "jp": "うちのダンナ、$n放浪癖があって失踪したって前に話しただろ？$n…あれ、嘘なんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:12",
+  "offset": 793,
+  "jp": "えっ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:13",
+  "offset": 799,
+  "jp": "実は、出て行く前に…置き手紙があったの。$n$n$nもうあたしとは一緒に住みたくない、$n初めのころの気持ちがなくなったから$n別れよう。って書いてあった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:14",
+  "offset": 945,
+  "jp": "リアンナ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:15",
+  "offset": 955,
+  "jp": "でも、あたしは納得いかなかった。$nだから彼を捜しているんだ。$n捜し出して、ちゃんと話を聞きたいの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:16",
+  "offset": 1053,
+  "jp": "なんでなのか…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:17",
+  "offset": 1067,
+  "jp": "リアンナにも、そんな事情があったのね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:18",
+  "offset": 1105,
+  "jp": "うん。$nそれにね、彼はヤソンなんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:19",
+  "offset": 1141,
+  "jp": "えぇ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:20",
+  "offset": 1147,
+  "jp": "ビンディがあったの。$nそれがビンディだってのは一目でわかった。$nあの人は多分ハーフヤソンだと思う。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:21",
+  "offset": 1245,
+  "jp": "その事を知っても…$nあたしは、あの人が嫌いにならなかった。$n$nリースの気持ちもわかるような気がするんだよね。$n人間だろうがヤソンだろうが関係ないって気持ち。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:22",
+  "offset": 1401,
+  "jp": "なんかセンチな事ばかり、話しちゃったね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5666:23",
+  "offset": 1441,
+  "jp": "ううん、話してくれてありがとう。$nわたしも、もっと元気をださなくちゃ。$nもちろん、リアンナもね！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

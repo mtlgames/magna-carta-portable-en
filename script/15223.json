@@ -1,0 +1,360 @@
+[
+ {
+  "id": "15223:0",
+  "offset": 536,
+  "jp": "オレはバイエルの人間が嫌いだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:1",
+  "offset": 566,
+  "jp": "妙に威張ってるって感じがするんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:2",
+  "offset": 600,
+  "jp": "バイエルの人間のみんなが$n魔法使いってわけでもないのに、$nなぜデカイ態度しやがるんだ？　くそ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:3",
+  "offset": 694,
+  "jp": "四天王の中でもっとも残酷で要注意の人物は、$nアサドらしい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:4",
+  "offset": 752,
+  "jp": "奴は残酷なヤソンだと言われているからな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:5",
+  "offset": 792,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15223:6",
+  "offset": 793,
+  "jp": "人間は神様じゃねえ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:7",
+  "offset": 813,
+  "jp": "自分を嫌う者まで、好きにはなれないだろう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:8",
+  "offset": 855,
+  "jp": "それが現実というもんよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:9",
+  "offset": 879,
+  "jp": "戦わないなんてバカげてるわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:10",
+  "offset": 907,
+  "jp": "ケガしてないならヤソンとの戦いに行きなさい！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:11",
+  "offset": 951,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15223:12",
+  "offset": 952,
+  "jp": "毎晩、うなされてるわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:13",
+  "offset": 974,
+  "jp": "ヤソンが夫と子供に襲いかかる夢を見るの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:14",
+  "offset": 1014,
+  "jp": "正夢なんじゃないかと考えると…怖いわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:15",
+  "offset": 1052,
+  "jp": "ヤソンが攻めてきてこの村を焼き尽くしたら、$n私達はどうすればいいの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:16",
+  "offset": 1120,
+  "jp": "連合軍には私達を守る義務があるはずよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:17",
+  "offset": 1158,
+  "jp": "内紛なんかしてて、どうするつもりなのかしら？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:18",
+  "offset": 1202,
+  "jp": "ワシの若い頃はのう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:19",
+  "offset": 1222,
+  "jp": "夢を持っていたのう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:20",
+  "offset": 1242,
+  "jp": "大陸の隅々を旅する夢だったんじゃが、$nいま時そんな事をしてたら命がなくなるのう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:21",
+  "offset": 1322,
+  "jp": "光の樹を封印した事は、間違いだったんだろうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:22",
+  "offset": 1368,
+  "jp": "ヤソンへの影響なんて誰も考えていなかった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:23",
+  "offset": 1410,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15223:24",
+  "offset": 1411,
+  "jp": "ヤソンの女王、アミラの身辺に、$n異変が生じたってウワサは本当かも知れない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:25",
+  "offset": 1485,
+  "jp": "最近のヤソンの動きを見ると$nかなり怪しいからな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:26",
+  "offset": 1533,
+  "jp": "まさか、アミラの健康状態が悪くなったとか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:27",
+  "offset": 1575,
+  "jp": "おかしい。まったく理解できん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:28",
+  "offset": 1605,
+  "jp": "なぜ精鋭の兵士達が前線から外されるんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:29",
+  "offset": 1645,
+  "jp": "新兵だけでヤソンの相手をしろっていうのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:30",
+  "offset": 1687,
+  "jp": "綺麗な服がほしいよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:31",
+  "offset": 1707,
+  "jp": "お姫様のように綺麗な服を着て、自慢したいもんね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:32",
+  "offset": 1755,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15223:33",
+  "offset": 1756,
+  "jp": "ねむいよ～。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:34",
+  "offset": 1768,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15223:35",
+  "offset": 1769,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15223:36",
+  "offset": 1770,
+  "jp": "ガルートの首都ノティアの道具屋です。$n何をお求めになりますか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:37",
+  "offset": 1832,
+  "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:38",
+  "offset": 1892,
+  "jp": "ノティアの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:39",
+  "offset": 1908,
+  "jp": "ガルートの首都$nノティアの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:40",
+  "offset": 1940,
+  "jp": "ガルートの首都ノティアの装備屋です。$n何でも取り揃えております。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:41",
+  "offset": 2004,
+  "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:42",
+  "offset": 2064,
+  "jp": "ノティアの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15223:43",
+  "offset": 2080,
+  "jp": "ガルートの首都$nノティアの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

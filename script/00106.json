@@ -1,0 +1,102 @@
+[
+ {
+  "id": "106:0",
+  "offset": 128,
+  "jp": "[5E][5E][C7][CF][C7]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ },
+ {
+  "id": "106:1",
+  "offset": 133,
+  "jp": "[CF][C7][CF][C7][CF][C8][F7][C8][F7]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ },
+ {
+  "id": "106:2",
+  "offset": 142,
+  "jp": "[C8][F7][AB][F3][C1][AB][AB]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ },
+ {
+  "id": "106:3",
+  "offset": 149,
+  "jp": "[E3][CF][AB][AB][CF][AB][CF][AB][CF][AB][CF][AB][CF][DF][AF][AA][B7][AA][C6]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ },
+ {
+  "id": "106:4",
+  "offset": 168,
+  "jp": "[A1][A1][DE][E7][AA][CF][D3][DE][FA][F7][DC][FD][A1][A1][AA][CF][AA][CF][AA][CF][A1][A1][AA][CF][AA][A4][A1][A1][A3][D7][A3][C9][A3][CE][A3][CD][A3][C1][A3][C9][A3][CE][A1][A2][AA][AA][AA][DE][AA][A8][AA][CF][AB][D0][AB][AB][AA][C0][A2][A6][A1][A1][AA][AB][AA][AB][AA][AB][A2][A6][A1][A1][AA][C9][AA][A8][AA][A4][A3]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ },
+ {
+  "id": "106:5",
+  "offset": 247,
+  "jp": "[C7][AA][DB][AA][A4][AA][B5]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ },
+ {
+  "id": "106:6",
+  "offset": 254,
+  "jp": "[AA][F3][A3][E7][A3][E8][A3]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ },
+ {
+  "id": "106:7",
+  "offset": 261,
+  "jp": "[EA][AA][C9][AA][EB]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ },
+ {
+  "id": "106:8",
+  "offset": 266,
+  "jp": "[AA][A8][AA][A6][AA][EC][AA][AA][AA][A4][AA][C4][AA][A8][AA][EC][A3][E4][00][00][00]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ },
+ {
+  "id": "106:9",
+  "offset": 287,
+  "jp": "[00][00][00][00][00][00][00][00][00]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "raw",
+  "notes": "Misaligned test pool. Preserve raw bytes."
+ }
+]

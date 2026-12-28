@@ -1,0 +1,74 @@
+[
+ {
+  "id": "7658:0",
+  "offset": 116,
+  "jp": "雑貨屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7658:1",
+  "offset": 122,
+  "jp": "道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7658:2",
+  "offset": 128,
+  "jp": "いらっしゃいませ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7658:3",
+  "offset": 146,
+  "jp": "ありがとうございました",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7658:4",
+  "offset": 168,
+  "jp": "全品目２５％引きのサービス中",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7658:5",
+  "offset": 196,
+  "jp": "全品目１０％引きのサービス中",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7658:6",
+  "offset": 224,
+  "jp": "占い屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7658:7",
+  "offset": 230,
+  "jp": "商人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7658:8",
+  "offset": 234,
+  "jp": "工房の主人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "15231:0",
+  "offset": 272,
+  "jp": "最後の一人になるまで戦うぞ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:1",
+  "offset": 300,
+  "jp": "俺達の分裂は、敵が望んでいる$n結果を招くだけです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:2",
+  "offset": 350,
+  "jp": "戦おう！　戦わないと！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:3",
+  "offset": 372,
+  "jp": "悲劇というのは一人で$n生み出すものではありません。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:4",
+  "offset": 422,
+  "jp": "相手がいてこそ生まれるのが悲劇です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:5",
+  "offset": 458,
+  "jp": "復讐に生きる俺の言う事では$nありませんけど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:6",
+  "offset": 502,
+  "jp": "連合軍との連係無しでは自滅するだけです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:7",
+  "offset": 542,
+  "jp": "みんなそれを忘れてはいけません。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:8",
+  "offset": 574,
+  "jp": "みんなのために何がいい事なのか$n考えてほしいですね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:9",
+  "offset": 626,
+  "jp": "平凡な生活に戻るのは$nもう不可能なのでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:10",
+  "offset": 674,
+  "jp": "普通の人と結婚して、畑仕事をしながら$n暮らして行く、そんな人生です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:11",
+  "offset": 742,
+  "jp": "高望みしてるんでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:12",
+  "offset": 768,
+  "jp": "夢を見ました。怖い夢です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:13",
+  "offset": 794,
+  "jp": "人間が化け物に変わって行く、$nそんな夢でした。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:14",
+  "offset": 840,
+  "jp": "いまだに体が震えています。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:15",
+  "offset": 866,
+  "jp": "ヤソン達は諦める事を知らない$n種族らしいです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:16",
+  "offset": 912,
+  "jp": "何でしつこく私達人間を$n苦しめるのでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:17",
+  "offset": 958,
+  "jp": "ヤソンなんてもううんざりです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:18",
+  "offset": 988,
+  "jp": "ドロシー",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:19",
+  "offset": 996,
+  "jp": "お父様の腕には及びませんが、$n頑張っていい武器を作りますわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:20",
+  "offset": 1056,
+  "jp": "いつでもいらして下さい。$n次はもっと腕を上げてすごい武器を$n作ってみせますから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15231:21",
+  "offset": 1136,
+  "jp": "全品目１０％引きのサービス中",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

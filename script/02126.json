@@ -1,0 +1,198 @@
+[
+ {
+  "id": "2126:0",
+  "offset": 296,
+  "jp": "やっと着きましたね。早く行きましょう！$nみんなお待ちかねですよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:1",
+  "offset": 360,
+  "jp": "大丈夫ですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:2",
+  "offset": 374,
+  "jp": "なっ、何をする！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:3",
+  "offset": 390,
+  "jp": "ごっ、ごめんなさい！　ごめんなさい！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:4",
+  "offset": 426,
+  "jp": "回復術…？　$n巫女様でいらっしゃいますか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:5",
+  "offset": 468,
+  "jp": "わたし…？　リース。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:6",
+  "offset": 488,
+  "jp": "はい？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:7",
+  "offset": 494,
+  "jp": "あのバカ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:8",
+  "offset": 504,
+  "jp": "この方は、アマバトの巫女様だ。$nブラストワームの攻撃を受けた際に、$n記憶を失われたようなのだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:9",
+  "offset": 598,
+  "jp": "あぁ、なるほど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:10",
+  "offset": 614,
+  "jp": "はっ、これはこれは…紅の旋風じゃないか。$n大魔法作戦も失敗したくせに、$nどの面下げてお帰りかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:11",
+  "offset": 710,
+  "jp": "おい！　やめろよ、失礼だろ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:12",
+  "offset": 738,
+  "jp": "見たところ、一兵卒のようだが…$nそれが我々に対する態度か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:13",
+  "offset": 796,
+  "jp": "早く宿屋に行って、$nエオニスさんとハレンさんに会いましょう、隊長。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:14",
+  "offset": 862,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "2126:15",
+  "offset": 863,
+  "jp": "ここで一戦交えようってのか？$n俺はな、おとがめなんて怖くねぇんだよ。$n$n貴様ら、イネイド村で何をしたか$n忘れちゃいないだろうな！？　俺の故郷を、$nよくも…めちゃくちゃにしやがって！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:16",
+  "offset": 1043,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "2126:17",
+  "offset": 1044,
+  "jp": "村を救えなかった事は、すまないと思う。$nだが、村人には避難しろと警告した。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:18",
+  "offset": 1118,
+  "jp": "そうですよ！　村に火を放ったのだって、$nヤソンの奴らだったのに…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:19",
+  "offset": 1184,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "2126:20",
+  "offset": 1185,
+  "jp": "ごめんなさい…ごめんなさい…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:21",
+  "offset": 1213,
+  "jp": "あの…巫女様…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:22",
+  "offset": 1227,
+  "jp": "リースさんのせいじゃありませんよ。$nさぁ、行きましょう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2126:23",
+  "offset": 1283,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

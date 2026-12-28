@@ -1,0 +1,213 @@
+[
+ {
+  "id": "6280:0",
+  "offset": 320,
+  "jp": "危ないっ！　逃げて！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:1",
+  "offset": 340,
+  "jp": "ぼーっと突っ立ってないで！　逃げろって！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:2",
+  "offset": 380,
+  "jp": "なに？　$nうちのダンナになに言ってんの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:3",
+  "offset": 420,
+  "jp": "あれれぇ？　$nどうなっちゃってんの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:4",
+  "offset": 456,
+  "jp": "下がってろ、リアンナ。 $n後で行くから、先に逃げろ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:5",
+  "offset": 507,
+  "jp": "どういう事なの？　$nカリンツ達を知ってるの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:6",
+  "offset": 551,
+  "jp": "もちろんご存知だろうな。$nブラストワームのスパイなんだから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:7",
+  "offset": 611,
+  "jp": "水の英雄を殺したのも、俺達を襲撃したのも$nすべてこいつの仕業だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:8",
+  "offset": 675,
+  "jp": "嘘だろっ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:9",
+  "offset": 685,
+  "jp": "カンだのカルタだの研究してるって$nあんなに熱心に話してたじゃないか！$nあれも嘘だったの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:10",
+  "offset": 773,
+  "jp": "…本当だ。純粋な研究が目的ではなかったが$nお前に嘘はついていない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:11",
+  "offset": 839,
+  "jp": "なるほど、またそのすばらしい演技力を$n披露したのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:12",
+  "offset": 891,
+  "jp": "誰かさんも$nまんまと騙されてくれたっけな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:13",
+  "offset": 933,
+  "jp": "ふん、茶番はおしまいだ。$n俺は１０年もお前を探し歩いた。$n$n忍耐なんかもうとっくに$n使い果たしちまったんだよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:14",
+  "offset": 1043,
+  "jp": "000",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6280:15",
+  "offset": 1046,
+  "jp": "１０年もかかったのは$nお前さんが未熟なだけだろうが。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:16",
+  "offset": 1098,
+  "jp": "ちょっと！！　あたしの話が終わってないよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:17",
+  "offset": 1140,
+  "jp": "あんた、本当にヤソンのスパイなの？$nあたしを利用してたの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:18",
+  "offset": 1198,
+  "jp": "ヤソンのスパイでもなければ、$nお前を利用した覚えもない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:19",
+  "offset": 1254,
+  "jp": "じゃあどうして！？　ちゃんと説明してよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:20",
+  "offset": 1294,
+  "jp": "…己の信念のためだ。$nあるいは、プライドとも言えるかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:21",
+  "offset": 1350,
+  "jp": "信念だと？　どんなご立派な信念のために$n風月林を滅ぼしたんだ？$n今度は、人間を滅ぼすのか？　マグナカルタで！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:22",
+  "offset": 1458,
+  "jp": "00",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6280:23",
+  "offset": 1460,
+  "jp": "あっはっはっは…マグナカルタだと！？ $nとんだ道化野郎だぜ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6280:24",
+  "offset": 1519,
+  "jp": "00",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6280:25",
+  "offset": 1521,
+  "jp": "カリンツ…お願い…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

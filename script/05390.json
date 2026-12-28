@@ -1,0 +1,106 @@
+[
+ {
+  "id": "5390:0",
+  "offset": 164,
+  "jp": "救援の光の事…あんたは知ってたの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:1",
+  "offset": 198,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:2",
+  "offset": 202,
+  "jp": "そういうあんたは、どうやって知ったんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:3",
+  "offset": 242,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:4",
+  "offset": 246,
+  "jp": "救援の光を取り戻して光の樹が復活したら、$nヤソン達はおとなしくしてないでしょうね。$n$nブラストワームをさげすんでいた奴らが、$nまた力を握ることになるんだわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:5",
+  "offset": 402,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:6",
+  "offset": 406,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:7",
+  "offset": 410,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:8",
+  "offset": 414,
+  "jp": "どうせ救援の光なんて、$n私達のファミリアぐらいの兵器でしょうに。$nそんなもの、取り返す必要ないわ。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:9",
+  "offset": 513,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:10",
+  "offset": 517,
+  "jp": "人間も救援の光を狙ってる？　連合軍の奴らが？$nバカねえ、使い方も知らないくせに。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:11",
+  "offset": 597,
+  "jp": "……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5390:12",
+  "offset": 601,
+  "jp": "あんなもの、アミラの手にさえ渡らなければ、$nどうでもいいのよ。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

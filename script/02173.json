@@ -1,0 +1,26 @@
+[
+ {
+  "id": "2173:0",
+  "offset": 44,
+  "jp": "なんだ、お前らは！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2173:1",
+  "offset": 64,
+  "jp": "見るからにザコだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2173:2",
+  "offset": 84,
+  "jp": "な、なにぃっ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,274 @@
+[
+ {
+  "id": "6555:0",
+  "offset": 404,
+  "jp": "アスタルの死でカタがついたはずだ！$nみんな、何を考えてる？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:1",
+  "offset": 462,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6555:2",
+  "offset": 463,
+  "jp": "声が大きいぞ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:3",
+  "offset": 477,
+  "jp": "なんだと？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:4",
+  "offset": 487,
+  "jp": "テュルボという秘密結社の頭である$nアスタルが死んだのは本当だ。$nしかし、残された問題がある。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:5",
+  "offset": 579,
+  "jp": "そうか…第三の男…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:6",
+  "offset": 597,
+  "jp": "そのとおりだ。$n連合軍の内部でアスタルに情報を$n漏らしていたスパイは、まだ判明していない。$n依然として私達の近くで、$n活動を続けているんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:7",
+  "offset": 737,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6555:8",
+  "offset": 738,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6555:9",
+  "offset": 739,
+  "jp": "スパイ洗い出しの成果はなかったか…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:10",
+  "offset": 773,
+  "jp": "そこが問題でね。連合軍での私の地位は、$n絶対的なものではないのだ。$nいや、むしろ牽制されている立場だよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:11",
+  "offset": 877,
+  "jp": "大巫女ラドリンヌ様の七光りって事か…$n連合軍内部での君への評価は。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:12",
+  "offset": 943,
+  "jp": "それが現実だよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:13",
+  "offset": 959,
+  "jp": "お偉方は、誰が戦争をやっていると$n思っているんだ？　安全な場所で理想論ばかり$n言ったところで何も得られない！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:14",
+  "offset": 1067,
+  "jp": "問題はそれだけじゃないんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:15",
+  "offset": 1095,
+  "jp": "まだ何かあるのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:16",
+  "offset": 1113,
+  "jp": "リアンナに対してエリュネドから$n逮捕命令が下された。$nアスタルの妻だという理由でな。$nまさか、そこまで追求するとは予想外だった。$nわかっていたら事前に手を打ったものを…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:17",
+  "offset": 1281,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6555:18",
+  "offset": 1282,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6555:19",
+  "offset": 1283,
+  "jp": "本当に、すまない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:20",
+  "offset": 1301,
+  "jp": "このまま、リアンナにスパイ容疑を被せるつもりか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:21",
+  "offset": 1349,
+  "jp": "スケープゴートが必要なんだ。$nそれが政治ってものだ。$n表面的には、今度の事件の全貌を$n徹底的に究明するというのが、$nエリュネドの公式的立場だよ。$nリアンナに対する逮捕命令はその意思の表れだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:22",
+  "offset": 1539,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6555:23",
+  "offset": 1540,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6555:24",
+  "offset": 1541,
+  "jp": "いつ決まったんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:25",
+  "offset": 1559,
+  "jp": "もう巫者達が、$n紅の旋風本部へと出発しただろう。$n$n事前に教えたかったが、$n内部のスパイが捕まっていない状況では、$nお前が来るのを待つ事しかできなかった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:26",
+  "offset": 1713,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "6555:27",
+  "offset": 1714,
+  "jp": "急いで本部に戻らないと…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:28",
+  "offset": 1740,
+  "jp": "私としては手の打ちようがなかったんだ。$n私にもリアンナの逮捕命令が下された。$n$nお前に彼女の逮捕を指示しなければ$nならない立場だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:29",
+  "offset": 1870,
+  "jp": "とにかく俺は、本部に戻る！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:30",
+  "offset": 1896,
+  "jp": "最近私は忙しすぎて、$n君にリアンナ逮捕の命令を指示できなかった。$nだから、君は命令を受けていないんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:31",
+  "offset": 1998,
+  "jp": "ありがとう。気遣ってくれて。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6555:32",
+  "offset": 2026,
+  "jp": "…親友じゃないか。当然の事さ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

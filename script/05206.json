@@ -1,0 +1,122 @@
+[
+ {
+  "id": "5206:0",
+  "offset": 188,
+  "jp": "ボク、星のキャンディが食べたいな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:1",
+  "offset": 222,
+  "jp": "星のキャンディ、持ってない？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:2",
+  "offset": 250,
+  "jp": "あぁ、あげるよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:3",
+  "offset": 266,
+  "jp": "だめだ、これは俺の分だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:4",
+  "offset": 290,
+  "jp": "星のキャンディ、$n持ってないんでしょ？　うそつき！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:5",
+  "offset": 340,
+  "jp": "ちぇ、おじさんのケチ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:6",
+  "offset": 362,
+  "jp": "わーい、ありがとう！$nかわりに、これあげる！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:7",
+  "offset": 406,
+  "jp": "星のキャンディいかがですか？　$nひとつ３００Sidになります。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:8",
+  "offset": 465,
+  "jp": "うまそうだね。もらおうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:9",
+  "offset": 491,
+  "jp": "いや、食べたくはない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:10",
+  "offset": 513,
+  "jp": "また必要でしたら、いらっしゃってください。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:11",
+  "offset": 555,
+  "jp": "ありがとうございます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:12",
+  "offset": 577,
+  "jp": "星のキャンディって、あま～い！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:13",
+  "offset": 607,
+  "jp": "３００Sidでなに買おうかなぁ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5206:14",
+  "offset": 636,
+  "jp": "お金がないようですね。$nまた、来てください。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

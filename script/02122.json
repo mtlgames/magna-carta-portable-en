@@ -1,0 +1,82 @@
+[
+ {
+  "id": "2122:0",
+  "offset": 128,
+  "jp": "まだ生きていたのか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2122:1",
+  "offset": 148,
+  "jp": "どうやら俺は運がいいらしい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2122:2",
+  "offset": 176,
+  "jp": "お前だけは、この手で始末したかったからな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2122:3",
+  "offset": 218,
+  "jp": "リース。$n戦いが始まったら、何も考えずに走れ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2122:4",
+  "offset": 264,
+  "jp": "どうして？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2122:5",
+  "offset": 274,
+  "jp": "俺達に勝ち目はない。$n少しでも早く、ここから逃げるんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2122:6",
+  "offset": 330,
+  "jp": "でも、あなたは…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2122:7",
+  "offset": 348,
+  "jp": "大丈夫だ。すぐに追いかける。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2122:8",
+  "offset": 376,
+  "jp": "絶対よ、絶対来てね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2122:9",
+  "offset": 396,
+  "jp": "わかった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

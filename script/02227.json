@@ -1,0 +1,66 @@
+[
+ {
+  "id": "2227:0",
+  "offset": 104,
+  "jp": "そこまでだ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2227:1",
+  "offset": 116,
+  "jp": "紅の旋風！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2227:2",
+  "offset": 128,
+  "jp": "ほぉ、俺達を知ってるのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2227:3",
+  "offset": 154,
+  "jp": "ま、待って下さい！$n私達は、ヤソンじゃないんです！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2227:4",
+  "offset": 204,
+  "jp": "おい、どうせウソをつくなら、$nもっとましなのを聞かせてくれよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2227:5",
+  "offset": 266,
+  "jp": "本当なんです！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2227:6",
+  "offset": 282,
+  "jp": "やめろ！　話したって、$n彼らにはわかってもらえないだろう。$n第一、これは秘密任務だぞ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2227:7",
+  "offset": 368,
+  "jp": "おしゃべりはそこまでだ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

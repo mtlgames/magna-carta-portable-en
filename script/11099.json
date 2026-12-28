@@ -1,0 +1,60 @@
+[
+ {
+  "id": "11099:0",
+  "offset": 92,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "11099:1",
+  "offset": 93,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "11099:2",
+  "offset": 94,
+  "jp": "こいつ…まともじゃないな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11099:3",
+  "offset": 120,
+  "jp": "ふん…死んじまったら、まともも何も関係ないさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11099:4",
+  "offset": 166,
+  "jp": "な、なんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11099:5",
+  "offset": 178,
+  "jp": "ま、まさか…信じられん！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11099:6",
+  "offset": 202,
+  "jp": "フェ、フェニックス！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

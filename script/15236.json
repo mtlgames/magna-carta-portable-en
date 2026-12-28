@@ -1,0 +1,333 @@
+[
+ {
+  "id": "15236:0",
+  "offset": 500,
+  "jp": "ここも戦場となりそうだぜ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:1",
+  "offset": 526,
+  "jp": "モンスターとヤソンが何度も$n攻めてきやがるんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:2",
+  "offset": 574,
+  "jp": "このまま、ここも焼き尽くされるかもしれねぇ。$nああ、最悪だ。ちくしょう！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:3",
+  "offset": 646,
+  "jp": "アグレイアン将軍が、ものすごい力を$n手に入れたって？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:4",
+  "offset": 698,
+  "jp": "その力のこと、なんか知らないかい？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:5",
+  "offset": 732,
+  "jp": "ここに住んでると連合軍内部の話は$nあまり伝わってこないな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:6",
+  "offset": 790,
+  "jp": "戦争がなかったら、俺達はもっとすごい$n飛行艇を作れたかもしれん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:7",
+  "offset": 854,
+  "jp": "最高の飛行艇の作り手が兵士となって$n戦死する事が繰り返されてる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:8",
+  "offset": 918,
+  "jp": "結局、俺達の飛行艇技術は、後退してるのさ。$nこのままじゃ誰も飛行艇を作れなくなるだろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:9",
+  "offset": 1006,
+  "jp": "女王アミラが死んだとしても、ヤソンが$nいなくなるわけじゃない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:10",
+  "offset": 1068,
+  "jp": "女王が登場する前から、ヤソンは$n存在してたんでしょう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:11",
+  "offset": 1122,
+  "jp": "みんな勘違いしてるの。女王が死んだとしても$nヤソンは消えないわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:12",
+  "offset": 1186,
+  "jp": "ある魔法師から聞いたけど…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:13",
+  "offset": 1212,
+  "jp": "カンは急激に飛び散った後、またどこかに$n集まってるって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:14",
+  "offset": 1268,
+  "jp": "まさか、個人の力でそんな事ができるの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:15",
+  "offset": 1306,
+  "jp": "マグナカルタを手に入れた者が味方だって、$nどうして信じられるっていうの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:16",
+  "offset": 1378,
+  "jp": "逆に私達を滅ぼす事も可能なわけでしょう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:17",
+  "offset": 1418,
+  "jp": "私達にはそれを防ぐ方法がないわよね？$nもしそうなったらとんだ茶番劇ね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:18",
+  "offset": 1488,
+  "jp": "なんと、３０年じゃ！　３０年もじゃ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:19",
+  "offset": 1526,
+  "jp": "わしゃ、３０年も戦場でヤソンと$n戦うためにすごし、そして生きて帰って$n来たんじゃ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:20",
+  "offset": 1608,
+  "jp": "しかし、いまのわしには何も残っておらん。$n３０年戦ったところでこんなもんじゃよ。$nお主らも手遅れになる前に考えてみなされ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:21",
+  "offset": 1730,
+  "jp": "この世のすべての痛みと悲しみ、願いを$n同時に解消できると思うのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:22",
+  "offset": 1796,
+  "jp": "マグナカルタの力がどんなものなのか、$nわしのようなもんにはわからん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:23",
+  "offset": 1864,
+  "jp": "だが、この世のすべての問題を解決する$n力ってのは、存在しない。それが自然界の$n摂理だと覚えておくがいい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:24",
+  "offset": 1968,
+  "jp": "アグレイアン将軍が俺達を勝利に導くさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:25",
+  "offset": 2006,
+  "jp": "俺は確信している。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:26",
+  "offset": 2024,
+  "jp": "将軍の力さえあれば、$n俺達はヤソンを滅ぼす事ができるはずだ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:27",
+  "offset": 2084,
+  "jp": "俺が見る限り、アグレイアン将軍は変わったね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:28",
+  "offset": 2128,
+  "jp": "何が変わったのか、はっきり言えないけど…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:29",
+  "offset": 2168,
+  "jp": "俺の直感さ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:30",
+  "offset": 2180,
+  "jp": "あたしになにかよう？$nはなしかけないで！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:31",
+  "offset": 2220,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15236:32",
+  "offset": 2221,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15236:33",
+  "offset": 2222,
+  "jp": "お人形がほしいの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:34",
+  "offset": 2240,
+  "jp": "れんごーぐんのあぐれいあん人形がほしいの。$nヤソンをやっつけるのよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:35",
+  "offset": 2308,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15236:36",
+  "offset": 2309,
+  "jp": "エフォートの占い屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:37",
+  "offset": 2327,
+  "jp": "あなた方の未来について占って$n差し上げましょうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:38",
+  "offset": 2377,
+  "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:39",
+  "offset": 2439,
+  "jp": "いらっしゃいませ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15236:40",
+  "offset": 2457,
+  "jp": "ありがとうございました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "16763@28",
+  "offset": 28,
+  "jp": "わあ…外だ。明るいね～！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@560",
+  "offset": 560,
+  "jp": "まるで外の世界を初めて見るような話し方だな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@1092",
+  "offset": 1092,
+  "jp": "う～ん…どこかで見たような気もするんだけど、$n初めて見るような気もするよ。気持ちいい～♪",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@1624",
+  "offset": 1624,
+  "jp": "変わった女だな…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@2156",
+  "offset": 2156,
+  "jp": "うん？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@2688",
+  "offset": 2688,
+  "jp": "いや…何でもない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@3220",
+  "offset": 3220,
+  "jp": "やっと抜け出せたな。急ごう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@3752",
+  "offset": 3752,
+  "jp": "うん…カリンツ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@4284",
+  "offset": 4284,
+  "jp": "これからわたし達、どこへ行くの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@4816",
+  "offset": 4816,
+  "jp": "…まずはレスター、それからアマバトだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@5348",
+  "offset": 5348,
+  "jp": "アマバト？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@5880",
+  "offset": 5880,
+  "jp": "巫女である君がいるべき場所だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@6412",
+  "offset": 6412,
+  "jp": "そうなんだ。$nへえ～…アマバト…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@6944",
+  "offset": 6944,
+  "jp": "俺と、遊びに行くんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@7476",
+  "offset": 7476,
+  "jp": "本当に？　わあ～うれしい！！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@8008",
+  "offset": 8008,
+  "jp": "…冗談だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@8540",
+  "offset": 8540,
+  "jp": "え～！！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16763@9072",
+  "offset": 9072,
+  "jp": "(…俺にこんな冗談は向いてないか…$n　クリスのやつの影響か…)",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

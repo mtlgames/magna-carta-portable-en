@@ -1,0 +1,50 @@
+[
+ {
+  "id": "5393:0",
+  "offset": 80,
+  "jp": "リース達、何かあったのかしら。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5393:1",
+  "offset": 110,
+  "jp": "どうしましょう、隊長？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5393:2",
+  "offset": 132,
+  "jp": "行こう。ここからそう遠くない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5393:3",
+  "offset": 162,
+  "jp": "ほう、そのまま行かせると思ってるのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5393:4",
+  "offset": 200,
+  "jp": "まだやろうってのか！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5393:5",
+  "offset": 222,
+  "jp": "もう遊んでるヒマはないっつーのに！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

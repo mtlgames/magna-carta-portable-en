@@ -1,0 +1,106 @@
+[
+ {
+  "id": "6542:0",
+  "offset": 164,
+  "jp": "くうッ…ちくしょう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:1",
+  "offset": 184,
+  "jp": "ウフフフ、その程度だと思った。$nあんた達がいくらもがいてみたって$n所詮これが限界でしょうよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:2",
+  "offset": 276,
+  "jp": "教えて…$nなぜ…わたしを追っているの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:3",
+  "offset": 314,
+  "jp": "言ったはずよ。$n私は、命令を受けただけ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:4",
+  "offset": 354,
+  "jp": "誰の？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:5",
+  "offset": 360,
+  "jp": "私の命令だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:6",
+  "offset": 372,
+  "jp": "キャリアン将軍、貴官はなぜここに？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:7",
+  "offset": 406,
+  "jp": "あぁら～$nロッシィちゃんが手こずってるようだったから、$n助けてあげようとしただけよ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:8",
+  "offset": 490,
+  "jp": "あいつも四天王じゃないか！$nなんで３人も出てくるんだよ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:9",
+  "offset": 548,
+  "jp": "リース、ダメモトで投げちゃいな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:10",
+  "offset": 580,
+  "jp": "うん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:11",
+  "offset": 586,
+  "jp": "ふん、助けを求めるつもりか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6542:12",
+  "offset": 614,
+  "jp": "ちゃんと質問に答えて！　あなた達は$nどうしてわたしを追っているの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

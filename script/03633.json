@@ -1,0 +1,82 @@
+[
+ {
+  "id": "3633@12",
+  "offset": 12,
+  "jp": "I am happy",
+  "en": "",
+  "box": "friendship",
+  "status": "data",
+  "max": 511,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "3633@524",
+  "offset": 524,
+  "jp": "...",
+  "en": "",
+  "box": "friendship",
+  "status": "data",
+  "max": 511,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "3633@1036",
+  "offset": 1036,
+  "jp": "fuck!!",
+  "en": "",
+  "box": "friendship",
+  "status": "data",
+  "max": 511,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "3633@1548",
+  "offset": 1548,
+  "jp": "pparkjju",
+  "en": "",
+  "box": "friendship",
+  "status": "data",
+  "max": 511,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "3633@2064",
+  "offset": 2064,
+  "jp": "I am happy2",
+  "en": "",
+  "box": "friendship",
+  "status": "data",
+  "max": 511,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "3633@2576",
+  "offset": 2576,
+  "jp": "...2",
+  "en": "",
+  "box": "friendship",
+  "status": "data",
+  "max": 511,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "3633@3088",
+  "offset": 3088,
+  "jp": "fuck!!2",
+  "en": "",
+  "box": "friendship",
+  "status": "data",
+  "max": 511,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "3633@3600",
+  "offset": 3600,
+  "jp": "pparkjju2",
+  "en": "",
+  "box": "friendship",
+  "status": "data",
+  "max": 511,
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

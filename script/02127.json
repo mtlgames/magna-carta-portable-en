@@ -1,0 +1,154 @@
+[
+ {
+  "id": "2127:0",
+  "offset": 236,
+  "jp": "あなたときたら、$nどこまで人をびっくりさせるつもり？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:1",
+  "offset": 288,
+  "jp": "すまない。$nでも、みんな無事だったんだから、いいじゃないか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:2",
+  "offset": 348,
+  "jp": "てめえはよぉ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:3",
+  "offset": 364,
+  "jp": "あらあら。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:4",
+  "offset": 374,
+  "jp": "無事に帰って来たのに、$nなぜ殴られなきゃならないんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:5",
+  "offset": 428,
+  "jp": "バカな真似しやがって…死ぬ気か！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:6",
+  "offset": 462,
+  "jp": "あの状況では、他に方法がなかった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:7",
+  "offset": 496,
+  "jp": "まったく、お前って奴は。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:8",
+  "offset": 520,
+  "jp": "あら、可愛いお嬢さんを連れて来たのね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:9",
+  "offset": 558,
+  "jp": "隊長の命の恩人で、$nアマバトの巫女さんらしいんです。$n記憶をなくしちゃったそうですけど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:10",
+  "offset": 646,
+  "jp": "わたし、リース。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:11",
+  "offset": 662,
+  "jp": "私はエオニスよ。$nリース、カリンツを助けてくれてありがとう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:12",
+  "offset": 722,
+  "jp": "わたし、リース。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:13",
+  "offset": 738,
+  "jp": "わたし、リース。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:14",
+  "offset": 754,
+  "jp": "なんなんだ、こいつは？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:15",
+  "offset": 776,
+  "jp": "わたし、リース。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:16",
+  "offset": 792,
+  "jp": "あ～もう、わかったよ。$n俺ぁ、ハレンだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:17",
+  "offset": 832,
+  "jp": "記憶をなくしているせい…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2127:18",
+  "offset": 858,
+  "jp": "だろうな。アマバトでも$n行方不明になった巫女を捜しているかも知れない。$nアマバト領まで連れて行ってやろうと思っている。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

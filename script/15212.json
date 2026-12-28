@@ -1,0 +1,333 @@
+[
+ {
+  "id": "15212:0",
+  "offset": 500,
+  "jp": "はい、こんにちは。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:1",
+  "offset": 518,
+  "jp": "はい、元気ですけど…何か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:2",
+  "offset": 544,
+  "jp": "…だから、元気ですってば！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:3",
+  "offset": 570,
+  "jp": "もう飛行艇なんて作らん！$nロステインがいる限りは絶対にな！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:4",
+  "offset": 628,
+  "jp": "悔しいがあの飲んだくれ親父の$n飛行艇を作る技術だけはたいしたもんだよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:5",
+  "offset": 698,
+  "jp": "だから奴の飛行艇と比べられても$n困るんだよなぁ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:6",
+  "offset": 746,
+  "jp": "ここも、いつヤソンに襲われるかと$n考えると本当に不安なんです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:7",
+  "offset": 808,
+  "jp": "ここがヤソンの手に落ちたら$n我々はどこへ行けばいいんでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:8",
+  "offset": 872,
+  "jp": "まさかこのまま極寒の北氷原まで$n追い出されるんじゃないでしょうね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:27",
+  "offset": 938,
+  "jp": "すべての地域には固有のカンがあると$n聞いております。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:28",
+  "offset": 990,
+  "jp": "火のカンが強い地域で水のカンを使うのは$nバカな事でしょうね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:29",
+  "offset": 1050,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15212:30",
+  "offset": 1051,
+  "jp": "いい男に出会って幸せになりたいわ～。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:31",
+  "offset": 1087,
+  "jp": "…ヤソンのいない世界でね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:32",
+  "offset": 1113,
+  "jp": "ヤソンなんて一人残らず死んじゃえばいいのよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:33",
+  "offset": 1157,
+  "jp": "昔はあんなにもたくさんの英雄達がいたのに…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:34",
+  "offset": 1199,
+  "jp": "なぜいまは英雄がいないんでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:35",
+  "offset": 1235,
+  "jp": "ヤソンを滅ぼして人間だけの世界を作り出す$n英雄を待ってます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:9",
+  "offset": 1295,
+  "jp": "八英雄か……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:10",
+  "offset": 1307,
+  "jp": "いま時は八英雄が誰なのかさえ知らない者も$nおるんじゃろうな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:11",
+  "offset": 1367,
+  "jp": "彼らに関する記録さえ残せないほど$n人間の文化は衰えてしまったんじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:12",
+  "offset": 1435,
+  "jp": "忘れられた歴史について知っておるか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:13",
+  "offset": 1471,
+  "jp": "人間達がこの大陸に初めてやって来た時代に$n関する記録の事じゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:14",
+  "offset": 1533,
+  "jp": "どうして人間は移住して来たのか？　$nその前に住んでいた所では何があったのか？$n気になるじゃろう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:15",
+  "offset": 1629,
+  "jp": "将軍達の間で権力争いが広がっている模様です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:16",
+  "offset": 1673,
+  "jp": "ヤソンに襲われて危険な状態の民間人を見ても$n見てないふりをするクズみたいな将軍まで$nいるらしいのです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:17",
+  "offset": 1775,
+  "jp": "そんな奴が将軍だなんて自分は認めません。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:18",
+  "offset": 1815,
+  "jp": "ヤソンの捕虜に対する同情は禁物です。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:19",
+  "offset": 1851,
+  "jp": "ヤソンへの敵対感情はそれほどに$n危険な状態なのです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:20",
+  "offset": 1903,
+  "jp": "それに我々がヤソンの捕虜に優しくしたところで、$nヤソンが人間の捕虜に優しくしてくれるという$n保証はありませんしね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:21",
+  "offset": 2017,
+  "jp": "べ～っだ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:22",
+  "offset": 2027,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15212:23",
+  "offset": 2028,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15212:24",
+  "offset": 2029,
+  "jp": "昨日夢を見たの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:25",
+  "offset": 2045,
+  "jp": "大きな樹から光が出てて……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:26",
+  "offset": 2071,
+  "jp": "その光がみんなを幸せにする夢だったの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:36",
+  "offset": 2109,
+  "jp": "エフォートの占い屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:37",
+  "offset": 2127,
+  "jp": "あなた方の未来について占って$n差し上げましょうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:38",
+  "offset": 2177,
+  "jp": "これからの旅、幸運があなた方と共にあるよう$n祈らせて頂きます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:39",
+  "offset": 2239,
+  "jp": "いらっしゃいませ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15212:40",
+  "offset": 2257,
+  "jp": "ありがとうございました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

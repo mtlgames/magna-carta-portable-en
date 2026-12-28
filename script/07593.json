@@ -1,0 +1,98 @@
+[
+ {
+  "id": "7593:0",
+  "offset": 152,
+  "jp": "親父！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:1",
+  "offset": 158,
+  "jp": "一体、こんなとこで何してんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:2",
+  "offset": 188,
+  "jp": "ちょっと用事をすませて、$n帰ろうとしてたところだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:3",
+  "offset": 238,
+  "jp": "出動か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:4",
+  "offset": 246,
+  "jp": "ああ、急いでるんだけど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:5",
+  "offset": 270,
+  "jp": "そうかい？$nじゃあ、ロスティに乗って行きな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:6",
+  "offset": 314,
+  "jp": "へっ、優しすぎるんじゃないか？$n何か裏があるような…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:7",
+  "offset": 366,
+  "jp": "なにい～このバカ息子が！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:8",
+  "offset": 390,
+  "jp": "ありがとうございます。$nでは、遠慮なく乗らせて頂きます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:9",
+  "offset": 446,
+  "jp": "目的地はどこだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:10",
+  "offset": 462,
+  "jp": "バイエルまで…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7593:11",
+  "offset": 476,
+  "jp": "じゃ、出発しようぜ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

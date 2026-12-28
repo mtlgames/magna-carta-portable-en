@@ -1,0 +1,26 @@
+[
+ {
+  "id": "14393:0",
+  "offset": 44,
+  "jp": "大寺院を乱しているのは、一体誰だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14393:1",
+  "offset": 78,
+  "jp": "手短に言う。$nラドリンヌ様の御身が危ない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14393:2",
+  "offset": 120,
+  "jp": "なに？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

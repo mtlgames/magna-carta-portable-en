@@ -13,7 +13,8 @@ Tool: `tools/smpf.py`. Paths are in `PSP_GAME/USRDIR`.
 
 - A SHIP entry is either **raw** (string tables and other records, see text.md) or **zlib chunks**: repeated
   (u32 size, u32 packed size, zlib stream), size 0x14000 except the last. Inflated: name[0x80]
-  (`../Textures/00000008.utx`), u32, then the file. The u32 is not the inflated length; meaning unknown.
+  (`../Textures/00000008.utx`), u32, then the file. A bundle can contain multiple files. For the text
+  members verified below the u32 gives that member's byte length. Do not assume this for textures or emitters.
 - MUSIC entries are raw RIFF/WAVE (ATRAC3).
 - `SHIP.PPS` = `SHIP1.PPS` byte for byte: write both. EBOOT names both paths.
 - Entries 25, 192, 318 and 7694 are truncated on the disc. These are map 81 and emitters 700, 1120 and 14720.
@@ -22,9 +23,12 @@ Tool: `tools/smpf.py`. Paths are in `PSP_GAME/USRDIR`.
 
 ## CELFGM.LIX / CELFID.LIX - verified by inflating
 
-The same chunk format over the whole file (52 / 53 chunks). Inflated: preload set (ini files, `Core.u` ..
-`MrtsGame.u`, a mesh, texture 14366, `Item/00000953.itm`, maps). **The item file is a second copy of SHIP entry
-9515**: translate both.
+The same chunk format over the whole file (52 / 53 chunks). Each inflated preload contains 18 text members
+with a 132-byte header per member. Four are exclusive to the preloads and 14 are identical to raw SHIP
+tables. See [text.md](text.md) for the keys. The 284,534-byte raw table at key 953 is also the first
+member of SHIP entry 9515 (key 65532). Both SHIP archives contain the raw and bundled copies, for six
+physical item copies including the preloads. Class data starts immediately after the bundled item member.
+`tools/textbank.py` checks member lengths and rewrites only the named text members.
 
 ## Identity build (verified)
 

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "8215:0",
+  "offset": 164,
+  "jp": "俺という人間について、$n誰よりも…自分がよく知っている。$n$nみんなに言われた通りだ。$n俺は愚かな存在だ。$nこんな俺が消えることを願うのなら…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:1",
+  "offset": 304,
+  "jp": "カリンツ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:2",
+  "offset": 314,
+  "jp": "リース？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:3",
+  "offset": 322,
+  "jp": "こんなことだろうと思った。$nカリンツは本当に目が離せないんだから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:4",
+  "offset": 388,
+  "jp": "心を空っぽにするときは…気をつけないとね。$n自分の存在まで空っぽにしないように。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:5",
+  "offset": 468,
+  "jp": "俺は…この程度だったのか？$n恨みがなければ、$n自分の存在も維持できないほどの…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:6",
+  "offset": 546,
+  "jp": "あなたは今まで、他の人のために生きてきたのよ。$nだから、本当のことを認めるのが怖いのよ。$n自分のために、自分がいるんだってこと。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:7",
+  "offset": 674,
+  "jp": "それは悪いことじゃないのよ。$nあなた自身を大切にしないと、$n誰も大切にできないわ。$nすべての傷は、もういやされてるのよ。$n過去はこれ以上、あなたを傷つけたりしないわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:8",
+  "offset": 840,
+  "jp": "きっとやり直せるよ。$n何もなかったように、真っ白なところから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:9",
+  "offset": 902,
+  "jp": "でも…俺は…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:10",
+  "offset": 914,
+  "jp": "どうしても理由が必要なの？　しょうがないなぁ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8215:12",
+  "offset": 960,
+  "jp": "Empty text. must fix it.",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "8215:13",
+  "offset": 984,
+  "jp": "あなたを心配してくれる人達がいるでしょう？$nだから……生きて。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

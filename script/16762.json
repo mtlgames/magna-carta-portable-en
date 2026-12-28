@@ -1,0 +1,209 @@
+[
+ {
+  "id": "16762@28",
+  "offset": 28,
+  "jp": "早く脱出しましょう。$nまさか大魔法作戦が失敗するなんて…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@560",
+  "offset": 560,
+  "jp": "連合軍め、使えない奴らばかりだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@1092",
+  "offset": 1092,
+  "jp": "何を言っているの？　同じ仲間なのに、$nそこまで言う事はないでしょう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@1624",
+  "offset": 1624,
+  "jp": "ブラストワームの勢いに押され、右往左往して$nいたから、結局大魔法の発動も遅くなって…$nアミラに防ぐ機会を与える事になったんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@2156",
+  "offset": 2156,
+  "jp": "やめて、みんな頑張って戦ったんだから。$nこの作戦に命をかけて出た事だけでも凄い事よ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@2688",
+  "offset": 2688,
+  "jp": "すまない…俺達の努力も、水泡に帰したな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@3220",
+  "offset": 3220,
+  "jp": "カリンツ…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@3752",
+  "offset": 3752,
+  "jp": "アグレイアン将軍はご無事なのか…急ごう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@4284",
+  "offset": 4284,
+  "jp": "うん。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@4816",
+  "offset": 4816,
+  "jp": "くそ…ヤソンの奴らめ、$n何もかも全部あいつらのせいだ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@5348",
+  "offset": 5348,
+  "jp": "アミラめ…ウワサ以上の能力だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@5880",
+  "offset": 5880,
+  "jp": "大魔法を防ぐなんて…$nいくら女王でもそんな事ができるのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@6412",
+  "offset": 6412,
+  "jp": "彼女の神秘的な能力についてのウワサは$n数え切れないほどある。$n$n女王の座を守るために意図的に作った話かも$n知れないと思っていたが…本当だったみたいだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@6944",
+  "offset": 6944,
+  "jp": "落ち着いて頭を冷やせ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@7476",
+  "offset": 7476,
+  "jp": "なにぃ！？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@8008",
+  "offset": 8008,
+  "jp": "ブラストワームの勢いに押されて、ぐずぐずした$n連合軍の方にも問題があるんだ。$n$nそれに大魔法の発動に予想以上の時間が、$nかかってしまった事もある。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@8540",
+  "offset": 8540,
+  "jp": "だがアミラさえいなければ防げなかっただろう。$n奴さえいなかったら…！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@9072",
+  "offset": 9072,
+  "jp": "いまさら仕方ない。$nいつか会う事があったら始末するだけだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@9604",
+  "offset": 9604,
+  "jp": "隊長…おケガはありませんか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@10136",
+  "offset": 10136,
+  "jp": "ああ、お前こそ、大丈夫か。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@10668",
+  "offset": 10668,
+  "jp": "僕は大丈夫です。$n隊長こそケガがなくて何よりです。$nまずは脱出しましょう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@11200",
+  "offset": 11200,
+  "jp": "ああ。大丈夫だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "16762@11732",
+  "offset": 11732,
+  "jp": "それは何よりです。$nでは脱出しましょう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

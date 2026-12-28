@@ -1,0 +1,202 @@
+[
+ {
+  "id": "1965:0",
+  "offset": 308,
+  "jp": "だめ…いつまでもこうしてちゃ…$n何とかしなくちゃ…何とか…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:1",
+  "offset": 366,
+  "jp": "何者だ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:2",
+  "offset": 376,
+  "jp": "あの、わたし…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:3",
+  "offset": 390,
+  "jp": "…ヤソンではないようだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:4",
+  "offset": 416,
+  "jp": "…ごめんなさい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:5",
+  "offset": 432,
+  "jp": "失礼。ヤソンかと思って、つい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:6",
+  "offset": 462,
+  "jp": "俺の傷を治してくれたのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:7",
+  "offset": 488,
+  "jp": "驚かせてすまなかった。$n反射的に剣を抜いてしまうんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:8",
+  "offset": 542,
+  "jp": "そんなに怖かったのか？$n大魔法作戦に駆り出されるほどの巫女なら、$nこれくらい平気だろう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:9",
+  "offset": 630,
+  "jp": "え？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:10",
+  "offset": 634,
+  "jp": "巫女じゃないのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:11",
+  "offset": 652,
+  "jp": "わたしは…ごめんなさい。$n何も思い出せないの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:12",
+  "offset": 698,
+  "jp": "冗談じゃないぜ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:13",
+  "offset": 714,
+  "jp": "目を覚ましたらここにいたの。$nそれから、あなたを見つけたんだけど、$nいくら揺すっても反応がなくて…$n何とか助けなくちゃって思って…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:14",
+  "offset": 844,
+  "jp": "無意識で回復術を使ったってわけか。$n回復術は、アマバトの巫女だけの特技だったな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:15",
+  "offset": 924,
+  "jp": "アマバトって何？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:16",
+  "offset": 940,
+  "jp": "本当に何も思い出せないようだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:17",
+  "offset": 972,
+  "jp": "名前も覚えていないのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:18",
+  "offset": 996,
+  "jp": "リース…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:19",
+  "offset": 1006,
+  "jp": "リースか…これからそう呼ぶよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:20",
+  "offset": 1036,
+  "jp": "行こう。$n俺を助けてくれたお礼と言ってはなんだが$nアマバトまで連れて行ってやる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:21",
+  "offset": 1116,
+  "jp": "うん。…あのぅ…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:22",
+  "offset": 1134,
+  "jp": "俺は、カリンツだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:23",
+  "offset": 1152,
+  "jp": "うん…カリンツ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1965:24",
+  "offset": 1168,
+  "jp": "…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

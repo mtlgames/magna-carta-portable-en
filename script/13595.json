@@ -1,0 +1,66 @@
+[
+ {
+  "id": "13595:0",
+  "offset": 104,
+  "jp": "隊長…？　隊長！$nご無事だったんですね！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13595:1",
+  "offset": 144,
+  "jp": "アゼル、お前も無事だったようだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13595:2",
+  "offset": 178,
+  "jp": "隊長、もう…大丈夫ですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13595:3",
+  "offset": 204,
+  "jp": "ああ…無様な姿を見せて$nすまなかった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13595:4",
+  "offset": 242,
+  "jp": "カリンツ！　よかった。$n心配してたのよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13595:5",
+  "offset": 282,
+  "jp": "はぁ…やっと帰って来たのか。$nで、側にいるのは誰なんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13595:6",
+  "offset": 338,
+  "jp": "なんか…外から帰ってくる時は$nいつも女を連れて来るんだよな、お前は。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13595:7",
+  "offset": 406,
+  "jp": "…みんなに話がある。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

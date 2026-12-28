@@ -1,0 +1,154 @@
+[
+ {
+  "id": "6442:0",
+  "offset": 236,
+  "jp": "さすがに、そう簡単にはいかないか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:1",
+  "offset": 270,
+  "jp": "あんたは甘いのよ。$nそんな事で捕まえられるとでも思っていて？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:2",
+  "offset": 330,
+  "jp": "キャリアン！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:3",
+  "offset": 342,
+  "jp": "うわっ！？　$nな、なんだこりゃ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:4",
+  "offset": 374,
+  "jp": "幻術のようね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:5",
+  "offset": 388,
+  "jp": "くそっ、汚い手を使うわね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:6",
+  "offset": 414,
+  "jp": "どうしたの？　",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:7",
+  "offset": 428,
+  "jp": "リースさん、ご心配なく。$nうまくやれば破れるはずですから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:8",
+  "offset": 486,
+  "jp": "え？　なに？　なにを破るの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:9",
+  "offset": 514,
+  "jp": "この壁だよ！$nこれを壊さなきゃ、身動きとれないだろ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:10",
+  "offset": 566,
+  "jp": "え？　壁？　どこ…どこ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:11",
+  "offset": 590,
+  "jp": "はぁ？　あんた目が悪いんじゃない？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:12",
+  "offset": 624,
+  "jp": "だって、なにもないじゃない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:13",
+  "offset": 652,
+  "jp": "あたしの幻術が…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:14",
+  "offset": 670,
+  "jp": "リースさん！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:15",
+  "offset": 684,
+  "jp": "うわっ、あんたすごいじゃん。$n魔法使い？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:16",
+  "offset": 724,
+  "jp": "え？　魔法？　なにが？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:17",
+  "offset": 746,
+  "jp": "あなたの自慢の幻術も、$nたいした事なさそうね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6442:18",
+  "offset": 792,
+  "jp": "ふんっ。あたしの力はこんなものじゃないわ。$nそこで見てらっしゃいよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

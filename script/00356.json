@@ -1,0 +1,146 @@
+[
+ {
+  "id": "356:0",
+  "offset": 200,
+  "jp": "있잖아",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:1",
+  "offset": 206,
+  "jp": "여기 돌아오면, 널 다시 만날 수 있을지도 모른다고 생각했어",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:2",
+  "offset": 263,
+  "jp": "넌 날 기억하고 있을까? 잊어버리진 않았을까?",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:3",
+  "offset": 306,
+  "jp": "너무 오랫동안 함께했기에, 둘이었다는 사실조차 잊고 있던 시절",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:4",
+  "offset": 366,
+  "jp": "기억하고 있어? ",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:5",
+  "offset": 381,
+  "jp": "나 여기 있어도 되는 거지?",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:6",
+  "offset": 406,
+  "jp": "안녕",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:7",
+  "offset": 410,
+  "jp": "고마워 ",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:8",
+  "offset": 417,
+  "jp": "오늘도 다 지나갔네",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:9",
+  "offset": 435,
+  "jp": "하지만 언제까지 이렇게 있고 싶어",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:10",
+  "offset": 467,
+  "jp": "아, 나 여기서 널 기다렸어",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:11",
+  "offset": 492,
+  "jp": "하지만 아무 것도 생각이 안 나는걸",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:12",
+  "offset": 525,
+  "jp": "모르겠어",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:13",
+  "offset": 533,
+  "jp": "왜 그래, 왜 그래?",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:14",
+  "offset": 550,
+  "jp": "어째서...",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ },
+ {
+  "id": "356:15",
+  "offset": 559,
+  "jp": "지나고 나서야 후회하는 마음이 생긴다. 늘 그랬다. 이젠",
+  "en": "",
+  "box": "message",
+  "status": "todo",
+  "encoding": "cp949"
+ }
+]

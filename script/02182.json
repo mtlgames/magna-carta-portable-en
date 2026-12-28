@@ -1,0 +1,26 @@
+[
+ {
+  "id": "2182:0",
+  "offset": 44,
+  "jp": "ラドリンヌ様…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2182:1",
+  "offset": 58,
+  "jp": "まず、彼女の治療をしましょう。$n心配しないで、待っていなさい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2182:2",
+  "offset": 120,
+  "jp": "わかりました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "8273:0",
+  "offset": 56,
+  "jp": "来たか。カリンツ…面倒をかける。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8273:1",
+  "offset": 88,
+  "jp": "アマバトまで、よろしく頼む。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8273:2",
+  "offset": 116,
+  "jp": "はい、畏まりました。アレックス殿。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8273:3",
+  "offset": 150,
+  "jp": "では、早くアマバト大寺院に向かおう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,443 @@
+[
+ {
+  "id": "2792@12",
+  "offset": 12,
+  "jp": "カリンツ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@272",
+  "offset": 272,
+  "jp": "リース",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@532",
+  "offset": 532,
+  "jp": "アミラ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@792",
+  "offset": 792,
+  "jp": "セリナ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@1052",
+  "offset": 1052,
+  "jp": "ミュン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@1312",
+  "offset": 1312,
+  "jp": "アグレイアン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@1572",
+  "offset": 1572,
+  "jp": "ヒューゴ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@1832",
+  "offset": 1832,
+  "jp": "ネイカン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@2092",
+  "offset": 2092,
+  "jp": "ハレン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@2352",
+  "offset": 2352,
+  "jp": "エオニス",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@2612",
+  "offset": 2612,
+  "jp": "クリス",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@2872",
+  "offset": 2872,
+  "jp": "アゼル",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@3132",
+  "offset": 3132,
+  "jp": "ジャスティーナ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@3392",
+  "offset": 3392,
+  "jp": "リアンナ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@3652",
+  "offset": 3652,
+  "jp": "ラドリンヌ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@3912",
+  "offset": 3912,
+  "jp": "オルハ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@4172",
+  "offset": 4172,
+  "jp": "ロッシィ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@4432",
+  "offset": 4432,
+  "jp": "キャリアン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@4692",
+  "offset": 4692,
+  "jp": "アサド",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@4952",
+  "offset": 4952,
+  "jp": "ラウル",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@5212",
+  "offset": 5212,
+  "jp": "ランソニー",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@5472",
+  "offset": 5472,
+  "jp": "アスタル",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@5732",
+  "offset": 5732,
+  "jp": "レハス",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@5992",
+  "offset": 5992,
+  "jp": "シード",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@6252",
+  "offset": 6252,
+  "jp": "イレイン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@6512",
+  "offset": 6512,
+  "jp": "ジェカルト",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@6772",
+  "offset": 6772,
+  "jp": "スデイ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@7032",
+  "offset": 7032,
+  "jp": "マノ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@7292",
+  "offset": 7292,
+  "jp": "タヅマ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@7552",
+  "offset": 7552,
+  "jp": "ロステイン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@7812",
+  "offset": 7812,
+  "jp": "フレイア",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@8072",
+  "offset": 8072,
+  "jp": "モーリア",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@8332",
+  "offset": 8332,
+  "jp": "アモン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@8592",
+  "offset": 8592,
+  "jp": "アレックス",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@8852",
+  "offset": 8852,
+  "jp": "フェニックス",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@9112",
+  "offset": 9112,
+  "jp": "セイトン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@9372",
+  "offset": 9372,
+  "jp": "ハリストン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@9632",
+  "offset": 9632,
+  "jp": "ブロンクス",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@9892",
+  "offset": 9892,
+  "jp": "ジョシュア",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@10152",
+  "offset": 10152,
+  "jp": "マヤ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@10412",
+  "offset": 10412,
+  "jp": "エステイン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@10672",
+  "offset": 10672,
+  "jp": "ビリュウ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@10932",
+  "offset": 10932,
+  "jp": "アリアン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@11192",
+  "offset": 11192,
+  "jp": "イージャ",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@11452",
+  "offset": 11452,
+  "jp": "リジェット",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@11712",
+  "offset": 11712,
+  "jp": "セイトン",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@11972",
+  "offset": 11972,
+  "jp": "シネン族長",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@12232",
+  "offset": 12232,
+  "jp": "リクム族長",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ },
+ {
+  "id": "2792@12492",
+  "offset": 12492,
+  "jp": "キャサ族長",
+  "en": "",
+  "box": "ui",
+  "status": "todo",
+  "max": 127
+ }
+]

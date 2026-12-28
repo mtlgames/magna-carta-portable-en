@@ -1,0 +1,58 @@
+[
+ {
+  "id": "13583:0",
+  "offset": 92,
+  "jp": "くそっ…あと、どれくらい戦えば、終わるんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13583:1",
+  "offset": 136,
+  "jp": "リース、大丈…あれっ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13583:2",
+  "offset": 158,
+  "jp": "大変！　リースがいないっ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13583:3",
+  "offset": 186,
+  "jp": "まさか！$nさっきまで私の後ろに…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13583:4",
+  "offset": 218,
+  "jp": "困ったな。$n敵陣の、ど真ん中ではぐれるとは。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13583:5",
+  "offset": 262,
+  "jp": "リース！$n返事をしてぇ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "13583:6",
+  "offset": 288,
+  "jp": "どうすればいいの…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

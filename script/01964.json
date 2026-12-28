@@ -1,0 +1,139 @@
+[
+ {
+  "id": "1964:0",
+  "offset": 212,
+  "jp": "退却する。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:1",
+  "offset": 223,
+  "jp": "そりゃねえぜ！$nやっとあいつを見つけたってのによぉ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:2",
+  "offset": 275,
+  "jp": "まさか…？$nあれが、あなたの恋人の仇なの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:3",
+  "offset": 317,
+  "jp": "へっ、笑えるな。$nあんな小娘のファミリアに…$nフェリシアが…!",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:4",
+  "offset": 378,
+  "jp": "気持ちはわかるが…もう、橋がもたない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:5",
+  "offset": 416,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1964:6",
+  "offset": 417,
+  "jp": "俺ぁあいつを倒すまでは動かねぇぞ！$n行くならお前達だけで行くんだな！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:7",
+  "offset": 485,
+  "jp": "お前を見捨てるわけないだろ？$nここで一緒に死ぬ道を選ぶさ。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:8",
+  "offset": 544,
+  "jp": "くっそぉ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:9",
+  "offset": 554,
+  "jp": "正体はわかったんだ。$n必ず、またチャンスはあるさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:10",
+  "offset": 604,
+  "jp": "隊長！　行きましょう！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:11",
+  "offset": 626,
+  "jp": "俺は大丈夫だ、先に行け。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:12",
+  "offset": 650,
+  "jp": "隊長！　早く！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:13",
+  "offset": 664,
+  "jp": "隊長！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:14",
+  "offset": 672,
+  "jp": "無事に脱出できたら、レスターで落ち合おう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:15",
+  "offset": 714,
+  "jp": "隊長ー！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1964:18",
+  "offset": 724,
+  "jp": "（奴の重さで、橋が崩れそうだ…）",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

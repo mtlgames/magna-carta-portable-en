@@ -1,0 +1,258 @@
+[
+ {
+  "id": "357:0",
+  "offset": 392,
+  "jp": "だれだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:1",
+  "offset": 400,
+  "jp": "(わたしは・・・だれ？)",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:2",
+  "offset": 422,
+  "jp": "ヤソンじゃないだろうな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:3",
+  "offset": 446,
+  "jp": "わからない",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:4",
+  "offset": 456,
+  "jp": "人間か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:5",
+  "offset": 464,
+  "jp": "では、お前はいったい誰だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:6",
+  "offset": 490,
+  "jp": "冗談か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:7",
+  "offset": 498,
+  "jp": "・・・なにも思い出せない・・・",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:8",
+  "offset": 528,
+  "jp": "じゃあ、記憶をたどって話してみな",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:9",
+  "offset": 560,
+  "jp": "それが・・・気がついたときには",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:10",
+  "offset": 590,
+  "jp": "ここにいた。$nそれから・・・",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:11",
+  "offset": 618,
+  "jp": "あなたがそばにいた。$nおこそうとしても、目を覚まさなくて",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:12",
+  "offset": 674,
+  "jp": "怖かった・・・",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:13",
+  "offset": 688,
+  "jp": "治してくれたのか？$n・・・あの光は回復術だったのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:14",
+  "offset": 740,
+  "jp": "回復術・・・",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:15",
+  "offset": 752,
+  "jp": "大魔法作戦には、おおぜいの巫女や巫者が参加した・・・$nそこで事故にでもあったのか・・・",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:17",
+  "offset": 838,
+  "jp": "お前は多分・・・アマバドの巫女だろう。$nそれも能力の高い、回復術は巫女の特技だからな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:18",
+  "offset": 924,
+  "jp": "アマバドの巫女だろう。$nそれも能力の高い、回復術は巫女の特技だからな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:19",
+  "offset": 994,
+  "jp": "$D06アマバド？$D26 $D06巫女？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:20",
+  "offset": 1023,
+  "jp": "$D08本当になにも思い出せないようだな。$D20 $n$D06名前は覚えているか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:21",
+  "offset": 1092,
+  "jp": "じゃあ、リースにしよう",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:22",
+  "offset": 1114,
+  "jp": "$D08リース？？$D68 $D15リース！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:23",
+  "offset": 1145,
+  "jp": "リース！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:24",
+  "offset": 1153,
+  "jp": "そう、お前の名前だよ。$n記憶を取りもどすまでは、名前がないと困るだろう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:25",
+  "offset": 1225,
+  "jp": "行こう！$n俺を助けてくれた礼というわけでもないが、アマバドまで送ってやろう",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:26",
+  "offset": 1299,
+  "jp": "$D06うん。あのぉ、$D52 $D03あなたは？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:27",
+  "offset": 1336,
+  "jp": "カリンツだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:28",
+  "offset": 1348,
+  "jp": "さぁ、俺の手をとって！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:29",
+  "offset": 1370,
+  "jp": "うん、カリンツ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:30",
+  "offset": 1384,
+  "jp": "行こう！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:31",
+  "offset": 1392,
+  "jp": "(出口はむこうだな)",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "357:32",
+  "offset": 1410,
+  "jp": "気がついたときにはここにいた。それから・・・$nあなたがそばにいた。起しても目を覚まさなくて怖かった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

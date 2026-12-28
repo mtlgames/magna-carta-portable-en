@@ -1,0 +1,42 @@
+[
+ {
+  "id": "8088:0",
+  "offset": 68,
+  "jp": "どうしたんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8088:1",
+  "offset": 82,
+  "jp": "先に行って。僕は戻らなくちゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8088:2",
+  "offset": 112,
+  "jp": "死にたいのか？　戻ってどうするっていうんだ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8088:3",
+  "offset": 156,
+  "jp": "僕のせいなんだ！　みんな僕のせいだから…$nこのまま逃げるのは卑怯だよ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8088:4",
+  "offset": 226,
+  "jp": "マノっ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

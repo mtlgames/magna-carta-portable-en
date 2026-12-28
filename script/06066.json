@@ -1,0 +1,58 @@
+[
+ {
+  "id": "6066:0",
+  "offset": 92,
+  "jp": "ここまで入り込むとは、たいしたものだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6066:1",
+  "offset": 130,
+  "jp": "どうしても、お前を生かしてはおけなくてな。$nおとなしく死んでもらおう！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6066:2",
+  "offset": 200,
+  "jp": "ふ…私が静かに死を受け入れるはずないだろう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6066:3",
+  "offset": 244,
+  "jp": "それでもお前が死ぬ事に、変わりはない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6066:4",
+  "offset": 282,
+  "jp": "一体ここがどこだと思っているんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6066:5",
+  "offset": 316,
+  "jp": "刺客だ！$n誰かいないか！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6066:6",
+  "offset": 340,
+  "jp": "叫んでも、もう遅い！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

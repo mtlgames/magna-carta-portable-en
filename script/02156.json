@@ -1,0 +1,106 @@
+[
+ {
+  "id": "2156:0",
+  "offset": 164,
+  "jp": "明朝、連合軍が村の入り口で待っているそうだ。$n連れて行ってもらうといい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:1",
+  "offset": 236,
+  "jp": "カリンツは…一緒に行かないの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:2",
+  "offset": 266,
+  "jp": "任務がある。$n連れて行ってやると約束したのに…ごめんな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:3",
+  "offset": 322,
+  "jp": "…そっかぁ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:4",
+  "offset": 334,
+  "jp": "アマバトで記憶を取り戻せるといいな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:5",
+  "offset": 370,
+  "jp": "うん…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:6",
+  "offset": 376,
+  "jp": "あの時、命を助けてくれた事には$nいまでも感謝している。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:7",
+  "offset": 430,
+  "jp": "うん…カリンツも助けてくれてありがとう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:8",
+  "offset": 470,
+  "jp": "それじゃ、お休み。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:9",
+  "offset": 488,
+  "jp": "あ…あの…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:10",
+  "offset": 498,
+  "jp": "何だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:11",
+  "offset": 504,
+  "jp": "ううん…あの、カリンツも元気でね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2156:12",
+  "offset": 538,
+  "jp": "ああ、じゃあな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

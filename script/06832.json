@@ -1,0 +1,58 @@
+[
+ {
+  "id": "6832:0",
+  "offset": 92,
+  "jp": "お久しぶりです、お師匠様。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6832:1",
+  "offset": 118,
+  "jp": "…こんなところへ、何の用だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6832:2",
+  "offset": 146,
+  "jp": "救援の光に魅せられるとは…$n愚か者は絶えないな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6832:3",
+  "offset": 194,
+  "jp": "お師匠様は、答えをご存知ですね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6832:4",
+  "offset": 226,
+  "jp": "だが、話したところで、とうてい理解できまい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6832:5",
+  "offset": 270,
+  "jp": "そんな事は…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6832:6",
+  "offset": 282,
+  "jp": "剣を抜け。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

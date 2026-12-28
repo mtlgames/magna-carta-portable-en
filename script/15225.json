@@ -1,0 +1,391 @@
+[
+ {
+  "id": "15225:0",
+  "offset": 584,
+  "jp": "光の園エモンと紅の旋風については、$nなんだか変なウワサばかりだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:1",
+  "offset": 648,
+  "jp": "何者かがわざと$n変なウワサを流してるって気がするね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:2",
+  "offset": 700,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15225:3",
+  "offset": 701,
+  "jp": "テュルボという存在についてのウワサを$n聞いたんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:4",
+  "offset": 751,
+  "jp": "人間とヤソンの中に間者がいるとか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:5",
+  "offset": 785,
+  "jp": "はたして、テュルボはどっちの味方なんだろうな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:6",
+  "offset": 831,
+  "jp": "なんか、ますますおかしくなってるな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:7",
+  "offset": 867,
+  "jp": "紅の旋風も裏切ったとすれば、$n一体誰を信じればいい？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:8",
+  "offset": 919,
+  "jp": "え、どういう話かって？　$n聞いたことないのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:9",
+  "offset": 965,
+  "jp": "なんだか変ね。$nいつからか、怪しいウワサが流れてるわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:10",
+  "offset": 1019,
+  "jp": "アグレイアン将軍が$n裏切り者を助けてらっしゃるって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:11",
+  "offset": 1071,
+  "jp": "本当のことなんでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:12",
+  "offset": 1097,
+  "jp": "戦争を終わらせたければ、$nマグナカルタを使うしかないって？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:13",
+  "offset": 1155,
+  "jp": "それほどの武器だったら、間違って私達まで$n巻き込まれるんじゃないの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:14",
+  "offset": 1223,
+  "jp": "まだ誰もその武器を使ったこと、ないんでしょう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:15",
+  "offset": 1269,
+  "jp": "四天王側に何か問題でも起きたのかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:16",
+  "offset": 1305,
+  "jp": "最近の前線からのウワサによれば、$n四天王は前線から身を引いたって話よ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:17",
+  "offset": 1375,
+  "jp": "他の作戦を実行してるか、地位を失って$n追い出されてるかも知れないって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:18",
+  "offset": 1445,
+  "jp": "連合軍から見捨てられた傭兵隊が$nどれくらいあるか、知ってるかい？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:19",
+  "offset": 1509,
+  "jp": "利用価値がなくなったら、即クビになるさ…$n紅の旋風もこれからそうなると思うぜ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:20",
+  "offset": 1587,
+  "jp": "連合軍は自らの首を絞めてる事に$n気づいてないのさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:21",
+  "offset": 1637,
+  "jp": "わしゃ、もうそんなに長くはない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:22",
+  "offset": 1669,
+  "jp": "何事にもかかわりたくないんじゃ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:23",
+  "offset": 1701,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15225:24",
+  "offset": 1702,
+  "jp": "重大な命令が下ったそうだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:25",
+  "offset": 1728,
+  "jp": "何か、知らないのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:26",
+  "offset": 1748,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15225:27",
+  "offset": 1749,
+  "jp": "指揮系統に乱れが生じているらしい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:28",
+  "offset": 1783,
+  "jp": "手配者の情報くらい、$nちゃんと伝えてくれってんだ！　くそ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:29",
+  "offset": 1841,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15225:30",
+  "offset": 1842,
+  "jp": "紅の旋風はわるもの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:31",
+  "offset": 1862,
+  "jp": "もしかして、味方？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:32",
+  "offset": 1880,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15225:33",
+  "offset": 1881,
+  "jp": "ボクのパパがね、$n世の中はウラギリモンで一杯だって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:34",
+  "offset": 1933,
+  "jp": "で、ウラギリモンってなに？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:35",
+  "offset": 1959,
+  "jp": "ワルイヤツってこと？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:36",
+  "offset": 1979,
+  "jp": "いらっしゃいませ。$nうちは品揃えには自信がありますよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:37",
+  "offset": 2033,
+  "jp": "ぜひまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:38",
+  "offset": 2059,
+  "jp": "エフォートの道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:39",
+  "offset": 2077,
+  "jp": "マラカットのエフォートの$n道具屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:40",
+  "offset": 2109,
+  "jp": "いらっしゃいませ。$nどのような装備をお求めでしょうか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:41",
+  "offset": 2163,
+  "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:42",
+  "offset": 2223,
+  "jp": "エフォートの装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:43",
+  "offset": 2241,
+  "jp": "マラカットのエフォートの$n装備屋",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:44",
+  "offset": 2273,
+  "jp": "ワシがエフォートの工房の主人だ。$nアップグレードならワシに任せろ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:45",
+  "offset": 2339,
+  "jp": "強力な装備が必要なら、いつでも来な。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:46",
+  "offset": 2375,
+  "jp": "エフォートの工房",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15225:47",
+  "offset": 2391,
+  "jp": "マラカットのエフォートの$n工房の主人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

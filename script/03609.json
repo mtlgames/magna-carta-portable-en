@@ -1,0 +1,578 @@
+[
+ {
+  "id": "3609@28",
+  "offset": 28,
+  "jp": "まったく、面倒な女だ。$nなんだって、あんな女を連れてきたんだ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@560",
+  "offset": 560,
+  "jp": "俺の命の恩人だからだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@1092",
+  "offset": 1092,
+  "jp": "ちぇっ、それならもっと大事にすりゃいいだろ？$n記憶を失ってるなら、$nさっさと医者にでも連れてきゃよかったのに。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@1624",
+  "offset": 1624,
+  "jp": "言い過ぎですよ。$n隊長の命の恩人なら、当然助けなきゃ。$n$nそれに、誰のせいで隊長がこんな事に$nなったと思うんですか？ ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@2156",
+  "offset": 2156,
+  "jp": "別にお前に手伝ってくれとは、言ってないぜ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@2688",
+  "offset": 2688,
+  "jp": "あっそ？$nじゃあ、ひとりでがんばるんだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@3220",
+  "offset": 3220,
+  "jp": "やめろって。$n危機に瀕した乙女を助けるのは、当然だろ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@3752",
+  "offset": 3752,
+  "jp": "ったく…るせぇ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@4284",
+  "offset": 4284,
+  "jp": "お前が女に振り回されるなんてな。$nそういうのには、興味なかったじゃないか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@4816",
+  "offset": 4816,
+  "jp": "恩人に借りを返すのと興味があるのは別問題だろ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@5348",
+  "offset": 5348,
+  "jp": "まぁ、そうなんだが。$nいつもとは、ちょっと違う感じがしたもんでな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@5880",
+  "offset": 5880,
+  "jp": "どうした…興味でもあるのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@6412",
+  "offset": 6412,
+  "jp": "な、なにぃ！？$nそんなわけないだろ！？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@6944",
+  "offset": 6944,
+  "jp": "ハレ～ン？　ホントはリースちゃんに$n惚れちまったんじゃないだろうなぁ？ ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@7476",
+  "offset": 7476,
+  "jp": "死にてぇのか、お前は？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@8008",
+  "offset": 8008,
+  "jp": "しばらく、連合軍を刺激するような行動は、$n慎んでほしいわ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@8540",
+  "offset": 8540,
+  "jp": "俺が感情的すぎたのは、わかっている。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@9072",
+  "offset": 9072,
+  "jp": "わかっていればいいわ。$n私達の行動は、どうしても目立つから…$n気をつけるに越した事はないと思うの。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@9604",
+  "offset": 9604,
+  "jp": "放っておけ。連合軍の奴らは、$nちっとは痛い目にあった方がいいのさ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@10136",
+  "offset": 10136,
+  "jp": "奴らは俺達、紅の旋風を侮辱したんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@10668",
+  "offset": 10668,
+  "jp": "だから、感情的に行動しないでって言ってるの。$n紅の旋風は、そうじゃなくても目立つんだから。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@11200",
+  "offset": 11200,
+  "jp": "でも、あの人達はひどすぎですよ。$n痛い目にあった方が、よかったんです。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@11732",
+  "offset": 11732,
+  "jp": "私達がアグレイアン将軍の信頼が厚いといっても、$nタヅマ将軍の機嫌を損ねるような事はしない方が$nいいと思うの。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@12264",
+  "offset": 12264,
+  "jp": "あぁ、わかってる。俺が大人げなかった。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@12796",
+  "offset": 12796,
+  "jp": "そうね、あなたは冷静になれると思うわ。$n誰かさんと違ってね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@13328",
+  "offset": 13328,
+  "jp": "なんだ？$nそりゃぁ俺の事か？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@13860",
+  "offset": 13860,
+  "jp": "あら？$n私は何も言ってないわよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@14392",
+  "offset": 14392,
+  "jp": "奴らに頭を下げても、損をするだけだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@14924",
+  "offset": 14924,
+  "jp": "プライドが少し傷つくぐらい、$nなんて事ないじゃない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@15456",
+  "offset": 15456,
+  "jp": "やめろ。俺達は連合軍じゃない。$nカリンツの言うとおり…$nあんな奴らに、気を遣う事はないんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@15988",
+  "offset": 15988,
+  "jp": "リースさんを、助け出せるんでしょうか…$n心配です。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@16520",
+  "offset": 16520,
+  "jp": "俺を信じてるなら、黙ってついてきてくれ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@17052",
+  "offset": 17052,
+  "jp": "当然じゃないですか。$n僕はいつだって隊長を信じてます。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@17584",
+  "offset": 17584,
+  "jp": "気が乗らないなら、抜けてもいいんだぞ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@18116",
+  "offset": 18116,
+  "jp": "隊長…何も、そういう意味で言ったんじゃ…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@18648",
+  "offset": 18648,
+  "jp": "それなら、弱気な事は言うな。$n押しまくればいいんだよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@19180",
+  "offset": 19180,
+  "jp": "隊長はリースさんの事を、どう思ってるんですか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@19712",
+  "offset": 19712,
+  "jp": "さぁ…特に深く考えた事はないな…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@20244",
+  "offset": 20244,
+  "jp": "え、そうなんですか？$nふーん…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@20776",
+  "offset": 20776,
+  "jp": "考えた事はないだと？　お前の目は節穴か？$nあの美貌を前にしてよくもそんな事が言えるな。$nあぁ、うるわしきリース～。$n君の美しさは、朝霧に包まれた一輪の$n野菊よりも清純でぇ～♪",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@21308",
+  "offset": 21308,
+  "jp": "………",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@21840",
+  "offset": 21840,
+  "jp": "うるせぇ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@22372",
+  "offset": 22372,
+  "jp": "なんというか…なぜか気になるんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@22904",
+  "offset": 22904,
+  "jp": "そうなんですか～？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@23436",
+  "offset": 23436,
+  "jp": "やぁ、とうとう紅の旋風にも春が来たんだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@23968",
+  "offset": 23968,
+  "jp": "そうですねー。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@24500",
+  "offset": 24500,
+  "jp": "？？？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@25032",
+  "offset": 25032,
+  "jp": "やいやいと大騒ぎだな。ヤソンがあーだこーだと。$n俺達は、ただ美しいお嬢さんのために出発する$nだけなのに～。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@25564",
+  "offset": 25564,
+  "jp": "…俺達をお前と一緒にしないでくれ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@26096",
+  "offset": 26096,
+  "jp": "あらら、そんなつれない事を。$nお前も俺みたいに素直になるべきだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@26628",
+  "offset": 26628,
+  "jp": "カリンツの言うとおりだ。$nみんなが、お前みたいになっちまったら、$nどうなるよ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@27160",
+  "offset": 27160,
+  "jp": "こんな時に…お前という奴はまったく能天気だな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@27692",
+  "offset": 27692,
+  "jp": "ハハハ、この性分は変わらないだろ。$nお前も俺みたいに素直になってみろよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@28224",
+  "offset": 28224,
+  "jp": "…伝染させないでくれ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@28756",
+  "offset": 28756,
+  "jp": "あのお嬢さん、お前の好みではあるようだな。$nその気の遣いようをみると。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@29288",
+  "offset": 29288,
+  "jp": "あの子は記憶を失った病人だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@29820",
+  "offset": 29820,
+  "jp": "へぇ？$nじゃあ、俺が付き合っちゃってもいい？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@30352",
+  "offset": 30352,
+  "jp": "それは反対です。$nリースさんが、百万倍ぐらいもったいないです。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@30884",
+  "offset": 30884,
+  "jp": "同感…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@31416",
+  "offset": 31416,
+  "jp": "百万倍なんて…みんなヒドイっ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@31948",
+  "offset": 31948,
+  "jp": "俺の好みだ…って、言ったらどうするつもりだ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@32480",
+  "offset": 32480,
+  "jp": "ほ～そりゃ残念だ。俺の好みだったんだけどなぁ。$nでも仕方ないか。$nそれで結婚式は来年か？　ン？　ン？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@33012",
+  "offset": 33012,
+  "jp": "………",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "3609@33544",
+  "offset": 33544,
+  "jp": "こんな奴、相手にするな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

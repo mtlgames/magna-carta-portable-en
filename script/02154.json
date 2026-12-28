@@ -1,0 +1,18 @@
+[
+ {
+  "id": "2154:0",
+  "offset": 32,
+  "jp": "アグレイアン将軍が、宿でお待ちです。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2154:1",
+  "offset": 69,
+  "jp": "将軍が？　わかった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

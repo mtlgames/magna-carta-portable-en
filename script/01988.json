@@ -1,0 +1,26 @@
+[
+ {
+  "id": "1988:4",
+  "offset": 44,
+  "jp": "死んでいる…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1988:5",
+  "offset": 56,
+  "jp": "手遅れでなければいいけど…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1988:6",
+  "offset": 82,
+  "jp": "追われて、ラエデ山に逃げ込んだんだろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

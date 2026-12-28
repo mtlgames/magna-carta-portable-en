@@ -1,0 +1,371 @@
+[
+ {
+  "id": "5178@28",
+  "offset": 28,
+  "jp": "うちの親父はどうだ？$n俺と似てる？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@560",
+  "offset": 560,
+  "jp": "似てるな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@1092",
+  "offset": 1092,
+  "jp": "ななな？？　に、似てるってどこがだよっ？$n全然似てないじゃないか！$nウソだと言ってくれ、カリンツ？　な？ ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@1624",
+  "offset": 1624,
+  "jp": "自分から聞いたくせに、なんだそのあわてようは。$nうりふたつだったぞ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@2156",
+  "offset": 2156,
+  "jp": "私もそう思った…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@2688",
+  "offset": 2688,
+  "jp": "あまり…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@3220",
+  "offset": 3220,
+  "jp": "だろ？　やっぱお前は見る目があるよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@3752",
+  "offset": 3752,
+  "jp": "……隊長、言ってみただけですよね？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@4284",
+  "offset": 4284,
+  "jp": "お前は黙る！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@4816",
+  "offset": 4816,
+  "jp": "……（同情するような視線）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@5348",
+  "offset": 5348,
+  "jp": "カリンツはリースのこと、どう思ってるの？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@5880",
+  "offset": 5880,
+  "jp": "いきなり、どうしてそんな事を聞くんだ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@6412",
+  "offset": 6412,
+  "jp": "あら、先に質問したのは私よ？$n素直に答えればいいだけの事じゃない。$nたいした質問でもないのに。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@6944",
+  "offset": 6944,
+  "jp": "恋に落ちた青年は、照れ屋さんなのだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@7476",
+  "offset": 7476,
+  "jp": "クリス、あなたには聞いてません！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@8008",
+  "offset": 8008,
+  "jp": "さぁ…急に聞かれても…$nどう答えていいかわからないな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@8540",
+  "offset": 8540,
+  "jp": "はぁ…思ったとおりの答えね…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@9072",
+  "offset": 9072,
+  "jp": "いい子だと思うよ、純粋で…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@9604",
+  "offset": 9604,
+  "jp": "素直に答えるなんて、らしくないじゃない。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@10136",
+  "offset": 10136,
+  "jp": "あいつはなんかしでかしそうで、いつも不安だ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@10668",
+  "offset": 10668,
+  "jp": "うん…それはそうね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@11200",
+  "offset": 11200,
+  "jp": "ノロケるならヒマな時にやりな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@11732",
+  "offset": 11732,
+  "jp": "それにしてもこれからが大変だ。$nどうする？  ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@12264",
+  "offset": 12264,
+  "jp": "ロステインさんを信じるしか。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@12796",
+  "offset": 12796,
+  "jp": "お前、クリスの腕を知ってるだろ？$nみんなで仲良く砂漠の塵になりたいって$nわけじゃないだろ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@13328",
+  "offset": 13328,
+  "jp": "おいおい、なんだぁ？$nうちの親父を信用してくれよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@13860",
+  "offset": 13860,
+  "jp": "……（クリスに同調するように）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@14392",
+  "offset": 14392,
+  "jp": "まぁ、ロステインさんを信じたいけど…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@14924",
+  "offset": 14924,
+  "jp": "お前も砂漠のどまんなかに墜落したくないだろ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@15456",
+  "offset": 15456,
+  "jp": "おいおい、みんなひどいよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@15988",
+  "offset": 15988,
+  "jp": "……（怒ってる様子）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@16520",
+  "offset": 16520,
+  "jp": "……（空を飛ぶという期待に胸を$n　ふくらませているようだ）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@17052",
+  "offset": 17052,
+  "jp": "怖くないのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@17584",
+  "offset": 17584,
+  "jp": "……（うなずく）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@18116",
+  "offset": 18116,
+  "jp": "最近の若いのは、怖いって感情がないのか。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@18648",
+  "offset": 18648,
+  "jp": "高いところは危険なんだぞ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@19180",
+  "offset": 19180,
+  "jp": "……（不満げ）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@19712",
+  "offset": 19712,
+  "jp": "おいおい、うちのマヤたんは空を飛ぶのが$n好きなんだ。$n$nカリンツ、これからうちのお姫様に関しては$n先に俺に聞け。わかったか？ ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@20244",
+  "offset": 20244,
+  "jp": "……そうするよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@20776",
+  "offset": 20776,
+  "jp": "よしよし。$n俺はマヤの代弁者なんだから。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5178@21308",
+  "offset": 21308,
+  "jp": "変態オヤジ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

@@ -1,0 +1,236 @@
+[
+ {
+  "id": "453:0",
+  "offset": 344,
+  "jp": "あ、私、ここから服を持ってきたんだ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:1",
+  "offset": 378,
+  "jp": "は？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:2",
+  "offset": 382,
+  "jp": "着ていた服がやぶれちゃって、ここにあった服を着たの",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:3",
+  "offset": 432,
+  "jp": "XX月 XX日$n愛するアリアンへ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:4",
+  "offset": 459,
+  "jp": "この日記はあなたと結婚したら、$nプレゼントしようと思っていた$nあなたを見て感じた私の気持ちの全てを$n文に込めて伝えたかったから",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:5",
+  "offset": 585,
+  "jp": "しかし、こんな形で書き終えることに$nなるとはすまない$n私は人間側についてから...$n闇のエルフだったせいで...",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:6",
+  "offset": 691,
+  "jp": "もし彼が私に復讐しに来るなら、$n私には何もできない...",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:7",
+  "offset": 744,
+  "jp": "あなたを愛している$n仲間として共に危機をくぐり抜けたこと$nあの......崖から落ちそうになった$n私を助けてくれた",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:8",
+  "offset": 852,
+  "jp": "...人間との生活に慣れなかった私のために$nこの洞窟で...一緒に$n過ごしてくれたことも、心から...",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:9",
+  "offset": 945,
+  "jp": "あなたと一緒に過ごした...$n私は多くのものを君からもらった",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:10",
+  "offset": 1002,
+  "jp": "それから、最後のプレゼントと言うのも$nなんだが、あなたに似合いそうなので$nあなたは黄色が好きだったね",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:11",
+  "offset": 1102,
+  "jp": "実は...辛かったん...$n女性のあなたが、強くなるために...$n気に入らないかもしれないが、$n受けとってくれるかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:12",
+  "offset": 1211,
+  "jp": "何？何？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:13",
+  "offset": 1219,
+  "jp": "君の服はいわくつきらしいよ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:14",
+  "offset": 1245,
+  "jp": "う～ん じゃあ、あたしなんかが着てもいいのかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:15",
+  "offset": 1292,
+  "jp": "大丈夫だろう かなり大昔のことらしいから",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:16",
+  "offset": 1331,
+  "jp": "よかった",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:17",
+  "offset": 1339,
+  "jp": "少しだけお借りします",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "453:18",
+  "offset": 1359,
+  "jp": "?, ?, ??? ? ????",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "453:20",
+  "offset": 1375,
+  "jp": "??",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "453:19",
+  "offset": 1377,
+  "jp": "?? ?? ?? ???? ?? ?? ?? ???",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "453:21",
+  "offset": 1403,
+  "jp": "? ??? ? ???",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "453:22",
+  "offset": 1414,
+  "jp": "? ??? ?? ??? ?? ????",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "453:23",
+  "offset": 1434,
+  "jp": "? ?? ?? ??? ?? ???",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "453:24",
+  "offset": 1452,
+  "jp": "??? ?? ?? ?? ?? ? ?? ? ????",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "453:25",
+  "offset": 1479,
+  "jp": "??, ????",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "453:26",
+  "offset": 1487,
+  "jp": "?? ?? ????",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "453:27",
+  "offset": 1497,
+  "jp": "??, ???? ?? ?? ????",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "2165:0",
+  "offset": 104,
+  "jp": "全員無事、帰還ね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2165:1",
+  "offset": 122,
+  "jp": "ええ。$n…やっと片付いたわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2165:2",
+  "offset": 150,
+  "jp": "そう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2165:3",
+  "offset": 156,
+  "jp": "そうともさ。$n任務を終えて金もたっぷり頂いたし。$nレハスの喜ぶ顔が見たくて急いで帰ってきたんだぜ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2165:4",
+  "offset": 254,
+  "jp": "いつも迅速を心がけてもらいたいわね。$n維持費が足りなくなるところだったわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2165:5",
+  "offset": 328,
+  "jp": "相変わらずね、レハスは。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2165:27",
+  "offset": 352,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "2165:6",
+  "offset": 353,
+  "jp": "みんなご苦労だった。$n今日はゆっくり休んでくれ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

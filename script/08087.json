@@ -1,0 +1,58 @@
+[
+ {
+  "id": "8087:0",
+  "offset": 92,
+  "jp": "先生…先生…ごめんなさい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8087:1",
+  "offset": 118,
+  "jp": "マノ…早く、早く逃げるのよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8087:2",
+  "offset": 146,
+  "jp": "でも…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8087:3",
+  "offset": 152,
+  "jp": "よく聞いて。$nこれは、あなたのせいじゃないわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8087:4",
+  "offset": 198,
+  "jp": "先生…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8087:5",
+  "offset": 204,
+  "jp": "早く逃げなさい。$n何があっても、生き残るのよ、マノ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8087:6",
+  "offset": 256,
+  "jp": "マノ、行こう。このままじゃ危険だ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

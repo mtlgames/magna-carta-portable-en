@@ -1,0 +1,147 @@
+[
+ {
+  "id": "8210:0",
+  "offset": 224,
+  "jp": "カリンツ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:1",
+  "offset": 234,
+  "jp": "ラウルの事、考えてたのね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:2",
+  "offset": 260,
+  "jp": "はぁ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:3",
+  "offset": 266,
+  "jp": "こんな時、姉さんなら$nカリンツになんて言ったのかな…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:4",
+  "offset": 320,
+  "jp": "なぜ、リースの事を聞くんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:5",
+  "offset": 348,
+  "jp": "わたしよりずっと…親しかったみたいだし。$n姉さんなら、慰めてあげられたんだろうな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:6",
+  "offset": 430,
+  "jp": "ひょっとして、あいつと比べてるのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:7",
+  "offset": 466,
+  "jp": "仕方ないでしょ？　ここ１０年くらい$n姉さんとしか話してないのよ。$n友達もいなかったし…$nどうしたらいいのか、わからないの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:8",
+  "offset": 588,
+  "jp": "いいんだよ。$n俺に気をつかわなくても。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:9",
+  "offset": 626,
+  "jp": "だったら、そんなにつらそうな顔しないで。$n普段は怖い顔してるくせに。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:10",
+  "offset": 694,
+  "jp": "俺が？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:11",
+  "offset": 700,
+  "jp": "強がってるんでしょ？　わかるのよ…$n私が姉さんの真似してた時と同じなんだもん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:12",
+  "offset": 778,
+  "jp": "そうか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:13",
+  "offset": 786,
+  "jp": "元気だして。$n…わたしが言っても無駄だろうけど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:14",
+  "offset": 834,
+  "jp": "いや…ありがとう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:15",
+  "offset": 852,
+  "jp": "ラウルが死んだのは、$nヒューゴの言う通り、俺のせいだ。$n悔しいけど、完璧な俺の負けだった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:16",
+  "offset": 942,
+  "jp": "でも、ここまでだ。$nヒューゴとの腐れ縁も、終わりにしてやる。$n次は絶対に、こんなふうには逃げるものか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "8210:18",
+  "offset": 1044,
+  "jp": " ",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

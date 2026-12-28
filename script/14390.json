@@ -1,0 +1,34 @@
+[
+ {
+  "id": "14390:0",
+  "offset": 56,
+  "jp": "この戦争の全ての元凶は…お前だ。$nお前さえいなければ…$nこんな事にはならなかった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14390:1",
+  "offset": 138,
+  "jp": "…愚かな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14390:2",
+  "offset": 148,
+  "jp": "なんだと？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "14390:3",
+  "offset": 158,
+  "jp": "人のせいにすれば、気が楽になるのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

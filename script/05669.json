@@ -1,0 +1,82 @@
+[
+ {
+  "id": "5669:0",
+  "offset": 128,
+  "jp": "いない…$nちょっと待たせてもらおうっと。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5669:1",
+  "offset": 168,
+  "jp": "キレイな腕輪。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5669:2",
+  "offset": 182,
+  "jp": "これは…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5669:3",
+  "offset": 192,
+  "jp": "リース？　ここで何をしているんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5669:4",
+  "offset": 226,
+  "jp": "あっ、待ってたんです。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5669:5",
+  "offset": 248,
+  "jp": "私を？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5669:6",
+  "offset": 254,
+  "jp": "はい、あの…$nカリンツが元気なのか、知りたくて。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5669:7",
+  "offset": 302,
+  "jp": "ああ、そうだったのか。$nカリンツなら元気にやってるよ。$n君こそ、体の方はもういいのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5669:8",
+  "offset": 388,
+  "jp": "はい、大巫女様のおかげで。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5669:9",
+  "offset": 414,
+  "jp": "そうか、よかった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

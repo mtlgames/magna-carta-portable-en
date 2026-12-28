@@ -1,0 +1,154 @@
+[
+ {
+  "id": "11943:0",
+  "offset": 236,
+  "jp": "ちょ…ちょっと…待って。$nわたし、わたしは…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:1",
+  "offset": 280,
+  "jp": "死ぬ間際になって怖くなったのか？$nどれだけ多くの人間が、この戦争で死んだ事か…$nお前には、命乞いをする資格などない！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:2",
+  "offset": 398,
+  "jp": "リース…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:3",
+  "offset": 408,
+  "jp": "ごめんなさい…カリンツ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:4",
+  "offset": 432,
+  "jp": "どうして…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:5",
+  "offset": 442,
+  "jp": "大地の欠片を持って来い！カリンツ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:6",
+  "offset": 476,
+  "jp": "カリンツ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:7",
+  "offset": 486,
+  "jp": "お願い…わたしの代わりに$n…光の樹を…壊して…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:8",
+  "offset": 532,
+  "jp": "最後まで俺のために、$nよく働いてくれたな。カリンツ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:9",
+  "offset": 584,
+  "jp": "救援の光を狙っていたのは、お前だったのか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:10",
+  "offset": 626,
+  "jp": "でも、息子としての役割は$nうまくやったと思いませんか？母上。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:11",
+  "offset": 686,
+  "jp": "私は、お前の母などではない！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:12",
+  "offset": 714,
+  "jp": "まあ、何だっていいでしょう？$n最後に息子と一緒にあの世を見物するのも$n悪くないでしょう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:13",
+  "offset": 802,
+  "jp": "なんて事を！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:14",
+  "offset": 814,
+  "jp": "陛下！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:15",
+  "offset": 820,
+  "jp": "ウウッ！　$n…ウウッ…ウッ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:16",
+  "offset": 848,
+  "jp": "ラドリンヌ様！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:18",
+  "offset": 862,
+  "jp": "お願い…わたしの代わりに$n……",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "11943:19",
+  "offset": 892,
+  "jp": "お願い…わたしの代わりに$n…光の樹を…壊して…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

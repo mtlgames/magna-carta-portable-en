@@ -1,0 +1,162 @@
+[
+ {
+  "id": "2224:0",
+  "offset": 248,
+  "jp": "信じてください…$n本当に違うんです、私達は…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:1",
+  "offset": 292,
+  "jp": "この剣は貴様の首を狙っているぞ。$nそれでも同じ事が言えるか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:2",
+  "offset": 352,
+  "jp": "やめて、カリンツ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:3",
+  "offset": 370,
+  "jp": "リース！？　なぜここに？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:4",
+  "offset": 394,
+  "jp": "それは、ただ…カリンツが気になって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:5",
+  "offset": 430,
+  "jp": "そこをどけ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:6",
+  "offset": 442,
+  "jp": "どうして？　どうして、罪のない人達とまで$n戦おうとするの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:7",
+  "offset": 500,
+  "jp": "お前には関係ない。$n俺達はこのヤソンを始末しろという$n命令を受けているんだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:8",
+  "offset": 576,
+  "jp": "この人達はヤソンじゃないわ。$nよく見てよ、カリンツ。一体どうしちゃったの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:9",
+  "offset": 650,
+  "jp": "お前こそ…それが人間だなんて、$n正気で言ってるのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:10",
+  "offset": 702,
+  "jp": "どけ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:11",
+  "offset": 708,
+  "jp": "だめ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:12",
+  "offset": 714,
+  "jp": "どけといっているのが、わからないのか！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:13",
+  "offset": 752,
+  "jp": "いやっ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:14",
+  "offset": 760,
+  "jp": "リースさん、これは将軍の命令なんです。$n逆らったら隊長がその責任を$n負わなきゃいけないんです。$nお願いだから、そこをどいてください。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:15",
+  "offset": 892,
+  "jp": "みんなわからないの？$nこの人たちはヤソンじゃない。$n人間よ！　人間なのよ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:16",
+  "offset": 968,
+  "jp": "俺は、仕事に私情ははさまない。$nどうしてもどかないのならば、お前も…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:17",
+  "offset": 1036,
+  "jp": "カリンツ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:18",
+  "offset": 1046,
+  "jp": "カリンツ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2224:19",
+  "offset": 1056,
+  "jp": "本当に、斬るつもりだったの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

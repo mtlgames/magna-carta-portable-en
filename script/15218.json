@@ -1,0 +1,180 @@
+[
+ {
+  "id": "15218:0",
+  "offset": 272,
+  "jp": "紅の旋風の本部すら安全でなければ、$n一体どこへ行けばいいんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:1",
+  "offset": 334,
+  "jp": "ああ、誰か教えてくれよ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:2",
+  "offset": 360,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15218:3",
+  "offset": 361,
+  "jp": "まあ、俺達としてはカリンツ隊長を信じるまでさ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:4",
+  "offset": 407,
+  "jp": "それがいやなら、紅の旋風から離れるしかないだろ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:5",
+  "offset": 455,
+  "jp": "キツイ言い方かも知れないが、そういう事さ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:6",
+  "offset": 497,
+  "jp": "何もかも嫌だ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:7",
+  "offset": 511,
+  "jp": "もう、ほっといてくれ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:8",
+  "offset": 533,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "15218:9",
+  "offset": 534,
+  "jp": "辛い時は、いつも自分にこう言い聞かせます。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:10",
+  "offset": 576,
+  "jp": "辛いって事は、生きてるって証拠なのよって。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:11",
+  "offset": 618,
+  "jp": "そうすると、少し元気が出ます。$nあなたも辛い時に言ってみて。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:12",
+  "offset": 678,
+  "jp": "カリンツ隊長とアグレイアン将軍って、$nどんな関係でしょうね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:13",
+  "offset": 738,
+  "jp": "私が見たところ、単なる傭兵隊の隊長と$n連合軍の将軍には見えなかったわよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:14",
+  "offset": 810,
+  "jp": "あれは絶対、昔からの知り合いって$n感じなのよね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:15",
+  "offset": 858,
+  "jp": "四天王のファミリアは高い能力を持っていて危険よ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:16",
+  "offset": 906,
+  "jp": "でもファミリアって、$n指示を出す主人がいるから強いんでしょう？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:17",
+  "offset": 968,
+  "jp": "もしファミリアを無視して、$n主人である四天王だけ攻撃したらどうなるかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:18",
+  "offset": 1040,
+  "jp": "いらっしゃいませ。$n何がご入用ですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:19",
+  "offset": 1078,
+  "jp": "必要なものがございましたら、$nいつでもまたお越し下さいませ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:20",
+  "offset": 1138,
+  "jp": "紅の旋風の行商人",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15218:21",
+  "offset": 1154,
+  "jp": "全品目１０％引きのサービス中",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

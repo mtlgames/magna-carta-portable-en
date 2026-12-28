@@ -1,0 +1,18 @@
+[
+ {
+  "id": "15655:0",
+  "offset": 32,
+  "jp": "では、お休み、リース。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "15655:1",
+  "offset": 54,
+  "jp": "うん。カリンツもお休みね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

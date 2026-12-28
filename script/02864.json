@@ -1,0 +1,114 @@
+[
+ {
+  "id": "2864:0",
+  "offset": 176,
+  "jp": "しばらく、お別れですね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:1",
+  "offset": 200,
+  "jp": "大丈夫だとは思うけれど気をつけて。$nリースをよろしくね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:2",
+  "offset": 256,
+  "jp": "どうぞ、ご心配なく。$nリースさんを守るのは私の任務ですから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:3",
+  "offset": 316,
+  "jp": "あ、これ持ってく？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:4",
+  "offset": 334,
+  "jp": "なに、これ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:5",
+  "offset": 346,
+  "jp": "信号弾だよ。$n危なくなったら空に向けて撃つんだ。$nそしたら、俺達が駆けつけるから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:6",
+  "offset": 428,
+  "jp": "これ…$nちゃんと動くんですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:7",
+  "offset": 458,
+  "jp": "何をおっしゃいます～。$nでも、その美しいお顔で冷たくあしらわれると、$n身体中がゾクゾクしびれてたまんないかも…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:8",
+  "offset": 568,
+  "jp": "わかりました。$n用がすんだら、紅の旋風の本部で$nまたお会いしましょう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:9",
+  "offset": 638,
+  "jp": "ハハハ、そうだな…うんうん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:10",
+  "offset": 666,
+  "jp": "気をつけて。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:11",
+  "offset": 678,
+  "jp": "う、うん…$n$n$nあの…カリンツも…$nカリンツも気をつけてね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:12",
+  "offset": 738,
+  "jp": "あぁ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2864:28",
+  "offset": 744,
+  "jp": "じゃあ、俺達はアジャ・ウィング本社の方に$n行ってみようか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

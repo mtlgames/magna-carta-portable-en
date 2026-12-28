@@ -1,0 +1,26 @@
+[
+ {
+  "id": "2184:0",
+  "offset": 44,
+  "jp": "ここにいたんですね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2184:1",
+  "offset": 64,
+  "jp": "何かあったんですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2184:2",
+  "offset": 84,
+  "jp": "お仲間の手当ては終わりました。$n病室へ行ってみてください。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

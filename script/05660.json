@@ -1,0 +1,34 @@
+[
+ {
+  "id": "5660:0",
+  "offset": 56,
+  "jp": "何これ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5660:1",
+  "offset": 64,
+  "jp": "襲撃を…受けたようね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5660:2",
+  "offset": 86,
+  "jp": "カリンツは…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5660:3",
+  "offset": 100,
+  "jp": "俺達も行こう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

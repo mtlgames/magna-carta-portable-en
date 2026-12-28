@@ -1,0 +1,98 @@
+[
+ {
+  "id": "1989:0",
+  "offset": 152,
+  "jp": "マラカット解放戦線から協力要請が来たわ。$nヤソンのスパイを追跡中に$nガルート国境付近で見失ったとの事よ。$n紅の旋風に協力を求めています。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:1",
+  "offset": 288,
+  "jp": "でもいまは…$nちょっと無理かもしれないわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:2",
+  "offset": 330,
+  "jp": "無理かも？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:3",
+  "offset": 340,
+  "jp": "それが…$n前にも言った秘密任務がね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:4",
+  "offset": 376,
+  "jp": "そう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:5",
+  "offset": 382,
+  "jp": "いや、でもガッカリするなって。$n次は君からの仕事を受けるからさ。$n$n一緒にお茶でも飲みながら$n任務について、こうじっくりと話を…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:6",
+  "offset": 510,
+  "jp": "行ってらっしゃい。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:7",
+  "offset": 529,
+  "jp": "怒ったかな？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:8",
+  "offset": 541,
+  "jp": "そりゃそうですよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:9",
+  "offset": 559,
+  "jp": "なあ、カリンツ。$n仲間に隠し続けるのは、どうかと思うぜ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:10",
+  "offset": 615,
+  "jp": "まだ打ち明けるには早い。$nさぁ、出発しよう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1989:13",
+  "offset": 659,
+  "jp": "カリンツ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

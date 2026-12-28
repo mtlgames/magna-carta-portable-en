@@ -1,0 +1,66 @@
+[
+ {
+  "id": "2201:0",
+  "offset": 104,
+  "jp": "貴様は…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2201:1",
+  "offset": 114,
+  "jp": "私の同志達と会ったようだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2201:2",
+  "offset": 142,
+  "jp": "何者だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2201:3",
+  "offset": 150,
+  "jp": "そう簡単に聞き出せると思ったら大間違いだぞ。$nそれより、死ぬ準備でもしておいた方が$nいいのではないか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2201:5",
+  "offset": 252,
+  "jp": "＊＊このイベントは３Dが入るイベントですが、リソースの準備などの問題で制作が終わってないため、２D会話ウィンドウに臨時代替しておきました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2201:11",
+  "offset": 388,
+  "jp": "誰だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2201:12",
+  "offset": 394,
+  "jp": "わっ…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2201:13",
+  "offset": 400,
+  "jp": "…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

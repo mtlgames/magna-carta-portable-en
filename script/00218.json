@@ -1,0 +1,12 @@
+[
+ {
+  "id": "218:0",
+  "offset": 20,
+  "jp": "안녕하세요, 필드 이벤트 테스트입니다.[00][00][00][00][00][00]",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "encoding": "cp949",
+  "notes": "Korean field-event test with trailing NULs."
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "2102:0",
+  "offset": 104,
+  "jp": "風月林は、ヤソンの襲撃で滅んだそうだよ。$n…１０年前に。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2102:1",
+  "offset": 160,
+  "jp": "パパ、わたしここに住みたい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2102:2",
+  "offset": 188,
+  "jp": "ダメ？　わたしもあの子たちと遊びたいの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2102:3",
+  "offset": 228,
+  "jp": "リースさん、大丈夫？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2102:4",
+  "offset": 248,
+  "jp": "うん…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2102:5",
+  "offset": 254,
+  "jp": "ここには、来てないみたいだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2102:6",
+  "offset": 284,
+  "jp": "ご主人？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2102:7",
+  "offset": 292,
+  "jp": "うん。どこかでバッタリ会えるんじゃないかって…$nつい、期待しちまうんだ。$nそんなこと…ありえないのにね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

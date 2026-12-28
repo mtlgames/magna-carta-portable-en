@@ -1,0 +1,26 @@
+[
+ {
+  "id": "5681:0",
+  "offset": 44,
+  "jp": "久しぶりだな。ここには何の用だ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5681:1",
+  "offset": 76,
+  "jp": "貴様らに用がある。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5681:2",
+  "offset": 94,
+  "jp": "やはりな。$nお前達の狙いは、救援の光か。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

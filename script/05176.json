@@ -1,0 +1,884 @@
+[
+ {
+  "id": "5176@28",
+  "offset": 28,
+  "jp": "わたし…$nカリンツの重荷になっているのかな…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@560",
+  "offset": 560,
+  "jp": "そんな事はない。気にするな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@1092",
+  "offset": 1092,
+  "jp": "そうは言っても、気にしない訳にはいかないだろう？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@1624",
+  "offset": 1624,
+  "jp": "ごめんね…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@2156",
+  "offset": 2156,
+  "jp": "平気だよ。$n気にするなって、言っているんだからさ～。$nもっと、こき使ってもいいんだよ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@2688",
+  "offset": 2688,
+  "jp": "………",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@3220",
+  "offset": 3220,
+  "jp": "そう思うなら、早く記憶を取り戻してくれ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@3752",
+  "offset": 3752,
+  "jp": "ご、ごめんね…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@4284",
+  "offset": 4284,
+  "jp": "おい、なんてひどい事を言うんだ！$nリース、あんな奴の事は忘れて、$nこの僕と今夜、ドキドキデートを…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@4816",
+  "offset": 4816,
+  "jp": "クリスさん、ちょっと正気になって下さる。$nでも、カリンツが言った事は正論よ。$n早く記憶を取りもどせるといいわね、リース。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@5348",
+  "offset": 5348,
+  "jp": "カリンツ…これね、わたしがお料理したの。$n助けてくれたお礼に食べてみて！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@5880",
+  "offset": 5880,
+  "jp": "ありがとう。頂くよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@6412",
+  "offset": 6412,
+  "jp": "（！？…言語を絶する味だ。$n　どうすれば、こんな味になるんだ…）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@6944",
+  "offset": 6944,
+  "jp": "どう？おいしい？$nお料理したのは、はじめてだから…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@7476",
+  "offset": 7476,
+  "jp": "い、いけるよ…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@8008",
+  "offset": 8008,
+  "jp": "ま～じで？$nそんなら、俺も頂こうか……うぐっ！？$nホ、ホントだぁ…めちゃうまい…や…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@8540",
+  "offset": 8540,
+  "jp": "ほんとに！？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@9072",
+  "offset": 9072,
+  "jp": "どれどれ、それなら味見を…$nくはっ！$nこれって、どこの国の料理だよ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@9604",
+  "offset": 9604,
+  "jp": "お、おかしい？　$n変だなぁ、わたしはいけると思ったんだけど…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@10136",
+  "offset": 10136,
+  "jp": "なにぃ！？$nお前の味覚、おかしいんじゃないのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@10668",
+  "offset": 10668,
+  "jp": "ちょっと…妙な味がするんだけど…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@11200",
+  "offset": 11200,
+  "jp": "えっ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@11732",
+  "offset": 11732,
+  "jp": "そんな事を言うと、バチがあたるぞ。$nお嬢さんの料理なら、口の中でとろけるような、$nこの世にないおいしさだと思うぞ。$nどれ、一口味見を………うぐっ！$nや、やっぱり思ったとおり…$n料理の腕前は最高だ。$nいますぐお嫁に行っても…大丈夫だ…$nカ、カリンツすまん、お前の言うとおりだ…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@12264",
+  "offset": 12264,
+  "jp": "どう、アゼル？$nわたしの料理、おいしいかなぁ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@12796",
+  "offset": 12796,
+  "jp": "は、はい…リースさん。$nこのぐらいできれば…すばらしいと…思います。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@13328",
+  "offset": 13328,
+  "jp": "ありがと。$nこれから毎日作ってあげるね！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@13860",
+  "offset": 13860,
+  "jp": "………………",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@14392",
+  "offset": 14392,
+  "jp": "あなたのウワサは聞いてるわ。$n有名人だからね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@14924",
+  "offset": 14924,
+  "jp": "ふん…トラブルメーカーというウワサだろう？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@15456",
+  "offset": 15456,
+  "jp": "自覚はあるようね。$nあちこちでずいぶんと、暴れているそうじゃない。$n$nかなりの変人かと思ったけど、$n見かけは普通なのね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@15988",
+  "offset": 15988,
+  "jp": "大げさなウワサですよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@16520",
+  "offset": 16520,
+  "jp": "でも、半分は当たってるよな。$n昔に比べりゃ可愛いもんだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@17052",
+  "offset": 17052,
+  "jp": "ほう、気に留めていてくれたのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@17584",
+  "offset": 17584,
+  "jp": "まさか、少し興味があっただけよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@18116",
+  "offset": 18116,
+  "jp": "ふふふ、わたしもカリンツを見ていると、$n興味がわくの。もっと、知りたくなるの。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@18648",
+  "offset": 18648,
+  "jp": "ほう、もしかしてこれは恋の予感！？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@19180",
+  "offset": 19180,
+  "jp": "………",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@19712",
+  "offset": 19712,
+  "jp": "マラカット…$nこの因縁の地にくる事になるとは。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@20244",
+  "offset": 20244,
+  "jp": "お前もマラカットに、何か思い出があるのか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@20776",
+  "offset": 20776,
+  "jp": "おいおい、冷たいなぁ。$n俺の故郷じゃないか。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@21308",
+  "offset": 21308,
+  "jp": "はっ、$n貴様の故郷なんざ、誰も覚えちゃいないよ。  ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@21840",
+  "offset": 21840,
+  "jp": "そうだな、お前の故郷だもんな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@22372",
+  "offset": 22372,
+  "jp": "なに言ってるんだ？$nマラカットは、俺の故郷なんかじゃないぞ？$nってのはウソで…覚えていてくれたのか。$nうれしいぞ、お兄さんはぁ～。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@22904",
+  "offset": 22904,
+  "jp": "………",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@23436",
+  "offset": 23436,
+  "jp": "……（同情するような表情）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@23968",
+  "offset": 23968,
+  "jp": "これはトップシークレットなんだが、$nジャスティーナのスリーサイズを入手したんだ。$nどうだ？　興味あるだろ？ ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@24500",
+  "offset": 24500,
+  "jp": "……興味ないね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@25032",
+  "offset": 25032,
+  "jp": "なにッ？　信じてないな？$nそれじゃ上から順に…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@25564",
+  "offset": 25564,
+  "jp": "面白い人ね。当てたら褒めてあげる。$nでも、そのあとどうなるかは…$nご想像にお任せするわ。 ",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@26096",
+  "offset": 26096,
+  "jp": "……じょ、冗談でした。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@26628",
+  "offset": 26628,
+  "jp": "クリスさんは下品だなぁ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@27160",
+  "offset": 27160,
+  "jp": "……（無視する）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@27692",
+  "offset": 27692,
+  "jp": "おい、俺の話を聞かないとお前の小さい頃の$n恥ずかしい話をしちゃうぞ！$n七歳の時の名前はマノ、すごい泣き虫で…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@28224",
+  "offset": 28224,
+  "jp": "じゃあ俺はお前の十二歳の頃の$n恥ずかしい話をしてやろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@28756",
+  "offset": 28756,
+  "jp": "ん？　どんな話？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@29288",
+  "offset": 29288,
+  "jp": "私も聞きたいわ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@29820",
+  "offset": 29820,
+  "jp": "い、言うな！　$nいや、言わないで下さい、カリンツ様！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@30352",
+  "offset": 30352,
+  "jp": "みっともない奴だなぁ。$nその年になるまで、布団に地図を描いてたんだぜ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@30884",
+  "offset": 30884,
+  "jp": "アウアウ…そ、それは悪い夢を見たせいだ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@31416",
+  "offset": 31416,
+  "jp": "ふふ…そうだったのね。$nこれからこのネタでいじめられるわね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@31948",
+  "offset": 31948,
+  "jp": "うー、この口が災いをもたらすんだ。$n酒を飲むと止まらないんだから。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@32480",
+  "offset": 32480,
+  "jp": "隊長、僕の剣術はどうですか？$n自分では少しは上達したと思うんですけど。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@33012",
+  "offset": 33012,
+  "jp": "近いうちに俺と肩を並べられそうだな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@33544",
+  "offset": 33544,
+  "jp": "うれしいですけど、身に余る褒め言葉なんで$n実感がわきませんね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@34076",
+  "offset": 34076,
+  "jp": "よく稽古したようね、アゼル。$n見ちがえるぐらい上達したわよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@34608",
+  "offset": 34608,
+  "jp": "まだ間合いの詰め方に、勢いが足りないようだ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@35140",
+  "offset": 35140,
+  "jp": "そうなんです。まだ剣を振る時に、$nちょっとためらうクセがあるんです。$nこれからもがんばります！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@35672",
+  "offset": 35672,
+  "jp": "ふふ、厳しいお師匠様ね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@36204",
+  "offset": 36204,
+  "jp": "面倒だな。本部に帰ればいいのに、$nなんで訳のわからない任務まで…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@36736",
+  "offset": 36736,
+  "jp": "先に帰っててもいいぞ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@37268",
+  "offset": 37268,
+  "jp": "そうですよ。$nハレンさんってば、いつも文句ばっかりですよね。$n隊長の身にも、なってみて下さいよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@37800",
+  "offset": 37800,
+  "jp": "ほー、こいつめ、口だけはいっちょまえだな。$nこないだまでピーピー泣いてたくせに。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@38332",
+  "offset": 38332,
+  "jp": "うわっ、イタタタ！　助けて隊長！！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@38864",
+  "offset": 38864,
+  "jp": "戻ったら、それなりの報酬は出すよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@39396",
+  "offset": 39396,
+  "jp": "さすが、お前は話がわかる奴だよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@39928",
+  "offset": 39928,
+  "jp": "まったく、ハレンさんたら。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@40460",
+  "offset": 40460,
+  "jp": "………",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@40992",
+  "offset": 40992,
+  "jp": "何を言いたいのか、ちょっとわからないな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@41524",
+  "offset": 41524,
+  "jp": "……（微笑んでいる）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@42056",
+  "offset": 42056,
+  "jp": "おお、正直なカリンツが好きだってさ！",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@42588",
+  "offset": 42588,
+  "jp": "やっぱ隊長はすごいや～。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@43120",
+  "offset": 43120,
+  "jp": "どこかに遊びに行きたいって事か？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@43652",
+  "offset": 43652,
+  "jp": "……（違う、と言いたそう）",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@44184",
+  "offset": 44184,
+  "jp": "違うな。俺のレベルに達するには、$nまだまだ修行が必要だな、カリンツ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@44716",
+  "offset": 44716,
+  "jp": "それはそうと、リースさんの記憶が戻ったら$nどうするんですか？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@45248",
+  "offset": 45248,
+  "jp": "さぁな。もともといた場所に戻るだろう。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@45780",
+  "offset": 45780,
+  "jp": "そうですか…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@46312",
+  "offset": 46312,
+  "jp": "ずっとここにいちゃダメ？$n…わたしみんなと一緒にいたいな。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@46844",
+  "offset": 46844,
+  "jp": "記憶を取り戻したら、お前の気持ちも変わると思う。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@47376",
+  "offset": 47376,
+  "jp": "そうよ。$nとりあえず大巫女候補の修行からしないとね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@47908",
+  "offset": 47908,
+  "jp": "ふう…",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@48440",
+  "offset": 48440,
+  "jp": "それは、リース自身が決める事だよ。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@48972",
+  "offset": 48972,
+  "jp": "そうですよね。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@49504",
+  "offset": 49504,
+  "jp": "でも、記憶を取り戻したら$n大巫女候補としての修行を受けないと。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@50036",
+  "offset": 50036,
+  "jp": "えぇっ？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@50568",
+  "offset": 50568,
+  "jp": "それもリースが決める事さ。そうだろう？",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@51100",
+  "offset": 51100,
+  "jp": "それはそうだけど。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ },
+ {
+  "id": "5176@51632",
+  "offset": 51632,
+  "jp": "わたし、記憶を取り戻しても、$nみんなと、このまますごしたいかも。",
+  "en": "",
+  "box": "conversation",
+  "status": "todo",
+  "max": 511
+ }
+]

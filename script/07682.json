@@ -1,0 +1,58 @@
+[
+ {
+  "id": "7682:0",
+  "offset": 92,
+  "jp": "Iku Me Kum Corta $nNon Omnidarr　$nQuirtaa Sora…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7682:1",
+  "offset": 141,
+  "jp": "(イク　メ　クム　コルタ　ノン　オムニダル　クエルタ　ゾレ …)",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7682:2",
+  "offset": 202,
+  "jp": "図解は…そういう意味だったのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7682:3",
+  "offset": 234,
+  "jp": "クソッタレがぁ！！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7682:4",
+  "offset": 252,
+  "jp": "紅の旋風などは問題じゃなかった。$nその背後にいる、こいつこそが問題だったのか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7682:5",
+  "offset": 330,
+  "jp": "貴様らの計画を、黙って見すごすと思ったら$n大間違いだぞ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7682:6",
+  "offset": 386,
+  "jp": "最終兵器だと？　フン、笑える冗談だな！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

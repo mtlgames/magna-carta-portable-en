@@ -1,0 +1,50 @@
+[
+ {
+  "id": "7581:0",
+  "offset": 80,
+  "jp": "執務室で話の続きをしよう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7581:1",
+  "offset": 106,
+  "jp": "水の欠片について、もう少し話がしたい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7581:2",
+  "offset": 144,
+  "jp": "あ、会議室にはカギがかかっているな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7581:3",
+  "offset": 180,
+  "jp": "ひとまず、将軍にお知らせしなくては…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7581:4",
+  "offset": 216,
+  "jp": "あら？　会議室から変な音が…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "7581:5",
+  "offset": 246,
+  "jp": "まず、アグレイアンに報告しよう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

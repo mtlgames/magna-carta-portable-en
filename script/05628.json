@@ -1,0 +1,98 @@
+[
+ {
+  "id": "5628:0",
+  "offset": 152,
+  "jp": "全部同じ人じゃないか！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:1",
+  "offset": 174,
+  "jp": "変装に決まってるでしょ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:2",
+  "offset": 198,
+  "jp": "そうなの？$nわたしには、みんな別人に見えるけど。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:3",
+  "offset": 246,
+  "jp": "やっぱり、あなたの目はごまかせないんですね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:4",
+  "offset": 290,
+  "jp": "よく来てくれました。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:5",
+  "offset": 310,
+  "jp": "紅の旋風と申します。 ラドリンヌ様…$n…ではありませんよね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:6",
+  "offset": 369,
+  "jp": "そうです。神力で変装しました。$n先を急ぐので出発しましょう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:7",
+  "offset": 429,
+  "jp": "え…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:8",
+  "offset": 435,
+  "jp": "よろしく。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:9",
+  "offset": 445,
+  "jp": "あの…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:10",
+  "offset": 451,
+  "jp": "お願いします。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5628:11",
+  "offset": 465,
+  "jp": "あ、はい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,95 @@
+[
+ {
+  "id": "1987:19",
+  "offset": 140,
+  "jp": "私も行くわ。$nあなた達だけじゃ心配だもの。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1987:20",
+  "offset": 183,
+  "jp": "しかし、ミルナは？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1987:21",
+  "offset": 201,
+  "jp": "あら、少しは気にしてたようね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1987:22",
+  "offset": 231,
+  "jp": "実は、レハスに背中を押されて$n来たようなものなの。$n彼女、ミルナの件は心配しなくていいって…$n押し付けてきた形になっちゃったけど。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1987:23",
+  "offset": 362,
+  "jp": "気にするな。$nミルナよりも、ラエデ山のほうが緊急事態だ。$nヤソンが現れたんだからな。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1987:24",
+  "offset": 447,
+  "jp": "それじゃ、愛しいマヤたんと一緒に、$nお姫様を助けに参りますか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1987:26",
+  "offset": 509,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1987:27",
+  "offset": 510,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1987:28",
+  "offset": 511,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1987:29",
+  "offset": 512,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1987:30",
+  "offset": 513,
+  "jp": "0",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

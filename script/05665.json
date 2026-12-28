@@ -1,0 +1,26 @@
+[
+ {
+  "id": "5665:0",
+  "offset": 44,
+  "jp": "まあ、そんなことが…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5665:1",
+  "offset": 64,
+  "jp": "ラドリンヌ様、$nリースさんの治療をお願いいたします。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5665:2",
+  "offset": 116,
+  "jp": "ええ。すぐに始めましょう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

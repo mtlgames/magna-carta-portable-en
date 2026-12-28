@@ -1,0 +1,198 @@
+[
+ {
+  "id": "432:0",
+  "offset": 296,
+  "jp": "$D04ダメ。いつまでこうしてちゃ・・・$D30 $n$D04なにかやらないと・・・なにか・・・",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:1",
+  "offset": 377,
+  "jp": "1",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "432:2",
+  "offset": 378,
+  "jp": "2",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "432:3",
+  "offset": 379,
+  "jp": "ans 1",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "432:4",
+  "offset": 384,
+  "jp": "ans 2",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "432:5",
+  "offset": 389,
+  "jp": "失礼、ヤソンかと思ってつい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:6",
+  "offset": 417,
+  "jp": "俺の傷を治してくれたようだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:7",
+  "offset": 447,
+  "jp": "驚かしたなら謝る。無意識中に剣を$n抜く癖があってつい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:8",
+  "offset": 501,
+  "jp": "そんなに怖かったのか？大魔法作戦に派遣される$nくらいなら、これくらいはなんともないだろう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:9",
+  "offset": 591,
+  "jp": "あら？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:10",
+  "offset": 597,
+  "jp": "巫女じゃないのか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:11",
+  "offset": 615,
+  "jp": "・・・ごめん。私、何も思い出せないの。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:12",
+  "offset": 653,
+  "jp": "おい・・・",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:13",
+  "offset": 663,
+  "jp": "目を覚ましたらここだった。ずっと彷徨ってから$n貴方を見つけたけど、最初はいくら起こしても$n目を覚まさなくて・・・怖かった。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:14",
+  "offset": 785,
+  "jp": "お前はアマバドの巫女だろう。$n回復術は巫女だけの特技だから。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:15",
+  "offset": 845,
+  "jp": "アマバドって何？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:16",
+  "offset": 861,
+  "jp": "本当に何も思い出せないようだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:17",
+  "offset": 893,
+  "jp": "名前は覚えているか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:18",
+  "offset": 913,
+  "jp": "り・・・ス？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:19",
+  "offset": 925,
+  "jp": "そうか、これからはリスと呼ぼう。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:20",
+  "offset": 957,
+  "jp": "行こう。俺を助けてくれたから、そのお礼と$nいうわけでもないが、アマバドまで一緒に行ってやる。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:21",
+  "offset": 1049,
+  "jp": "うん・・・あの・・・",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:22",
+  "offset": 1069,
+  "jp": "カリンツ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "432:23",
+  "offset": 1079,
+  "jp": "うん、カリンツ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

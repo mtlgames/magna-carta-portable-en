@@ -1,0 +1,110 @@
+[
+ {
+  "id": "1167:0",
+  "offset": 152,
+  "jp": "Hi!",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:1",
+  "offset": 155,
+  "jp": "You may not pass",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:2",
+  "offset": 171,
+  "jp": "Glad to see you!",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:3",
+  "offset": 187,
+  "jp": "How are you? ",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:4",
+  "offset": 200,
+  "jp": "What are you looking at? ",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:5",
+  "offset": 225,
+  "jp": "Do you want to take a rest? ",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:6",
+  "offset": 253,
+  "jp": "Nice to see you!",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:7",
+  "offset": 269,
+  "jp": "Don't bother me!",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:8",
+  "offset": 285,
+  "jp": "Welcome to my shop",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:9",
+  "offset": 303,
+  "jp": "Grand father's shop",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:10",
+  "offset": 322,
+  "jp": "There is nothing special today. I recommand you to come another day. ",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ },
+ {
+  "id": "1167:11",
+  "offset": 391,
+  "jp": "Die another day",
+  "en": "",
+  "box": "message",
+  "status": "data",
+  "notes": "Original ASCII or placeholder. Preserve verbatim."
+ }
+]

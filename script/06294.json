@@ -1,0 +1,114 @@
+[
+ {
+  "id": "6294:0",
+  "offset": 176,
+  "jp": "やはり、生きていたのか。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:1",
+  "offset": 200,
+  "jp": "あなたは、あの時の…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:2",
+  "offset": 220,
+  "jp": "お知り合いですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:3",
+  "offset": 238,
+  "jp": "カリンツが、四天王って呼んでたわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:4",
+  "offset": 272,
+  "jp": "なにっ、四天王！？　",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:5",
+  "offset": 292,
+  "jp": "事実ですか？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:6",
+  "offset": 304,
+  "jp": "ええ。$n私は四天王の一角、ロッシィ・ミドカ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:7",
+  "offset": 348,
+  "jp": "ご用件は？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:8",
+  "offset": 358,
+  "jp": "その娘に用がある。$n他の者に危害を加えるつもりはない。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:9",
+  "offset": 412,
+  "jp": "だから何の用なんだよ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:10",
+  "offset": 436,
+  "jp": "この前も、わたしを捕まえようとしてたよね。$nどうして？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:11",
+  "offset": 490,
+  "jp": "あなたに会いたがっている方がいる。$nそれだけだ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:12",
+  "offset": 538,
+  "jp": "もちろん、思いどおりにいかないって事は$n承知の上でしょうね？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "6294:13",
+  "offset": 598,
+  "jp": "一筋縄じゃいかない事ぐらい、$n予想していたわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

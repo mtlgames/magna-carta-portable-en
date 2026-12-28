@@ -1,0 +1,186 @@
+[
+ {
+  "id": "1986:0",
+  "offset": 284,
+  "jp": "どうしたんだ？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:1",
+  "offset": 298,
+  "jp": "おい、大丈夫か？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:2",
+  "offset": 314,
+  "jp": "た、助けてください…$nリ、リース様が…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:3",
+  "offset": 352,
+  "jp": "リース！？　リースがどうした？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:4",
+  "offset": 382,
+  "jp": "ヤソン達に…襲われました…$nラエデ山に…リース様が…っ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:5",
+  "offset": 438,
+  "jp": "おい！　しっかりしろ、おい！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:6",
+  "offset": 466,
+  "jp": "カリンツ？　どうしたの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:7",
+  "offset": 490,
+  "jp": "リースが…ヤソンにさらわれたらしい。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:8",
+  "offset": 526,
+  "jp": "ラエデ山と言ったな。今から行けば…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:9",
+  "offset": 560,
+  "jp": "リースを助けに行くの？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:10",
+  "offset": 582,
+  "jp": "彼は命をかけて、知らせに来たんだ。$n俺はラエデ山に行く。$nミルナで何かあったら頼む。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:11",
+  "offset": 666,
+  "jp": "カリンツ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:12",
+  "offset": 676,
+  "jp": "どうした？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:13",
+  "offset": 686,
+  "jp": "カリンツがあんなに取り乱すなんて…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:14",
+  "offset": 720,
+  "jp": "ミルナに向かったわけじゃ、なさそうだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:15",
+  "offset": 760,
+  "jp": "うん…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:16",
+  "offset": 766,
+  "jp": "バカな奴だ。$nまた厄介な事になりそうだぜ。$nみんな行くぞ！　隊長を追うんだ！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:17",
+  "offset": 842,
+  "jp": "また、こうなるのね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:18",
+  "offset": 862,
+  "jp": "ごめんね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:19",
+  "offset": 872,
+  "jp": "早く行けば？　あなたも。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:20",
+  "offset": 896,
+  "jp": "でも…ミルナで何かあったら…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:21",
+  "offset": 924,
+  "jp": "おそらく、たいしたモンスターではないでしょう。$n他の隊員に声をかければ、なんとかなるわ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "1986:22",
+  "offset": 1012,
+  "jp": "ありがとう。お願いね。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

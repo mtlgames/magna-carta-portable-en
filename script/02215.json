@@ -1,0 +1,18 @@
+[
+ {
+  "id": "2215:0",
+  "offset": 32,
+  "jp": "お久しぶりです、ブロンクス様。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2215:1",
+  "offset": 62,
+  "jp": "よく来たね。$n手紙は読んだよ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

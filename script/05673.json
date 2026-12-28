@@ -1,0 +1,58 @@
+[
+ {
+  "id": "5673:0",
+  "offset": 92,
+  "jp": "くそっ…$nめちゃくちゃ強いじゃん。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5673:1",
+  "offset": 126,
+  "jp": "やむを得んか…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5673:2",
+  "offset": 140,
+  "jp": "貴様は…！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5673:3",
+  "offset": 150,
+  "jp": "ラウルさん…？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5673:4",
+  "offset": 164,
+  "jp": "スチール・ハートを倒すなんて…$nどうやって…",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5673:5",
+  "offset": 208,
+  "jp": "こら、見てばかりいないで働け。$nまだ戦いは、終わったわけじゃないぞっ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "5673:6",
+  "offset": 278,
+  "jp": "あ…はい！",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

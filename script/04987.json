@@ -1,0 +1,18 @@
+[
+ {
+  "id": "4987:0",
+  "offset": 32,
+  "jp": "見つかったか。 ",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "4987:1",
+  "offset": 47,
+  "jp": "急ごう。$n残りのブラストワームが攻めてくるぞ。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]

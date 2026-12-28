@@ -1,0 +1,34 @@
+[
+ {
+  "id": "2171:0",
+  "offset": 56,
+  "jp": "リースは、この中にいるようだな。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2171:1",
+  "offset": 88,
+  "jp": "何者だっ！？",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2171:3",
+  "offset": 100,
+  "jp": "女を取り戻しに来た。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ },
+ {
+  "id": "2171:4",
+  "offset": 120,
+  "jp": "はっ…うろちょろしてる人間ってのは、$nお前らの事か。",
+  "en": "",
+  "box": "message",
+  "status": "todo"
+ }
+]
