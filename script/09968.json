@@ -35,7 +35,7 @@
   "id": "9968:4",
   "offset": 324,
   "jp": "わかりました。隊長。$n危なくなったら、絶対信号を送って下さいね。$n$nいつでも飛んで行けるように、$n準備しておきますから。",
-  "en": "Understood, Captain. If it gets dangerous, please be absolutely sure to send the signal.$n$nWe'll be ready to come running at any time.",
+  "en": "Understood, Captain. Please promise me you'll send the signal if you're in trouble.$n$nWe'll be ready to come running the moment you do.",
   "box": "message",
   "status": "done"
  },

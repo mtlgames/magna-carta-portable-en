@@ -3,7 +3,7 @@
   "id": "8215:0",
   "offset": 164,
   "jp": "俺という人間について、$n誰よりも…自分がよく知っている。$n$nみんなに言われた通りだ。$n俺は愚かな存在だ。$nこんな俺が消えることを願うのなら…",
-  "en": "I know better than anyone... what kind of man I am.$n$nThey were right about me. I'm a fool. If someone like me really should just disappear...",
+  "en": "I know better than anyone... what kind of man I am.$n$nEveryone was right about me. I'm a fool. If they really want me gone...",
   "box": "message",
   "status": "done"
  },
@@ -67,7 +67,7 @@
   "id": "8215:8",
   "offset": 840,
   "jp": "きっとやり直せるよ。$n何もなかったように、真っ白なところから。",
-  "en": "I'm sure you can start over. Somewhere pure white... as if nothing had ever happened.",
+  "en": "I'm sure you can start over. Like a fresh page, pure white... as if nothing had ever happened.",
   "box": "message",
   "status": "done"
  },

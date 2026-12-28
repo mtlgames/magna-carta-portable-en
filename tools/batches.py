@@ -52,6 +52,9 @@ NEWLINE = "$n"  # how the script writes a line break inside en, e.g. "[nl]"
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
 STUB = 0  # tools/fit.py balances the lines, so no last word is ever orphaned
+PLAIN = re.compile("|".join((  # wording the glossary and honorific checks must not read
+    "ただのカンよカン",  # 9985:10: a plain "hunch", not Chi
+    "（カリンツの攻撃に気づき）")))  # 10824:21: a stage direction left in the text, dropped: it gives the attack away
 JAPANESE = re.compile(r"[぀-ヿ一-鿿가-힣]")  # tables 356, 358 and 443 are Korean
 ENTRIES = "entries"
 SCENES = ROOT / "docs/scenes.tsv"  # KEY, speakers by line, place, what happens, when (docs/scout-brief.md)
@@ -67,14 +70,15 @@ def scenes():
 
 
 def speakers(cast):
-    """{position: name} from "0-3,7 Calintz; 4 Reith"."""
+    """{position: name} from "0-3,7? Calintz; 4 Reith"; a doubtful position (7?) gives "?Calintz"."""
     out = {}
     for part in cast.split(";"):
-        m = re.match(r"\s*([\d,\s-]+?)\s+(\S.*)", part)
+        m = re.match(r"\s*([\d,?\s-]+?)\s+(\S.*)", part)
         for span in m[1].replace(" ", "").split(",") if m else ():
-            a, _, b = span.partition("-")
+            name = ("?" if span.endswith("?") and m[2][0] != "?" else "") + m[2].strip()
+            a, _, b = span.rstrip("?").partition("-")
             if a.isdigit() and (not b or b.isdigit()):
-                out.update(dict.fromkeys(range(int(a), int(b or a) + 1), m[2].strip()))
+                out.update(dict.fromkeys(range(int(a), int(b or a) + 1), name))
     return out
 
 
@@ -272,7 +276,7 @@ def problems(entry, en, terms):
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
-    jp_plain = TOKEN.sub("", jp)
+    jp_plain = PLAIN.sub("\n", TOKEN.sub("", jp))
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_plain, j) for j in jps)

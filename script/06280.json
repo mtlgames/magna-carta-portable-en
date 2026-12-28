@@ -11,7 +11,7 @@
   "id": "6280:1",
   "offset": 340,
   "jp": "ぼーっと突っ立ってないで！　逃げろって！",
-  "en": "Don't just stand there! I said run!",
+  "en": "Don't just stand there! Run, already!",
   "box": "message",
   "status": "done"
  },
@@ -189,7 +189,7 @@
   "id": "6280:23",
   "offset": 1460,
   "jp": "あっはっはっは…マグナカルタだと！？ $nとんだ道化野郎だぜ。",
-  "en": "Ah ha ha ha... The Magna Carta!? What a damn clown you are.",
+  "en": "Ah ha ha ha... The Magna Carta!? You play the fool beautifully, don't you?",
   "box": "message",
   "status": "done"
  },

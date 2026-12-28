@@ -67,7 +67,7 @@
   "id": "10824:8",
   "offset": 574,
   "jp": "ああ。お前を逮捕しろと言われた。$nだから、早く…",
-  "en": "Yeah. They told me to arrest you. So hurry up and...",
+  "en": "Yeah. They want me to arrest you. So hurry up and...",
   "box": "message",
   "status": "done"
  },
@@ -171,7 +171,7 @@
   "id": "10824:21",
   "offset": 1202,
   "jp": "これで功績をつくらないと…$n（カリンツの攻撃に気づき）はっ！",
-  "en": "If we don't get some credit for this, we'll...$n(notices Calintz attacking) Huh!?",
+  "en": "If we don't get some credit for this, we'll...$nHuh!?",
   "box": "message",
   "status": "done"
  },

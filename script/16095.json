@@ -3,7 +3,7 @@
   "id": "16095:0",
   "offset": 80,
   "jp": "まずはアムロンドの森へ向かうとするか。$nそこからなら火山地帯は近いはずだ。",
-  "en": "I guess we'll head for Amrond Woods first. The Volcanic Area should be close from there.",
+  "en": "Let's head for Amrond Woods first. The Volcanic Area should be nearby.",
   "box": "message",
   "status": "done"
  },

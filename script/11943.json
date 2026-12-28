@@ -59,7 +59,7 @@
   "id": "11943:7",
   "offset": 486,
   "jp": "お願い…わたしの代わりに$n…光の樹を…壊して…",
-  "en": "Please... Do this for me... Destroy... the Tree of Light...",
+  "en": "Please... Do what I couldn't... Destroy... the Tree of Light...",
   "box": "message",
   "status": "done"
  },
@@ -139,7 +139,7 @@
   "id": "11943:18",
   "offset": 862,
   "jp": "お願い…わたしの代わりに$n……",
-  "en": "Please... Do this for me...",
+  "en": "Please... Do what I couldn't...",
   "box": "message",
   "status": "done"
  },
@@ -147,7 +147,7 @@
   "id": "11943:19",
   "offset": 892,
   "jp": "お願い…わたしの代わりに$n…光の樹を…壊して…",
-  "en": "Please... Do this for me... Destroy... the Tree of Light...",
+  "en": "Please... Do what I couldn't... Destroy... the Tree of Light...",
   "box": "message",
   "status": "done"
  }

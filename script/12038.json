@@ -102,7 +102,7 @@
   "id": "12038@5880",
   "offset": 5880,
   "jp": "リースに対して冷たかったってのもあるからな。",
-  "en": "Well, I had been pretty cold to Reith, too.",
+  "en": "Well, part of it was that I'd been pretty cold to Reith.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -417,7 +417,7 @@
   "id": "12038@24500",
   "offset": 24500,
   "jp": "俺のせいで、俺のような奴を$n生み出しているんじゃないかと思う時がある。",
-  "en": "Sometimes I wonder if I'm the one turning other people into people just like me.",
+  "en": "Sometimes I wonder if I'm the reason someone else wants revenge just as badly as I do.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -543,7 +543,7 @@
   "id": "12038@31948",
   "offset": 31948,
   "jp": "縁起でもない事を言うな。$nお前らみんな俺だけに大変な事を任せて$n去っていくつもりなら、タダじゃおかないからよ。",
-  "en": "Don't jinx us like that. If you're all plannin' to take off and leave me stuck with the hard part, you're gonna pay for it.",
+  "en": "Don't jinx us. If you all walk out and leave me to do the hard part alone, I'll make you regret it.",
   "box": "conversation",
   "status": "done",
   "max": 511

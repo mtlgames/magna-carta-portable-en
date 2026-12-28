@@ -135,7 +135,7 @@ def _x264(frames, qps):
 FINEST = 24   # quantizer; a finer one only makes the release patch bigger (docs/decisions.md D11)
 
 
-def encode(frames, room, tries=30):
+def encode(frames, room, tries=120):     # a big subtitle over a still picture took more than 30
     """Access units of one keyframe group, each at most room[i] bytes: a frame that is too big gets a coarser quantizer. A frame
     whose room is too small even for the coarsest one shows the picture before it."""
     frames, qps = frames.copy(), [FINEST] * len(room)
@@ -163,6 +163,12 @@ def replace(data, frames, changed):
     for (a, b), aus in zip(groups, done):
         new[a:b] = aus
     return swap(data, new)
+
+
+def stamp(rows, *settings):
+    """What a movie's lettering was made from. The tools save it beside the movie (.txt), so tools/graphics.py notices a
+    movie older than its lines."""
+    return "\n".join([*map(str, settings), *("\t".join(map(str, r.values())) for r in rows)]) + "\n"
 
 
 def main():

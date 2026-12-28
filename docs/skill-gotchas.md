@@ -19,3 +19,5 @@
 - graphics.md §Survey: sampling a movie every 4 s missed three subtitled ones. Listen for voices (decode the audio) and look at every voiced movie.
 - emulator-qa.md / qa_gate.py: a re-review that ends in the same verdict line as before keeps the old time (`verdicts/.mtimes`), so the gate still says NO VERDICT. Say what is new in the note.
 - pipeline.md §Marker: give the marker ISO its own path. Built over the English ISO, phase 5's check fails as soon as phase 6 builds.
+- translation.md §Review: a chapter whose corrections were applied is not a reviewed chapter. Keep the text each review read and compare it with today's; ask the reviewer about the old findings and the changed entries only, or every pass opens new matters of taste.
+- assets/batches.py: speaker tags are review input. Corrections of a speaker go into the scene table, not only into the English, and `7?` in a cast list must not drop the whole entry (47 entries were blank to the reviewers).

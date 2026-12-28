@@ -45,7 +45,9 @@ burned-in subtitles. 181818 is the opening song, without subtitles.
 | Subtitles | `gfx/movies.tsv` | `tools/gfx_movies.py` | `work/gfx/out/movies/` |
 | Opening and epilogue crawls, staff roll | `gfx/crawls.tsv` | `tools/gfx_crawls.py` | `work/gfx/out/crawls/` |
 
-`python -X utf8 tools/graphics.py check` lists any surveyed item without an English file. `tools/pmf.py` swaps only the
+`python -X utf8 tools/graphics.py check` lists any surveyed item without an English file (pictures: `gfx/surveyed.txt`,
+movies: the table above), pixels changed outside a box, and movies made from other lines than the tables hold now.
+`tools/gfx_movies.py --check` counts the frames that really show each subtitle. `tools/pmf.py` swaps only the
 keyframe groups that change and pads them to the old size, so a movie keeps its length and place on the disc.
 Outputs hold original art and are not committed.
 

@@ -27,6 +27,7 @@ PIXEL = {
     'E': '#### #... #... #... ###. #... #... #... ####',
     'S': '.##. #..# #... #... .##. ...# ...# #..# .##.',
     'C': '.##. #..# #... #... #... #... #... #..# .##.',
+    'D': '###. #..# #..# #..# #..# #..# #..# #..# ###.',
     'M': '#...# ##.## #.#.# #.#.# #...# #...# #...# #...# #...#',
     'A': '.##. #..# #..# #..# #### #..# #..# #..# #..#',
     'X': '#...# #...# .#.#. .#.#. ..#.. .#.#. .#.#. #...# #...#',
@@ -268,9 +269,10 @@ def bitmap(text, font_rows):
     glyphs = [font_rows[c].split() for c in text]
     height = max(len(g) for g in glyphs)
     cols = []
-    for g in glyphs:
+    for i, g in enumerate(glyphs):
         a = np.array([[ch == '#' for ch in row] for row in g] + [[False] * len(g[0])] * (height - len(g)))
-        cols += [a, np.zeros((height, 1), bool)]
+        # the pixel t has room on both sides: without the gap "Details" fits its 29 px cell
+        cols += [a] if text[i:i + 2] in ('et', 'ta') else [a, np.zeros((height, 1), bool)]
     return np.concatenate(cols[:-1], axis=1)
 
 
@@ -297,7 +299,7 @@ def hud(rows):
         view = area[oy:oy + pad.shape[0], ox:ox + pad.shape[1]]
         square = np.ones((3, 3), np.uint8)
         if rings == 2:
-            inner, outer = sorted(rest[:2], key=lambda c: sum(int(v) for v in c[:3]))
+            inner, *_, outer = sorted(rest[:3], key=lambda c: sum(int(v) for v in c[:3]))
             view[cv2.dilate(pad, square, iterations=2) > 0] = outer
         else:
             inner = rest[0]
@@ -448,6 +450,7 @@ def erase(rgb, x0, y0, x1, y1, threshold, grow):
     mask = np.zeros(lum.shape, np.uint8)
     mask[y0:y1, x0:x1] = drop[y0:y1, x0:x1] > threshold
     mask = cv2.dilate(mask, disk(grow))
+    mask[:y0], mask[y1:], mask[:, :x0], mask[:, x1:] = 0, 0, 0, 0  # nothing outside the box changes
     # hide the logo letters just below while filling, so their dark edges don't bleed upwards
     below = np.zeros_like(mask)
     below[y0 - 3:y1 + 8, x0 - 3:x1 + 3] = drop[y0 - 3:y1 + 8, x0 - 3:x1 + 3] > 4

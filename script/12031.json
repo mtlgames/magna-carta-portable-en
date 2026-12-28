@@ -30,7 +30,7 @@
   "id": "12031@1624",
   "offset": 1624,
   "jp": "俺はどちらかと言うと中立だけどさ、$n判断は人それぞれだからな。",
-  "en": "If I had to say, I'm neutral, but it's for each person to judge for themselves.",
+  "en": "Me, I'm pretty much on the fence. But I guess we've all gotta make up our own minds.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -57,7 +57,7 @@
   "id": "12031@3220",
   "offset": 3220,
   "jp": "しかし、俺はこれが正しい事だと信じてる。$nそして、正しい事が正しくなるように進んでいる。",
-  "en": "But I believe we're doing the right thing. And I'm going to see it through and prove it.",
+  "en": "But I believe we're doing the right thing. And I'm going to make sure it stays that way.",
   "box": "conversation",
   "status": "done",
   "max": 511

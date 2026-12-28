@@ -35,7 +35,7 @@
   "id": "2144:4",
   "offset": 216,
   "jp": "よかったぁ…$n僕も、少しは役に立つようになったでしょう？",
-  "en": "Oh, good... I'm starting to be of some help, aren't I?",
+  "en": "Oh, thank goodness... I'm finally pulling my weight, aren't I, Captain?",
   "box": "message",
   "status": "done"
  },
@@ -43,7 +43,7 @@
   "id": "2144:5",
   "offset": 272,
   "jp": "お前は、いつも役に立っているよ。",
-  "en": "You've always been a help.",
+  "en": "You always have.",
   "box": "message",
   "status": "done"
  },

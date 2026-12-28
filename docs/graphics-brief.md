@@ -24,7 +24,7 @@ Sources `work/gfx/utx/*.png` (made by `tools/utx.py`; 8-bit palette textures, so
 colours and the same size) and `work/disc/PSP_GAME/PIC1.PNG`, `ICON0.PNG`, `USRDIR/ICON0.PNG`, `USRDIR/GR_ICON0.PNG`.
 Rows: the "Textures" and "Disc images" tables of `docs/re/graphics.md`. The key ranges need a look at every file: list
 the exact stems you find in your table. Copies under different names get the same picture.
-- HUD words: 編成 Party, 道具 Items, 装備 Equip, 流派 Styles, 情報 Info, 設定 Config, 整列 Sort, 完 (a "mastered"
+- HUD words: 編成 Party, 道具 Items, 装備 Equip, 流派 Styles, 情報 Details, 設定 Config, 整列 Sort, 完 (a "mastered"
   stamp) MAX. The game cuts fixed rectangles out of the atlas: stay inside each word's original cell.
 - Elements in the icon atlas, one cell of about 25 px each: 天 CEL, 江 ICE, 火 FIR, 雷 LTN, 風 WND, 水 WTR, 山 MTN,
   地 ERT, in the same white lettering with dark outline (small condensed bold; keep each centred in its cell).

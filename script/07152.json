@@ -43,7 +43,7 @@
   "id": "7152:5",
   "offset": 424,
   "jp": "とりあえず将軍からの通信を受けに行こう。$n出発するのはそれからだ。",
-  "en": "Let's hear what the general has to say first. We'll set out after that.",
+  "en": "Let's go take the general's call first. We'll set out after that.",
   "box": "message",
   "status": "done"
  },

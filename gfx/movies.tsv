@@ -1,7 +1,7 @@
 movie	first	end	speaker	japanese	english
 180111	156	296	Mano	マグナカルタって…強力な神器を集めて/起こす力なんでしょう？	The Magna Carta... That's a power you/awaken with strong Sacred Relics, right?
 180111	296	441	Mano	地震を起こしたり、/空から雨を降らせたりできるって…	They say it can cause earthquakes,/and make rain fall from the sky...
-180111	463	740	Teacher	そうだ。/強力な神器が多ければ多いほど、/大きな力を発揮する事ができる。	Indeed. The more powerful Sacred Relics/there are, the greater the force unleashed.
+180111	463	740	Teacher	そうだ。/強力な神器が多ければ多いほど、/大きな力を発揮する事ができる。	Indeed. The more of these Sacred Relics/you gather, the greater the force unleashed.
 180111	743	897	Mano	マグナカルタさえ起こせれば、/ヤソンの奴らに復讐できるのに…	If I could just awaken the Magna Carta,/I could get revenge on those Yason...
 180111	899	1086	Teacher	そんな気持ちでは、マグナカルタを起こす事など/絶対にできないぞ。	With such feelings in your heart,/you will never awaken the Magna Carta.
 180111	1092	1153	Mano	なぜですか？	Why not?
@@ -32,7 +32,7 @@ movie	first	end	speaker	japanese	english
 180233	922	991	Mano	なにぃ？	What'd you say?
 180233	991	1211	Girl	ケガするのが怖いんだろう？/だから、強くなれないんだよ。/「傷なくして得るものナシ」ってことさ。	You're scared of getting hurt, so you can't/get strong. "No wounds, nothing gained."
 180233	1297	1542	Girl	教えてやろうか？/ギャフンといわせたいヤツは誰だ？/ひと月でそいつを倒せるように特訓してやるよ。	Want me to teach you? Who d'you wanna show/up? I'll train you to beat 'em in a month.
-180233	1650	1699	Mano	待ってたんだ。	I was waiting for you.
+180233	1650	1699	Mano	待ってたんだ。	I was waiting.
 180233	1699	1794	Girl	わたしを？　…ホントに？	For me? ...Really?
 180233	1794	1980	Mano	うん、お前がこないだ教えてくれた技、/すごかった。/ヒューゴもびっくりしてたよ！	Yeah, that move you taught me the other day/was amazing. Even Hugo was surprised!
 180233	2138	2231	Girl	かなり上達したな。怖いぐらいだ。	You've gotten pretty good. It's scary.
@@ -40,9 +40,9 @@ movie	first	end	speaker	japanese	english
 180233	2331	2426	Girl	いいよ。…お前が勝ったらな。	Sure. ...If you can beat me.
 180233	2502	2799	Mano	どうしちゃったのかな…/いまなら、勝てる自信があるのに…/いったいどこに行っちゃったんだろう…	I wonder what happened... I think I could/win now. Where on earth did she go...?
 180291	3	95	Hugo	ありがとう。/おかげで助かった。	Thank you./You saved me.
-180291	129	254	Mano	ヤソンなのに、なんで耳が…/そんな形なんだ？	You're a Yason, so why are your ears...?/Why are they shaped like that?
+180291	129	254	Mano	ヤソンなのに、なんで耳が…/そんな形なんだ？	But you're a Yason. Why are your ears.../shaped like that?
 180291	256	381	Hugo	ふん…そんな事、/どうだっていいじゃないか。	Hmph... Who cares/about something like that?
-180291	383	570	Mano	具合がよくなったら、帰ったほうがいいよ。/みんなにばれたら…君を殺そうとするから…	Once you feel better, you should go home.
+180291	383	570	Mano	具合がよくなったら、帰ったほうがいいよ。/みんなにばれたら…君を殺そうとするから…	Go home once you're better./If they find out, they'll try to kill you...
 180291	572	621	Hugo	あぁ、わかってるさ。	Yeah, I know.
 180291	667	824	Hugo	お前、本当は俺が怖いんだろ？/ヤソンだから。	You're really scared of me, aren't you?/'Cause I'm a Yason.
 180291	826	923	Mano	そんな事ないよ、僕は…	No, I'm not. I just...
@@ -89,7 +89,7 @@ movie	first	end	speaker	japanese	english
 181307	667	731	Ladrinne	何です？	What is it?
 181307	731	966	Justina	こうでもしなければ、彼らがあの地に立ち入った/理由を聞き出す事はできないと思ったのです。	I thought there was no other way to learn/why they set foot in that place.
 181307	966	1140	Justina	大巫女様なら、カリンツさんも/打ち明けるかもしれないと…	I thought Calintz-san might/open up to the Grand Priestess...
-181307	1142	1472	Justina	イレイン様は不老不死だと聞いています。/そのような方を死に至らしめるだけの能力が/紅の旋風にあるとは思えません。	I hear Elaine-sama is ageless. I cannot/believe the Tears of Blood could kill her.
+181307	1142	1472	Justina	イレイン様は不老不死だと聞いています。/そのような方を死に至らしめるだけの能力が/紅の旋風にあるとは思えません。	I hear Elaine-sama was immortal. I cannot/believe the Tears of Blood could kill her.
 181307	1472	1698	Justina	紅の旋風は、何者かに濡れ衣を着せられた/可能性が高いと見ています。	I believe it is very likely that someone/has framed the Tears of Blood.
 181307	1698	1908	Ladrinne	でもカリンツは、結局何も言わなかった。/どんな判決にも従うとまで…	But in the end Calintz said nothing. Only/that he would accept any verdict...
 181307	1908	2081	Justina	とはいえ、/それが彼を捕らえておく理由にはなりません。	Even so,/that is no reason to keep him detained.
@@ -107,7 +107,7 @@ movie	first	end	speaker	japanese	english
 181406	1885	2302	Teacher	でも、ここで身につけた事が…/きっとお前を生かしてくれるはず…/自分自身を信じなさい…マノ。	But what you learned here will keep you/alive... Believe in yourself... Mano.
 181406	2591	2638	Mano	アアアーーっ！！	Aaaaaah!!
 1825381	44	107	Reith	カリンツ…	Calintz...
-1825381	149	417	Reith	お願い…わたしの代わりに/…光の樹を…壊して…	Please... in my place.../...destroy... the Tree of Light...
+1825381	149	417	Reith	お願い…わたしの代わりに/…光の樹を…壊して…	Please... do what I couldn't.../...destroy... the Tree of Light...
 182216	3	122	Mano	大事なものなんだろ？/他のものでもいいよ。	Isn't it important to you?/Something else would be fine.
 182216	146	331	Mano	ううん…これ、やるよ。/ヒューゴも一番大事なものをくれたんだから。	No... you can have it. After all, you gave me/your most precious thing too, Hugo.
 182216	333	548	Hugo	ありがとう。大事にするよ。/これからもずっと友達でいような、マノ。	Thank you. I'll treasure it./Let's stay friends forever, Mano.

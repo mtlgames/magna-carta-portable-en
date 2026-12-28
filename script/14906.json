@@ -115,7 +115,7 @@
   "id": "14906:14",
   "offset": 1588,
   "jp": "その八つの遺産を集めれば、『マグナカルタ』を$n起こすことができるから、それを怖れて$n世界のあちこちに散らばっているらしいわよ。",
-  "en": "They say gathering all eight legacies will awaken the 'Magna Carta'. That's why the legacies were scattered across the world, for fear of what might happen.",
+  "en": "They say whoever gathers all eight legacies can awaken the 'Magna Carta'. That's why the legacies were scattered across the world, for fear of what might happen.",
   "box": "message",
   "status": "done"
  },
@@ -131,7 +131,7 @@
   "id": "14906:16",
   "offset": 1762,
   "jp": "矢でも剣でも死なないだけじゃなくて、$n人間をつかまえて喰らう怪物だって聞いたわ。",
-  "en": "I heard they're monsters. Not only can't arrows or swords kill them, they catch humans and eat them.",
+  "en": "I heard they're monsters! Swords and arrows can't kill them, and they even catch people and eat them!",
   "box": "message",
   "status": "done"
  },

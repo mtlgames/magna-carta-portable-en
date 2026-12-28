@@ -3,7 +3,7 @@
   "id": "6733:0",
   "offset": 512,
   "jp": "もうすぐレハスの誕生日なんだけど、$n…覚えてる？",
-  "en": "It will be Lehas's birthday soon... Do you remember?",
+  "en": "Lehas's birthday is coming up... You remembered, didn't you?",
   "box": "message",
   "status": "done"
  },
@@ -11,7 +11,7 @@
   "id": "6733:1",
   "offset": 560,
   "jp": "…そうなのか。",
-  "en": "...Will it?",
+  "en": "...It is?",
   "box": "message",
   "status": "done"
  },
@@ -235,7 +235,7 @@
   "id": "6733:29",
   "offset": 2166,
   "jp": "ふむ。まずは執務室に行って、話を聞こうか。",
-  "en": "Hm. Let's go to my office first, and I'll hear what you have to say.",
+  "en": "Hm. Let's go to my office first. You can tell me there.",
   "box": "message",
   "status": "done"
  },

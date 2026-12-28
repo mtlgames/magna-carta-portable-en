@@ -107,7 +107,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 巫者長 | High Priest | | ours | |
 | 大巫女様 | Grand Priestess | | alone, without a name before it | |
 | 大巫者様 | Grand Priest | | | |
-| 巫女様 | Priestess | | alone, without a name before it | |
+| 巫女様 / 巫女さん | Priestess | | alone, without a name before it | |
 | 巫者様 | Priest | | | |
 | 巫者長様 | High Priest | | | |
 | 巫女長様 | High Priestess | | | |
@@ -205,7 +205,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| カン | Chi | | PS2. Elements: 天 Celestial, 風 Wind, 水 Water, 江 Ice, 火 Fire, 雷 Lightning, 山 Mountain, 地 Earth | Qi/Khan |
+| カン | Chi | | PS2. Not the plain word "hunch" (勘) of 9985:10. Elements: 天 Celestial, 風 Wind, 水 Water, 江 Ice, 火 Fire, 雷 Lightning, 山 Mountain, 地 Earth | Qi/Khan |
 | 救援の光 | Light of Salvation | | PS2 | |
 | マグナカルタ | Magna Carta | | PS2 | |
 | 修羅 | Standard | | PS2. Battle mode: one skill at a time, shield works | Shura |

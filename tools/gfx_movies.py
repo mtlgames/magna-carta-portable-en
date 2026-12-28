@@ -1,6 +1,7 @@
 """gfx_movies.py: English subtitles in place of the burned-in Japanese ones of the event movies.
 
     python -X utf8 tools/gfx_movies.py [MOVIE ...]     # -> work/gfx/out/movies/<name>.PMF (+ check sheets in work/tmp/gfx_movies)
+    python -X utf8 tools/gfx_movies.py --check [MOVIE ...]     # draw again, encode nothing: test the movies that are there
 
 gfx/movies.tsv: movie, first frame, last frame+1, speaker, Japanese, English ("/" = line break).
 """
@@ -20,8 +21,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "work/disc/PSP_GAME/USRDIR/MOVIE"
 OUT = ROOT / "work/gfx/out/movies"
 CHECK = ROOT / "work/tmp/gfx_movies"
-FONT = ImageFont.truetype(str(ROOT / "fonts/LiberationSans-Bold.ttf"), 15)
 W, H, Y0 = 480, 272, 180
+FONT = ImageFont.truetype(str(ROOT / "fonts/LiberationSans-Bold.ttf"), 19)     # at least 1/15 of the frame height
+LEAST = 30     # frames an English line stays up (1 s), even where the Japanese one is shorter
 pmf.ThreadPoolExecutor = lambda n: ThreadPoolExecutor(4)     # CPU cap: 4 encoders + this process
 _x264 = pmf._x264
 # some originals leave 45 bytes for a near-still frame: a 3-byte start code on tiny frames buys the byte x264 overshoots by
@@ -122,8 +124,7 @@ def lettering(text):
     ink = Image.new("RGBA", (W, H))
     shade = Image.new("L", (W, H))
     for k, line in enumerate(lines):
-        y = 255 - 19 * (len(lines) - 1 - k)
-        assert FONT.getlength(line) <= 456, f"line too wide: {line}"
+        y = 255 - 23 * (len(lines) - 1 - k)
         ImageDraw.Draw(shade).text((W // 2 + 1, y + 2), line, font=FONT, anchor="ms", fill=170, stroke_width=2, stroke_fill=170)
         ImageDraw.Draw(ink).text((W // 2, y), line, font=FONT, anchor="ms", fill=(250, 246, 240, 255), stroke_width=2,
                                  stroke_fill=(24, 16, 12, 255))
@@ -150,32 +151,67 @@ def orphans(data, busy):
     return extra
 
 
-def build(name, cues):
+def span(c):
+    """First frame, end of the Japanese line, end of the English one."""
+    a, b = int(c["first"]), int(c["end"])
+    return a, b, max(b, a + LEAST)
+
+
+def problems(cues):
+    """Cues that break the subtitle rules: two lines, 456 px, and a longer stay must not run into the next cue."""
+    for c, later in zip(cues, cues[1:] + [None]):
+        lines = c["english"].split("/")
+        where = f"{c['movie']} {c['first']}"
+        if len(lines) > 2:
+            yield f"{where}: {len(lines)} lines"
+        yield from (f"{where}: {FONT.getlength(x):.0f} px: {x}" for x in lines if FONT.getlength(x) > 456)
+        if later and later["movie"] == c["movie"] and span(c)[2] > int(later["first"]):
+            yield f"{where}: runs into the cue at {later['first']}"
+
+
+def build(name, cues, encode=True):
     data = (SRC / f"{name}.PMF").read_bytes()
     frames = decode(SRC / f"{name}.PMF")
+    assert max(span(c)[2] for c in cues) <= len(frames), f"{name}: a cue ends after the movie"
     new = frames.copy()
-    busy = {i for c in cues for i in range(int(c["first"]), int(c["end"]))}
+    busy = {i for c in cues for i in range(span(c)[0], span(c)[2])}
     clean = [i for i in range(len(frames)) if i not in busy]
     for c in cues:
-        a, b = int(c["first"]), int(c["end"])
+        a, b, end = span(c)
         mask = text_mask(frames, a, b, c["japanese"])
         assert mask.sum() > 60, f"{name} {a}: no Japanese found"
         hole = cv2.dilate(mask, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
         rgb, al = lettering(c["english"])
-        for i, fade in zip(range(a, b), fades(frames, a, b, mask)):
-            base = erase(frames, i, hole, clean).astype(np.float32)
+        alpha = fades(frames, a, b, mask)
+        alpha = np.insert(alpha, (b - a) // 2, np.ones(end - b))     # a longer stay keeps the fades at its two ends
+        for i, fade in zip(range(a, end), alpha):
+            base = (erase(frames, i, hole, clean) if i < b else frames[i]).astype(np.float32)
             # a picture the original holds still must stay still, or its tiny frames cannot store the difference
             still = i > a and cv2.absdiff(frames[i], frames[i - 1]).mean() < 0.5
             new[i] = new[i - 1] if still else np.rint(base + (rgb - base) * al * fade).astype(np.uint8)
     out = OUT / f"{name}.PMF"
-    out.write_bytes(pmf.replace(data, new, busy | orphans(data, busy)))
-    check(name, cues, frames, out, len(data))
+    if encode:
+        out.write_bytes(pmf.replace(data, new, busy | orphans(data, busy)))
+    check(name, cues, frames, new, out, len(data))
+    out.with_suffix(".txt").write_text(pmf.stamp(cues, FONT.size), encoding="utf-8", newline="\n")
 
 
-def check(name, cues, frames, out, size):
-    """Same size and frame count, decodes without errors; a before/after sheet of every subtitle's middle frame."""
+def shown(got, new, frames, c):
+    """How many frames of the encoded movie show the cue: a small frame can hold the picture before it back for a while."""
+    a, _, end = span(c)
+    ink = lettering(c["english"])[1][Y0:, :, 0] > 0.9
+    near = [np.abs(got[i][Y0:][ink].astype(int) - new[i][Y0:][ink]).mean() for i in range(a, end)]
+    return sum(x < 25 for x in near)
+
+
+def check(name, cues, frames, new, out, size):
+    """Same size and frame count, decodes without errors, every line up for a second; a before/after sheet of every
+    subtitle's middle frame."""
     got = decode(out)
     assert out.stat().st_size == size and len(got) == len(frames), f"{name}: size or frame count changed"
+    up = {c["first"]: (shown(got, new, frames, c), span(c)[2] - span(c)[0]) for c in cues}
+    print(name, "frames shown of planned:", *(f"{a}:{n}/{of}" for a, (n, of) in up.items()))
+    assert all(n >= LEAST - 6 for n, _ in up.values()), f"{name}: a line is hardly shown"     # 6: its fades
     step = H - Y0 + 4
     sheet = Image.new("RGB", (W * 2 + 6, step * len(cues)), (255, 0, 0))
     for k, c in enumerate(cues):
@@ -192,11 +228,11 @@ def main():
     CHECK.mkdir(parents=True, exist_ok=True)
     with open(ROOT / "gfx/movies.tsv", encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE))
-    for r in rows:
-        lines = r["english"].split("/")
-        assert len(lines) <= 2 and all(len(x) <= 46 for x in lines), r["english"]
-    for name in sys.argv[1:] or sorted({r["movie"] for r in rows}):
-        build(name, [r for r in rows if r["movie"] == name])
+    if bad := list(problems(rows)):     # before hours of encoding
+        sys.exit("\n".join(bad))
+    encode = "--check" not in sys.argv
+    for name in [a for a in sys.argv[1:] if a != "--check"] or sorted({r["movie"] for r in rows}):
+        build(name, [r for r in rows if r["movie"] == name], encode)
 
 
 if __name__ == "__main__":

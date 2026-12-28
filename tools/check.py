@@ -24,6 +24,7 @@ def steps():
 def translated():
     yield "English", PY + ["tools/batches.py", "lint"]
     yield "story pass", PY + ["tools/skill.py", "qa_gate.py", "check", "work/qa/story/manifest.tsv", "work/qa/story/verdicts"]
+    yield "story reports", PY + ["tools/review.py", "gate"]
     yield "graphics", PY + ["tools/graphics.py", "check"]
 
 

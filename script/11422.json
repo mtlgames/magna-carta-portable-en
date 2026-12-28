@@ -131,7 +131,7 @@
   "id": "11422:17",
   "offset": 1472,
   "jp": "XX月 XX日$n首長のデリュンは結局死亡した。$n持病があったので、そんなに長くはないと$n思っていたが…$nその後を継いだのは、$nすでに後継者に内定していたネイカンだ。$nあの陰険な奴は何を考えてるのか、$n人間について何かを調べているようだ。$nどうも人間のフリをしながら何かを知ったようだ…",
-  "en": "Month XX, Day XX$nOur leader, Deryun, died in the end. He had a chronic illness, so I did not think he would last long, but... His successor is Neikan, who had already been chosen as his heir. What is that sly bastard thinking? He seems to be investigating something about the humans. It looks as if he learned something while passing himself off as one of them...",
+  "en": "Month XX, Day XX$nOur leader, Deryun, died in the end. He had a chronic illness, so I did not think he would last long, but... Neikan, already chosen to succeed him, has taken his place. What is that sly bastard up to? Neikan seems to be investigating something about the humans. Apparently, posing as a human brought something to light...",
   "box": "message",
   "status": "done"
  },
@@ -147,7 +147,7 @@
   "id": "11422:19",
   "offset": 2180,
   "jp": "XX月 XX日$nネイカンの独走が思ったより深刻だ。$nあいつのカリスマは十分に闇のヤソン達を$n制御するだろうと予想はしてたが、程度がひどい。$nそれに本部にもあまりいないため、$nどんどんベールに包まれた人物になり、$n現在では「第３の男」というあだ名で$n呼ばれているぐらいだ。$n…奴の人間まねにはもう吐き気がする。$nその事実を知っているのも俺を含めて$n何人かにすぎない…",
-  "en": "Month XX, Day XX$nNeikan has taken far more power into his own hands than I realized. I expected his charisma would be enough to keep the Dark Yason under control, but I never imagined it would go this far. What's more, he rarely visits headquarters these days, so an air of mystery has grown around him. They've even taken to calling him \"the third man.\" ...I'm sick of watching him play human. Only a handful of us, myself included, even know he does it...",
+  "en": "Month XX, Day XX$nNeikan has seized far more power than I realized. I expected Neikan's charisma to be enough to keep the Dark Yason under control, but I never imagined it would go this far. What's more, Neikan rarely visits headquarters these days and has become quite a mystery to everyone. They've even taken to calling Neikan \"the third man.\" ...That whole charade of being human makes me sick. Only a handful of us, myself included, even know about it...",
   "box": "message",
   "status": "done"
  },
@@ -163,7 +163,7 @@
   "id": "11422:21",
   "offset": 2842,
   "jp": "XX月 XX日$nネイカンが昔から$n野心を持っている奴だとは知っていた。$n奴は生れ付きのカリスマで$nテュルボの盲目的な忠誠心を獲得した。$nもう誰もむやみに$nネイカンに逆らう事は考えないだろう。$nでもこれで良かったのか、後悔が残る。$nヤソンに差別を受けた過去のため、$n闇のヤソンは皆平等な存在であると、$n前の首長デリュンはそう言った。$nでもネイカンの代に代わって、$nこのような状況になるとは思わなかった。$n奴には何かウラがある。$nこのままヤソンに復讐を果たす事だけで$n終わりにする様な奴ではない…",
-  "en": "Month XX, Day XX$nI've always known Neikan was ambitious. His natural charisma has won him Turvo's blind loyalty. No one would dare defy him lightly now. But was this really for the best? I can't help regretting it. Our former leader, Deryun, used to say that after all the discrimination we'd suffered at the hands of the Yason, every last one of us Dark Yason stood as equals. I never imagined things would come to this under Neikan. He's got something else in mind. He won't be content with revenge on the Yason alone...",
+  "en": "Month XX, Day XX$nI've always known Neikan was ambitious. That natural charisma has won Neikan Turvo's blind loyalty. No one would dare defy Neikan lightly now. But was this really for the best? I can't help regretting it. Our former leader, Deryun, used to say that after all the discrimination we'd suffered at the hands of the Yason, every last one of us Dark Yason stood as equals. I never imagined things would come to this under Neikan. There's more to Neikan's plans than meets the eye. Revenge on the Yason alone won't be enough...",
   "box": "message",
   "status": "done"
  }

@@ -291,7 +291,7 @@
   "id": "3583@17052",
   "offset": 17052,
   "jp": "自信たっぷりね。$n信じてもいいのね？",
-  "en": "You sound very sure of yourself. I can believe that, can't I?",
+  "en": "You sound awfully sure of yourself. I can count on you, can't I?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -318,7 +318,7 @@
   "id": "3583@18648",
   "offset": 18648,
   "jp": "そうじゃない。大魔法は禁呪（きんじゅ）として、$nずっと封印されていたのよ。みんな、大魔法に$nどれほどの威力があるのかを知らないじゃない。",
-  "en": "That's not it. The great spell is a Forbidden Spell. It's been sealed away all this time. None of us even know how powerful it really is!",
+  "en": "That's not what I mean. It's a Forbidden Spell, Calintz. It's been sealed away all this time. Do any of us really know how powerful the great magic is?",
   "box": "conversation",
   "status": "done",
   "max": 511

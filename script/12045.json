@@ -84,7 +84,7 @@
   "id": "12045@4816",
   "offset": 4816,
   "jp": "一体、ネイカンってどんな奴なんでしょう？$nこれほどの手下を率いてるのに、$nその正体さえ現したこともないなんて…",
-  "en": "What kind of person is this Neikan, anyway? He leads this many men, and yet he's never even shown who he really is...",
+  "en": "What kind of person is this Neikan, anyway? He commands all these men, and yet no one's ever even seen his face...",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -93,7 +93,7 @@
   "id": "12045@5348",
   "offset": 5348,
   "jp": "実はもう正体を現しているのかもしれないな。",
-  "en": "Maybe he already has shown himself.",
+  "en": "Maybe we've already seen it.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -174,7 +174,7 @@
   "id": "12045@10136",
   "offset": 10136,
   "jp": "ひとりでしな。俺はあの本拠地に突入して、$nネイカンって奴の首をとってやるからな。",
-  "en": "Do it by yourself. I'm gonna charge right into that base and take that Neikan bastard's head.",
+  "en": "Then go on back by yourself! I'm gonna charge right into that base and take that Neikan bastard's head!",
   "box": "conversation",
   "status": "done",
   "max": 511

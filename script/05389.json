@@ -11,7 +11,7 @@
   "id": "5389:1",
   "offset": 292,
   "jp": "そういう変化があった場所に関する情報を、$nできるだけ早く集める必要があるな。 ",
-  "en": "We need to gather information on places where changes like that have happened, as soon as we can. ",
+  "en": "We need to find out where else that's happened. Fast. ",
   "box": "message",
   "status": "done"
  },
@@ -99,7 +99,7 @@
   "id": "5389:9",
   "offset": 2079,
   "jp": "ランソニーは『救援の光』は自分で守るのが$n一番安全と考え、二十年前から居所を定めず全国を$n流浪し、たまに大寺院に寄って自分の安否をしらせる$n程度だった。 $n$n三十年の歳月が経ち、",
-  "en": "Lansony considered it safest to guard the 'Light of Salvation' himself. For twenty years he had wandered the whole country with no fixed home, and did no more than stop by the Great Temple once in a while to let us know that he was safe.$n$nThirty years passed,",
+  "en": "Lansony believed it safest to guard the 'Light of Salvation' himself. For twenty years he had wandered the country with no fixed home, stopping by the Great Temple only now and then to let us know he was safe.$n$nBy then, thirty years had passed since the sealing,",
   "box": "message",
   "status": "done"
  },

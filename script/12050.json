@@ -30,7 +30,7 @@
   "id": "12050@1624",
   "offset": 1624,
   "jp": "俺達が無謀なのは事実だが、だからって$nアグレイアンを放っておくわけにはいかないだろ。$n$nどうにかしなきゃなんないなら、$n逆にいまがチャンスなのかもしれない。",
-  "en": "Sure, we're being reckless, but we can't just leave Agreian to his own devices, can we?$n$nIf we've got to do something about him anyway, maybe this is our chance.",
+  "en": "Sure, we're bein' reckless. But we can't just let Agreian do whatever the hell he wants, can we?$n$nIf we gotta stop him anyway, maybe now's our chance.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -147,7 +147,7 @@
   "id": "12050@8540",
   "offset": 8540,
   "jp": "望むところだ。",
-  "en": "That's just what I want.",
+  "en": "You can count on it.",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -381,7 +381,7 @@
   "id": "12050@22372",
   "offset": 22372,
   "jp": "よし、よくやった。",
-  "en": "Good. You fell for it.",
+  "en": "Well done, Haren.",
   "box": "conversation",
   "status": "done",
   "max": 511

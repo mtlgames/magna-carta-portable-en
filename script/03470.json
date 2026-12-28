@@ -19,7 +19,7 @@
   "id": "3470:2",
   "offset": 118,
   "jp": "待て！　あのブラストワームは他の奴とは$n違うようだ。いま戦うのは危険だな。$n…仕方ない、引き返して他の道を探そう。",
-  "en": "Wait! That Blast Worm looks different from the others. It'd be dangerous to fight it now. ...Nothing for it. We'll turn back and look for another way.",
+  "en": "Wait! That Blast Worm looks different from the others. It's too dangerous to fight now. ...We'll have to turn back and find another way.",
   "box": "message",
   "status": "done"
  },

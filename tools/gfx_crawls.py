@@ -206,6 +206,7 @@ def build(movie, preview):
     psnr = 10 * np.log10(255 ** 2 / max(err[worst], 1e-9))
     print(f"{movie}: wrote {path}, worst frame {worst} PSNR {psnr:.1f} dB")
     assert psnr > 26, "a frame did not fit its size"
+    path.with_suffix(".txt").write_text(pmf.stamp(rows(movie)), encoding="utf-8", newline="\n")
 
 
 def main():

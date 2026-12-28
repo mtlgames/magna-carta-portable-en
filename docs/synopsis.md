@@ -85,7 +85,7 @@ scripts: 5391 4505 5372 2832 6457 4994 5556 5557 5393 6515 8127 5614 5615 5620 5
 The Elyuned Order has Rianna arrested as a spy. Calintz seems to obey, then helps her flee. All become wanted and hide
 in Emon, where outcasts of both peoples live. Astal's diary names Neikan. Chief Seiton is murdered and they are blamed.
 Raul is exposed as Lansony. A raid on Turvo's base at Mt. Selton walks into a trap.
-scripts: 6555 10824 9993 12041 11415 11416 11417 12042 11418 11419 11420 11421 11422 22861 22862 11431 11424 11133 11217 12044 11432 11253 11423 11449 14007 13588 11433 11434 12045 12046 13785 13143 13144 14381 11165
+scripts: 6555 10824 9993 12041 11415 11416 11417 12042 11418 11419 11420 11421 11422 22861 22862 11431 11424 11133 11217 12044 11432 11253 11423 11449 14007 13588 11433 11434 12045 12046 13785 13143 13144 11165
 
 ## 12 Reith remembers
 In Epentar's outskirts Reith's memory returns: she is Queen Amila. She goes back to her throne to destroy the Light of
@@ -101,7 +101,7 @@ scripts: 10913 13787 12049 13590 13592 11091 11092 14291 10892 7443 7453 9980 51
 ## 14 Zekart and the Formless Sword
 In the snow Calintz finds his master, faces visions of the people he hated and learns the Formless Sword. Meanwhile
 Emon falls; Chris, Haren and Rianna are caught as decoys and saved from the gallows.
-scripts: 15949 6832 6834 13608 13179 11955 13797 14335 14370 14371 14372 14373 14374 14375 14376 8216 13264 14377 14378 13606 13607 14379 16650 11865 14380 14382 8065 8068 8085 8086 8087 8088 9965 6514
+scripts: 15949 6832 6834 13608 13179 11955 13797 14335 14370 14371 14372 14373 14374 14375 14376 8216 13264 14377 14378 13606 13607 14379 16650 11865 14380 14381 14382 8065 8068 8085 8086 8087 8088 9965 6514
 
 ## 15 The last battle
 Through Turvo's gate to the temple, then to Yason-Roven. Friends hold the way one by one. Hugo, possessed by the Light,

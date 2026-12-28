@@ -174,7 +174,7 @@
   "id": "12036@10136",
   "offset": 10136,
   "jp": "似たようなもんさ。確かにスデイは$nあんたと関係があった者で、あんたが$n原因を提供したのは否定できない。$nでもあんたが自ら招いた事じゃないんだ。$n果物屋も、まさかそんな事が起こると思って$nリンゴを売ったわけじゃないんだから…だろ？",
-  "en": "It's much the same thing. Sure, you knew Sdei, and there's no denying that what you did played a part in all this. But you never meant for it to happen. That fruit seller never dreamed anything like that would happen when he sold you the apple, either... right?",
+  "en": "It's pretty much the same thing. Sure, you knew Sdei, and there's no denying that what you did played a part in all this. But that doesn't mean you brought it on yourself. That fruit seller never dreamed anything like that would happen when he sold you the apple, either... right?",
   "box": "conversation",
   "status": "done",
   "max": 511
@@ -237,7 +237,7 @@
   "id": "12036@13860",
   "offset": 13860,
   "jp": "それを、いま気付けばいいんだよ。だろう？",
-  "en": "It's enough that you've noticed it now. Right?",
+  "en": "Well, you know how much they care about you now. That's what counts, right?",
   "box": "conversation",
   "status": "done",
   "max": 511

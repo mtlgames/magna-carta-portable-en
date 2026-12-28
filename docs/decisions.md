@@ -26,3 +26,7 @@ D1-D8 are the owner's standing answers from the harness prompt (one-shot run, 20
 | D16 | 2026-12-28 | Long style names in the battle HUD | shorten, move the clip | Keep the names. Gekisho Shinzan, Yakumo Dengeki and Ranka Shoretsu need 93 px, the HUD clips at 87: move the clip in phase 7. |
 | D17 | 2026-12-28 | Element and status badges (textures) | words, codes | Codes where the badge holds one kanji: CEL ICE FIR LTN WND WTR MTN ERT; ATK DEF SPD RATE ART BODY STATE ELEM. |
 | D18 | 2026-12-28 | Movies | leave Japanese subtitles, subtitle | Burned-in Japanese subtitles are replaced by English ones; the opening song's lyrics stay unsubtitled, as in the original. |
+| D19 | 2026-12-28 | Subtitle size and time | 15 px, 19 px | 19 px (1/15 of the frame height), at most two lines, each up for a second or more even where the Japanese one is shorter. |
+| D20 | 2026-12-28 | Menu words 動 and 情報 | MOV and Info, full words | "Move" and "Details" in the text and on the HUD tab: both fit. The tab keeps "Config" (設定), a word of its own; "Settings" does not fit its 30 px. |
+| D21 | 2026-12-28 | Reith's dying words (お願い…わたしの代わりに…) | in my place, do this for me | "Do what I couldn't": the same in the scene, its replay, Calintz's memory of it and the movie. |
+| D22 | 2026-12-28 | When a story chapter passes | corrections applied, reviewer says ok | Only when its last review read today's text and says ok (`tools/review.py gate`). A finding not applied needs its reason in `docs/story-declined.tsv`, and the reviewer sees it. |

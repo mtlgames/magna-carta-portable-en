@@ -51,7 +51,7 @@
   "id": "2224:6",
   "offset": 442,
   "jp": "どうして？　どうして、罪のない人達とまで$n戦おうとするの？",
-  "en": "Why? Why would you fight even people who haven't done anything wrong?",
+  "en": "Why? Why would you fight innocent people, too?",
   "box": "message",
   "status": "done"
  },
@@ -131,7 +131,7 @@
   "id": "2224:16",
   "offset": 968,
   "jp": "俺は、仕事に私情ははさまない。$nどうしてもどかないのならば、お前も…",
-  "en": "I keep my feelings out of the job. If you won't move, I'll cut you down, too...",
+  "en": "I keep my feelings out of the job. If you won't move, I'll have to...",
   "box": "message",
   "status": "done"
  },
