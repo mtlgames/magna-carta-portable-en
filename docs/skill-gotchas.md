@@ -17,3 +17,5 @@
 - translation.md: the honorific check saw 巫女 + 様 inside the title 大巫女様. Titles in the glossary must hide the shorter names in them.
 - translation.md: `batches.py merge` stops at the first row it would overwrite and writes nothing for that batch; apply review fixes only after the merge.
 - graphics.md §Survey: sampling a movie every 4 s missed three subtitled ones. Listen for voices (decode the audio) and look at every voiced movie.
+- emulator-qa.md / qa_gate.py: a re-review that ends in the same verdict line as before keeps the old time (`verdicts/.mtimes`), so the gate still says NO VERDICT. Say what is new in the note.
+- pipeline.md §Marker: give the marker ISO its own path. Built over the English ISO, phase 5's check fails as soon as phase 6 builds.

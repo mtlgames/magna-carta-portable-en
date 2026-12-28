@@ -5,10 +5,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 7. Insert, fit, check. Phase 6 passed on 2026-12-28.
 - **Text:** all 13,885 rows are English in `script/`. codex reviewed every batch (`work/review/`) and all 21 chapters in
   story order (`work/qa/story/`); every correction, Minor ones too, is applied, so `docs/polish.md` is empty.
-  The corrected lines were not read a second time.
+  The chapters were read twice; the corrections of the second read (about 200 lines) were not read again.
 - **Build:** `python -X utf8 tools/build.py` writes the English text into the ISO (`tools/insert.py`), patches the EBOOT's
   24-character line break (`tools/eboot.py`) and wraps in pixels (`tools/fit.py`). It does **not** insert graphics yet.
-  Title smoke passed. Camp screens looked right in `work/qa/en1/`.
+  Title smoke passed on the first English build. The camp screens and the intro dialogue looked right in `work/qa/en1/`.
 - **Graphics:** English versions of every surveyed texture, disc image and movie are made, not inserted. How to rebuild
   and insert them: "Redraws" in `docs/re/graphics.md`. `python -X utf8 tools/graphics.py check` proves they are there.
 - **Next (phase 7):**
@@ -26,5 +26,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Story events past the first room, bosses and a save editor remain open.
 - **Open risks:** several sample tables and the first gallery field have no confirmed caller and share the measured
   widget limits. Coverage is by layout, not a playthrough. Speaker tags for some scenes are guesses from the text.
-- **Waiting on the user:** nothing blocking. Non-blocking: keyboard input in the windowed emulator (`tools/ppsspp/`) is
+- **Waiting on the user:** nothing blocking. Non-blocking: the staff roll has names whose reading is a guess (火曜飛
+  Kayohi, 鈴木力 Chikara Suzuki, 大山英恵 Hanae Oyama, 後藤昌史 Masafumi Goto, 家原正樹 Masaki Iehara, 金坂吉久 Yoshihisa
+  Kanesaka, 戸北宗寛 Munehiro Tokita, 小松里賀 Rika Komatsu, 師岡輝幸 Teruyuki Morooka); correct any you know in
+  `gfx/crawls.tsv`. Also keyboard input in the windowed emulator (`tools/ppsspp/`) is
   unverified, because testing it takes over the screen. Press Space (Start) on the title once.

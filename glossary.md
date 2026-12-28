@@ -112,6 +112,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 巫者長様 | High Priest | | | |
 | 巫女長様 | High Priestess | | | |
 | 大魔法 | great magic / great spell | | ours. The failed mass spell of the Bayer Mages | |
+| 大魔法作戦 | great magic operation | | ours. Never "Operation Great Magic" | |
+| 先住暦 | Native Era | | ours. Opening movie | |
 | 転移の扉 | transfer gate | | ours | |
 | 世界の柱 | Pillar of the World | | ours | |
 | フロンティア時代 | Frontier Era | | ours | |
