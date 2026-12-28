@@ -7,6 +7,13 @@ import struct
 import sys
 import zlib
 
+SECTOR = 0x800
+CHUNK = 0x14000
+
+
+def table_offset(count):
+    return SECTOR + (2 * count + SECTOR - 1) // SECTOR * SECTOR
+
 
 def directory(f, base=0):
     """[(key, sector, stored_length)] in table order. `base`: the archive's offset in `f` (inside an ISO)."""
@@ -16,10 +23,44 @@ def directory(f, base=0):
         raise ValueError("not an SMPF archive")
     f.seek(base + 0x800)
     keys = struct.unpack("<%dH" % count, f.read(2 * count))
-    table = (0x800 + 2 * count + 0x7FF) // 0x800 * 0x800
+    table = table_offset(count)
     f.seek(base + table)
     raw = f.read(8 * count)
     return [(k, *struct.unpack_from("<II", raw, i * 8)) for i, k in enumerate(keys)]
+
+
+def repack(f, base, transform):
+    """Rebuild the index and body. transform(index, key, stored_bytes) returns new stored bytes."""
+    entries = directory(f, base)
+    count = len(entries)
+    table = table_offset(count)
+    out = bytearray(table + count * 8)
+    struct.pack_into("<4sI", out, 0, b"SMPF", count)
+    out.extend(bytes(-len(out) % SECTOR))
+    # Keys stay in directory order, but sectors follow the physical order of the original.
+    for i in sorted(range(count), key=lambda i: entries[i][1]):
+        key, sector, stored = entries[i]
+        f.seek(base + sector * SECTOR)
+        data = f.read(stored)
+        if len(data) != stored:
+            raise ValueError(f"short read in SMPF entry {i}")
+        data = transform(i, key, data)
+        struct.pack_into("<H", out, SECTOR + i * 2, key)
+        struct.pack_into("<II", out, table + i * 8, len(out) // SECTOR, len(data))
+        out.extend(data)
+        out.extend(bytes(-len(data) % SECTOR))
+    return out
+
+
+def deflate(data):
+    """Encode a SHIP package or CELF preload as level-1 zlib chunks."""
+    out = bytearray()
+    for start in range(0, len(data), CHUNK):
+        part = data[start : start + CHUNK]
+        packed = zlib.compress(part, 1)
+        out.extend(struct.pack("<II", len(part), len(packed)))
+        out.extend(packed)
+    return bytes(out)
 
 
 def inflate(blob):

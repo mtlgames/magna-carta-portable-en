@@ -16,8 +16,9 @@ Tool: `tools/smpf.py`. Paths are in `PSP_GAME/USRDIR`.
   (`../Textures/00000008.utx`), u32, then the file. The u32 is not the inflated length; meaning unknown.
 - MUSIC entries are raw RIFF/WAVE (ATRAC3).
 - `SHIP.PPS` = `SHIP1.PPS` byte for byte: write both. EBOOT names both paths.
-- Entries 25, 192, 318: the last chunk runs past the stored length, so it cannot be inflated. Map 81, emitter 700
-  and one more. **Unexplained**; copy them unchanged.
+- Entries 25, 192, 318 and 7694 are truncated on the disc. These are map 81 and emitters 700, 1120 and 14720.
+  Their last zlib streams extend 7804, 8145, 2839 and 2842 bytes beyond the stored lengths respectively.
+  The next sector already belongs to another entry. Preserve these four entries verbatim.
 
 ## CELFGM.LIX / CELFID.LIX - verified by inflating
 
@@ -25,10 +26,19 @@ The same chunk format over the whole file (52 / 53 chunks). Inflated: preload se
 `MrtsGame.u`, a mesh, texture 14366, `Item/00000953.itm`, maps). **The item file is a second copy of SHIP entry
 9515**: translate both.
 
+## Identity build (verified)
+
+`python -X utf8 tools/build.py --identity` reads the verified ISO directly. SHIP's 9518 keys are sorted,
+but the payloads are in a different order. Rebuild in ascending sector order starting at sector 49, zero-pad
+to sector boundaries and write new sector/length pairs back in key order. All 6139 intact packages and both
+CELF files recompress exactly with zlib level 1 and 0x14000-byte input chunks. The build also regenerates
+710 message tables and preserves 2665 raw entries and the four truncated entries. It writes the result to both
+SHIP paths, reinserts the encrypted EBOOT unchanged, then compares the entire output with the original ISO.
+
 ## Space
 
 No fixed free space is needed: rewrite the archive and its table, and `iso9660.patch` appends a file that grew
-to the end of the image. **Guess** until a resized entry boots (phase 3/5): that the EBOOT keeps no sector numbers of
+to the end of the image. **Guess** until a resized entry boots (phase 5): that the EBOOT keeps no sector numbers of
 its own.
 
 ## Other disc files

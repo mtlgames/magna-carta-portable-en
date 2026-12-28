@@ -3,3 +3,4 @@
 - emulator-qa.md §PPSSPP: a crashed game can flood the debugger with log events so the socket never times out; kill the process by wall clock.
 - emulator-qa.md §PPSSPP: `psp.py` routes have no analog stick; `input.analog.send` does it (tools/debug/warp.py).
 - emulator-qa.md §PPSSPP: `disc0:/sce_lbn0x%x_size0x%x` redirects a file path when a longer name does not fit its slot.
+- platform-psp.md: SHIP's key order differs from sector order. Check declared chunk lengths against each entry's stored size before inflating. Four original streams end inside a chunk.

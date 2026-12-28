@@ -28,10 +28,9 @@ All paths below are in `PSP_GAME/USRDIR` unless they start with `SYSDIR`.
 
 - `SYSDIR/BOOT.BIN` is all zeros, `SYSDIR/EBOOT.BIN` is encrypted (`~PSP`, module name `softma...`). **verified**
 - `SHIP.PPS` and `SHIP1.PPS` (309,938,176 bytes each) are byte-identical: any edit goes into both. **verified**
-- `SHIP.PPS`, `SHIP1.PPS`, `MUSIC.PPS` start with `SMPF`, then a u32 (0x25 in SHIP, 0x10FC in MUSIC). In SHIP a sorted u16
-  list starts at 0x800. **verified**; meaning of the count and list: not decoded.
-- `CELFGM.LIX`, `CELFID.LIX`: from offset 8, zlib streams (`78 01`), after what look like two u32 sizes (0x14000 first).
-  **guess**
+- `SHIP.PPS`, `SHIP1.PPS`, `MUSIC.PPS` start with `SMPF`, then a u32 count (9518 in SHIP, 4348 in MUSIC).
+  The sorted u16 key list starts at 0x800. **verified** in [archives.md](archives.md).
+- `CELFGM.LIX`, `CELFID.LIX` contain level-1 zlib chunks with two u32 sizes each. **verified** by the identity build.
 - Engine: Unreal. `PSX2GAME.INI` and `PSX2USER.INI` are plain-text Unreal inis (packages `.u`, `.unr`, `.utx`; classes
   `MrtsGame.MrtsGameInfo`, `MrtsEngine.MrtsRootWindow`). The files are on the disc (**verified**); that the game reads
   them is a **guess**.
