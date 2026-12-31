@@ -147,7 +147,7 @@
   "id": "1249@3132",
   "offset": 3132,
   "jp": "修練にはSidが必要ですが、よろしいですか？",
-  "en": "Training costs Sid. Is that all right? Cost:",
+  "en": "It costs Sid to train. Is that all right?",
   "box": "ui",
   "status": "done",
   "max": 127

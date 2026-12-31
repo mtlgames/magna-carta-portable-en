@@ -151,6 +151,16 @@ def encode(frames, room, tries=120):     # a big subtitle over a still picture t
     raise ValueError(f"no fit: frame, bytes, room {[(i, len(a), r) for i, (a, r) in enumerate(zip(aus, room)) if len(a) > r]}")
 
 
+def strip_sei(au):
+    """Remove SEI NALs (type 6) from an unchanged Sony frame, padding to its original size.
+    Sony's MPEG.PRX freezes when an unchanged GOP with buffering_period/pic_timing SEI follows an x264 GOP."""
+    ns = nals(au)
+    if not any(t == 6 for _, t in ns):
+        return au
+    kept = b"".join(au[s:(ns[k + 1][0] if k + 1 < len(ns) else len(au))] for k, (s, t) in enumerate(ns) if t != 6)
+    return pad(kept, len(au))
+
+
 def replace(data, frames, changed):
     """The movie with frames[i] (n, h, w, RGB) in place of its picture for every i in changed: the keyframe groups that hold
     one are encoded again, the others keep their bytes. A frame the original stores as "same as before" (a few bytes) must be."""
@@ -160,8 +170,14 @@ def replace(data, frames, changed):
     with ThreadPoolExecutor(6) as pool:
         done = list(pool.map(lambda g: encode(frames[g[0]:g[1]], [len(o) for o in old[g[0]:g[1]]]), groups))
     new = list(old)
+    changed_idx = set()
     for (a, b), aus in zip(groups, done):
         new[a:b] = aus
+        changed_idx.update(range(a, b))
+    if changed_idx:
+        for i in range(min(changed_idx), len(new)):
+            if i not in changed_idx:
+                new[i] = strip_sei(new[i])
     return swap(data, new)
 
 

@@ -4,7 +4,8 @@ step's result, exits 1 if any step fails.
     python -X utf8 tools/check.py
     python -X utf8 tools/check.py translated    # phase 6: every row English, story pass done, graphics redrawn
                                                 # (needs work/, so a clone or the hook can't run it)
-    python -X utf8 tools/check.py insert        # phase 7: build both ISOs, check writes, boxes, lint, tests, boot"""
+    python -X utf8 tools/check.py insert        # phase 7: build both ISOs, check writes, boxes, lint, tests, boot
+    python -X utf8 tools/check.py qa            # phase 8: smoke, visual QA gate, inkbox, text coverage, graphics, lint"""
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -45,6 +46,13 @@ def inserted():
                         "--route", "tools/routes/boot.txt", "--smoke", "--timeout", "3600"]
 
 
+def qa():
+    yield from inserted()
+    yield "inkbox", PY + ["tools/inkbox_check.py"]
+    yield "text coverage", PY + ["tools/skill.py", "textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"]
+    yield "visual QA", PY + ["tools/skill.py", "qa_gate.py", "check", "work/qa/manifest.tsv", "work/qa/verdicts", "--polish", "docs/polish.md"]
+
+
 def run(step):
     name, cmd = step
     p = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
@@ -53,7 +61,7 @@ def run(step):
 
 if __name__ == "__main__":
     bad = 0
-    modes = {(): steps, ("translated",): translated, ("insert",): inserted}
+    modes = {(): steps, ("translated",): translated, ("insert",): inserted, ("qa",): qa}
     mode = modes.get(tuple(sys.argv[1:])) or sys.exit(__doc__)
     if mode is inserted:
         for step in insert():

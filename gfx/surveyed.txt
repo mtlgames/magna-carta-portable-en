@@ -1,6 +1,8 @@
 # Every texture (PNG stem from tools/utx.py) and disc image of docs/re/graphics.md that holds Japanese. Kept apart from
 # gfx/textures.tsv, so tools/graphics.py notices an output no translation row names (65533_68662, the dimmed HUD atlas).
+00752_134917_256x256
 00752_3781_256x256
+00765_68225_256x256
 01002_1481_256x128
 01008_1503_256x256
 03006_1481_256x256
@@ -115,8 +117,8 @@
 16859_1475_256x256
 16860_1475_256x256
 16934_1475_256x256
+29087_101203_256x256
 29142_4927_256x256
-65533_68662_256x128
 ICON0.PNG
 PIC1.PNG
 USRDIR/ICON0.PNG

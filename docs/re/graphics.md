@@ -8,14 +8,14 @@ copy. Ranges are by key and need a per-file look when redrawing.
 
 | Group | Textures | Japanese / text |
 |---|---|---|
-| HUD atlas | `01002_1481_256x128` and its dimmed copy (`65533_68662_256x128`) | 編成 道具 装備 流派 情報 設定 整列 完; START, SHIELD |
+| HUD atlas | `01002_1481_256x128` (exact copies in `29143` and preload bundle `65533` offset `68662`) | 編成 道具 装備 流派 情報 設定 整列 完; START, SHIELD |
 | Icon atlas | `01008_1503_256x256` | element names 天 江 火 雷 風 水 山 地; HP LV EXP |
-| Battle banners | `00752_3781_256x256` | ジャスティーナ (Crazy/Back/Counter Attack are English) |
+| Battle banners & modes | `00752_3781_256x256` (`battle_part3`), `00752_134917_256x256` (`battle_part1`, found in phase 8) | ジャスティーナ; 修羅 羅刹 夜叉 ovals and labels (Crazy/Back/Counter Attack, RESULTS, LEVEL UP are English) |
 | Skill/stat badges | keys 04010-04530, 16840-16860: diamonds, plus 3x3 sheets of them | 屬 攻 体 態 術 防 速 率 |
 | Monster pictures (first taken for badges) | keys 14633-14682, 42 distinct images | none: not in `gfx/surveyed.txt` |
 | Dojo signs | `04677_1502`, `05050_1497`, `05060_1497`, `08137_1476`, `13194/13195/13198_1497`, `13208_1497`, `13214_1476` | 天道 拍周 晴陰 阿羅 流星 太坤 破邪 黑雲 + 道場 |
 | Stone tiles | `03006_1481_256x256` (found while redrawing) | ten rotated badge kanji |
-| Title logo | `29142_4927_256x256` (`00765_2657` and `65533_103070` turned out to have no Japanese) | katakana マグナカルタ ポータブル |
+| Title logo | `29142_4927_256x256`, `29087_101203_256x256` (grayscale copy), `00765_68225_256x256` (`logo_part2`, found in phase 8) | katakana マグナカルタ ポータブル / マグナカルタ |
 | Already English | area maps `1114x`, title menu `13133_1480`, `05210_1466` (EXTRA), maps, minimaps | none |
 
 The contact sheets showed no other text on portraits, monsters, minimaps, model skins or book pages (the engraved
@@ -53,8 +53,9 @@ keyframe groups that change and pads them to the old size, so a movie keeps its 
 Outputs hold original art and are not committed.
 
 `tools/gfx_insert.py` (run by `tools/build.py`) writes each texture into every copy of the picture
-(`work/gfx/utx/index.tsv`, 118 packages), keeping the index of every unchanged pixel, and puts the disc pictures and
-same-size movies in place. `tools/isocheck.py` proves nothing else on the disc changed.
+(`work/gfx/utx/index.tsv`, including embedded copies in `.Emi` and `.usx` bundles such as `65534` `00003232.Emi`),
+keeping the index of every unchanged pixel, and puts the disc pictures and same-size movies in place.
+`tools/isocheck.py` proves nothing else on the disc changed.
 
 ## Not covered
 

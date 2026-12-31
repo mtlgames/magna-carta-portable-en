@@ -16,6 +16,12 @@ file	kind	jp	en	box	style	colour
 01008_1503	element	山	MTN			
 01008_1503	element	地	ERT			
 00752_3781	banner	ジャスティーナ	Justina	0,60,112,81		
+00752_134917	mode_oval	修羅	Standard	0,16,41,38		
+00752_134917	mode_oval	羅刹	Combo	41,16,83,38		
+00752_134917	mode_oval	夜叉	Counter	83,16,125,38		
+00752_134917	mode_plain	修羅	Standard	130,130,170,149		
+00752_134917	mode_plain	羅刹	Combo	171,130,211,149		
+00752_134917	mode_plain	夜叉	Counter	212,130,252,149		
 04019	badge	屬	ELEM			
 04020	badge	攻	ATK			
 04021	badge	体	BODY			
@@ -124,10 +130,12 @@ file	kind	jp	en	box	style	colour
 05060	dojo	拍周道場	Hakushu Dojo	43,34,83,218	22,232	22,12,6
 08137	dojo	晴陰道場	Seiin Dojo	0,0,128,256	glow	
 13194	dojo	阿羅道場	Ara Dojo	43,39,84,214	29,223	196,180,136
-13195	dojo	流星道場	Ryusei Dojo	43,33,84,214	21,229	30,30,30
+13195	dojo	流星道場	Ryusei Dojo	43,33,84,222	21,232	30,30,30
 13198	dojo	太坤道場	Takon Dojo	43,34,84,220	24,231	232,100,110
 13208	dojo	破邪道場	Haja Dojo	43,38,84,222	23,233	22,12,6
 13214	dojo	黒雲道場	Kokuun Dojo	43,37,82,218	ink	20,20,20
+00765_68225	logo	マグナカルタ		49,156,192,179	white	
+29087_101203	logo	マグナカルタ		88,150,178,165	white	
 29142_4927	logo	マグナカルタ ポータブル		40,86,178,100	feathers	
 PIC1.PNG	logo	マグナカルタ ポータブル		369,206,451,215	feathers	
 USRDIR/ICON0.PNG	logo	マグナカルタ ポータブル		89,50,131,55	14,0	

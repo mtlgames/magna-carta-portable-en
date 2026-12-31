@@ -32,6 +32,8 @@ PIXEL = {
     'A': '.##. #..# #..# #..# #### #..# #..# #..# #..#',
     'X': '#...# #...# .#.#. .#.#. ..#.. .#.#. .#.#. #...# #...#',
     'a': '.... .... .##. ...# ...# .### #..# #..# .###',
+    'b': '#... #... ###. #..# #..# #..# #..# #..# ###.',
+    'd': '...# ...# .### #..# #..# #..# #..# #..# .###',
     'e': '.... .... .##. #..# #..# #### #... #... .###',
     'f': '.## #.. #.. ### #.. #.. #.. #.. #..',
     'g': '.... .... .### #..# #..# #..# #..# #..# .### ...# .##.',
@@ -67,7 +69,7 @@ BOLD = {
     'N': ['##..##', 3, '###.##', 3, '######', 2, '##.###', 3, '##..##', 3],
     'R': ['#####.', 2, '##..##', 4, '#####.', 2, '####..', 2, '##.##.', 2, '##..##', 2],
     'T': ['######', 2, '..##..', 12],
-    'W': ['##...##', 5, '##.#.##', 3, '#######', 2, '###.###', 2, '##...##', 2],
+    'W': ['##...##', 5, '##.#.##', 3, '###.###', 2, '.##.##.', 4],
 }
 BOLD = {k: ' '.join(' '.join([v[i]] * v[i + 1]) for i in range(0, len(v), 2)) for k, v in BOLD.items()}
 # badge lettering per colour family: (reference badge, body, rim, outline)
@@ -271,14 +273,13 @@ def bitmap(text, font_rows):
     cols = []
     for i, g in enumerate(glyphs):
         a = np.array([[ch == '#' for ch in row] for row in g] + [[False] * len(g[0])] * (height - len(g)))
-        # the pixel t has room on both sides: without the gap "Details" fits its 29 px cell
-        cols += [a] if text[i:i + 2] in ('et', 'ta') else [a, np.zeros((height, 1), bool)]
+        # the pixel t has room on both sides: without the gap "Details" fits its 29 px cell and "Standard" fits 40 px
+        cols += [a] if text[i:i + 2] in ('et', 'ta', 'St') else [a, np.zeros((height, 1), bool)]
     return np.concatenate(cols[:-1], axis=1)
 
 
 def hud(rows):
     orig = load(src('01002_1481_256x128'))
-    dim = load(src('65533_68662'))
     new = orig.copy()
     for r in rows['hud']:
         x0, y0, x1, y1 = box(r)
@@ -298,26 +299,16 @@ def hud(rows):
         oy, ox = (area.shape[0] - pad.shape[0]) // 2, (area.shape[1] - pad.shape[1]) // 2
         view = area[oy:oy + pad.shape[0], ox:ox + pad.shape[1]]
         square = np.ones((3, 3), np.uint8)
+        cross = np.array([[0, 1, 0], [1, 1, 1], [0, 1, 0]], np.uint8)
         if rings == 2:
             inner, *_, outer = sorted(rest[:3], key=lambda c: sum(int(v) for v in c[:3]))
-            view[cv2.dilate(pad, square, iterations=2) > 0] = outer
+            view[cv2.dilate(cv2.dilate(pad, square), cross) > 0] = outer
         else:
             inner = rest[0]
         view[cv2.dilate(pad, square) > 0] = inner
         view[pad > 0] = fill
         new[y0:y1, x0:x1] = area
     save(new, OUT / src('01002_1481_256x128').name)
-    # dimmed copy: same layout, each colour mapped the way the game's own copy maps it
-    pairs = collections.defaultdict(collections.Counter)
-    for a, b in zip(map(tuple, orig.reshape(-1, 4)), map(tuple, dim.reshape(-1, 4))):
-        pairs[a][b] += 1
-    dim_new = dim.copy()
-    for r in rows['hud']:
-        x0, y0, x1, y1 = box(r)
-        for y in range(y0, y1):
-            for x in range(x0, x1):
-                dim_new[y, x] = pairs[tuple(new[y, x])].most_common(1)[0][0]
-    save(dim_new, OUT / src('65533_68662').name)
 
 
 def elements(rows):
@@ -351,12 +342,60 @@ def banner(rows):
         m = np.zeros((h, w), np.float32)
         m[2:2 + mask.shape[0], 3:3 + mask.shape[1]] = mask[:h - 2]
         img = new[y0:y1, x0:x1].astype(np.float32)
-        blend(img, cv2.dilate((m > 0.3).astype(np.uint8), disk(2)), (147, 8, 11))
+        blend(img, cv2.dilate((m > 0.3).astype(np.uint8), disk(1)), (40, 40, 44))
         ramp = np.linspace(0, 1, h)[:, None, None]
-        face = np.array((80, 80, 90)) * (1 - ramp) + np.array((150, 200, 255)) * ramp
+        face = np.array((245, 245, 248)) * (1 - ramp) + np.array((190, 192, 198)) * ramp
         img[..., :3] = img[..., :3] * (1 - m[..., None]) + face * m[..., None]
         new[y0:y1, x0:x1] = np.rint(img)
         save(to_palette(new, orig), OUT / path.name)
+
+
+def battle_modes(rows):
+    """Redraw 修羅/羅刹/夜叉 on 00752_134917 (battle_part1) as Standard/Combo/Counter (D12)."""
+    if not rows['mode_oval'] and not rows['mode_plain']:
+        return
+    path = src('00752_134917')
+    orig = load(path)
+    new = orig.copy()
+    square = np.ones((3, 3), np.uint8)
+    for r in rows['mode_oval']:
+        x0, y0, x1, y1 = box(r)
+        cell = orig[y0:y1, x0:x1].copy()
+        rgb = cell[..., :3]
+        # Erase the kanji (bright neutral white + its 1 px black outline) inside the coloured tilted oval
+        # and inpaint smoothly from the surrounding concentric oval rings.
+        lum = rgb.mean(axis=2)
+        sat = rgb.max(axis=2).astype(int) - rgb.min(axis=2).astype(int)
+        kanji = (lum > 180) & (sat < 40)
+        # Include 1 px black outline adjacent to white kanji strokes, keeping outside-oval black untouched
+        in_oval = cv2.morphologyEx((rgb.max(axis=2) > 25).astype(np.uint8), cv2.MORPH_CLOSE, disk(4)) > 0
+        erase_mask = ((kanji | ((cv2.dilate(kanji.astype(np.uint8), square) > 0) & (lum < 35))) & in_oval).astype(np.uint8) * 255
+        clean = cv2.inpaint(np.ascontiguousarray(rgb), erase_mask, 3, cv2.INPAINT_TELEA)
+        cell[..., :3] = clean
+        # Draw crisp 1-bit pixel lettering (white with 1 px black outline), centred in the oval
+        m = bitmap(r['en'], PIXEL)
+        h, w = m.shape
+        pad = np.zeros((h + 2, w + 2), np.uint8)
+        pad[1:1 + h, 1:1 + w] = m
+        assert pad.shape[0] <= y1 - y0 and pad.shape[1] <= x1 - x0, (r['en'], pad.shape, x1 - x0, y1 - y0)
+        oy = (y1 - y0 - pad.shape[0]) // 2
+        ox = (x1 - x0 - pad.shape[1]) // 2
+        view = cell[oy:oy + pad.shape[0], ox:ox + pad.shape[1]]
+        view[cv2.dilate(pad, square) > 0] = (0, 0, 0, 255)
+        view[pad > 0] = (255, 255, 255, 255)
+        new[y0:y1, x0:x1] = cell
+    for r in rows['mode_plain']:
+        x0, y0, x1, y1 = box(r)
+        area = np.zeros((y1 - y0, x1 - x0, 4), np.uint8)
+        area[..., 3] = 255
+        m = bitmap(r['en'], PIXEL)
+        h, w = m.shape
+        assert h <= y1 - y0 and w <= x1 - x0, (r['en'], (h, w), (y1 - y0, x1 - x0))
+        oy = (y1 - y0 - h) // 2
+        ox = (x1 - x0 - w) // 2
+        area[oy:oy + h, ox:ox + w][m > 0] = (255, 255, 255, 255)
+        new[y0:y1, x0:x1] = area
+    save(to_palette(new, orig), OUT / path.name)
 
 
 # ---------------------------------------------------------------- dojo signs and logo
@@ -533,6 +572,10 @@ def logo(rows):
         orig = load(path)
         if r['style'] == 'feathers':
             rgb = redraw_feathers(orig, box(r), not texture)
+        elif r['style'] == 'white':
+            rgb = orig[..., :3].copy()
+            x0, y0, x1, y1 = box(r)
+            rgb[y0:y1, x0:x1] = 255
         else:
             threshold, grow = map(int, r['style'].split(','))
             rgb = erase(np.ascontiguousarray(orig[..., :3]), *box(r), threshold, grow)
@@ -564,7 +607,7 @@ def main():
     with open(ROOT / 'gfx/textures.tsv', encoding='utf-8', newline='') as f:
         for row in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
             rows[row['kind']].append(row)
-    for step in (hud, elements, banner, badges, tiles, dojo, logo):
+    for step in (hud, elements, banner, battle_modes, badges, tiles, dojo, logo):
         step(rows)
     written = list(OUT.rglob('*.[pP][nN][gG]'))
     for p in written:

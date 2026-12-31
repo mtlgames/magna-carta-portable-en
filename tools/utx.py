@@ -73,40 +73,92 @@ def tables(b):
     return names, exports
 
 
-def textures(b):
-    """[(data offset, width, height, palette bytes or None, pixels)] for 8bpp inline textures."""
+def _textures_one(b):
+    """[(data offset, width, height, palette bytes or None, pixels)] for one Unreal package stream."""
     names, exports = tables(b)
     if "USize" not in names or "Palette" not in names:
         return []
     ranked = sorted((e[3], i) for i, e in enumerate(exports) if e[0] == "Palette")
     rank = {i: r for r, (_, i) in enumerate(ranked)}
-    blobs = [m.end() for m in re.finditer(rb"\x00\x40\x04(?=.{1024})", b, re.S)]
     u, v = names.index("USize"), names.index("VSize")
     pal_prop = encode(names.index("Palette"))
     head = re.escape(encode(u) + b"\x22") + rb"(....)" + re.escape(encode(v) + b"\x22") + rb"(....)"
-    out = []
+    props = []
     for m in re.finditer(head, b, re.S):
         w, h = struct.unpack("<I", m[1])[0], struct.unpack("<I", m[2])[0]
+        if not 0 < w * h <= 1 << 20:
+            continue
+        at = max(b.rfind(pal_prop + info, max(0, m.start() - 80), m.start()) for info in (b"\x05", b"\x15"))
+        pref = None
+        if at >= 0:
+            ref, _ = compact(b, at + len(pal_prop) + 1)
+            pref = rank.get(ref - 1)
+        props.append((m, w, h, pref))
+    if not props:
+        return []
+    blobs = [m.end() for m in re.finditer(rb"\x00\x40\x04(?=.{1024})", b[:props[0][0].start() + 100], re.S)]
+    if len(blobs) < len(ranked):
+        blobs = [m.end() for m in re.finditer(rb"\x00\x40\x04(?=.{1024})", b, re.S)]
+
+    def pal_of(r):
+        return b[blobs[r] : blobs[r] + 1024] if r is not None and r < len(blobs) else None
+
+    # Cooked multi-texture packages place all Texture property blocks together, followed by all mip pixel blocks
+    # sequentially in forward export order (e.g. 00000752.utx, 00000765.utx, 00029087.utx, 00029142.utx).
+    if len(props) > 1:
+        mips = []
+        for w, h in {(w, h) for _, w, h, _ in props}:
+            pat = b"\x01" + encode(w * h)
+            wh = struct.pack("<II", w, h)
+            pos = props[0][0].end()
+            while True:
+                at = b.find(pat, pos)
+                if at < 0:
+                    break
+                pos = at + 1
+                q = at + len(pat)
+                if q + w * h + 8 <= len(b) and b[q + w * h : q + w * h + 8] == wh:
+                    mips.append((q, w, h))
+        mips.sort()
+        clean, end = [], 0
+        for q, w, h in mips:
+            if q >= end:
+                clean.append((q, w, h))
+                end = q + w * h + 8
+        if len(clean) == len(props) and all((mw, mh) == (pw, ph) for (_, mw, mh), (_, pw, ph, _) in zip(clean, props)):
+            return [(q, w, h, pal_of(pref), b[q : q + w * h]) for (q, w, h), (_, _, _, pref) in zip(clean, props)]
+
+    out = []
+    for m, w, h, pref in props:
         p = m.end()
         while p + 6 < len(b) and b[p]:  # further int properties (UClamp, VClamp)
             _, q = compact(b, p)
             if b[q] != 0x22:
                 break
             p = q + 5
-        if p + 6 >= len(b) or b[p] or b[p + 1] != 1 or not 0 < w * h <= 1 << 20:
+        if p + 6 >= len(b) or b[p] or b[p + 1] != 1:
             continue
         count, q = compact(b, p + 2)
         if count != w * h or b[q + count : q + count + 8] != struct.pack("<II", w, h):
             continue
-        palette = None
-        # object property: info 0x05 (1-byte reference) or 0x15 (2-byte)
-        at = max(b.rfind(pal_prop + info, max(0, m.start() - 80), m.start()) for info in (b"\x05", b"\x15"))
-        if at >= 0:
-            ref, _ = compact(b, at + len(pal_prop) + 1)
-            r = rank.get(ref - 1)
-            if r is not None and r < len(blobs):
-                palette = b[blobs[r] : blobs[r] + 1024]
-        out.append((q, w, h, palette, b[q : q + count]))
+        out.append((q, w, h, pal_of(pref), b[q : q + count]))
+    return out
+
+
+def textures(b):
+    """[(data offset, width, height, palette bytes or None, pixels)] for 8bpp inline textures,
+    including concatenated multi-package bundles (e.g. 65533, 65534)."""
+    starts = [m.start() for m in re.finditer(rb"\xc1\x83\x2a\x9e", b)]
+    if len(starts) <= 1:
+        return _textures_one(b)
+    starts.append(len(b))
+    out = []
+    for a, z in zip(starts, starts[1:]):
+        try:
+            for off, w, h, pal, pix in _textures_one(b[a:z]):
+                out.append((a + off, w, h, pal, pix))
+        except Exception:
+            pass
     return out
 
 
@@ -148,7 +200,7 @@ def packages(errors):
             except Exception as e:  # reported; a few entries are not complete streams
                 errors.append((i, repr(e)))
                 continue
-            if name.lower().endswith(".utx"):
+            if name.lower().endswith((".utx", ".emi", ".usx")):
                 yield str(i), key, body
     for path in CELF:
         with open(path, "rb") as f:

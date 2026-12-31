@@ -525,7 +525,7 @@
   "id": "1238@14052",
   "offset": 14052,
   "jp": "いま、クエストを受けると、  クエスト達成時に追加報酬を受け取る事ができます。",
-  "en": "Accept the quest now to receive an extra reward on completion.",
+  "en": "Accept it now to receive an extra reward on completion.",
   "box": "ui",
   "status": "done",
   "max": 127
