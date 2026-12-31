@@ -19,6 +19,8 @@ def text(key):
     (["1240@62152", "320 KB", "1240@62412"],
      "To create save data for this game, you need at least 320 KB of free space."),
     (["Calintz", "1255@7552", "Strength", "1255@7812", 5, "1255@8072"], "Calintz's Strength increased by 5."),
+    (["Calintz", "1255@6252", "Eonis", "1255@6772"], "Calintz's party: Eonis joined."),
+    (["Calintz", "1255@6512", "Eonis", "1255@7032"], "Calintz's party: Eonis left."),
 ])
 def test_joined(pieces, message):
     assert "".join(text(p) if "@" in str(p) else str(p) for p in pieces) == message

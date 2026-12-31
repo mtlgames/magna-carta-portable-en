@@ -224,7 +224,7 @@
   "id": "1255@6252",
   "offset": 6252,
   "jp": "パーティーに",
-  "en": "Party: ",
+  "en": "'s party: ",
   "box": "ui",
   "status": "done",
   "max": 127
@@ -233,7 +233,7 @@
   "id": "1255@6512",
   "offset": 6512,
   "jp": "パーティーから",
-  "en": "Party: ",
+  "en": "'s party: ",
   "box": "ui",
   "status": "done",
   "max": 127

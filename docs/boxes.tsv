@@ -65,7 +65,7 @@ gym.action	px	124	work/qa/marker/talk/f000540.png	Centered in x56..191.	1	0
 gym.ui_detail	px	435	work/qa/marker/talk/f000540.png	Help strip x23..457.	1	0
 dojo	px	214	work/qa/marker/talk/f000540.png	x41 before the Sid counter.	1	0
 dojo_detail	px	180	work/qa/marker/training/final.png	x253 y72 before x438, 15 px pitch, ten rows.	10	0
-field.dialogue	px	380	work/qa/marker/talk/f000120.png	Chat window text x52 before the arrow x443. Pages of 3 rows, each waits for circle.	3	0
+field.dialogue	px	290	work/qa/marker/talk/f000120.png	Chat window text with speaker portrait (x36 before circle x338/right portrait x356; left portrait x143 before x443). Pages of 3 rows.	3	0
 gym.cost	px	320	work/qa/marker/practice/f000526.png	Centered offer in x18..461. Reserve space for the appended fee.	1	0
 battle.button	px	124	work/qa/marker/combat/final.png	Centered in x41..176.	1	0
 battle.ui_detail	px	435	work/qa/marker/combat/final.png	Help strip x23..457.	1	0

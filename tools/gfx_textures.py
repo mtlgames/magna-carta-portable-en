@@ -358,31 +358,29 @@ def battle_modes(rows):
     orig = load(path)
     new = orig.copy()
     square = np.ones((3, 3), np.uint8)
+    # Index 0 is (0, 0, 0, 255) (masked transparent); index 31 is (2, 2, 6, 255) (opaque black outline).
+    outline_rgb = (2, 2, 6, 255)
     for r in rows['mode_oval']:
         x0, y0, x1, y1 = box(r)
         cell = orig[y0:y1, x0:x1].copy()
         rgb = cell[..., :3]
-        # Erase the kanji (bright neutral white + its 1 px black outline) inside the coloured tilted oval
-        # and inpaint smoothly from the surrounding concentric oval rings.
-        lum = rgb.mean(axis=2)
         sat = rgb.max(axis=2).astype(int) - rgb.min(axis=2).astype(int)
-        kanji = (lum > 180) & (sat < 40)
-        # Include 1 px black outline adjacent to white kanji strokes, keeping outside-oval black untouched
-        in_oval = cv2.morphologyEx((rgb.max(axis=2) > 25).astype(np.uint8), cv2.MORPH_CLOSE, disk(4)) > 0
-        erase_mask = ((kanji | ((cv2.dilate(kanji.astype(np.uint8), square) > 0) & (lum < 35))) & in_oval).astype(np.uint8) * 255
-        clean = cv2.inpaint(np.ascontiguousarray(rgb), erase_mask, 3, cv2.INPAINT_TELEA)
-        cell[..., :3] = clean
-        # Draw crisp 1-bit pixel lettering (white with 1 px black outline), centred in the oval
-        m = bitmap(r['en'], PIXEL)
-        h, w = m.shape
-        pad = np.zeros((h + 2, w + 2), np.uint8)
-        pad[1:1 + h, 1:1 + w] = m
-        assert pad.shape[0] <= y1 - y0 and pad.shape[1] <= x1 - x0, (r['en'], pad.shape, x1 - x0, y1 - y0)
-        oy = (y1 - y0 - pad.shape[0]) // 2
-        ox = (x1 - x0 - pad.shape[1]) // 2
-        view = cell[oy:oy + pad.shape[0], ox:ox + pad.shape[1]]
-        view[cv2.dilate(pad, square) > 0] = (0, 0, 0, 255)
-        view[pad > 0] = (255, 255, 255, 255)
+        colored = (sat >= 45) & (rgb.max(axis=2) > 30)
+        in_oval = cv2.morphologyEx(colored.astype(np.uint8), cv2.MORPH_CLOSE, disk(6)) > 0
+        # Inpaint from coloured oval pixels only (masking both kanji and outside-oval black), then clear stray
+        # kanji pixels outside the oval back to index 0 (transparent).
+        erase_mask = (~colored).astype(np.uint8) * 255
+        clean = cv2.inpaint(np.ascontiguousarray(rgb), erase_mask, 4, cv2.INPAINT_TELEA)
+        cell[in_oval, :3] = clean[in_oval]
+        cell[(~in_oval) & (~colored), :3] = (0, 0, 0)
+        # Bold narrow lettering with opaque (2, 2, 6) outline so downscaled badges in Change Style stay crisp.
+        ch, cw = y1 - y0, x1 - x0
+        tm = text_mask(r['en'], NARROW, width=cw - 4, height=9)
+        canvas = place(tm, (ch, cw), cw / 2, ch / 2)
+        ink = (canvas > 0.38).astype(np.uint8)
+        rim = (cv2.dilate(ink, square) > 0) & (ink == 0)
+        cell[rim] = outline_rgb
+        cell[ink > 0] = (255, 255, 255, 255)
         new[y0:y1, x0:x1] = cell
     for r in rows['mode_plain']:
         x0, y0, x1, y1 = box(r)
@@ -395,7 +393,9 @@ def battle_modes(rows):
         ox = (x1 - x0 - w) // 2
         area[oy:oy + h, ox:ox + w][m > 0] = (255, 255, 255, 255)
         new[y0:y1, x0:x1] = area
-    save(to_palette(new, orig), OUT / path.name)
+    # Keep opaque outline mapped strictly to index 31 (never index 0 transparent black).
+    out = to_palette(new, orig)
+    save(out, OUT / path.name)
 
 
 # ---------------------------------------------------------------- dojo signs and logo
