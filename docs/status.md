@@ -2,54 +2,62 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release. Phase 8 passed on 2026-12-31; phase 7 on 2026-12-29; phase 6 on 2026-12-28.
+- **Phase:** 9. Release done (2027-01-01). All phases 0-9 passed (`docs/status.json`). Stopped at built and verified
+  release zip (`release/MagnaCartaPortable_EN_v1.0.zip`); `gh release create` not run (owner's call).
 - **Text:** all 13,885 rows are English in `script/`. Every batch (`work/review/`) and all 21 chapters in story order
-  (`work/qa/story/`) passed review; `docs/polish.md` has nothing open; declined batch findings are recorded in
-  `docs/batch-declined.tsv`.
+  (`work/qa/story/`) passed review; `docs/polish.md` and `docs/bugs.md` have nothing open; declined batch findings are
+  recorded in `docs/batch-declined.tsv`.
 - **After any edit of dialogue, `docs/scenes.tsv` or `docs/synopsis.md`:** `tools/review.py recheck`, then `verdicts`.
   After an edit of a line with a batch finding: `tools/review.py settle`. Phase 6's check (`tools/check.py translated`)
   fails until then (`tools/review.py gate` compares the text each review read with today's).
 - **Build:** `python -X utf8 tools/build.py` writes the English text (`tools/insert.py`), EBOOT 24-character line-break
   patch (`tools/eboot.py`), pixel wrap (`tools/fit.py`), redrawn textures/images/movies (`tools/gfx_insert.py`), and
-  `PARAM.SFO` title into `build/magna-carta-portable_en.iso` (SHA-1 `07b78d81c36fffec032007cebc2d22ecc01b752c`,
-  1,614,151,680 bytes). `python -X utf8 tools/check.py qa` (phase 8) runs lint, unit tests, disc writes, graphics, box
-  widths, polish, title smoke boot (5.0s, exit 0), `inkbox.py`, `textcover.py`, and `qa_gate.py check`.
-- **Phase 8 QA results:**
-  - Visual QA: 53/53 contact sheets (`work/qa/manifest.tsv` / `work/qa/verdicts`, EN|JP pairs against
-    `work/qa/tour_jp/sheets`, reviewed by `claude:claude-sonnet-5-6` with `docs/visual-qa-brief.md`) passed with 0 open
-    issues and `0 scenes to re-tour`.
-  - Stress saves (`tools/stress_saves.py` -> `work/saves/stress_widest`, `9,999,999 Sid` + 10 widest items from
-    `boxes.py --widest`) cold-booted via `--sav` and passed 6 zoomed sheets (`16_stress_saves_01..05`, `16_stress_zoom`).
-  - Choice and centred boxes: 6/6 passed `inkbox.py` (`tools/inkbox_check.py`).
-  - Text coverage: `textcover.py` exits 0 (`157/13,885` strings logged across 12 runs in `work/qa/cover/`; `13,728` waived
-    in `docs/text_unshown.tsv` because PPSSPP has no Lua read hook, while all 92/92 text groups are width-verified by
-    `boxes.py`).
-  - Fixed in phase 8: PMF mid-playback freezes in Sony's `MPEG.PRX` at `x264 -> Sony GOP` boundaries (SEI NAL type 6
-    stripped after the first replaced GOP in `tools/pmf.py`, all 26 surveyed `.PMF` movies verified playing cleanly);
-    multi-texture `.utx` forward-order pairing and embedded `.Emi`/`.usx` scanning in `tools/utx.py` (125 texture copies
-    patched across `SHIP`/`SHIP1`); 3 newly found Japanese textures redrawn (`00752_134917` `Standard/Combo/Counter`,
-    `00765_68225` `logo_part2`, `29087_101203` `PSP_title_02`); `00752_3781` `Justina` palette, `01008_1503` `W` glyph
-    (`WND`/`WTR`), `01002_1481` tab outline dilation, and `13195_1497` Ryusei Dojo clear box; text fixes in
-    `1238@14052` (char-14 break), `953@168114` (`Southern Ice Crystal`), and `1249@3132` (char-8 dojo fee insertion).
-  - Phase 8 checklist verified: `camp.friendship` confirmed in `CELFGM` (Inn Gift/Chat with 2+ party members, within
-    57 px); joined messages (`1255@3132`+`3392`, `1249@5992`+`6252`, `1255@5732`+`7292`, `1255@7552`+`7812`+`8072`) and
-    Fortune prices (`682@1832`, `682@7680`) verified; `1238@5732` (`Yes  No`) verified against cursor; `2788@3392`
-    (`L2/R2`) confirmed unused PS2 leftover; element codes (`01008_1503`) and title feathers (`29142_4927`) verified
-    zoomed.
-- **Open bug (cosmetic):** in the battle HUD Gekisho Shinzan, Yakumo Dengeki and Ranka Shoretsu lose part of the last
-  letter; the panel cuts at x253 and the label's code was not found (D27).
-- **Next (phase 9):** write `tools/release.py` (from `$SKILL/scripts/assets/release.py`), commit 4 page screenshots in
-  `docs/screenshots/`, run `jp_left.py` and `patchaudit.py`, agent playtest every chapter on the release candidate and
-  resolve/rule every report line in `docs/bugs.md`, fill README hashes/placeholders, and run
-  `python -X utf8 tools/release.py --version 1.0` (stop at verified release zip; never run `gh release create`).
+  `PARAM.SFO` title into `build/magna-carta-portable_en.iso` (1,614,151,680 bytes, CRC32 `C69EF2E4`, SHA-1
+  `8f64fa6625e0b672a31a74787cb311908d2f9fe0`). Smoke boot passes (`11.1s` for 1,206 frames, exit 0).
+- **Release (`v1.0`):** `python -X utf8 tools/release.py --version 1.0 --force` exited 0:
+  - Patch: `release/MagnaCartaPortable_EN_v1.0.xdelta` (92,799,743 bytes, CRC32 `B179D0A6`, SHA-1
+    `a37b8416b79447aa35864de41e5d4aaa0dcc96d7`); re-applied to a clean original ISO and byte-verified against
+    `build/magna-carta-portable_en.iso`.
+  - Release zip: `release/MagnaCartaPortable_EN_v1.0.zip` (92,803,229 bytes, CRC32 `16765091`, SHA-1
+    `8ee651dba22a1b58b638c7ca6cc371a39d587dd9`, containing `MagnaCartaPortable_EN_v1.0.xdelta` + `README.txt`).
+  - `patchaudit.py`: 0 MB verbatim original data, signed `~PSP` EBOOT, 88.0 MB carried across the 26 re-encoded
+    subtitled/crawl `.PMF` movies (D3/D5/D18) + 5.3 MB re-signed `EBOOT.BIN` (`MAX_CARRY_MB = 96`, D28).
+  - `tools/jp_check.py`: 0 Japanese runs across decrypted `EBOOT.ELF`, inflated `CELFGM.LIX`/`CELFID.LIX`, `SHIP[65532]`,
+    `PARAM.SFO`, and all 3,380 built tables.
+  - `tools/release_verify.py`: signed `~PSP` EBOOT differs only at the 7 line-break instructions (no debug code),
+    `isocheck.py`, `graphics.py check`, `inkbox_check.py`, and `review.py gate` all passed.
+  - Page screenshots: 4 native 480x272 screenshots committed in `docs/screenshots/` (`01-title.png`, `02-dialogue.png`,
+    `03-battle.png`, `04-menu.png`).
+  - Visual QA: 53/53 contact sheets (`work/qa/manifest.tsv`, 0 stale, `0 scenes to re-tour`) and 21/21 story chapters
+    (`work/qa/story/manifest.tsv`, 0 stale) passed with 2-pass `vqa.py` (`claude:claude-sonnet-5-6`) on all changed sheets.
+- **Phase 9 agent playtest (150 turns across 4 sessions on the release candidate):**
+  - `pt_opening` (40 steps, cold-boot New Game -> intro flashback -> opening crawl -> Calintz's room -> HQ -> Camp/Save ->
+    Eonis conversation & party join): caught right-side portrait overflow in `field.dialogue` (380 px -> 290 px in
+    `docs/boxes.tsv`) and missing `'s ` in `1255@6252`/`1255@6512` (`"CalintzParty: Eonis joined."` ->
+    `"Calintz's party: Eonis joined."`, added to `tests/test_joined.py`).
+  - `pt_menus` (40 steps, cold-boot with stress save -> Gallery -> Load Game -> all 6 Camp tabs, all 4 Details subscreens,
+    Config, Save): 0 issues.
+  - `pt_combat` (35 steps, active Trinity Circle combat + Battle Command menu + Ryusei Dojo): caught masked-palette index-0
+    transparent outline bug on `00752_134917` (`battle_part1` `Standard`/`Combo`/`Counter` badges); fixed in
+    `tools/gfx_textures.py` using opaque palette index 31 `(2, 2, 6)` + `LiberationSansNarrow-Bold`.
+  - `pt_lester` / `pt_emon` (35 steps, East Notia, North Notia, Mt. Ranca, Chi Lantern interaction & Talisman selection):
+    0 issues.
+  - Also refined `1970:9` (diary header wrap at 290 px, rechecked by `claude:claude-sonnet-5-6` and settled). All 5 issues
+    filed in `docs/bugs.md` were fixed, cold-boot re-verified (`work/playtest/pt_verify_eonis`, `battle_styles.png`), and
+    ticked.
+- **Open bug (cosmetic, accepted D27):** in the battle HUD only, `Gekisho Shinzan`, `Yakumo Dengeki`, and `Ranka Shoretsu`
+  lose part of the last letter at x253. Documented in `README.md` and `docs/release-readme.md`.
 - **Debug:** `docs/re/debug.md`. `tools/qa_tour.py` runs submenus, UnrealScript window probes, all 8 dojo fields, real
   combat, intro/dialogue samples, all 26 surveyed `.PMF` movies, and ISO-extracted texture sheets.
 - **Open risks:** `textcover.py` directly proves 157/13,885 strings in-emulator because PPSSPP lacks Lua read hooks; the
-  remaining 13,728 are covered by layout (`boxes.py` across all 92 groups) rather than a full playthrough. Story events
-  past the first room and bosses will be exercised in phase 9's chapter playtest. Speaker tags marked `?` remain
-  best-effort guesses until seen with portraits in playthroughs.
-- **Waiting on the user:** nothing blocking. Non-blocking: the staff roll has names whose reading is a guess (火曜飛
-  Kayohi, 鈴木力 Chikara Suzuki, 大山英恵 Hanae Oyama, 後藤昌史 Masafumi Goto, 家原正樹 Masaki Iehara, 金坂吉久 Yoshihisa
-  Kanesaka, 戸北宗寛 Munehiro Tokita, 小松里賀 Rika Komatsu, 師岡輝幸 Teruyuki Morooka); correct any you know in
-  `gfx/crawls.tsv`. Also keyboard input in the windowed emulator (`tools/ppsspp/`) is
-  unverified, because testing it takes over the screen. Press Space (Start) on the title once.
+  remaining 13,728 are covered by layout (`boxes.py` across all 95 groups). Tested in PPSSPP only (real PSP / PS Vita
+  Adrenaline hardware not yet tested).
+- **Waiting on the user:** nothing blocking. Non-blocking:
+  1. Ready to publish when you choose (`gh release create v1.0 release/MagnaCartaPortable_EN_v1.0.zip ...`); not run per D6.
+  2. Review D28 (`MAX_CARRY_MB = 96` in `tools/release.py` for the 88.0 MB of 26 re-encoded subtitled/crawl PMFs + 5.3 MB
+     re-signed EBOOT; 0 MB verbatim original data).
+  3. Boot `build/magna-carta-portable_en.iso` on real PSP / Vita (Adrenaline) hardware if available, and test keyboard input
+     once in the windowed emulator (`tools/ppsspp/`).
+  4. Staff roll names whose reading is a guess (火曜飛 Kayohi, 鈴木力 Chikara Suzuki, 大山英恵 Hanae Oyama, 後藤昌史
+     Masafumi Goto, 家原正樹 Masaki Iehara, 金坂吉久 Yoshihisa Kanesaka, 戸北宗寛 Munehiro Tokita, 小松里賀 Rika Komatsu,
+     師岡輝幸 Teruyuki Morooka): correct any you know in `gfx/crawls.tsv`.
