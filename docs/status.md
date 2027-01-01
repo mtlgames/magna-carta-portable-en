@@ -2,8 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release done (2027-01-01). All phases 0-9 passed (`docs/status.json`). Stopped at built and verified
-  release zip (`release/MagnaCartaPortable_EN_v1.0.zip`); `gh release create` not run (owner's call).
+- **Phase:** 9. v1.0 published 2027-01-01 (D29): repo public, tag `v1.0` at `e6f346a`,
+  https://github.com/mtlgames/magna-carta-portable-en/releases/tag/v1.0. All phases 0-9 passed (`docs/status.json`).
+- **Cleaned after the release** (`clean.py --yes`, 15.2 GB): `build/`, `work/disc`, `work/gfx`, `work/playtest`,
+  `work/tmp`, `tools/ppsspp`, `tools/xdelta3` and most of `work/qa` are gone. Before the next build: unpack the disc
+  (`iso9660.py x`), fetch the tools (`fetch_emu.py`), rebuild textures, movies and crawls (`docs/re/graphics.md`), then
+  build. Until `build/` is back with SHA-1 `8f64fa66...`, `qa_gate.py` calls all 53 visual sheets stale.
 - **Text:** all 13,885 rows are English in `script/`. Every batch (`work/review/`) and all 21 chapters in story order
   (`work/qa/story/`) passed review; `docs/polish.md` and `docs/bugs.md` have nothing open; declined batch findings are
   recorded in `docs/batch-declined.tsv`.
@@ -53,11 +57,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   remaining 13,728 are covered by layout (`boxes.py` across all 95 groups). Tested in PPSSPP only (real PSP / PS Vita
   Adrenaline hardware not yet tested).
 - **Waiting on the user:** nothing blocking. Non-blocking:
-  1. Ready to publish when you choose (`gh release create v1.0 release/MagnaCartaPortable_EN_v1.0.zip ...`); not run per D6.
-  2. Review D28 (`MAX_CARRY_MB = 96` in `tools/release.py` for the 88.0 MB of 26 re-encoded subtitled/crawl PMFs + 5.3 MB
-     re-signed EBOOT; 0 MB verbatim original data).
-  3. Boot `build/magna-carta-portable_en.iso` on real PSP / Vita (Adrenaline) hardware if available, and test keyboard input
-     once in the windowed emulator (`tools/ppsspp/`).
-  4. Staff roll names whose reading is a guess (火曜飛 Kayohi, 鈴木力 Chikara Suzuki, 大山英恵 Hanae Oyama, 後藤昌史
+  1. Review D28 (`MAX_CARRY_MB = 96` in `tools/release.py` for the 88.0 MB of 26 re-encoded subtitled/crawl PMFs + 5.3 MB
+     re-signed EBOOT; 0 MB verbatim original data). v1.0 shipped with it.
+  2. Boot the patched ISO on real PSP / Vita (Adrenaline) hardware if available, and test keyboard input once in the
+     windowed emulator.
+  3. Staff roll names whose reading is a guess (火曜飛 Kayohi, 鈴木力 Chikara Suzuki, 大山英恵 Hanae Oyama, 後藤昌史
      Masafumi Goto, 家原正樹 Masaki Iehara, 金坂吉久 Yoshihisa Kanesaka, 戸北宗寛 Munehiro Tokita, 小松里賀 Rika Komatsu,
      師岡輝幸 Teruyuki Morooka): correct any you know in `gfx/crawls.tsv`.
